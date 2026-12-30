@@ -1,0 +1,64 @@
+{
+  "completed": 12,
+  "distinct_histories": 12,
+  "input_hashes": {
+    "AT-gig_worker_P_01": "8716f1d918adc75054bf66f566d455c6272700c29db86237be54e923061f307e",
+    "AT-gig_worker_S_01": "ce7a992d8cb252082216e279ef021f11bd05752067a3e56e3880095f8bfe7bf6",
+    "AT-student_P_01": "2bac539d68a8515011ab40730e741f8d3ce58c0b35f3b30ec1df5bcf9a4ef8eb",
+    "AT-student_S_01": "66964f563721bed71aec349f80d613bb07499c4b0f8e68eb2c5b5312be2226d8",
+    "DE-freelancer_P_01": "9633bc76df75d9eb0b9cd850a394dd365a0542c0dc6db6fe5ebf7c338e1a8d38",
+    "DE-freelancer_S_01": "eaaa47b643d89a883c3dd45e110353a3dc5a6ad5b644a20114e1bd660541f3d9",
+    "DE-frequent_traveler_P_01": "9bcf333510eb7dbfd74d91352c82c4bc46647ad3ff89f6d48de6186a02f4adb3",
+    "DE-frequent_traveler_S_01": "8872b3c2c6c35eb199960ae8898be493be4ef2481c3c5536220418815fa5afe2",
+    "FR-expat_P_01": "c3b2f810eb7125285e5abd676bb10e3a3d5c299f7f91b817abe851fdcdbf5141",
+    "FR-expat_S_01": "5004cb24eee380deb34e7f7ff56394326413140e1f71868deba7a5158124f089",
+    "FR-healthcare_worker_P_01": "ec9479ecc0db9cacb89edfe19ab95cb0a67da94263b1a53471ec58bf2f12c0fe",
+    "FR-healthcare_worker_S_01": "a913fd3230066a5752ce65ad7ba49d015c408ad36ca323314553dd6c59bbd93d"
+  },
+  "pending": [],
+  "planned": 12,
+  "profiles": [
+    {
+      "age": 35,
+      "city": "Cologne",
+      "job": "Regional Director",
+      "profile": "DE-frequent_traveler",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 21,
+      "city": "Salzburg",
+      "job": "Bachelor Student",
+      "profile": "AT-student",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 41,
+      "city": "Montpellier",
+      "job": "Infirmier diplômé d'État",
+      "profile": "FR-healthcare_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 41,
+      "city": "Berlin",
+      "job": "Freiberufliche Designerin",
+      "profile": "DE-freelancer",
+      "work_mode": "remote"
+    },
+    {
+      "age": 33,
+      "city": "Sankt Pölten",
+      "job": "Courier",
+      "profile": "AT-gig_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 32,
+      "city": "Lille",
+      "job": "Ingénieur logiciel",
+      "profile": "FR-expat",
+      "work_mode": "hybrid"
+    }
+  ]
+}

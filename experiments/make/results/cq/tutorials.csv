@@ -1,0 +1,6 @@
+case,shape_violations,exact
+original,0,True
+missing,1,False
+concurrent,0,False
+both,1,True
+outside,2,False

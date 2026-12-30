@@ -1,0 +1,4417 @@
+[
+  {
+    "key": "80e1daf96fdf823bf13bc508e9646198abec8a111f54452c572f9d4f58aa77f5",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.168712917016819,
+    "usage": {
+      "input_tokens": 1614,
+      "output_tokens": 15
+    },
+    "usd": 0.013512
+  },
+  {
+    "key": "c88b7aaf173ea7ac26534f9f7929d64ac0d1ccb448611acf3e761f960114e6d3",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 5.016461540944874,
+    "usage": {
+      "input_tokens": 3994,
+      "output_tokens": 533
+    },
+    "usd": 0.005394
+  },
+  {
+    "key": "52d1b0a23e697d9e5af57b76d967ffced7ada0a1d38d828ae5a548c8b9a6da96",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.639263957971707,
+    "usage": {
+      "input_tokens": 1614,
+      "output_tokens": 141
+    },
+    "usd": 0.001845
+  },
+  {
+    "key": "caaca9d4f528e5399f0544833246942010b3ec1ac8925cbd84a99b9e26d33981",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 7.216364958090708,
+    "usage": {
+      "input_tokens": 3994,
+      "output_tokens": 206
+    },
+    "usd": 0.040192
+  },
+  {
+    "key": "986e43ec1b72bfe327360feda081473d6cbcfd930bb54e9f1c944f790971f7ec",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.478546208003536,
+    "usage": {
+      "input_tokens": 2623,
+      "output_tokens": 397
+    },
+    "usd": 0.00375375
+  },
+  {
+    "key": "17c6c8c7c8f1dd081e096af2c1175c49e01a6ba3e7bb21e1534a8e65eaa57216",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.698185832938179,
+    "usage": {
+      "input_tokens": 2623,
+      "output_tokens": 141
+    },
+    "usd": 0.026624
+  },
+  {
+    "key": "aa6852e668081ac650ae9c92b640fca5bf183ffdf2ac373d7caa4f7d4e1f7527",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.265947166131809,
+    "usage": {
+      "input_tokens": 2266,
+      "output_tokens": 678
+    },
+    "usd": 0.0047505
+  },
+  {
+    "key": "65102eaffc531ecfd4180ba1c1617fc84a2fffcd7fcbb5430ede8074baf5111b",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7298677498474717,
+    "usage": {
+      "input_tokens": 3513,
+      "output_tokens": 176
+    },
+    "usd": 0.00342675
+  },
+  {
+    "key": "25a8dbb0d2e015460ed508096127f20f6cb90bb01c73e2fb7b2a45d2a0fa6f85",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.400306125171483,
+    "usage": {
+      "input_tokens": 2266,
+      "output_tokens": 153
+    },
+    "usd": 0.024248
+  },
+  {
+    "key": "09576e8a756b50242b7d3a9a140f43fa737c20f9f8b1b47800f45a8fab380723",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.533223332837224,
+    "usage": {
+      "input_tokens": 2646,
+      "output_tokens": 186
+    },
+    "usd": 0.0028215
+  },
+  {
+    "key": "e998a25073ce2314cb99cdafe3274fda46189cb1cb0017070a363f92ad7efd13",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.873923958046362,
+    "usage": {
+      "input_tokens": 4063,
+      "output_tokens": 126
+    },
+    "usd": 0.037544
+  },
+  {
+    "key": "0a1ca38a99acc9140c47d8264568f31665e2718888ab722809044e923c3203a0",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.2786045419052243,
+    "usage": {
+      "input_tokens": 2321,
+      "output_tokens": 207
+    },
+    "usd": 0.00267225
+  },
+  {
+    "key": "44c30c12c7ec18cf6d78f95ba7f7df0c87fa6043c7513c6e6f3116ac031f9a55",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.7365494589321315,
+    "usage": {
+      "input_tokens": 3505,
+      "output_tokens": 84
+    },
+    "usd": 0.0314
+  },
+  {
+    "key": "e2a6b5ecd6b763324baceda54d50de75957c02eb200b02771edd4723d276188c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 3.590424875030294,
+    "usage": {
+      "input_tokens": 2569,
+      "output_tokens": 514
+    },
+    "usd": 0.00423975
+  },
+  {
+    "key": "ac7036333e8b20b480ad1bc1f70ae7ab7783d825ec938f2db5dd542c532c3a21",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.639989459188655,
+    "usage": {
+      "input_tokens": 2314,
+      "output_tokens": 81
+    },
+    "usd": 0.021752
+  },
+  {
+    "key": "b6c78b6be6de9ab2c5de2410bb7eb7b85dbbe0324bdaed31d25e1042276eacfb",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.3850531249772757,
+    "usage": {
+      "input_tokens": 2710,
+      "output_tokens": 282
+    },
+    "usd": 0.0033015
+  },
+  {
+    "key": "9259ce59770e7c16218905dba4e565acd859e787874391fb5a85433aca8c08ea",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.8672130829654634,
+    "usage": {
+      "input_tokens": 2646,
+      "output_tokens": 88
+    },
+    "usd": 0.024688
+  },
+  {
+    "key": "dd37919975a773e3ec879b354640213f420e04ea205c4b9cc6fcf52a67a04783",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.498036541044712,
+    "usage": {
+      "input_tokens": 4194,
+      "output_tokens": 72
+    },
+    "usd": 0.036432
+  },
+  {
+    "key": "8824df6ab17f6a3910ec3feda8273476d020a603c106a5ca201ed0163c7568fa",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 5.885489834006876,
+    "usage": {
+      "input_tokens": 2710,
+      "output_tokens": 161
+    },
+    "usd": 0.02812
+  },
+  {
+    "key": "84fe5249868191430e612fb35f06b5e7e3d212584ed2d67a2df9dbdeceebef90",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 6.277414291864261,
+    "usage": {
+      "input_tokens": 3497,
+      "output_tokens": 999
+    },
+    "usd": 0.00711825
+  },
+  {
+    "key": "c9837ff9f02df2f37adea7d74c99ef09a2401b7eb7899ca6227fd33d3e9b01be",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.8000564579851925,
+    "usage": {
+      "input_tokens": 2849,
+      "output_tokens": 78
+    },
+    "usd": 0.025912
+  },
+  {
+    "key": "ee2b3edb34b258be914b84dc0e3740e081566fa7044ccca83bb2e8f998796624",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.9392385829705745,
+    "usage": {
+      "input_tokens": 2569,
+      "output_tokens": 15
+    },
+    "usd": 0.021152
+  },
+  {
+    "key": "932ecfffcc170949172674d17cbd6e233276ce7e122f765aeb347d122ec4d290",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.2127525410614908,
+    "usage": {
+      "input_tokens": 3894,
+      "output_tokens": 44
+    },
+    "usd": 0.032912
+  },
+  {
+    "key": "0d3e3a91261a15527cffc4a21c2289d3b91482b95b9baa3b25376924d3895d2f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 8.15085137495771,
+    "usage": {
+      "input_tokens": 3497,
+      "output_tokens": 264
+    },
+    "usd": 0.038536
+  },
+  {
+    "key": "ddf189a6c7553f0ac4dfc75f7a0b36d065d603812f6051eb2a7530a22e267ca8",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.2085225840564817,
+    "usage": {
+      "input_tokens": 2234,
+      "output_tokens": 42
+    },
+    "usd": 0.019552
+  },
+  {
+    "key": "d47ecf25f5c74e0799546d96ce60d603d107e41704445e0cca4a5470d1b91da3",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.337124624988064,
+    "usage": {
+      "input_tokens": 2651,
+      "output_tokens": 324
+    },
+    "usd": 0.00344625
+  },
+  {
+    "key": "6e39cd3d65b9ad3e728d91ee612113c73316104ff927b744812754f82dac6c94",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.649767791852355,
+    "usage": {
+      "input_tokens": 2743,
+      "output_tokens": 92
+    },
+    "usd": 0.025624
+  },
+  {
+    "key": "e0f28b6e01b484c118e3ada32e3541d5dc92eb5aaf9e54999a3016f7808cc259",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.041651000035927,
+    "usage": {
+      "input_tokens": 2651,
+      "output_tokens": 140
+    },
+    "usd": 0.026808
+  },
+  {
+    "key": "4bf655e073e57dc2d3cd3d3928133c0bb60d2289a289ae145a8b35d88497b807",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 7.124961749883369,
+    "usage": {
+      "input_tokens": 3323,
+      "output_tokens": 1253
+    },
+    "usd": 0.00813075
+  },
+  {
+    "key": "77588e58dfc2201297fa3389bdd68508e664eeff6ba403b21773a8d864ea0dbe",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 5.692713874857873,
+    "usage": {
+      "input_tokens": 3323,
+      "output_tokens": 237
+    },
+    "usd": 0.036064
+  },
+  {
+    "key": "0b6e995fd88f854d370f6eb9bcfe3b3315a4cfea9f371a3426b31e3b3de70940",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.999031250132248,
+    "usage": {
+      "input_tokens": 2777,
+      "output_tokens": 82
+    },
+    "usd": 0.025496
+  },
+  {
+    "key": "bacde0c334a1d4902be7f8224b86778419e2c3d8cdc67ffd97a79867da4dd53e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.1984907919541,
+    "usage": {
+      "input_tokens": 3467,
+      "output_tokens": 90
+    },
+    "usd": 0.031336
+  },
+  {
+    "key": "7ff8a7be9a274e4d593875d5f0e8b430a7251adec813ff2f194cc094f483f7df",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.2956559171434492,
+    "usage": {
+      "input_tokens": 2631,
+      "output_tokens": 15
+    },
+    "usd": 0.021648
+  },
+  {
+    "key": "d6db45a033f10787dc3196a412b24e075a5365982b6166fc51bf69aa0fb5429e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.615076207788661,
+    "usage": {
+      "input_tokens": 5377,
+      "output_tokens": 148
+    },
+    "usd": 0.048936
+  },
+  {
+    "key": "ddc64aa9e31dae62a996788fb8a4fe8c63adcd4f9826b27c6aec3889bb8a84d5",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.913759124930948,
+    "usage": {
+      "input_tokens": 4340,
+      "output_tokens": 139
+    },
+    "usd": 0.04028
+  },
+  {
+    "key": "301512e15683c042bfd78ab1274d029581bf0139f5d13d52fd5062c5c19784a3",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3311232500709593,
+    "usage": {
+      "input_tokens": 1804,
+      "output_tokens": 194
+    },
+    "usd": 0.002226
+  },
+  {
+    "key": "7ea0d5486398cf93d13f15e2b21903b8a934ffb82fab66353e013891a38271ce",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.6468946249224246,
+    "usage": {
+      "input_tokens": 4355,
+      "output_tokens": 363
+    },
+    "usd": 0.00489975
+  },
+  {
+    "key": "7c9106fa45274262d925589646dd7c3280d4ef7bc8a76bbe993292affb607110",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.5536683751270175,
+    "usage": {
+      "input_tokens": 1804,
+      "output_tokens": 15
+    },
+    "usd": 0.015032
+  },
+  {
+    "key": "d2097408dcb90321b36d20a687286d64f923c88b84deaf692c76de71e88e2499",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.0612794160842896,
+    "usage": {
+      "input_tokens": 5165,
+      "output_tokens": 892
+    },
+    "usd": 0.00788775
+  },
+  {
+    "key": "eb3b46e77d3cd2913b9e528c2cac143700e093b0fa4128e395500f8103d20158",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.467579832999036,
+    "usage": {
+      "input_tokens": 5165,
+      "output_tokens": 137
+    },
+    "usd": 0.0468
+  },
+  {
+    "key": "05462b6e22c04c2ffc4d6f502f36ece26bf7a9802c919a762d420d5e3d6f41df",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.9709089999087155,
+    "usage": {
+      "input_tokens": 2390,
+      "output_tokens": 400
+    },
+    "usd": 0.0035925
+  },
+  {
+    "key": "2ca98893ad20f01ce51ee7dcb8b7230b6d80baabe32d0cf2f6bfcf33be652ef0",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.30229837493971,
+    "usage": {
+      "input_tokens": 3462,
+      "output_tokens": 250
+    },
+    "usd": 0.0037215
+  },
+  {
+    "key": "37f967b349c8c0279cda4931032b785d6b7717ebcb0077958d4734fa495fa71c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.4412827498745173,
+    "usage": {
+      "input_tokens": 3460,
+      "output_tokens": 133
+    },
+    "usd": 0.033
+  },
+  {
+    "key": "20f8545bb38b3ae5070899b98fc323480763b90d374aacfdae68f2c7930555eb",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.2655624579638243,
+    "usage": {
+      "input_tokens": 2390,
+      "output_tokens": 15
+    },
+    "usd": 0.01972
+  },
+  {
+    "key": "88ce4579f4cb058ac0d1c61dc357be68ce89cdb8bbc454754514941e53b9ccb0",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4187479170504957,
+    "usage": {
+      "input_tokens": 5132,
+      "output_tokens": 154
+    },
+    "usd": 0.004542
+  },
+  {
+    "key": "953feec52e02991d41f60634def96ccb6305e99190d6d0344ff90620c0fcf93b",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.521813875064254,
+    "usage": {
+      "input_tokens": 1454,
+      "output_tokens": 499
+    },
+    "usd": 0.003336
+  },
+  {
+    "key": "942fa1334d12b1da32c25e9dbe17fdf82f19cbb1ccea03ffff11eb16f15123ff",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 5.4770176250021905,
+    "usage": {
+      "input_tokens": 3233,
+      "output_tokens": 834
+    },
+    "usd": 0.00617775
+  },
+  {
+    "key": "4c0f8913394a2228f61e79b5b4a34bbe1a4b1539705b1126ae0fe2c993d01dbe",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.4246101670432836,
+    "usage": {
+      "input_tokens": 5107,
+      "output_tokens": 83
+    },
+    "usd": 0.044176
+  },
+  {
+    "key": "0bd702c04cce1d58ec7c3abe901460b591ce784eccd173cb3c1a40f79f22e082",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3420189581811428,
+    "usage": {
+      "input_tokens": 5535,
+      "output_tokens": 119
+    },
+    "usd": 0.00468675
+  },
+  {
+    "key": "554f7a4f0bcd34ae6c80c12191b52b194fb7e07ce5b9f2e6c8dd3ee7589c254a",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 6.731086499989033,
+    "usage": {
+      "input_tokens": 3231,
+      "output_tokens": 262
+    },
+    "usd": 0.036328
+  },
+  {
+    "key": "991abaf38798c409845f6aa3d276cc98eb0a2de12f924a9171097d14e9c15e07",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 6.2893759158905596,
+    "usage": {
+      "input_tokens": 1454,
+      "output_tokens": 232
+    },
+    "usd": 0.020912
+  },
+  {
+    "key": "6937833e840faeafe79feae15882f3341cdc736c9dd5e341b7f456be8d345c5c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.323068958008662,
+    "usage": {
+      "input_tokens": 5109,
+      "output_tokens": 295
+    },
+    "usd": 0.00515925
+  },
+  {
+    "key": "b84e55e0984bf3fb53f942b96f0c6e402eebf9fa36442f8bc13368634aed10b8",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.8410915420390666,
+    "usage": {
+      "input_tokens": 5535,
+      "output_tokens": 84
+    },
+    "usd": 0.04764
+  },
+  {
+    "key": "b37985cb4da9a564907c6570c639cba89b5fad4974ecfb91fe953a27430bc9da",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.9453126250300556,
+    "usage": {
+      "input_tokens": 1220,
+      "output_tokens": 77
+    },
+    "usd": 0.0012615
+  },
+  {
+    "key": "d67438b2906b59f8614f480d4b16644bdb2889956e5d7f50f85313d163db42b0",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.55464879097417,
+    "usage": {
+      "input_tokens": 4766,
+      "output_tokens": 350
+    },
+    "usd": 0.0051495
+  },
+  {
+    "key": "942ba231a6d2ec1f8b396c6bbe8481f74337c0987bcc5ea8c2f1176e59373af7",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.697846292052418,
+    "usage": {
+      "input_tokens": 1220,
+      "output_tokens": 15
+    },
+    "usd": 0.01036
+  },
+  {
+    "key": "9e8aba587c29069dd1b50dd6e6eaaa6a0d21903c5e33727ec1877c21b78a152e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.4619675842113793,
+    "usage": {
+      "input_tokens": 5109,
+      "output_tokens": 15
+    },
+    "usd": 0.041472
+  },
+  {
+    "key": "894962f156d59e180745a5dd044aba5108f5e53591aeddd5adc0b4f1bff83662",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.475899250013754,
+    "usage": {
+      "input_tokens": 2575,
+      "output_tokens": 711
+    },
+    "usd": 0.00513075
+  },
+  {
+    "key": "6decff98c49fa05f4680eff91ef5d004e98ed5ff7e3931b6d4ae61b9dc34ac5e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.810995333828032,
+    "usage": {
+      "input_tokens": 2575,
+      "output_tokens": 149
+    },
+    "usd": 0.02656
+  },
+  {
+    "key": "581202c8779bba36bce0d04f321f8ea87730384cb2eea65cbc377666857aca16",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.301899207988754,
+    "usage": {
+      "input_tokens": 3375,
+      "output_tokens": 130
+    },
+    "usd": 0.0322
+  },
+  {
+    "key": "0dd358e96edc15f2da2bbdf6002400ec80426cd8e5aaf17078e96b9580384d8b",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.8578637500759214,
+    "usage": {
+      "input_tokens": 4836,
+      "output_tokens": 151
+    },
+    "usd": 0.044728
+  },
+  {
+    "key": "585ca60d361bb8c6645228ddd91414c1452e741be71b1b984e34ea569fc670a9",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.593954874901101,
+    "usage": {
+      "input_tokens": 3354,
+      "output_tokens": 310
+    },
+    "usd": 0.0039105
+  },
+  {
+    "key": "aad1eb11a49737a26bde3751b419d18801663446d69ab8cf1fb35dec6a048ac6",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.4395704159978777,
+    "usage": {
+      "input_tokens": 2488,
+      "output_tokens": 333
+    },
+    "usd": 0.0033645
+  },
+  {
+    "key": "326c187a9c7cdbeefd6b48f8aa288108ec3c7ea58940e8ca2cb6c5deb85ddfc4",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.2067069590557367,
+    "usage": {
+      "input_tokens": 3377,
+      "output_tokens": 85
+    },
+    "usd": 0.030416
+  },
+  {
+    "key": "84c54dbc9b464d8fc0e79be4c323551f41025c3e7e9d328a1919145cc15474c8",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.2157544170040637,
+    "usage": {
+      "input_tokens": 3373,
+      "output_tokens": 216
+    },
+    "usd": 0.00350175
+  },
+  {
+    "key": "e5a5c998ba5c8e3c424b205f1d92b9c1a6bec1750e44e75e6d6504470b088d3e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.023240499896929,
+    "usage": {
+      "input_tokens": 3356,
+      "output_tokens": 130
+    },
+    "usd": 0.032048
+  },
+  {
+    "key": "9baa4429e5b2ea9e0b94fc1c9a5505844fa4ccb235cebcf5a99c1cc6966817bb",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.094455415848643,
+    "usage": {
+      "input_tokens": 2488,
+      "output_tokens": 120
+    },
+    "usd": 0.024704
+  },
+  {
+    "key": "b72f3dd7cdd3ffa990ba3fd695fb74570ea93f09d3470947e7d8ff7652e57f65",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3379430421628058,
+    "usage": {
+      "input_tokens": 2592,
+      "output_tokens": 143
+    },
+    "usd": 0.0025875
+  },
+  {
+    "key": "72e1a9fb348819f3a33940da6c0399867cef4bc8eabe2bbae798381a2a9fcb78",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.5990990409627557,
+    "usage": {
+      "input_tokens": 2571,
+      "output_tokens": 171
+    },
+    "usd": 0.00269775
+  },
+  {
+    "key": "b967603f99604d305113eae2d81dd271e84674d6019f2d00c77382aa9fbd7dc3",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.6910969170276076,
+    "usage": {
+      "input_tokens": 2571,
+      "output_tokens": 89
+    },
+    "usd": 0.024128
+  },
+  {
+    "key": "8b4f8ebde41af7e577034d1f8391c228f16adc6cf6ae08d8719c1231c9a3b492",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2744342081714422,
+    "usage": {
+      "input_tokens": 2710,
+      "output_tokens": 128
+    },
+    "usd": 0.0026085
+  },
+  {
+    "key": "bd7f323d075b480ba099fa8b4e9c43182e01e4bfa5bb927785c1bdafa4e4efbb",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.9381008329801261,
+    "usage": {
+      "input_tokens": 2530,
+      "output_tokens": 284
+    },
+    "usd": 0.0031755
+  },
+  {
+    "key": "799177d7a0ddaf333bcc4cba673f708d252239b65dd9154eaecd7f236ea95c28",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.626053374959156,
+    "usage": {
+      "input_tokens": 2384,
+      "output_tokens": 155
+    },
+    "usd": 0.0024855
+  },
+  {
+    "key": "f1d4814e689246bf85999369211b363a31350d026750453a1c51229432e2533c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 3.398047541966662,
+    "usage": {
+      "input_tokens": 3783,
+      "output_tokens": 509
+    },
+    "usd": 0.00512775
+  },
+  {
+    "key": "cb17d1a565033041e68761360438a00f61ddd59538a7728e0b2710c58fc997e0",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.8414675409439951,
+    "usage": {
+      "input_tokens": 2530,
+      "output_tokens": 29
+    },
+    "usd": 0.0214
+  },
+  {
+    "key": "e7e45617bdbeb901c105da82b84941bc6c3a1ac00b59d11580a01a86c0561784",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.8990989581216127,
+    "usage": {
+      "input_tokens": 2533,
+      "output_tokens": 87
+    },
+    "usd": 0.023744
+  },
+  {
+    "key": "33f27c262e8e6c68ff4a7cd7456a1e688c572be60cbef90b91dd77ee1be1753b",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.883501000003889,
+    "usage": {
+      "input_tokens": 3783,
+      "output_tokens": 130
+    },
+    "usd": 0.035464
+  },
+  {
+    "key": "d4293d7a701d1661f364a7689419f00675943fd0a26f7fc92e0b4d2be61bc7d7",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 3.238989165984094,
+    "usage": {
+      "input_tokens": 1543,
+      "output_tokens": 679
+    },
+    "usd": 0.00421275
+  },
+  {
+    "key": "24a6b6697285617df92b18f0a9a564ad7e8c1c034ddea3faed3107c11710d2db",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.3397370409220457,
+    "usage": {
+      "input_tokens": 1543,
+      "output_tokens": 15
+    },
+    "usd": 0.012944
+  },
+  {
+    "key": "114e38ac8ef0e128929616c632b9685bc3f7f6a6baceca0e206183013c974f30",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.6699850000441074,
+    "usage": {
+      "input_tokens": 2710,
+      "output_tokens": 89
+    },
+    "usd": 0.02524
+  },
+  {
+    "key": "00d3951706a58eaa6b3faa2a8c311eb7a8b8c7460d4d48b3417f499f0ce0d431",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 5.114671457791701,
+    "usage": {
+      "input_tokens": 2355,
+      "output_tokens": 866
+    },
+    "usd": 0.00566325
+  },
+  {
+    "key": "b422019188b885c4880d5c2460a82378a27e3ed75d56ff2e0bee1dcf84b9b384",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.0934270839206874,
+    "usage": {
+      "input_tokens": 2355,
+      "output_tokens": 38
+    },
+    "usd": 0.02036
+  },
+  {
+    "key": "27784d11ec10520b3be090275d0e4346f94f7ca5b1b783b9588b4e9fb248fb25",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.554190125083551,
+    "usage": {
+      "input_tokens": 3364,
+      "output_tokens": 359
+    },
+    "usd": 0.0041385
+  },
+  {
+    "key": "088e291738069b8335abf956711f5c95e8fa5ace6945131c4d651da2f68693ba",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.861966125201434,
+    "usage": {
+      "input_tokens": 3781,
+      "output_tokens": 95
+    },
+    "usd": 0.034048
+  },
+  {
+    "key": "f2d8eb1959841a60af4b9fc42fed21019e77e182e0f524e6aafe9ce56dcfbc35",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.081973124993965,
+    "usage": {
+      "input_tokens": 1766,
+      "output_tokens": 250
+    },
+    "usd": 0.0024495
+  },
+  {
+    "key": "ec95a2f621102becfda882cdceee1ca476672b940a633cbc788c8be2038f9f5c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3729570000432432,
+    "usage": {
+      "input_tokens": 1782,
+      "output_tokens": 152
+    },
+    "usd": 0.0020205
+  },
+  {
+    "key": "0c201d1f2b5ad5744c6c57e67f83ac1b0cda046f38967f6f94eff81994a3a027",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.564443957991898,
+    "usage": {
+      "input_tokens": 2384,
+      "output_tokens": 15
+    },
+    "usd": 0.019672
+  },
+  {
+    "key": "08b4f26e1c66ca94a9950ae81e34f89648e8122a400f23724a25feb48976aa18",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.6656609589699656,
+    "usage": {
+      "input_tokens": 1766,
+      "output_tokens": 15
+    },
+    "usd": 0.014728
+  },
+  {
+    "key": "66e85afa1053c350a37cdcf0112f5f39837542131c7ec85e549e1da8fc106b67",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 5.302551958942786,
+    "usage": {
+      "input_tokens": 9192,
+      "output_tokens": 844
+    },
+    "usd": 0.010692
+  },
+  {
+    "key": "f82f97cf3333e3fad5c359f0fb82d7852fe2daea20b6186cb3468781ab997834",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.6825462081469595,
+    "usage": {
+      "input_tokens": 1435,
+      "output_tokens": 161
+    },
+    "usd": 0.00180075
+  },
+  {
+    "key": "64d060ed1fc00f8a134f4822981f8728f57f959ed789e1f1d3f56f8a9a987ec9",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.5648547089658678,
+    "usage": {
+      "input_tokens": 4347,
+      "output_tokens": 363
+    },
+    "usd": 0.00489375
+  },
+  {
+    "key": "e8a19ac6a14383e5d1afa4e73f34598195c31f410c5372bf46c41a41a39dafb2",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 10.330865040887147,
+    "usage": {
+      "input_tokens": 9192,
+      "output_tokens": 423
+    },
+    "usd": 0.090456
+  },
+  {
+    "key": "5339796d60b13c8cd80d67e343abf8ae5a71d6381ca1347994ef3f39616a3158",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7160990841221064,
+    "usage": {
+      "input_tokens": 1570,
+      "output_tokens": 193
+    },
+    "usd": 0.002046
+  },
+  {
+    "key": "1f31091b1492ebbc697fa622d8eca3a817bd23fef5df9069834f26390ccc3f78",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.3282936660107225,
+    "usage": {
+      "input_tokens": 1570,
+      "output_tokens": 15
+    },
+    "usd": 0.01316
+  },
+  {
+    "key": "9658581b1d9c11c189f0bf1b3730968d4418d333ad36435a6cb6cf96b07c2f57",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4834079581778497,
+    "usage": {
+      "input_tokens": 2365,
+      "output_tokens": 152
+    },
+    "usd": 0.00245775
+  },
+  {
+    "key": "7d2578115ac27bcad80a6aef468d39955485b759d6b5d98384b83bc5d654f546",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3389322499278933,
+    "usage": {
+      "input_tokens": 1382,
+      "output_tokens": 119
+    },
+    "usd": 0.001572
+  },
+  {
+    "key": "ac5e45a99830e61c7896e90e2106a5a8cd185f6d0479b1b62ae47f35aa494391",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.09945512493141,
+    "usage": {
+      "input_tokens": 1382,
+      "output_tokens": 34
+    },
+    "usd": 0.012416
+  },
+  {
+    "key": "fbb30e2250e3e179ba78838357a783004711aab295ef2eb687977393b88f0c15",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.1968844588845968,
+    "usage": {
+      "input_tokens": 1666,
+      "output_tokens": 80
+    },
+    "usd": 0.0016095
+  },
+  {
+    "key": "a92b6fef97074cfa26b10e9414f249d543cc263b9f9ccaaa32a0c8ba94cb9aab",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.671808916842565,
+    "usage": {
+      "input_tokens": 2228,
+      "output_tokens": 354
+    },
+    "usd": 0.003264
+  },
+  {
+    "key": "db5aea17dfcd3fdf33b7b766b0d6e55b82c03a970d37989cf0921835df24565c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.4357092080172151,
+    "usage": {
+      "input_tokens": 1666,
+      "output_tokens": 15
+    },
+    "usd": 0.013928
+  },
+  {
+    "key": "9eff5113fcd1063f9a1aa7a1f34ff1eff86c2f3a2e085d41f06fc306160ec766",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 4.800062750000507,
+    "usage": {
+      "input_tokens": 4255,
+      "output_tokens": 792
+    },
+    "usd": 0.00675525
+  },
+  {
+    "key": "4f7f66163ef29c423d8dc652f015e4fe0cd0decc6163e11fadb39fbc69177812",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 10.457778624957427,
+    "usage": {
+      "input_tokens": 4255,
+      "output_tokens": 359
+    },
+    "usd": 0.0484
+  },
+  {
+    "key": "036f6b577c9c14703defb7aba60640504d8821fe495ae6fb58e78055b110a403",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.8251429169904441,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 56
+    },
+    "usd": 0.0007335
+  },
+  {
+    "key": "bd5dcdacfb3b46db35d352555a6245adc54f858a19364c71f314da8afab4de12",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.4068012500647455,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 15
+    },
+    "usd": 0.005736
+  },
+  {
+    "key": "1e8fce90ea25bbb0c51cb6da92dba12c7b0e95007329620c98ca57fb2473b95d",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4642292910721153,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 214
+    },
+    "usd": 0.0014445
+  },
+  {
+    "key": "bb711cf7a12374bb46a60f3233976fa7d2876abe661e38c21203500d78a8dba2",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.3358345001470298,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 139
+    },
+    "usd": 0.010696
+  },
+  {
+    "key": "5c412fa8e07d0351d4154699cb204c9758b797facf95e67141632fbe317eef54",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.73915662500076,
+    "usage": {
+      "input_tokens": 1166,
+      "output_tokens": 221
+    },
+    "usd": 0.001869
+  },
+  {
+    "key": "8350378c3e91d463a1486b875f4d623da6e6b01c8e52107de2181a0c666aca30",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4739502500742674,
+    "usage": {
+      "input_tokens": 5098,
+      "output_tokens": 186
+    },
+    "usd": 0.0046605
+  },
+  {
+    "key": "eff53a0e3747ba4380bce5c1298162971f1b22141f63d75250540e1d2438c8e6",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.1215834580361843,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 134
+    },
+    "usd": 0.001146
+  },
+  {
+    "key": "f9b35a14b3fa84847426f1b6d2d06e95242e61e8640137dd74f3a6df01ce2cf7",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 5.683043708093464,
+    "usage": {
+      "input_tokens": 10014,
+      "output_tokens": 236
+    },
+    "usd": 0.089552
+  },
+  {
+    "key": "8453f57bc244eeb698cf9f56bb9b21f38353b92733fef2ba774eecfc5ac81824",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2330119588878006,
+    "usage": {
+      "input_tokens": 4833,
+      "output_tokens": 135
+    },
+    "usd": 0.00423225
+  },
+  {
+    "key": "671b15c60b77387c3612d1fafdd67309fbab2d159a3d038062ca28faa891e8b4",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.575349292019382,
+    "usage": {
+      "input_tokens": 1154,
+      "output_tokens": 83
+    },
+    "usd": 0.012552
+  },
+  {
+    "key": "4e85f4f92fe445558ce7962a327d1f4ac302a9c675fd58e8c5fa3a711cdc4f74",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0862133749760687,
+    "usage": {
+      "input_tokens": 791,
+      "output_tokens": 125
+    },
+    "usd": 0.00115575
+  },
+  {
+    "key": "97230993902559708b7b1ad234f6dd2979366a0734df9b150625a0b536eb5cfd",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.273809207836166,
+    "usage": {
+      "input_tokens": 791,
+      "output_tokens": 15
+    },
+    "usd": 0.006928
+  },
+  {
+    "key": "c8fe47a166983f4c8b397ecc78a8d2c2b0e7fc980553b1b20a0bccda5462bcf1",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 5.88821891695261,
+    "usage": {
+      "input_tokens": 4033,
+      "output_tokens": 974
+    },
+    "usd": 0.00740775
+  },
+  {
+    "key": "3663234784e666307c9927f319b1e80ba037b0903f88f39dd3d4c2be2493bc6f",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7710152501240373,
+    "usage": {
+      "input_tokens": 718,
+      "output_tokens": 288
+    },
+    "usd": 0.0018345
+  },
+  {
+    "key": "f90391fcabf82675ad551cafc96dec119b67f046fc391f997a53fa1ce2111464",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.9847553339786828,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 93
+    },
+    "usd": 0.009512
+  },
+  {
+    "key": "6a5ca9662f26e2ab15e0dceadaf0def093286b7102d527d3fc74ee27961ad98c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.350984249962494,
+    "usage": {
+      "input_tokens": 4525,
+      "output_tokens": 182
+    },
+    "usd": 0.04348
+  },
+  {
+    "key": "9110107f84d33c77d9d7ca73ce033393e0babd46f73f6049bed30106ee7c8cbc",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 3.3797935410402715,
+    "usage": {
+      "input_tokens": 1113,
+      "output_tokens": 265
+    },
+    "usd": 0.00202725
+  },
+  {
+    "key": "b6e8b0b96323a60a356ebe520c18039cea9f2724950c86b2c2b3bd31458e975e",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.5517737090121955,
+    "usage": {
+      "input_tokens": 10002,
+      "output_tokens": 199
+    },
+    "usd": 0.087976
+  },
+  {
+    "key": "fcd2a2fda8d06f34eb3b75a3433c52df6e0a2f65e7e079d833658406a03c6325",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.739229124970734,
+    "usage": {
+      "input_tokens": 718,
+      "output_tokens": 149
+    },
+    "usd": 0.011704
+  },
+  {
+    "key": "4cfcdecadf1c9e4e476f10c293d6ec645450d2c24c921933fc92d65beb14a813",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.7154364578891546,
+    "usage": {
+      "input_tokens": 658,
+      "output_tokens": 49
+    },
+    "usd": 0.000714
+  },
+  {
+    "key": "916fa512b2184d54c7ca9574de2c9e05178241204b237e527c4b6c95ddc34bd1",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.9991510000545532,
+    "usage": {
+      "input_tokens": 790,
+      "output_tokens": 354
+    },
+    "usd": 0.0021855
+  },
+  {
+    "key": "216cd0c5e56a783bca49767b5b20a5b3758178bbb135b887df03c2aa448dcdb0",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.6473247499670833,
+    "usage": {
+      "input_tokens": 658,
+      "output_tokens": 15
+    },
+    "usd": 0.005864
+  },
+  {
+    "key": "fbdcdcfc74423d83a9b3ce524488aefec415df6fae743574c431b84919c45f2d",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 5.001498915953562,
+    "usage": {
+      "input_tokens": 6843,
+      "output_tokens": 170
+    },
+    "usd": 0.061544
+  },
+  {
+    "key": "cc48e165495c9324aea4c849957c967aa77e6f0c8674235aaba51832f89ab179",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.9511576660443097,
+    "usage": {
+      "input_tokens": 654,
+      "output_tokens": 242
+    },
+    "usd": 0.0015795
+  },
+  {
+    "key": "bc1c1e32a25848899bc7b4528811ead66a2d5e286a8b5acc5e929dde11324d78",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.85132316686213,
+    "usage": {
+      "input_tokens": 654,
+      "output_tokens": 144
+    },
+    "usd": 0.010992
+  },
+  {
+    "key": "90494e1a9ad14486c70e6f6153b5248e8a57ffa18f73cfbb9a082da3a47beab5",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.2497008750215173,
+    "usage": {
+      "input_tokens": 1086,
+      "output_tokens": 89
+    },
+    "usd": 0.012248
+  },
+  {
+    "key": "9776479d8a49c6927d0e2d2e072d6bdd702183586cb922cafb7dab42f05c6a1d",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.792972791939974,
+    "usage": {
+      "input_tokens": 1056,
+      "output_tokens": 254
+    },
+    "usd": 0.001935
+  },
+  {
+    "key": "fc8132891c648700db1b1ccad7c89facc6f15d8ea7ab39285865d4440b4ad1e0",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 9.14617924997583,
+    "usage": {
+      "input_tokens": 9063,
+      "output_tokens": 359
+    },
+    "usd": 0.086864
+  },
+  {
+    "key": "667ecce44cf0062f3daf4b6ce0aedf8bad4ab6fc23a4bfea3ea2d9b9b6c88918",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.7240307501051575,
+    "usage": {
+      "input_tokens": 790,
+      "output_tokens": 101
+    },
+    "usd": 0.01036
+  },
+  {
+    "key": "252d014ccd4ebe7d3d29848d7ab9c1ff36862fde828b222859c110712ee59a57",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.217885124962777,
+    "usage": {
+      "input_tokens": 1041,
+      "output_tokens": 95
+    },
+    "usd": 0.012128
+  },
+  {
+    "key": "4e09a5a513d816c013cd3f0c4d24f77174076d7c38ccd3266be62af3e4e9eee2",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.635380540974438,
+    "usage": {
+      "input_tokens": 4386,
+      "output_tokens": 146
+    },
+    "usd": 0.040928
+  },
+  {
+    "key": "8b974739619ff0373c74bbbe38140ee08810c9c8e0858e4e590de88624021582",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4687744169496,
+    "usage": {
+      "input_tokens": 780,
+      "output_tokens": 215
+    },
+    "usd": 0.0015525
+  },
+  {
+    "key": "55bd7b2af7fb8930dce05209a93b3e7eba18a674c0c4670d2602ac58673a5f2c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.6309495409950614,
+    "usage": {
+      "input_tokens": 780,
+      "output_tokens": 95
+    },
+    "usd": 0.01004
+  },
+  {
+    "key": "c514a59bd8c3e427a31d747d8775ff665e5f70f45cc492d4e29806aa2ad65185",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.7717197081074119,
+    "usage": {
+      "input_tokens": 641,
+      "output_tokens": 71
+    },
+    "usd": 0.00080025
+  },
+  {
+    "key": "5286d71301be9038caae715250efc937ec5ccdd91064fb7b17678fcb15aafe1f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.775503040989861,
+    "usage": {
+      "input_tokens": 641,
+      "output_tokens": 15
+    },
+    "usd": 0.005728
+  },
+  {
+    "key": "f49d79aed75710607cbe62a92dee31e671df3b70e19bb93016a3310a123e0474",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.541638458147645,
+    "usage": {
+      "input_tokens": 641,
+      "output_tokens": 199
+    },
+    "usd": 0.00137625
+  },
+  {
+    "key": "da484fb55dac7aa1f427ba0f9b0181cd9e37eb189ab8fa447dc36181343d15e9",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.745464083040133,
+    "usage": {
+      "input_tokens": 3814,
+      "output_tokens": 123
+    },
+    "usd": 0.035432
+  },
+  {
+    "key": "7b10b774b7659359539e935e2f1a0916e313a94ddb37bd7dde9175d36a047191",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.9607272080611438,
+    "usage": {
+      "input_tokens": 641,
+      "output_tokens": 132
+    },
+    "usd": 0.010408
+  },
+  {
+    "key": "08ed92da8a368654b7ec6ec1e9f686ca0aeef11d4f685d1a6d92b5cfeaa66475",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.8988550000358373,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 74
+    },
+    "usd": 0.00092775
+  },
+  {
+    "key": "5c0141f376ff4f2256e9e1e7e40d5c3609fb642f4ac15db151695126584f1323",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2400848329998553,
+    "usage": {
+      "input_tokens": 1146,
+      "output_tokens": 140
+    },
+    "usd": 0.0014895
+  },
+  {
+    "key": "71f9d605b440380f30ddcd02132c387868c6366cf1ac94b0c51fa94cf424684b",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.5199763330165297,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 15
+    },
+    "usd": 0.006944
+  },
+  {
+    "key": "b8e788e4c2d3d9ccdff8e1bd0163b522f3995f631eb2ac0ce8d887b30c0a4869",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3744112921413034,
+    "usage": {
+      "input_tokens": 723,
+      "output_tokens": 195
+    },
+    "usd": 0.00141975
+  },
+  {
+    "key": "2b359c58f8f8f541e4e2615e05ca7aeeba1b0514d97fa6de86aecf58a1dbfb31",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.156598625006154,
+    "usage": {
+      "input_tokens": 720,
+      "output_tokens": 368
+    },
+    "usd": 0.002196
+  },
+  {
+    "key": "3cd4fac9a8f787b0081f18d1b17138d1105ed59f08d0d605df78c33b7e95fb2b",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.2561806249432266,
+    "usage": {
+      "input_tokens": 720,
+      "output_tokens": 134
+    },
+    "usd": 0.01112
+  },
+  {
+    "key": "64d9f7c62e297970fef6f59e39b77c0dd4b982c073605fa1cf4ccf76ada34d7d",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 5.149222416104749,
+    "usage": {
+      "input_tokens": 10454,
+      "output_tokens": 205
+    },
+    "usd": 0.091832
+  },
+  {
+    "key": "b5295af116fe6b15c6c3f9c470c3dd98f5862df0a2e1cd5c3256eaddc2dfb60d",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.1737490410450846,
+    "usage": {
+      "input_tokens": 1146,
+      "output_tokens": 78
+    },
+    "usd": 0.012288
+  },
+  {
+    "key": "dd2e796304481b452d4f8dcea3051f9d87d4f157387caf597261eb0a9cfbf15b",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.5871085829567164,
+    "usage": {
+      "input_tokens": 4507,
+      "output_tokens": 93
+    },
+    "usd": 0.039776
+  },
+  {
+    "key": "f188171a112d498a80513c17efa4d6cb334b3f7228dae853cd0efbd1a739a3cd",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.8364583330694586,
+    "usage": {
+      "input_tokens": 1077,
+      "output_tokens": 213
+    },
+    "usd": 0.00176625
+  },
+  {
+    "key": "eb929b4822f5413528502ef13ae4f6138ff903f39952a5c7ae8ae1b346e0c414",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.4635506249032915,
+    "usage": {
+      "input_tokens": 723,
+      "output_tokens": 92
+    },
+    "usd": 0.009464
+  },
+  {
+    "key": "24793906e1867e83ec781078a9a7351155f6f37d3d075f90d1091dfec8f57abb",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.7940956661477685,
+    "usage": {
+      "input_tokens": 1073,
+      "output_tokens": 90
+    },
+    "usd": 0.012184
+  },
+  {
+    "key": "b0f74cbfe8b21af7d441f3060e432fa58b9d12fc6781da6e9572d4681b80bb7e",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.1101330420933664,
+    "usage": {
+      "input_tokens": 794,
+      "output_tokens": 187
+    },
+    "usd": 0.001437
+  },
+  {
+    "key": "deeb61c78fc630d82e3dd8b312f32ffd7d2ed7afa09404f89935fd651b5de866",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.163648582994938,
+    "usage": {
+      "input_tokens": 657,
+      "output_tokens": 94
+    },
+    "usd": 0.00091575
+  },
+  {
+    "key": "0ba37f119311d0e76a8676a824cf83deda3fea7095885ea03aa61301b62412d1",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.5454732498619705,
+    "usage": {
+      "input_tokens": 657,
+      "output_tokens": 15
+    },
+    "usd": 0.005856
+  },
+  {
+    "key": "57b4acfb3365b50154c514c08484103355b4444490f514d269f6e010df075963",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7015333329327404,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 247
+    },
+    "usd": 0.00160125
+  },
+  {
+    "key": "1aa43042a89d80854f99f2a0a0c669b4179882a24cf7755e05264bc7d5410206",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.28478604205884,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 144
+    },
+    "usd": 0.010984
+  },
+  {
+    "key": "2d20d5ad9f0d5368ba490bb966033c8caeb0622f5b9de22b37edb74a73c95148",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.6407563749235123,
+    "usage": {
+      "input_tokens": 8976,
+      "output_tokens": 124
+    },
+    "usd": 0.076768
+  },
+  {
+    "key": "e7fd4f2a3157bf3b1dc29cf12661570cd752e424e35c2e07c48685112208a9e4",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.272227582987398,
+    "usage": {
+      "input_tokens": 794,
+      "output_tokens": 106
+    },
+    "usd": 0.010592
+  },
+  {
+    "key": "7e6b8ff49b220f7dc4c485d7129e74d952bf9913292349f50b9380130583d17a",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2728006669785827,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 73
+    },
+    "usd": 0.00081
+  },
+  {
+    "key": "96147c1ec9bcb18634d7cf3838894c4c07cdde98f528c54c721589a4161c5250",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.3031935831531882,
+    "usage": {
+      "input_tokens": 1040,
+      "output_tokens": 258
+    },
+    "usd": 0.001941
+  },
+  {
+    "key": "a1e5fbf73b8ee45e00c755d84530d539605b5b023b11e70dbbbe026f7c55787d",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.4959527920000255,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 15
+    },
+    "usd": 0.005736
+  },
+  {
+    "key": "2214d3fdabca07a5dd10a821ec2738f976510b1bfeba30c2f8de7eab4cd6f4a8",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.9875079172197729,
+    "usage": {
+      "input_tokens": 779,
+      "output_tokens": 168
+    },
+    "usd": 0.00134025
+  },
+  {
+    "key": "c0dec2a13e43e89173f41dc84d9db5786f18213e66345c2740fe07ae3ba34b25",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.8639313748572022,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 184
+    },
+    "usd": 0.0013095
+  },
+  {
+    "key": "0a323286f9fc5e002848f028b6472354716a5e28e7edb0d6fca20b6bdf7b4e17",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.233101583085954,
+    "usage": {
+      "input_tokens": 1040,
+      "output_tokens": 103
+    },
+    "usd": 0.01244
+  },
+  {
+    "key": "2c96ec0b7153e9d6abb21a3bd8ab82e48c0432f5e0d030a68eb63721cce7b5a3",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.2772380840033293,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 138
+    },
+    "usd": 0.010656
+  },
+  {
+    "key": "ff2bccc30f6d24a73d0620128965649d85d82acf66e9917605402d982e824ad7",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.161528541939333,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 99
+    },
+    "usd": 0.00104025
+  },
+  {
+    "key": "1de66a72a639baa6336214d97dc1ec03e310118fd3d34dff3b17bb1c47983c4f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.8479371659923345,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 15
+    },
+    "usd": 0.006944
+  },
+  {
+    "key": "b2038a778fb198a628592a2d57e3d29e528214c48a9fbe70b7413659794d93d4",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7466855831444263,
+    "usage": {
+      "input_tokens": 1147,
+      "output_tokens": 209
+    },
+    "usd": 0.00180075
+  },
+  {
+    "key": "56c1411b7cd597eeaf2e09d754724a86cbc4541f70f0e1bd1254a33c296513fc",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.264585208846256,
+    "usage": {
+      "input_tokens": 720,
+      "output_tokens": 421
+    },
+    "usd": 0.0024345
+  },
+  {
+    "key": "378baf9cee939fb73f9a27783d43f504425a2a57a537cc5e343bf23cfcc56605",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.3451508751604706,
+    "usage": {
+      "input_tokens": 779,
+      "output_tokens": 99
+    },
+    "usd": 0.010192
+  },
+  {
+    "key": "79ec864d3e6e6017dee682cb492ee3ec14665f3ba9be3473abe8734428001672",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0864029170479625,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 173
+    },
+    "usd": 0.0013215
+  },
+  {
+    "key": "05ba73d95a1b0775a2507edeb28a0cdea7c20f46848bcf6f1228b4618dcdf536",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.772820832906291,
+    "usage": {
+      "input_tokens": 1153,
+      "output_tokens": 83
+    },
+    "usd": 0.012544
+  },
+  {
+    "key": "37be0c7778558e24b8ac7242c5fa38bee6b64747957ea4c854815f42019b3bc1",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.358387749874964,
+    "usage": {
+      "input_tokens": 720,
+      "output_tokens": 137
+    },
+    "usd": 0.01124
+  },
+  {
+    "key": "b2e8fd96e760c7da6d369f0eba8faea3fdd3a578ccbf89996c6ab002dbf574b4",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.513220541877672,
+    "usage": {
+      "input_tokens": 1134,
+      "output_tokens": 377
+    },
+    "usd": 0.002547
+  },
+  {
+    "key": "62e3f43b20fb66610bc5836b07adeecdcf15c20521de5708f5f236473d1e2a2c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0603909171186388,
+    "usage": {
+      "input_tokens": 656,
+      "output_tokens": 87
+    },
+    "usd": 0.0008835
+  },
+  {
+    "key": "1c31dfd848a76463435c60d9dc4f8d5081a8fa679c4e65146710d7bf0b97a35f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.5122926670592278,
+    "usage": {
+      "input_tokens": 656,
+      "output_tokens": 15
+    },
+    "usd": 0.005848
+  },
+  {
+    "key": "9f86f54f7918be2b24824d7b4a17ee99b1c7155e7b3e502b0c94ded67be8d111",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.4592403329443187,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 92
+    },
+    "usd": 0.009472
+  },
+  {
+    "key": "41eb7a32f1b5811561df3004194fe2ef8c3debc6cabbf0378e05164985d8405d",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.972815667046234,
+    "usage": {
+      "input_tokens": 652,
+      "output_tokens": 278
+    },
+    "usd": 0.00174
+  },
+  {
+    "key": "f97f9dc7fe6e84090e6614a14ee69b72356f433b7358740ba54044399970406a",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.6632775000762194,
+    "usage": {
+      "input_tokens": 652,
+      "output_tokens": 148
+    },
+    "usd": 0.011136
+  },
+  {
+    "key": "b2829cd70203821b842cb007052384e5b519fd057fd72e7a0eafd4f756eb4d09",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0681073749437928,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 51
+    },
+    "usd": 0.000711
+  },
+  {
+    "key": "072e67bf75f93b054c5469af698957d10546722a3586aab5b8245d1dd3db0e1c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.6425552908331156,
+    "usage": {
+      "input_tokens": 1076,
+      "output_tokens": 100
+    },
+    "usd": 0.012608
+  },
+  {
+    "key": "731610888e7e00b547d836826e3d00495778867196bc4e5adb917c4b7f2cccb9",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.9061172502115369,
+    "usage": {
+      "input_tokens": 1058,
+      "output_tokens": 338
+    },
+    "usd": 0.0023145
+  },
+  {
+    "key": "fbdc4f28d3301b1fa21371ed2f01fed688e021c09632ef275de26834b522cdae",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.3299681670032442,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 15
+    },
+    "usd": 0.005736
+  },
+  {
+    "key": "5a102cf36d9e6218e3db2e2659651c409225ab68eec3ab577afacda8923d7811",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.4981782918330282,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 213
+    },
+    "usd": 0.00144
+  },
+  {
+    "key": "0b22c326f86019ff1073d3abc3af787f11c3e040085ceb660225aeb91e749cff",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.928393666166812,
+    "usage": {
+      "input_tokens": 642,
+      "output_tokens": 149
+    },
+    "usd": 0.011096
+  },
+  {
+    "key": "81a6ca519b80d54f6e14d3d6546898f09d57e789ca8c3e96430dd5ae13a400a6",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.7840880409348756,
+    "usage": {
+      "input_tokens": 1043,
+      "output_tokens": 94
+    },
+    "usd": 0.012104
+  },
+  {
+    "key": "0aaf034a11bf339c16b4a5bc85c5dfb735e2af68348dfa127855bbb795c0ea4b",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3159534169826657,
+    "usage": {
+      "input_tokens": 776,
+      "output_tokens": 153
+    },
+    "usd": 0.0012705
+  },
+  {
+    "key": "364d8cf1b00da208e18c9ec5a9f0876cbeba24683e0a2693eb6318780cc6600b",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.5186416250653565,
+    "usage": {
+      "input_tokens": 1164,
+      "output_tokens": 176
+    },
+    "usd": 0.001665
+  },
+  {
+    "key": "b9a5b2a85f35211d7898bae6ba92db0b2f404260a33d53b892b093940a40834f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.1030003330670297,
+    "usage": {
+      "input_tokens": 794,
+      "output_tokens": 92
+    },
+    "usd": 0.010032
+  },
+  {
+    "key": "eec126051e4a11e08e4d39c3b1a2667c9626e2350fd9e6e83593f8e1b88243e0",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0737759170588106,
+    "usage": {
+      "input_tokens": 792,
+      "output_tokens": 103
+    },
+    "usd": 0.0010575
+  },
+  {
+    "key": "5f2ac9d722b8cff9c47f3757bbf2348773917a69179a509b837d866acf7d3637",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0364210000261664,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 167
+    },
+    "usd": 0.0012945
+  },
+  {
+    "key": "a5ed506ed7384e53fae5be97f90b3b4639dec34f62ac830d2b39bf85aba2039f",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.588296958943829,
+    "usage": {
+      "input_tokens": 792,
+      "output_tokens": 15
+    },
+    "usd": 0.006936
+  },
+  {
+    "key": "57b6a2e78c20b5ef237db162cdbd228981008e7df3981ac99032513af049bf8c",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.966415625065565,
+    "usage": {
+      "input_tokens": 776,
+      "output_tokens": 99
+    },
+    "usd": 0.010168
+  },
+  {
+    "key": "52d0202f210e962b4d6e7dd072db980269c245b34e525fe55da9fb10ebc21552",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.5946587920188904,
+    "usage": {
+      "input_tokens": 719,
+      "output_tokens": 472
+    },
+    "usd": 0.00266325
+  },
+  {
+    "key": "f3508723446dac27bd7467f66c116a8c66a074948b812daefd2872c7506970fb",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 4.351187374908477,
+    "usage": {
+      "input_tokens": 719,
+      "output_tokens": 130
+    },
+    "usd": 0.010952
+  },
+  {
+    "key": "f7137d3f98369c458ca8d97bdc71b1b91fed4b69732a2c45b6e5c02ec6012ed7",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.546537458896637,
+    "usage": {
+      "input_tokens": 1164,
+      "output_tokens": 80
+    },
+    "usd": 0.012512
+  },
+  {
+    "key": "16375ca6c11a1a8a93c606c5a345468110a3ecd5c47110a56bcac6100a21c06c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.7362867079209536,
+    "usage": {
+      "input_tokens": 657,
+      "output_tokens": 51
+    },
+    "usd": 0.00072225
+  },
+  {
+    "key": "d86682b69a99794b85c51b795512daed58c0ff31503ab88f2d02ba818aaf7f49",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.7896968750283122,
+    "usage": {
+      "input_tokens": 657,
+      "output_tokens": 15
+    },
+    "usd": 0.005856
+  },
+  {
+    "key": "fdb5cf577451ddf8da78a56a6a03020f5380bcafb4fa2ae88ad8842063e9f7d6",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.6860045420471579,
+    "usage": {
+      "input_tokens": 1096,
+      "output_tokens": 192
+    },
+    "usd": 0.001686
+  },
+  {
+    "key": "21cfc405ead5e2c76f5635f11a4459a5e4524982a5160f2c494dde18dd97e6b2",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.6027858750894666,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 91
+    },
+    "usd": 0.009432
+  },
+  {
+    "key": "91412d34b0d5ae147ae9741b89d3c2d547a6f7eb40757076da7e76f25eab527f",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7231829159427434,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 231
+    },
+    "usd": 0.00152925
+  },
+  {
+    "key": "73f75713ca41b825747a0669b04df422d7673c351b078b9fe55999bd38f265ac",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.710214209044352,
+    "usage": {
+      "input_tokens": 653,
+      "output_tokens": 136
+    },
+    "usd": 0.010664
+  },
+  {
+    "key": "07203d73bd31bb8ab7f2b52228e2223f7abfc1070fe9db2c74ecf48495400093",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2119927499443293,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 197
+    },
+    "usd": 0.00148125
+  },
+  {
+    "key": "ff80192086ae775740c290fb098ec5e49cc0d450bc37ae1a498b366e464d29a2",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.0686663328669965,
+    "usage": {
+      "input_tokens": 1068,
+      "output_tokens": 92
+    },
+    "usd": 0.012224
+  },
+  {
+    "key": "c3922b18fe72bff2b87061603b3a36db65112024996b74bbce2e63d818d114b9",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.4809666250366718,
+    "usage": {
+      "input_tokens": 1209,
+      "output_tokens": 327
+    },
+    "usd": 0.00237825
+  },
+  {
+    "key": "1a25977a931fa83ee14586586646714293460f71c5745ca75227b0709c3644c4",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.3624643748626113,
+    "usage": {
+      "input_tokens": 1036,
+      "output_tokens": 262
+    },
+    "usd": 0.001956
+  },
+  {
+    "key": "6c71fddfa87d10f9f0fba705b668b89eb4f733c6e292e78d2f6637ef25f522aa",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.725015874952078,
+    "usage": {
+      "input_tokens": 1209,
+      "output_tokens": 140
+    },
+    "usd": 0.015272
+  },
+  {
+    "key": "5c567b58a3ef02328810d9637f89afdb3c8f4fee64a8aea31525e4433be49cb0",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.037647415883839,
+    "usage": {
+      "input_tokens": 1032,
+      "output_tokens": 100
+    },
+    "usd": 0.012256
+  },
+  {
+    "key": "4a073a09ddfef3b999ae912d3cd61c1924d37c511e5af830eb9fe2b24aafdcd3",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 3.1613799170590937,
+    "usage": {
+      "input_tokens": 793,
+      "output_tokens": 99
+    },
+    "usd": 0.010304
+  },
+  {
+    "key": "a2fecc66db4bc54308d23ab816baef08e0e8446dc4ecab555325508150613423",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3396819999907166,
+    "usage": {
+      "input_tokens": 779,
+      "output_tokens": 201
+    },
+    "usd": 0.00148875
+  },
+  {
+    "key": "257ae4eec92282aaed90a38378f1ecdfd444f2b031b7bc7b5d40e94d14ec4ab4",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.3701755839865655,
+    "usage": {
+      "input_tokens": 477,
+      "output_tokens": 128
+    },
+    "usd": 0.00093375
+  },
+  {
+    "key": "1adb28cc46c6eb2aea24bc5af9a9d68f693feb6b1709cff1a9aede90c7507adb",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.528371791820973,
+    "usage": {
+      "input_tokens": 601,
+      "output_tokens": 94
+    },
+    "usd": 0.008568
+  },
+  {
+    "key": "cca592ef93a1782cca20fd76d4d6f2051fc10d8a4d681b716953675bcaaa5626",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.88181341602467,
+    "usage": {
+      "input_tokens": 1211,
+      "output_tokens": 281
+    },
+    "usd": 0.00217275
+  },
+  {
+    "key": "6d57b586aaf548e2fc6c7b627aecef68b3ea92eb031299a45170b7a359397b00",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.1067446249071509,
+    "usage": {
+      "input_tokens": 360,
+      "output_tokens": 94
+    },
+    "usd": 0.000693
+  },
+  {
+    "key": "3e5781a91e9787e8ee26a337ae2b6d722593cd3e4601137a5c9997265aa876a9",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.4080376669298857,
+    "usage": {
+      "input_tokens": 779,
+      "output_tokens": 93
+    },
+    "usd": 0.009952
+  },
+  {
+    "key": "6f93b29ecf15ecdd113fbfc6e4d83ba74fd137bb773624dbb9b94e8a10851add",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.44319387502037,
+    "usage": {
+      "input_tokens": 1207,
+      "output_tokens": 368
+    },
+    "usd": 0.00256125
+  },
+  {
+    "key": "2da302d77bf43a4f2b5b173ab883fd083b127da6222d2ee34e0a3501619106f5",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.954169957898557,
+    "usage": {
+      "input_tokens": 1211,
+      "output_tokens": 137
+    },
+    "usd": 0.015168
+  },
+  {
+    "key": "3ae30b22bb02c71df4da2502ad2d2b221c3d4c53f6362aa7d8fbe0a34f05a483",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.3990217079408467,
+    "usage": {
+      "input_tokens": 476,
+      "output_tokens": 43
+    },
+    "usd": 0.005528
+  },
+  {
+    "key": "7d8db4e2cc6b3bb8eeedcbc15d22d21ffc45a57a13c2d748815dc0197234e9b4",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.2033373340964317,
+    "usage": {
+      "input_tokens": 606,
+      "output_tokens": 136
+    },
+    "usd": 0.0010665
+  },
+  {
+    "key": "ed5577364641c4c209ffb13a66baa9225027c1ba21ce4a061144178f632d40cb",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.7836946670431644,
+    "usage": {
+      "input_tokens": 485,
+      "output_tokens": 224
+    },
+    "usd": 0.00137175
+  },
+  {
+    "key": "5247c1afaa15a595ff9945361ea57fa38cc22fbffa58c730ec5bbd8ef30e5c4a",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.8428023329470307,
+    "usage": {
+      "input_tokens": 316,
+      "output_tokens": 74
+    },
+    "usd": 0.00057
+  },
+  {
+    "key": "38661d0887ab1b82543f88bb1bc09e39614a7d0e8a4df1ffbb6a3d60d631a0dd",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.1405966670718044,
+    "usage": {
+      "input_tokens": 1207,
+      "output_tokens": 12
+    },
+    "usd": 0.010136
+  },
+  {
+    "key": "b112d56082122d16e0d10a5666f7c7f2eedfdd82e55e5b97531ec41cd09d2940",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 0.8947888331022114,
+    "usage": {
+      "input_tokens": 244,
+      "output_tokens": 49
+    },
+    "usd": 0.0004035
+  },
+  {
+    "key": "ad01bbf2673cc5185d05d140627645f765056ff773b5a672a74d1b9f84fbd0d1",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 2.5206608748994768,
+    "usage": {
+      "input_tokens": 600,
+      "output_tokens": 101
+    },
+    "usd": 0.00884
+  },
+  {
+    "key": "bad8f9f80e2d130ff328c307b64bba8f2476193d8617f38cbcfad6e2de5ec515",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 2.1127047080080956,
+    "usage": {
+      "input_tokens": 1212,
+      "output_tokens": 249
+    },
+    "usd": 0.0020295
+  },
+  {
+    "key": "1f9615d2169231366b2f9ba69c081d1a6593c9b8046c3a85c0dbe38b4235bd79",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.1121538749430329,
+    "usage": {
+      "input_tokens": 312,
+      "output_tokens": 74
+    },
+    "usd": 0.000567
+  },
+  {
+    "key": "57548e9832ba17aab84f9f5139f5db0aae065f36d16ef43e937643f9c38f4774",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.8103085840120912,
+    "usage": {
+      "input_tokens": 485,
+      "output_tokens": 24
+    },
+    "usd": 0.00484
+  },
+  {
+    "key": "887ea1b9be041dcd81a3e78fec1a65b880a46b8ed586c62a53de617661cdf67d",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "pending": false,
+    "seconds": 1.0202133748680353,
+    "usage": {
+      "input_tokens": 242,
+      "output_tokens": 64
+    },
+    "usd": 0.0004695
+  },
+  {
+    "key": "c8217f854948942f8ccb979941264fed168ed6eb62840c6a40051a639ef5e6c0",
+    "model": "gpt-6.3-astra",
+    "pending": false,
+    "seconds": 1.4997652920428663,
+    "usage": {
+      "input_tokens": 1213,
+      "output_tokens": 12
+    },
+    "usd": 0.010184
+  },
+  {
+    "key": "17acce610426a4e860e2e2cdbd8b5331b73cdb5ec9d013558d875e7c8a553214",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.569144207984209,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3090,
+      "output_tokens": 94
+    },
+    "usd": 0.01424
+  },
+  {
+    "key": "90cf8beea3fab8d4488fbcc1b1fcc07c90ebebcee87a4b32eb5ca1924de00a4a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8512665419839323,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2438,
+      "output_tokens": 149
+    },
+    "usd": 0.012732
+  },
+  {
+    "key": "68145266d897fee6bc704dcdbf804a0cdf8e41297408232b255529ee7d810318",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1033480409532785,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2904,
+      "output_tokens": 176
+    },
+    "usd": 0.015136
+  },
+  {
+    "key": "c2bcaf85e1d222a03cb41eda92f5912298977c287e94437e17c48f41aafac545",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.330686958041042,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3123,
+      "output_tokens": 81
+    },
+    "usd": 0.014112
+  },
+  {
+    "key": "48a2b62608ebe127929b9fee9255a833e60b1de94d031897c345a39969002ee6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.6769042499363422,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4819,
+      "output_tokens": 124
+    },
+    "usd": 0.021756
+  },
+  {
+    "key": "7be1820a1bf64ba93f08fce786ee2fbaf858d7d489a618bbdc7c2340835699e4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.026901958975941,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3123,
+      "output_tokens": 153
+    },
+    "usd": 0.015552
+  },
+  {
+    "key": "2a73c5cd5b745bcd4fa6aff1328842c0a5bcf06b4466ccafe49814ee0a24c218",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.3277656249701977,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3090,
+      "output_tokens": 156
+    },
+    "usd": 0.01548
+  },
+  {
+    "key": "1e65dba8de02ce940fdfce18bdc980429a01aca5610f5436eebb0ec12f43baed",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9539532091002911,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4337,
+      "output_tokens": 143
+    },
+    "usd": 0.020208
+  },
+  {
+    "key": "36c1247ec3afd96c6eb0b78f833e7ec93da1acad73b791450df7b1ba98d983db",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.3276828748639673,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2904,
+      "output_tokens": 174
+    },
+    "usd": 0.015096
+  },
+  {
+    "key": "f1f8605e145a4c70d35bf9b27f00a4b14da518e6a15e3cf758c27d53abdccd5f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6765377919655293,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4819,
+      "output_tokens": 150
+    },
+    "usd": 0.022276
+  },
+  {
+    "key": "8956e35a5592db36f8305bc5bdf4a0d7cf7dba194648a293edf8513d7789d54e",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9920244589447975,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3123,
+      "output_tokens": 189
+    },
+    "usd": 0.016272
+  },
+  {
+    "key": "cdff7b9789f782976ebe2cdb1f8d209145705ffcd26566997d54a087868cfd3f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8968431251123548,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3197,
+      "output_tokens": 148
+    },
+    "usd": 0.015748
+  },
+  {
+    "key": "03ff5945e038adfae939ce7bc7318ffb8dd025061f4001a3fc186dd288d0e7ae",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.405530583811924,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3090,
+      "output_tokens": 193
+    },
+    "usd": 0.01622
+  },
+  {
+    "key": "5265863e0311245578640a02036447feb97048f5c20155503cc40d17e91327a3",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0473487079143524,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4819,
+      "output_tokens": 176
+    },
+    "usd": 0.022796
+  },
+  {
+    "key": "4a2ee8fbd45c57614b05eaef9fab5c2da5160dc96ad330e92b86c6352faeab52",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1632466670125723,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2176,
+      "output_tokens": 151
+    },
+    "usd": 0.011724
+  },
+  {
+    "key": "8c54edd04f2448655654db1a5b6a9b49598d8d9fa28d902dfbd731cb6c673430",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.286799541907385,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2340,
+      "output_tokens": 184
+    },
+    "usd": 0.01304
+  },
+  {
+    "key": "04da989aa8a38b9d3becee9af76994f2e2a5d37414df006fc86cd96e2ea4f1a1",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.286112500121817,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 320
+    },
+    "usd": 0.021548
+  },
+  {
+    "key": "32fb60b2d5c44c9a106cb9af3253586f7a287e94b86ec08b3dd3223445697ee4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0466222919058055,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2703,
+      "output_tokens": 165
+    },
+    "usd": 0.014112
+  },
+  {
+    "key": "3be78c0553c9213adbffd15d1de8de94c35a921aaaab5bbaf0b08bdc8919bfbe",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0866370419971645,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3592,
+      "output_tokens": 155
+    },
+    "usd": 0.017468
+  },
+  {
+    "key": "d6b7e334eaf15d578a1945e1135c6aabae6af66c000fdb499bc14861b83de1f9",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1869585420936346,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2176,
+      "output_tokens": 180
+    },
+    "usd": 0.012304
+  },
+  {
+    "key": "bbfccdac8848ef88119b482ee53c75a051572554c9b051e7300942783cd86eb6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0711413340177387,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2340,
+      "output_tokens": 181
+    },
+    "usd": 0.01298
+  },
+  {
+    "key": "1e772b87c499c459654257caa30db36462918abbaca60555982cd1b7df94b832",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.424996874993667,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2703,
+      "output_tokens": 172
+    },
+    "usd": 0.014252
+  },
+  {
+    "key": "1577c6d2b968a5f7988cd62519e0e98373e6b2977a380ca8ade3f9932814447f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9697583341039717,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3592,
+      "output_tokens": 158
+    },
+    "usd": 0.017528
+  },
+  {
+    "key": "9bb64303dba841eafa62fc56ad0ca00c4a47437026b391070e44a34f1413d0b2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.712087667081505,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3071,
+      "output_tokens": 114
+    },
+    "usd": 0.014564
+  },
+  {
+    "key": "f20e37d85df92e8504daec4f1b54eadfcb2eb3214315e471d183c1706e6c8785",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.226518541807309,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 298
+    },
+    "usd": 0.021108
+  },
+  {
+    "key": "a4fba66f22ca708ded220f646d29402ad3876b7cdb29efad75feff811bbf0d9e",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.724837833084166,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6153,
+      "output_tokens": 147
+    },
+    "usd": 0.027552
+  },
+  {
+    "key": "85ad2bcca21877483609d9729d467222fe9d60e9e67e8d75685fd08e274b8ad7",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.944574334193021,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2728,
+      "output_tokens": 140
+    },
+    "usd": 0.013712
+  },
+  {
+    "key": "f048d9aa76c6fd07c5375cc2a2500d6cb0da8994d3630bbc62d3480a1ab804b2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.482587791979313,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1978,
+      "output_tokens": 84
+    },
+    "usd": 0.009592
+  },
+  {
+    "key": "38752e1d8ee397202097850179374d6cf344f753a769f02f1949ac54e0812db6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.774438832886517,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2258,
+      "output_tokens": 113
+    },
+    "usd": 0.011292
+  },
+  {
+    "key": "e5733ffbb34d6af67143d390ff7b79902010a82b6de6a88efb762e0eb0101d5a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.2709554170724005,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6153,
+      "output_tokens": 161
+    },
+    "usd": 0.027832
+  },
+  {
+    "key": "6e117ccde68f2c8c83ec1ba4e24d4061ec0caa2df2965d67a938080101a3c71e",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.29442908288911,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3368,
+      "output_tokens": 204
+    },
+    "usd": 0.017552
+  },
+  {
+    "key": "29a5e94ca4e6a50363d6af49201613a1e424ddd696a7aea081c53aafd4f0ebff",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1612983339000493,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 161
+    },
+    "usd": 0.014324
+  },
+  {
+    "key": "32349cf84a6a90eda774333626198e5d262a845c63e776f2eba51fdfa641c771",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.311394583201036,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4525,
+      "output_tokens": 174
+    },
+    "usd": 0.02158
+  },
+  {
+    "key": "841d472006c23a1e46d6419dff0008def3989fabb4ace136dafbaa4973986bdd",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.161230833036825,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 5163,
+      "output_tokens": 148
+    },
+    "usd": 0.023612
+  },
+  {
+    "key": "28915ad3600b17692c842bf2a23260752aecac4f57f3cc9ee61941fcbccecec6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0377386671025306,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4521,
+      "output_tokens": 160
+    },
+    "usd": 0.021284
+  },
+  {
+    "key": "55f26eec369ef11b933d4787be6df209c014e62d56d4ee0439d518d4f985f7d9",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.3213509160559624,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3368,
+      "output_tokens": 221
+    },
+    "usd": 0.017892
+  },
+  {
+    "key": "77868fcbc9c6bd0f51265d1d58b794ea2388e2c8b53f5d35f8b75db817a98f5c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1436737501062453,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 157
+    },
+    "usd": 0.014244
+  },
+  {
+    "key": "2c0ad94b35c72a9bd3e9b628077b2fc53c288906d4e85beb1d3dc491ef95c740",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9417819168884307,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4525,
+      "output_tokens": 146
+    },
+    "usd": 0.02102
+  },
+  {
+    "key": "34ac8f375e18825b61aaca519e44a4af115bfed197bd2d9ef3ee22d8df3382e0",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0768114579841495,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2463,
+      "output_tokens": 170
+    },
+    "usd": 0.013252
+  },
+  {
+    "key": "ff26e6fa073322a27676daa2c27fe67dc5cdd03ac8304e0490d6db7def66ef5e",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.550834916997701,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 4521,
+      "output_tokens": 114
+    },
+    "usd": 0.020364
+  },
+  {
+    "key": "958711381a3d4542f3e5c6f2ce0fe5f1e63e4c1ccbe855462635ae2d7e2d2cd0",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.00773270893842,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 154
+    },
+    "usd": 0.014184
+  },
+  {
+    "key": "2287d8ec78db5133dfe27b64e5d34b4c4d5483c90375c85bc36f8db61f2a7be4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7106675410177559,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2489,
+      "output_tokens": 134
+    },
+    "usd": 0.012636
+  },
+  {
+    "key": "f3890e9cbaa5f24c267ec0227df3f1b0d24c3e7ca3fe025a9be5460826e8cc92",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1695251669734716,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3238,
+      "output_tokens": 194
+    },
+    "usd": 0.016832
+  },
+  {
+    "key": "4006b9efc3ee1a524d9bce2869331b0c11ebfd8196de3009a651d4bcca832768",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.5190456660930067,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2463,
+      "output_tokens": 182
+    },
+    "usd": 0.013492
+  },
+  {
+    "key": "1bd8fccc8109dae44b3430ad66730c9193c4e53111b26518011027b0d091d51a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.778492041863501,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3191,
+      "output_tokens": 160
+    },
+    "usd": 0.015964
+  },
+  {
+    "key": "d852d5aea76696e65a81624d37779688796d8e4b5eb53c778db908b6da62e656",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.845560582820326,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2489,
+      "output_tokens": 154
+    },
+    "usd": 0.013036
+  },
+  {
+    "key": "3ea9b3427b62718d71d1bd16c59c399314fe75ce16102404822187621a2977db",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.281455707969144,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 184
+    },
+    "usd": 0.014784
+  },
+  {
+    "key": "0658cb1b16e21fc7dd3100d6fadb1a774db4f91e6ce8fae40177a3b3df924b58",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8837270829826593,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3238,
+      "output_tokens": 158
+    },
+    "usd": 0.016112
+  },
+  {
+    "key": "6e32094fc406c4c2691a41b2966584e3369e4dfa9cb521f20c659c526371672c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 4.174321416998282,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1862,
+      "output_tokens": 434
+    },
+    "usd": 0.016128
+  },
+  {
+    "key": "d4f00a46f3857e7764e4136f0b1467b0b6b2ec9a9ff9628cdde7affaf179339b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.8384094999637455,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3191,
+      "output_tokens": 363
+    },
+    "usd": 0.020024
+  },
+  {
+    "key": "c33e74a7bf8aca4e353d496f6e323683509b43f99045d77682184e6c3fe00af6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7299888748675585,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2741,
+      "output_tokens": 132
+    },
+    "usd": 0.013604
+  },
+  {
+    "key": "83589799d181abc5bccb707e47756a3cccdf5e2216657ee3ea735f555ddfbd8c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7847128750290722,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 9011,
+      "output_tokens": 151
+    },
+    "usd": 0.039064
+  },
+  {
+    "key": "6eb4cedd287f5cb0058daf3646ca72bfa1150c247e5c9bb1905a0212b74b56b5",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.3458040000405163,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2777,
+      "output_tokens": 195
+    },
+    "usd": 0.015008
+  },
+  {
+    "key": "70b72377e686fa770c7addb1612e962dc22ad884fa094aab8c737ad0b7b18612",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.5288894998375326,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2078,
+      "output_tokens": 98
+    },
+    "usd": 0.010272
+  },
+  {
+    "key": "fae9c34afb5ebc9956a487efc6a49cc91451f72a0597a4a65454e626026821ba",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.980395457940176,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 9011,
+      "output_tokens": 208
+    },
+    "usd": 0.040204
+  },
+  {
+    "key": "ea9e9cfc910c4e643031491a420e7a1d13e1bd9ba20d6540fd6a538346d71d32",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1209405418485403,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2777,
+      "output_tokens": 179
+    },
+    "usd": 0.014688
+  },
+  {
+    "key": "db9ef18ffd1dddb3caf3e1f60728129fba94b5bcc5eb313773008ce2af26bfb5",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.3988403750117868,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1908,
+      "output_tokens": 110
+    },
+    "usd": 0.009832
+  },
+  {
+    "key": "9db70bab69097440ed33757ffae1314c669c886efd81e0b11cabd07bd06b2491",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9669484999030828,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1862,
+      "output_tokens": 166
+    },
+    "usd": 0.010768
+  },
+  {
+    "key": "7d7516632fe748797b0c696e6a117afbfa0230e40c7f9c5704123738e0ea1a3f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9596777081023902,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2384,
+      "output_tokens": 185
+    },
+    "usd": 0.013236
+  },
+  {
+    "key": "fc93af6408ab2b5516579dec3cfc2dd8a4ae0a8d12273c73466871fe5e07a8b2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.5456724590621889,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3370,
+      "output_tokens": 106
+    },
+    "usd": 0.0156
+  },
+  {
+    "key": "b04fc14e9a7ac2959657dd01140efaf5f7fd0422045275fd0285ff98c2adf737",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0097089579794556,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2775,
+      "output_tokens": 173
+    },
+    "usd": 0.01456
+  },
+  {
+    "key": "219d1fd6a4358dbb945dd426227e865f0c04d3088245c9c04a73d5ccd9b78993",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.2564634159207344,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1862,
+      "output_tokens": 189
+    },
+    "usd": 0.011228
+  },
+  {
+    "key": "4ac3a97fa57ec89041cdec38308ecf35850a3106c018ca32f6fe99f27a45c89f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.5724613750353456,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 9011,
+      "output_tokens": 225
+    },
+    "usd": 0.040544
+  },
+  {
+    "key": "ab19fcbf8ae6d5fd3aec08563f8961b26420294e5562eacea378d3a1d47b59be",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.2036067920271307,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2384,
+      "output_tokens": 195
+    },
+    "usd": 0.013436
+  },
+  {
+    "key": "5be112ebf1b538ce6bad5f04a138cc1b43040676529f2afdfd725ff392c5e0ee",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.215859874850139,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 5006,
+      "output_tokens": 208
+    },
+    "usd": 0.024184
+  },
+  {
+    "key": "9b0e36e235a9ac0dcd57a53b929773c7d5db67e78436629f673cfe106e230348",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0561378330457956,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2775,
+      "output_tokens": 176
+    },
+    "usd": 0.01462
+  },
+  {
+    "key": "d82cf7516da9fb02404fbb98fa204b558fdf57fc28752aca4d53419c3f005fdc",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.885183790931478,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 1862,
+      "output_tokens": 365
+    },
+    "usd": 0.014748
+  },
+  {
+    "key": "f7730ea5b0c35aea8332f01b43e6df5a3c8a78d7a618bd8def7fbca83564c9e9",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.9564969160128385,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6798,
+      "output_tokens": 182
+    },
+    "usd": 0.030832
+  },
+  {
+    "key": "9dbdbb5871c5566f5e81a968adfac45b23abc8003c593af8c84a882820d3331f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.4845172921195626,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3191,
+      "output_tokens": 119
+    },
+    "usd": 0.015144
+  },
+  {
+    "key": "6dd96a4f20aadd4929e0f2a420f8e493190a064b0de4f026611ce14225785465",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.238505917135626,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 5006,
+      "output_tokens": 260
+    },
+    "usd": 0.025224
+  },
+  {
+    "key": "3c13ff452e5c97e99e6b5621b9fe186445b205f8ae34b5aaa4342f2120bc587a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.6242124158889055,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 212
+    },
+    "usd": 0.019388
+  },
+  {
+    "key": "239da9b9dddb1ed1bb488ef59b04274750fb7ca776da751edb593dd847789655",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.3120550841558725,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 74
+    },
+    "usd": 0.00488
+  },
+  {
+    "key": "b130e9add012eaeefa9411782badc7321abdd7cc385594e6a75c24191de4f91d",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7753297500312328,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 131
+    },
+    "usd": 0.00602
+  },
+  {
+    "key": "e0ebb78d1b07b255ee64e31e501cd51e4e031d6b0c3c2ed605a9993b4d30f4a4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.3181207079906017,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6798,
+      "output_tokens": 199
+    },
+    "usd": 0.031172
+  },
+  {
+    "key": "0f9f576fc74b8e0ce76e122db65d95647b157b60a3f3aae70cf923a4dd6985e4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.2546637919731438,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2463,
+      "output_tokens": 95
+    },
+    "usd": 0.011752
+  },
+  {
+    "key": "76bf6f025b9c354db4d5bb428f573597d6db4188f00049333e3fc6c3106c3421",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.169001250062138,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3835,
+      "output_tokens": 181
+    },
+    "usd": 0.01896
+  },
+  {
+    "key": "68dfdb04ed64bef0312b95d2f9aee0e761c48ca386854157697a55fbae36081b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.2036820829380304,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 185
+    },
+    "usd": 0.018848
+  },
+  {
+    "key": "e74d0820de50b499ff2214b1eefe6ecd23b1de43cfb9a8440cc26b05e8758793",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.4752128331456333,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 119
+    },
+    "usd": 0.00578
+  },
+  {
+    "key": "57ac99230497dbd932e94fa0c80c2a8e6fe85815bef61104767cf62df6f7bc16",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.2764041251502931,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 991,
+      "output_tokens": 85
+    },
+    "usd": 0.005664
+  },
+  {
+    "key": "50b67e74d18ff8f27ff16cf35aa7fbd0d348ebafd7e58d4bdf8a2696b293033b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.8125736659858376,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6228,
+      "output_tokens": 253
+    },
+    "usd": 0.029972
+  },
+  {
+    "key": "e09855312de77963f488366acd961e1322bbd0d1b3bc7069e79643f2e33694b2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.1452081659808755,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3835,
+      "output_tokens": 193
+    },
+    "usd": 0.0192
+  },
+  {
+    "key": "b9841f7f8f5993d4f3e4903b79bdea00bbca7d9ea466cafa323ab2894cbcfa3f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7808372920844704,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 991,
+      "output_tokens": 153
+    },
+    "usd": 0.007024
+  },
+  {
+    "key": "0e4125e1be457044e1ebdddb14704b4e8c551ce1391933cd908655fd5a1fddfb",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6525563751347363,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 132
+    },
+    "usd": 0.00604
+  },
+  {
+    "key": "df3d267413c18fa03b60ce85f63fa72c96a58ad83c98aea9e2c85b04b64cd380",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.8943046659696847,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 254
+    },
+    "usd": 0.016184
+  },
+  {
+    "key": "aae677969369cbbe1b5cb265226ba83120f8b06f233d8535d3ae398cd4101eb2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.4632311658933759,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 116
+    },
+    "usd": 0.00572
+  },
+  {
+    "key": "71efa4b0e2d9f054ed7d50a9edfc3cc8ebeeb5cc216a7e1ee6f4c12f5deb6775",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9150093749631196,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 991,
+      "output_tokens": 143
+    },
+    "usd": 0.006824
+  },
+  {
+    "key": "33e7cea97fda3e11bb454f52fe683b9b7982a7361a52109d907421755c0ab2d8",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.0723656250629574,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6228,
+      "output_tokens": 230
+    },
+    "usd": 0.029512
+  },
+  {
+    "key": "14fa350b69001e8bfefb315c507fdf6f1e30e4454acbf2c6c2be55477013ca0d",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.133646666072309,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 878,
+      "output_tokens": 80
+    },
+    "usd": 0.005112
+  },
+  {
+    "key": "713ead4e032e05bb9b958313208ae0a3e8efb5c9a17e1eb14790827270ccd73b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.075754707911983,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 295
+    },
+    "usd": 0.017004
+  },
+  {
+    "key": "7b4f0fa6e0d887aad50e22f82a774efc047289721ebfc5173d78b0beeb5f49d1",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6968114578630775,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 115
+    },
+    "usd": 0.0057
+  },
+  {
+    "key": "f681a4c4b35ed173bcdb6a9a4b9c26bf055d4e731746af3c05513f1fffe82a66",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8236907080281526,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 878,
+      "output_tokens": 143
+    },
+    "usd": 0.006372
+  },
+  {
+    "key": "df680e33535f3de6d2c4e3a5a863d70db2924f99c4e7cc9d41ab5f38ac9d3984",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.3712245000060648,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 78
+    },
+    "usd": 0.004944
+  },
+  {
+    "key": "93f06e82169cd50c855d1ab115ed89879ebe08ca7da21a1bcf85250ea5a2e7ba",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.861494667129591,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 132
+    },
+    "usd": 0.00604
+  },
+  {
+    "key": "4694a883274f9f7499cb05ac059ca815e5c2bdb9693a16385a8a3ebe402f303d",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7541635418310761,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 878,
+      "output_tokens": 130
+    },
+    "usd": 0.006112
+  },
+  {
+    "key": "ead712af72f33ed716f81d30ec30239a53d2d5bdf3e8b2e6a816d9c0fdba406d",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7582235841546208,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 139
+    },
+    "usd": 0.006164
+  },
+  {
+    "key": "7b402405974ca1d14910e39f471822dbc3fe304d8f153ed56f62e0ca383918dc",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.4472070408519357,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6229,
+      "output_tokens": 287
+    },
+    "usd": 0.030656
+  },
+  {
+    "key": "e853e681f25ea71fc7e5b0d9a8669aaaa4ab003a8df1c5c39357161eae0d97f6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.246602165978402,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 197
+    },
+    "usd": 0.015044
+  },
+  {
+    "key": "f5a7339826b78e887e881be517e4a4993a8cc42a116248ad9f097413c787e12c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.16550137498416,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 74
+    },
+    "usd": 0.005416
+  },
+  {
+    "key": "42563fadbfdc62a64582acbb9b32d9dab9fbd1388aa647f7f951da97e9705cda",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0513387920800596,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 151
+    },
+    "usd": 0.006956
+  },
+  {
+    "key": "0ce7b8542e4ca9b18c89336cf5a94b24dcc75ae32515f5b9342f7ccebc7264fb",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8166023339144886,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 131
+    },
+    "usd": 0.006004
+  },
+  {
+    "key": "b14af13b1a09c25a56009b97cd84fba552aa8a0e5eaef4fbb7fcf985758fd99a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.3664012921508402,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 873,
+      "output_tokens": 79
+    },
+    "usd": 0.005072
+  },
+  {
+    "key": "c1269296fbe6e68aaf86fa43c38a6a6d50dfe024d94221e5d6bee39dd505d6ab",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.4817226668819785,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2776,
+      "output_tokens": 217
+    },
+    "usd": 0.015444
+  },
+  {
+    "key": "8e58d05082c4bfce8ad0d6b5c6e4d29a9b954362f0131b1208a3a3717889c381",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 3.2039969170000404,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6229,
+      "output_tokens": 223
+    },
+    "usd": 0.029376
+  },
+  {
+    "key": "0a001bc8c2a359c201c7842f2d264b9dcced06e06a12155c4eb00af167d722c2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8439558751415461,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 135
+    },
+    "usd": 0.006084
+  },
+  {
+    "key": "a2a50bcfe90eedfbf1983948f75a4c0398c735eb9f9ed4107f06e1d43077db71",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8976720829959959,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 147
+    },
+    "usd": 0.006876
+  },
+  {
+    "key": "ec0f363f0decbf10043a553833c17f0babb4452fea7ea535d5f6cb08bc9481c8",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.4703633328899741,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 873,
+      "output_tokens": 124
+    },
+    "usd": 0.005972
+  },
+  {
+    "key": "1e13018c7a3c28d69fa9ff0962eb96d77e7cbe8c83b874e6f95c62963bc4ebf0",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8210615408606827,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 140
+    },
+    "usd": 0.006184
+  },
+  {
+    "key": "90352f5884ca700f0ce6023cd1d6906806d8298cc2959750c8c36b42e6357c47",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.1898810830898583,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 73
+    },
+    "usd": 0.004856
+  },
+  {
+    "key": "637b3b6a5ecee413c7da5ce9c1077045bdf3dbd11ebbe987d8df2859efacedfb",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7879090830683708,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 873,
+      "output_tokens": 126
+    },
+    "usd": 0.006012
+  },
+  {
+    "key": "0c21d4bdbffd1e9766f17d58f0c2417ebd1972dab63cac84adea5125d6880eff",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7553620419930667,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2777,
+      "output_tokens": 164
+    },
+    "usd": 0.014388
+  },
+  {
+    "key": "b5665d62c7587faa891ee92e33de084c6e5d2d9a2ecddc0dff2cd8012353d5d2",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 4.464960708050057,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6230,
+      "output_tokens": 471
+    },
+    "usd": 0.03434
+  },
+  {
+    "key": "289fba85dad0c72d00f325356609871d97fa37a9f2e344f1d253b18c8ece46b5",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8738816250115633,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 128
+    },
+    "usd": 0.005956
+  },
+  {
+    "key": "86e663a030179962ca70eaceb06ae5581d53c773777256b65d909ee597128ffb",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7325449578929693,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 136
+    },
+    "usd": 0.006104
+  },
+  {
+    "key": "28a325af5b7508b85d9e4551e29bff49b7dfecc39ed65f4933c06cbb0910dc24",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.2989292910788208,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 87
+    },
+    "usd": 0.005676
+  },
+  {
+    "key": "f627b8da3be318437cced686fbd177b27e1d3316c64a4afe358ba0825b5e454c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.080159999895841,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 2777,
+      "output_tokens": 184
+    },
+    "usd": 0.014788
+  },
+  {
+    "key": "7e7ac5667369315745869f4121f8905a253c9638dceeb18d572c12b6d39fb217",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7045814997982234,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 131
+    },
+    "usd": 0.006016
+  },
+  {
+    "key": "eac2f63e91dd141b02ece38303ce1cd4374e29ee1236d08f4c13ee8fae97210f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.479558332823217,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 112
+    },
+    "usd": 0.006176
+  },
+  {
+    "key": "d8ccf02d6798e0b25a1083cc87662e837f364509ef1b626e91b9476810748426",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.523117708042264,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 846,
+      "output_tokens": 109
+    },
+    "usd": 0.005564
+  },
+  {
+    "key": "6777c7bcfbbc8b8abaaed17408a7e9b1e4f06b144dc64d1799172a795755ed3f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.5513449581339955,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 219
+    },
+    "usd": 0.019528
+  },
+  {
+    "key": "4214b043b156061b9d196f5c4dc54ec083f1bc13e82ad8b65e44810d3a4aab67",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.737748583080247,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 134
+    },
+    "usd": 0.006616
+  },
+  {
+    "key": "0c77adf27e7423cd2c1d890e7eac130e71f1aecc37ffa64f6bcb2ba7ca628b2b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6627417921554297,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 125
+    },
+    "usd": 0.005896
+  },
+  {
+    "key": "3b5b951f3a7badcdf7e2b8cea1789ee3713c44761ea9ed68f7b70674ceec88f8",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.0281857498921454,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 876,
+      "output_tokens": 84
+    },
+    "usd": 0.005184
+  },
+  {
+    "key": "4b581804d1f806d9178287dd9b94e57f8b026e2148e5774b1ceedfb157efc90c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.356670750072226,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6230,
+      "output_tokens": 185
+    },
+    "usd": 0.02862
+  },
+  {
+    "key": "1759e46b15c83d5562afb3965dee543318103ca795b87821f2a419f83a4873f6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.9911718340590596,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 984,
+      "output_tokens": 147
+    },
+    "usd": 0.006876
+  },
+  {
+    "key": "04aa6c6c43a9fee08a20f16ddd9f643cb7689b925ce34ab7405eda70e5952a5d",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 4.007831417024136,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 3787,
+      "output_tokens": 433
+    },
+    "usd": 0.023808
+  },
+  {
+    "key": "68d021fbf6bb7b02efbf3b5d0f70f0741d80f9785d3717362ca65c31db44a5a4",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.67641470907256,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 133
+    },
+    "usd": 0.006056
+  },
+  {
+    "key": "31926bc410fcb46f256af84affea82c0afd932c7df847976ffe7acfbb2f030c6",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6514145410619676,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 876,
+      "output_tokens": 133
+    },
+    "usd": 0.006164
+  },
+  {
+    "key": "3ebef0f1544e531e0a16c822ce0625174abf6f5e95173581510e3b2740fd892a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.5093651248607785,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6229,
+      "output_tokens": 235
+    },
+    "usd": 0.029616
+  },
+  {
+    "key": "572257a588dfc83a00e28f391615b45b6c74d278250df7f20b507fe94bf3aeab",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.514450834132731,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 124
+    },
+    "usd": 0.005876
+  },
+  {
+    "key": "15ee4e18f41e1b33e2c782851e9a9ce226e8622d560e06a891752aec705ca043",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6525770840235054,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 83
+    },
+    "usd": 0.00506
+  },
+  {
+    "key": "489d92e6b9ea09b6ce5bfef37a8ac445847c9995e9eb59afb70086203d06d855",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6511497921310365,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 876,
+      "output_tokens": 122
+    },
+    "usd": 0.005944
+  },
+  {
+    "key": "dedadd9cfd450b3d5a6f26e49ec37d5874b6860f3a2bc11490a6568c2f099e4a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8725131661631167,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 849,
+      "output_tokens": 125
+    },
+    "usd": 0.005896
+  },
+  {
+    "key": "e52a8445203846ed46b18f14e07940f2afe440dbc862f5f40a032c3f39856efc",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6735710410866886,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 141
+    },
+    "usd": 0.00622
+  },
+  {
+    "key": "fc8f17de63302b50ef3760cbe8feb004442f2ad133faeb7526eda7ce7b102235",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.334821374854073,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 993,
+      "output_tokens": 75
+    },
+    "usd": 0.005472
+  },
+  {
+    "key": "83d5ef178697d33b0cb989dbf08d0b5b6389e802e5f4a9ae948fd2977110fb27",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 2.225249083014205,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 6229,
+      "output_tokens": 215
+    },
+    "usd": 0.029216
+  },
+  {
+    "key": "9d5de3485547efa2afabfd91fc6d2e8c90053f4565644d1de0004df97154fa8f",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.837469874881208,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 993,
+      "output_tokens": 156
+    },
+    "usd": 0.007092
+  },
+  {
+    "key": "43651f832d5a7b7b9d45f4d0559881a0fe8f7891e026bb15ae5925f22f0f41fe",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.328355667181313,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 871,
+      "output_tokens": 83
+    },
+    "usd": 0.005144
+  },
+  {
+    "key": "846814f5168e0c214e216d982bc428a78be5ec164349ad5482debdd72642c656",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.607335374923423,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 871,
+      "output_tokens": 141
+    },
+    "usd": 0.006304
+  },
+  {
+    "key": "3b7940b87ed951ec11709d266ef95fee9dc5a3da19c695434f8ddad9f79f5927",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.7432211670093238,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 125
+    },
+    "usd": 0.0059
+  },
+  {
+    "key": "0b1d481fec148a6d0c0a36084e0dfffdef3fcfe5d6faf155b9ec3117c8a60472",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6842925420496613,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 993,
+      "output_tokens": 155
+    },
+    "usd": 0.007072
+  },
+  {
+    "key": "1859fb23aa3d64c99d073c3086153028387c1956ec78edd5ce8ee9b87928f001",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6517300410196185,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 871,
+      "output_tokens": 130
+    },
+    "usd": 0.006084
+  },
+  {
+    "key": "20e0ab34f0b5b04b9c8e914c64b23c0c14fd5ff187279785f67b01e6834d4b4a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6265722080133855,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 119
+    },
+    "usd": 0.00578
+  },
+  {
+    "key": "d15e6412fe6089112644e51d42955488c5761d0b654bc909ff7e646feca2278b",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6734949580859393,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 133
+    },
+    "usd": 0.00606
+  },
+  {
+    "key": "52d26d302198eb168a39aa3dc2a8861913b2b03c255aa070f7bd69a40c3df97a",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.6952528331894428,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 121
+    },
+    "usd": 0.00582
+  },
+  {
+    "key": "4c930128176a4544f94a52df2689938cf7879ab44aaae22731a5f07b4c1cc37c",
+    "model": "claude-opus-5-6",
+    "pending": false,
+    "seconds": 1.8804137920960784,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "input_tokens": 850,
+      "output_tokens": 135
+    },
+    "usd": 0.0061
+  }
+]

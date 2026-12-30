@@ -1,0 +1,252 @@
+{
+ "E1-037": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Eight original SynthPKG queries returned expected answers on regenerated PKG-100"
+ },
+ "E6-001": {
+  "value": "17",
+  "precision": "integer",
+  "text": "17 life domains"
+ },
+ "E6-002": {
+  "value": "ten",
+  "precision": "integer",
+  "text": "SynthPKG covers ten life domains (v1.0)"
+ },
+ "E6-003": {
+  "value": "78",
+  "precision": "integer",
+  "text": "SynthPKG+ ontology: 78 named classes (table ontologyStats)"
+ },
+ "E6-004": {
+  "value": "96",
+  "precision": "integer",
+  "text": "SynthPKG+ ontology: 96 object properties"
+ },
+ "E6-005": {
+  "value": "132",
+  "precision": "integer",
+  "text": "SynthPKG+ ontology: 132 datatype properties"
+ },
+ "E6-006": {
+  "value": "2",
+  "precision": "integer",
+  "text": "SynthPKG+ ontology: 2 annotation properties"
+ },
+ "E6-007": {
+  "value": "2,321",
+  "precision": "integer",
+  "text": "SynthPKG+ ontology: 2,321 RDF triples"
+ },
+ "E6-008": {
+  "value": "62",
+  "precision": "integer",
+  "text": "SynthPKG+ retains original named classes: 62"
+ },
+ "E6-009": {
+  "value": "82",
+  "precision": "integer",
+  "text": "SynthPKG+ retains original object properties: 82"
+ },
+ "E6-010": {
+  "value": "127",
+  "precision": "integer",
+  "text": "SynthPKG+ retains original datatype properties: 127"
+ },
+ "E6-011": {
+  "value": "two",
+  "precision": "integer",
+  "text": "SynthPKG+ retains original annotation properties: two"
+ },
+ "E6-012": {
+  "value": "16",
+  "precision": "integer",
+  "text": "SynthPKG+ adds new classes: 16"
+ },
+ "E6-013": {
+  "value": "14",
+  "precision": "integer",
+  "text": "SynthPKG+ adds new object properties: 14"
+ },
+ "E6-014": {
+  "value": "five",
+  "precision": "integer",
+  "text": "SynthPKG+ adds new datatype properties: five"
+ },
+ "E6-015": {
+  "value": "2124",
+  "precision": "integer",
+  "text": "SynthPKG+ v1.0 ontology file had 2124 distinct triples: 2124"
+ },
+ "E6-016": {
+  "value": "21",
+  "precision": "integer",
+  "text": "SynthPKG+ 21 anonymous union expressions: 21"
+ },
+ "E6-017": {
+  "value": "1.0+make.dev",
+  "precision": "version",
+  "text": "Ontology version string 1.0+make.dev"
+ },
+ "E6-018": {
+  "value": "7.6.0",
+  "precision": "version",
+  "text": "RDFLib 7.6.0"
+ },
+ "E6-020": {
+  "value": "five",
+  "precision": "integer",
+  "text": "SynthPKG provides configurations for five countries (AT, FR, DE, UK, US)"
+ },
+ "E6-021": {
+  "value": "twelve",
+  "precision": "integer",
+  "text": "SynthPKG provides twelve profile templates"
+ },
+ "E6-022": {
+  "value": "356",
+  "precision": "integer",
+  "text": "Profile: all 356 returned values matched"
+ },
+ "E6-023": {
+  "value": "5439",
+  "precision": "integer",
+  "text": "Contacts: 5439 ordinary contact and role entries matched"
+ },
+ "E6-024": {
+  "value": "50",
+  "precision": "integer",
+  "text": "Contacts: query missed all 50 colleague pairs"
+ },
+ "E6-025": {
+  "value": "57",
+  "precision": "integer",
+  "text": "Contacts: involving 57 people"
+ },
+ "E6-026": {
+  "value": "508",
+  "precision": "integer",
+  "text": "Interests: all 508 observable interests matched"
+ },
+ "E6-027": {
+  "value": "two",
+  "precision": "integer",
+  "text": "Related records: two projects merged for each of six individuals (two)"
+ },
+ "E6-028": {
+  "value": "six",
+  "precision": "integer",
+  "text": "Related records: six individuals"
+ },
+ "E6-029": {
+  "value": "669",
+  "precision": "integer",
+  "text": "Visits: 669 visits in eight histories counted three times"
+ },
+ "E6-030": {
+  "value": "eight",
+  "precision": "integer",
+  "text": "Visits: in eight histories"
+ },
+ "E6-031": {
+  "value": "three",
+  "precision": "integer",
+  "text": "Visits: counted three times"
+ },
+ "E6-032": {
+  "value": "441,503",
+  "precision": "integer",
+  "text": "Visits: 441,503 visits with a recorded place"
+ },
+ "E6-033": {
+  "value": "3600",
+  "precision": "integer",
+  "text": "Income: all 3600 monthly totals matched"
+ },
+ "E6-034": {
+  "value": "8578",
+  "precision": "integer",
+  "text": "Income: sums of the 8578 income transactions"
+ },
+ "E6-035": {
+  "value": "307",
+  "precision": "integer",
+  "text": "Medication: 307 possible indications"
+ },
+ "E6-036": {
+  "value": "225",
+  "precision": "integer",
+  "text": "Medication: 225 recorded person-condition pairs"
+ },
+ "E6-037": {
+  "value": "82",
+  "precision": "integer",
+  "text": "Medication: 82 other possibilities"
+ },
+ "E6-038": {
+  "value": "801",
+  "precision": "integer",
+  "text": "Measurements: 801 summaries matched"
+ },
+ "E6-039": {
+  "value": "369,835",
+  "precision": "integer",
+  "text": "Measurements: recomputed from 369,835 readings"
+ },
+ "E6-040": {
+  "value": "100",
+  "precision": "integer",
+  "text": "Contacts fix: llmp:hasFullName recovered 100 missing entries"
+ },
+ "E6-041": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Eight original queries (table originalQueries / compatibility test)"
+ },
+ "E6-042": {
+  "value": "100",
+  "precision": "integer",
+  "text": "Bound each of the 100 persona identifiers in turn"
+ },
+ "E6-043": {
+  "value": "1212",
+  "precision": "integer",
+  "text": "Documents: all 1212 documents use schema:description"
+ },
+ "E6-044": {
+  "value": "148",
+  "precision": "integer",
+  "text": "Documents: 148 also link via schema:about"
+ },
+ "E6-045": {
+  "value": "1064",
+  "precision": "integer",
+  "text": "Documents: the other 1064 fail the v1.0 requirement"
+ },
+ "E6-046": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Regeneration with original settings returned expected answers on all eight unmodified queries (8)"
+ },
+ "E6-047": {
+  "value": "consistent",
+  "precision": "qualitative",
+  "text": "HermiT: ontology logically consistent, all named classes satisfiable"
+ },
+ "E6-048": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Ontology adds 17-10 = 7 domains beyond SynthPKG v1.0 (Education, Housing and residence, Retirement, Family and caregiving, Asset ownership, Hobbies and leisure, Clubs and associations)"
+ },
+ "E6-049": {
+  "value": "0 queries",
+  "precision": "count",
+  "text": "None of the original v1.0 queries uses schema:about"
+ },
+ "E6-050": {
+  "value": "100 of 100",
+  "precision": "qualitative",
+  "text": "Each v1.0 query returned at least one row for every person"
+ }
+}

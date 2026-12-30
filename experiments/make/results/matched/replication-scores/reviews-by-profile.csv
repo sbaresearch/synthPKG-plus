@@ -1,0 +1,13 @@
+profile,arm,histories,eligible,reviewed,notices_reviewed,issues,round_edits,proposed_records,vetoed,retained,histories_with_retained,retained_events,flags_only,histories_with_flags_only,formal_changes,writer_interventions,writer_supplied_time,excluded_proposals,draft_exclusions
+AT-gig_worker,P,1,23,23,9,13,1,2,0,1,1,1,8,1,0,1,1,1,0
+AT-gig_worker,S,1,9,9,5,4,0,0,0,0,0,0,4,1,0,5,0,0,0
+AT-student,P,1,53,53,36,12,7,10,0,5,1,5,0,0,0,4,0,3,0
+AT-student,S,1,56,56,52,4,1,2,0,1,1,1,1,1,0,3,0,0,0
+DE-freelancer,P,1,23,23,12,2,0,0,0,0,0,0,2,1,0,7,3,2,0
+DE-freelancer,S,1,32,32,28,5,0,0,0,0,0,0,4,1,0,38,0,0,0
+DE-frequent_traveler,P,1,27,27,18,5,1,1,0,1,1,1,1,1,0,13,0,2,0
+DE-frequent_traveler,S,1,31,31,27,3,0,0,0,0,0,0,3,1,0,36,0,0,0
+FR-expat,P,1,32,32,21,16,1,1,0,1,1,1,10,1,0,12,0,3,0
+FR-expat,S,1,76,76,72,37,23,31,1,22,1,22,1,1,1,17,0,0,0
+FR-healthcare_worker,P,1,29,29,18,5,0,1,0,0,0,0,4,1,0,28,0,2,0
+FR-healthcare_worker,S,1,115,115,111,43,22,34,0,22,1,22,2,1,0,42,0,0,0

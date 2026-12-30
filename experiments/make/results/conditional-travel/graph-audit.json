@@ -1,0 +1,46 @@
+{
+  "AT_after": {
+    "calendar": 211,
+    "eligible": 118,
+    "graphs": 120,
+    "lodging_and_charge": 180,
+    "trips": 211
+  },
+  "AT_before": {
+    "calendar": 211,
+    "eligible": 118,
+    "graphs": 120,
+    "lodging_and_charge": 180,
+    "trips": 211
+  },
+  "DE_after": {
+    "calendar": 180,
+    "eligible": 129,
+    "graphs": 120,
+    "lodging_and_charge": 136,
+    "medical_lodging_without_charge": 2,
+    "trips": 180
+  },
+  "DE_before": {
+    "calendar": 180,
+    "eligible": 129,
+    "graphs": 120,
+    "lodging_and_charge": 136,
+    "medical_lodging_without_charge": 2,
+    "trips": 180
+  },
+  "FR_after": {
+    "calendar": 168,
+    "eligible": 113,
+    "graphs": 120,
+    "lodging_and_charge": 130,
+    "trips": 168
+  },
+  "FR_before": {
+    "calendar": 168,
+    "eligible": 113,
+    "graphs": 120,
+    "lodging_and_charge": 130,
+    "trips": 168
+  }
+}

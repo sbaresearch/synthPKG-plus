@@ -1,0 +1,21 @@
+# Test query 18: Which cars did the person own, and was any use recorded outside the ownership period?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has owned a car.
+# Reference: ownership dates and the vehicle referenced by each recorded trip.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?car ?ownership ?acquired ?sold ?activity ?date ?outsidePeriod WHERE {
+  GRAPH graph:observed_pkg {
+    ?ownership a synthpkg:Ownership ; synthpkg:asset ?car ; synthpkg:owner ?persona ;
+               schema:startDate ?acquired .
+    ?car a schema:Car .
+    OPTIONAL { ?ownership schema:endDate ?sold }
+    OPTIONAL {
+      ?activity synthpkg:usesVehicle ?ownership ; schema:startDate ?date .
+    }
+    BIND (?date < ?acquired || (BOUND(?sold) && ?date > ?sold) AS ?outsidePeriod)
+  }
+}
+ORDER BY ?persona ?acquired ?car ?ownership ?date ?activity

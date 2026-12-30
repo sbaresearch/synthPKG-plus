@@ -1,0 +1,104 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "response": {
+    "events": {
+      "E01": {
+        "outcome": "Learned one neighborhood group meets weekly.",
+        "project": "p2",
+        "purpose": "Meet people and ask for local tips"
+      },
+      "E02": {
+        "outcome": "Found a gap next week needing a fill.",
+        "project": "p1",
+        "purpose": "Check open slots and reduce idle time"
+      },
+      "E03": {
+        "outcome": "Two items were pricier than expected, so order shrank.",
+        "project": "p3",
+        "purpose": "Compare parts costs before ordering"
+      },
+      "E04": {
+        "outcome": "Found a comfortable route and kept a brisk pace.",
+        "project": "p4",
+        "purpose": "Try a steady walking route"
+      },
+      "E05": {
+        "outcome": "One job moved, but another gap remained.",
+        "project": "p1",
+        "purpose": "Close the open gap from last schedule"
+      },
+      "E06": {
+        "outcome": "Knee felt fine, so longer walks seem workable.",
+        "project": "p4",
+        "purpose": "Repeat the route and test consistency"
+      },
+      "E07": {
+        "outcome": "Got a tip about a nearby community board.",
+        "project": "p2",
+        "purpose": "Follow up on local contacts"
+      },
+      "E08": {
+        "outcome": "A hold was added for a possible job, pending confirmation.",
+        "project": "p1",
+        "purpose": "Patch the remaining gap and confirm timing"
+      },
+      "E09": {
+        "outcome": "Heard about a stable regular gathering to try later.",
+        "project": "p2",
+        "purpose": "Use the community tip and listen for events"
+      },
+      "E10": {
+        "outcome": "The hold stayed tentative, so another backup slot is needed.",
+        "project": "p1",
+        "purpose": "Lock next week around the hold"
+      },
+      "E11": {
+        "outcome": "Quote was higher than planned, so a cheaper option is needed.",
+        "project": "p3",
+        "purpose": "Review quote total and protect savings"
+      }
+    },
+    "projects": {
+      "p1": {
+        "constraint": "No double-booking or missing paperwork",
+        "goal": "Keep work booked with fewer gaps",
+        "name": "Job calendar",
+        "responsibility": "Track jobs, suppliers, and quote follow-ups"
+      },
+      "p2": {
+        "constraint": "No extra spending on outings",
+        "goal": "Feel settled in Atlanta neighborhoods",
+        "name": "Moving-in routine",
+        "responsibility": "Learn local places and build regular routes"
+      },
+      "p3": {
+        "constraint": "Avoid purchases without checking totals",
+        "goal": "Protect savings and control weekly spending",
+        "name": "Savings cushion",
+        "responsibility": "Record large costs and compare quotes"
+      },
+      "p4": {
+        "constraint": "Avoid yoga classes",
+        "goal": "Stay active without gym dependence",
+        "name": "Walking habit",
+        "responsibility": "Walk consistently and note energy levels"
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 968,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1228,
+    "output_tokens_details": {
+      "reasoning_tokens": 715
+    },
+    "total_tokens": 2196
+  }
+}

@@ -1,0 +1,52 @@
+# Cross-persona linking in the ordinary combined generator.
+# These probabilities apply to eligible pairs with overlapping histories.
+# Colleague meetings are sampled per host, capped by the available work events.
+# The conference attempt also requires a conference trip by the first person.
+# Colleagues in the same city skip the neighbour-specific signals.
+links:
+  colleague_meeting_count: 3
+  colleague_email_count: 4
+  colleague_colocation_count: 2
+  colleague_meal_count: 1
+  colleague_call_count: 2
+  mutual_contact_prob: 0.6
+  academic_conference_prob: 0.7
+  academic_coauthor_prob: 0.8
+  neighbor_colocation_count: 2
+  neighbor_contact_prob: 0.4
+  healthcare_meeting_count: 2
+  healthcare_colocation_count: 1
+venues:
+  colleague:
+  - - Office Cafeteria
+    - cafeteria
+  - - Building Coffee Corner
+    - cafe
+  - - Nearby Lunch Spot
+    - restaurant
+  - - Co-working Space Lounge
+    - lounge
+  healthcare:
+  - - Hospital Staff Lounge
+    - lounge
+  - - Clinical Department Level 2
+    - corridor
+  - - Hospital Cafeteria
+    - cafeteria
+  neighbor:
+  - - City Park
+    - park
+  - - Local Supermarket
+    - supermarket
+  - - Neighbourhood Gym
+    - gym
+  - - Community Library
+    - library
+  - - Saturday Farmers Market
+    - market
+restaurants:
+- The Green Fork
+- Piazza Centrale
+- Noodle House
+- Café de Flore
+- The Cornerstone Bistro

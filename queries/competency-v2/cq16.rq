@@ -1,0 +1,24 @@
+# Test query 16: Which homes did the person rent or occupy as an owner, and when did they live in each?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has a residence.
+# Reference: property identifiers, occupancy intervals and tenure.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?residence ?city ?tenure ?from ?until ?property ?ownership WHERE {
+  GRAPH graph:observed_pkg {
+    ?residence a synthpkg:HousingPhase ; synthpkg:owner ?persona ; schema:addressLocality ?city ;
+               synthpkg:housingTenure ?tenure ; schema:startDate ?from .
+    OPTIONAL { ?residence schema:endDate ?until }
+    OPTIONAL { ?residence synthpkg:asset ?property }
+    OPTIONAL {
+      ?residence synthpkg:asset ?property .
+      ?ownership a synthpkg:Ownership ; synthpkg:asset ?property ; synthpkg:owner ?persona ;
+                 schema:startDate ?acquired .
+      OPTIONAL { ?ownership schema:endDate ?sold }
+      FILTER ((!BOUND(?until) || ?acquired <= ?until) && (!BOUND(?sold) || ?from <= ?sold))
+    }
+  }
+}
+ORDER BY ?persona ?from ?residence ?property ?ownership

@@ -1,0 +1,349 @@
+{
+  "seed": 42,
+  "locale": "AT",
+  "sensor_days": 2,
+  "locations": "Faker",
+  "llm": false,
+  "leisure_inputs": {
+    "student": {
+      "clubs": [
+        "Community Book Club"
+      ]
+    },
+    "parent_caregiver": {
+      "hobbies": [
+        "Photography"
+      ]
+    },
+    "retiree": {
+      "hobbies": [
+        "Rowing"
+      ],
+      "clubs": [
+        "Riverside Rowing Club"
+      ]
+    }
+  },
+  "active_counts": {
+    "student": 13,
+    "parent_caregiver": 12,
+    "retiree": 16
+  },
+  "declared": [
+    "health",
+    "contacts",
+    "calendar",
+    "work",
+    "finance",
+    "sensors",
+    "travel",
+    "commute",
+    "communication",
+    "lifestyle",
+    "education",
+    "housing",
+    "family_care",
+    "hobbies",
+    "clubs",
+    "asset_ownership",
+    "retirement"
+  ],
+  "configuration_shapes": true,
+  "active_across_profiles": [
+    "health",
+    "contacts",
+    "calendar",
+    "work",
+    "finance",
+    "sensors",
+    "travel",
+    "commute",
+    "communication",
+    "lifestyle",
+    "education",
+    "housing",
+    "family_care",
+    "hobbies",
+    "clubs",
+    "asset_ownership",
+    "retirement"
+  ],
+  "profiles": {
+    "student": {
+      "triples_per_projection": {
+        "health": {
+          "observed": 268,
+          "private": 72,
+          "annotations": 22
+        },
+        "contacts": {
+          "observed": 746,
+          "private": 0,
+          "annotations": 0
+        },
+        "calendar": {
+          "observed": 2136,
+          "private": 0,
+          "annotations": 18
+        },
+        "work": {
+          "observed": 89,
+          "private": 70,
+          "annotations": 0
+        },
+        "finance": {
+          "observed": 4564,
+          "private": 18,
+          "annotations": 56
+        },
+        "sensors": {
+          "observed": 95,
+          "private": 0,
+          "annotations": 0
+        },
+        "travel": {
+          "observed": 74,
+          "private": 0,
+          "annotations": 4
+        },
+        "commute": {
+          "observed": 4696,
+          "private": 20,
+          "annotations": 0
+        },
+        "communication": {
+          "observed": 2777,
+          "private": 0,
+          "annotations": 342
+        },
+        "lifestyle": {
+          "observed": 497,
+          "private": 17,
+          "annotations": 30
+        },
+        "education": {
+          "observed": 13,
+          "private": 0,
+          "annotations": 0
+        },
+        "housing": {
+          "observed": 11,
+          "private": 0,
+          "annotations": 0
+        },
+        "family_care": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "hobbies": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "clubs": {
+          "observed": 9,
+          "private": 0,
+          "annotations": 0
+        },
+        "asset_ownership": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "retirement": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        }
+      },
+      "reverse_order_equal": true,
+      "observed_shapes": true,
+      "observed_period_shapes": true
+    },
+    "parent_caregiver": {
+      "triples_per_projection": {
+        "health": {
+          "observed": 108,
+          "private": 51,
+          "annotations": 8
+        },
+        "contacts": {
+          "observed": 702,
+          "private": 0,
+          "annotations": 0
+        },
+        "calendar": {
+          "observed": 3372,
+          "private": 21,
+          "annotations": 42
+        },
+        "work": {
+          "observed": 81,
+          "private": 66,
+          "annotations": 0
+        },
+        "finance": {
+          "observed": 4897,
+          "private": 11,
+          "annotations": 24
+        },
+        "sensors": {
+          "observed": 74,
+          "private": 0,
+          "annotations": 0
+        },
+        "travel": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "commute": {
+          "observed": 3001,
+          "private": 102,
+          "annotations": 0
+        },
+        "communication": {
+          "observed": 6649,
+          "private": 18,
+          "annotations": 2418
+        },
+        "lifestyle": {
+          "observed": 777,
+          "private": 13,
+          "annotations": 30
+        },
+        "education": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "housing": {
+          "observed": 11,
+          "private": 0,
+          "annotations": 0
+        },
+        "family_care": {
+          "observed": 0,
+          "private": 23,
+          "annotations": 0
+        },
+        "hobbies": {
+          "observed": 6,
+          "private": 0,
+          "annotations": 0
+        },
+        "clubs": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "asset_ownership": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "retirement": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        }
+      },
+      "reverse_order_equal": true,
+      "observed_shapes": true,
+      "observed_period_shapes": true
+    },
+    "retiree": {
+      "triples_per_projection": {
+        "health": {
+          "observed": 488,
+          "private": 98,
+          "annotations": 38
+        },
+        "contacts": {
+          "observed": 709,
+          "private": 0,
+          "annotations": 0
+        },
+        "calendar": {
+          "observed": 55,
+          "private": 5,
+          "annotations": 0
+        },
+        "work": {
+          "observed": 170,
+          "private": 56,
+          "annotations": 0
+        },
+        "finance": {
+          "observed": 6017,
+          "private": 14,
+          "annotations": 88
+        },
+        "sensors": {
+          "observed": 95,
+          "private": 0,
+          "annotations": 0
+        },
+        "travel": {
+          "observed": 67,
+          "private": 0,
+          "annotations": 4
+        },
+        "commute": {
+          "observed": 995,
+          "private": 163,
+          "annotations": 0
+        },
+        "communication": {
+          "observed": 4726,
+          "private": 22,
+          "annotations": 504
+        },
+        "lifestyle": {
+          "observed": 525,
+          "private": 7,
+          "annotations": 30
+        },
+        "education": {
+          "observed": 0,
+          "private": 0,
+          "annotations": 0
+        },
+        "housing": {
+          "observed": 11,
+          "private": 0,
+          "annotations": 0
+        },
+        "family_care": {
+          "observed": 0,
+          "private": 13,
+          "annotations": 0
+        },
+        "hobbies": {
+          "observed": 6,
+          "private": 0,
+          "annotations": 0
+        },
+        "clubs": {
+          "observed": 9,
+          "private": 0,
+          "annotations": 0
+        },
+        "asset_ownership": {
+          "observed": 7,
+          "private": 0,
+          "annotations": 0
+        },
+        "retirement": {
+          "observed": 77,
+          "private": 0,
+          "annotations": 0
+        }
+      },
+      "reverse_order_equal": true,
+      "observed_shapes": true,
+      "observed_period_shapes": true
+    }
+  }
+}

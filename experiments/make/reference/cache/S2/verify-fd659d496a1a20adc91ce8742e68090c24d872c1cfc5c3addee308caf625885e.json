@@ -1,0 +1,43 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "response": {
+    "checks": {
+      "E06": {
+        "better": "A",
+        "preserves": true,
+        "reason": "Version A naturally connects the note’s preparation instruction and the message’s directive about improving the introduction for the next draft task, matching the timing and meeting context well. B is past-tense but shifts focus to a decision outcome inconsistent with the note’s preparatory tone."
+      },
+      "E10": {
+        "better": "A",
+        "preserves": true,
+        "reason": "Version A clearly aligns with the note’s future instruction to keep the dinner simple and save leftovers for later, while B narrates a past event and omits the plan to 'plan another cheap meal later this week' explicitly."
+      },
+      "E13": {
+        "better": "A",
+        "preserves": true,
+        "reason": "A uses past tense consistent with the meeting date (2026-03-10 note, 2026-03-11 message), confirming the example matched and was selected for review, directly supporting the note’s instruction. B shifts to present tense and uncertain future use, less consistent with the timeline."
+      },
+      "E15": {
+        "better": "B",
+        "preserves": true,
+        "reason": "B’s present-tense phrasing matches the note’s forward-looking preparation for the meeting, and it preserves all content about introduction improvement, source search, and flexible structure. A’s past tense is less consistent with the note’s upcoming meeting context."
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 3259,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 325,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3584
+  }
+}

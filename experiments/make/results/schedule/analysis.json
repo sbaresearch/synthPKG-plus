@@ -1,0 +1,80 @@
+{
+  "completed": 40,
+  "coverage": {
+    "eligible": false,
+    "independent": [
+      "trip_overlap"
+    ],
+    "minimum_assessable": {
+      "away": 0,
+      "hours": 4,
+      "overlap": 0,
+      "travel": 0
+    },
+    "qualifying": [],
+    "threshold": 20
+  },
+  "groups": {
+    "DE-frequent_traveler S initial": {
+      "complete_meetings": 10,
+      "complete_trips": 10,
+      "graphs": 10,
+      "histories_with_away_flag": 0,
+      "hours_pass": 190,
+      "overlap_exception": 151,
+      "overlap_pass": 4,
+      "records": 2743,
+      "shacl": 0,
+      "travel_exception": 180
+    },
+    "DE-frequent_traveler no_blocks initial": {
+      "away_flag": 11,
+      "complete_meetings": 10,
+      "complete_trips": 10,
+      "graphs": 10,
+      "histories_with_away_flag": 6,
+      "hours_pass": 299,
+      "overlap_exception": 253,
+      "overlap_pass": 11,
+      "records": 3343,
+      "shacl": 0,
+      "travel_exception": 289
+    },
+    "FR-student S initial": {
+      "complete_meetings": 10,
+      "complete_trips": 10,
+      "graphs": 10,
+      "histories_with_away_flag": 0,
+      "hours_pass": 1865,
+      "overlap_exception": 44,
+      "overlap_pass": 175,
+      "records": 6517,
+      "shacl": 0,
+      "travel_exception": 1855
+    },
+    "FR-student no_blocks initial": {
+      "away_flag": 72,
+      "away_pass": 1,
+      "complete_meetings": 10,
+      "complete_trips": 10,
+      "graphs": 10,
+      "histories_with_away_flag": 10,
+      "hours_pass": 1924,
+      "overlap_exception": 38,
+      "overlap_pass": 172,
+      "records": 6701,
+      "shacl": 0,
+      "travel_exception": 1914
+    }
+  },
+  "inference": null,
+  "minimum_assessable": {
+    "away": 0,
+    "hours": 4,
+    "overlap": 0,
+    "travel": 0
+  },
+  "mode": "offline-schedule",
+  "planned": 40,
+  "reason": "Insufficient independent measures or no frozen development selection."
+}

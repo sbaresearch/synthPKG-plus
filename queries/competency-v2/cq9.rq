@@ -1,0 +1,22 @@
+# Test query 9: For each work review, who organised it, who sent the invitation and who paid the salary that month?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: an employment role has scheduled internal reviews.
+# Reference: employment dates, invitations, organisers and payroll.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?date ?review ?job ?employer ?organiser ?payment ?payer ?invitation ?sender ?amount WHERE {
+  GRAPH graph:observed_pkg {
+    ?review a synthpkg:InternalReview ; synthpkg:underRole ?job ;
+            schema:startDate ?date ; schema:organizer ?organiser .
+    OPTIONAL { ?invitation a synthpkg:Invitation ; schema:about ?review ; schema:sender ?sender }
+    ?job synthpkg:owner ?persona ; schema:worksFor ?employer .
+    OPTIONAL {
+      ?payment a synthpkg:Payment ; synthpkg:kind "salary" ; synthpkg:period ?job ;
+               schema:orderDate ?paid ; schema:sender ?payer ; schema:price ?amount .
+      FILTER (SUBSTR(STR(?date), 1, 7) = SUBSTR(STR(?paid), 1, 7))
+    }
+  }
+}
+ORDER BY ?persona ?date ?review ?payment

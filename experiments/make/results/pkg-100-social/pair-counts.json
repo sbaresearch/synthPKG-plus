@@ -1,0 +1,9 @@
+{
+  "eligible_intervals": 104,
+  "eligible_pairs": 102,
+  "pairs_with_communications_only": 2,
+  "pairs_with_meetings": 46,
+  "pairs_without_interactions": 2,
+  "selected_intervals": 51,
+  "selected_pairs": 50
+}

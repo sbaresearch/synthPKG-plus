@@ -1,0 +1,244 @@
+[
+  {
+    "about": "n5810",
+    "end": "2026-06-18T15:00",
+    "id": "n4797",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-06-18T14:30",
+    "text": "On site"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-18T15:00",
+    "id": "n5810",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-06-18T14:30",
+    "text": "Project update"
+  },
+  {
+    "about": "n8273",
+    "contact": "c1",
+    "id": "n2273",
+    "kind": "message",
+    "start": "2026-06-23T13:10",
+    "text": "You are required in the auditorium for the video discussion. Have the slides ready."
+  },
+  {
+    "contact": "c4",
+    "end": "2026-06-22T11:30",
+    "id": "n3518",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-06-22T11:00",
+    "text": "Project update"
+  },
+  {
+    "about": "n3864",
+    "end": "2026-06-05T13:30",
+    "id": "n6177",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-06-05T13:00",
+    "text": "On site"
+  },
+  {
+    "about": "n3518",
+    "end": "2026-06-22T11:30",
+    "id": "n3128",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-06-22T11:00",
+    "text": "On site"
+  },
+  {
+    "about": "n6111",
+    "end": "2026-06-10T12:30",
+    "id": "n4208",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-06-10T12:00",
+    "text": "On site"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-06-10T11:10",
+    "id": "n3270",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-10T10:40",
+    "text": "Departmental briefing"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-05T12:00",
+    "id": "n3655",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-05T11:30",
+    "text": "Departmental briefing"
+  },
+  {
+    "about": "n2315",
+    "contact": "c4",
+    "id": "n8093",
+    "kind": "message",
+    "start": "2026-06-14T09:40",
+    "text": "Please skim the agenda. We are meeting on 17 June 2026 at 10:00."
+  },
+  {
+    "contact": "c3",
+    "end": "2026-06-12T14:00",
+    "id": "n9236",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-12T13:30",
+    "text": "Poster feedback"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-06-15T10:30",
+    "id": "n2315",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-15T10:00",
+    "text": "Poster feedback"
+  },
+  {
+    "about": "n3521",
+    "contact": "c1",
+    "id": "n9429",
+    "kind": "message",
+    "start": "2026-06-22T10:10",
+    "text": "Only Hugo will be on the other end of the call. Have your notes to hand."
+  },
+  {
+    "about": "n8971",
+    "contact": "c2",
+    "id": "n6263",
+    "kind": "message",
+    "start": "2026-06-08T10:10",
+    "text": "The auditorium is available if convenient. Show your slides online from wherever you are."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-10T12:30",
+    "id": "n6111",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-06-10T12:00",
+    "text": "Workshop outline"
+  },
+  {
+    "about": "n6888",
+    "contact": "c4",
+    "id": "n8276",
+    "kind": "message",
+    "start": "2026-06-08T10:10",
+    "text": "Hugo here. I have set aside time for our session."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-24T11:00",
+    "id": "n3521",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-24T10:30",
+    "text": "Workshop outline"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-06-09T11:00",
+    "id": "n6888",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-09T10:30",
+    "text": "Course planning with Hugo"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-26T14:00",
+    "id": "n8273",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-26T13:30",
+    "text": "Course planning"
+  },
+  {
+    "about": "n9236",
+    "contact": "c3",
+    "id": "n3375",
+    "kind": "message",
+    "start": "2026-06-11T13:10",
+    "text": "Please skim the agenda. We are meeting on 12 June 2026 at 13:30."
+  },
+  {
+    "about": "n5640",
+    "contact": "c1",
+    "id": "n8161",
+    "kind": "message",
+    "start": "2026-06-07T14:10",
+    "text": "Rita here. I have set aside time for our session."
+  },
+  {
+    "about": "n3864",
+    "contact": "c3",
+    "id": "n7426",
+    "kind": "message",
+    "start": "2026-06-04T12:40",
+    "text": "See you on campus at 13:00 on 2026-06-05. Please take the notes along."
+  },
+  {
+    "contact": "c2",
+    "end": "2026-06-11T11:00",
+    "id": "n8971",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-11T10:30",
+    "text": "Library briefing"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-25T14:30",
+    "id": "n8559",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-25T14:00",
+    "text": "Library briefing"
+  },
+  {
+    "about": "n6111",
+    "contact": "c1",
+    "id": "n1809",
+    "kind": "message",
+    "start": "2026-06-08T10:40",
+    "text": "See you on campus at 12:00 on 2026-06-10. Please take the notes along."
+  },
+  {
+    "about": "n8559",
+    "contact": "c1",
+    "id": "n6274",
+    "kind": "message",
+    "start": "2026-06-24T13:40",
+    "text": "Only Rita will be on the other end of the call. Have your notes to hand."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-06-08T15:00",
+    "id": "n5640",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-06-08T14:30",
+    "text": "Library briefing with Rita"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-06-05T13:30",
+    "id": "n3864",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-06-05T13:00",
+    "text": "Workshop outline"
+  }
+]

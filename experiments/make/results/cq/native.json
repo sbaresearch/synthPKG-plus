@@ -1,0 +1,355 @@
+[
+  {
+    "actual": [
+      [
+        "2024-06-30",
+        "periods/nordlicht",
+        "organisations/north",
+        "Designer",
+        "onsite"
+      ],
+      [
+        "2024-07-01",
+        "periods/feldweg",
+        "organisations/field",
+        "Lead designer",
+        "onsite"
+      ]
+    ],
+    "cq": 1,
+    "exact": true,
+    "expected": [
+      [
+        "2024-06-30",
+        "periods/nordlicht",
+        "organisations/north",
+        "Designer",
+        "onsite"
+      ],
+      [
+        "2024-07-01",
+        "periods/feldweg",
+        "organisations/field",
+        "Lead designer",
+        "onsite"
+      ]
+    ],
+    "question": "Which positions did Mara hold on 30 June and 1 July 2024, for whom and under which arrangement?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "relationships/photos/participant",
+        "hobby participant",
+        "records/photos/hobby/2025-03-21"
+      ]
+    ],
+    "cq": 2,
+    "exact": true,
+    "expected": [
+      [
+        "relationships/photos/participant",
+        "hobby participant",
+        "records/photos/hobby/2025-03-21"
+      ]
+    ],
+    "question": "What activity did Mara and Hanna share in March 2025 and how are they connected?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "periods/photos",
+        "records/photos/hobby/2024-09-21"
+      ],
+      [
+        "periods/photos",
+        "records/photos/hobby/2024-10-21"
+      ],
+      [
+        "periods/rowing",
+        "records/rowing/club/2024-09-17"
+      ]
+    ],
+    "cq": 3,
+    "exact": true,
+    "expected": [
+      [
+        "periods/photos",
+        "records/photos/hobby/2024-09-21"
+      ],
+      [
+        "periods/photos",
+        "records/photos/hobby/2024-10-21"
+      ],
+      [
+        "periods/rowing",
+        "records/rowing/club/2024-09-17"
+      ]
+    ],
+    "question": "Which club and independent hobby activities did Mara attend in September and October 2024?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "records/feldweg/review/2024-07-12",
+        "records/feldweg/review/2024-07-12/invitation",
+        "records/feldweg/salary/2024-07-25"
+      ]
+    ],
+    "cq": 4,
+    "exact": true,
+    "expected": [
+      [
+        "records/feldweg/review/2024-07-12",
+        "records/feldweg/review/2024-07-12/invitation",
+        "records/feldweg/salary/2024-07-25"
+      ]
+    ],
+    "question": "Which review, invitation and salary record connect Mara with Feldweg in July 2024?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "workplaces/feldweg",
+        "records/feldweg/commute/2024-07-16/arrival",
+        "2024-07-16T09:00:00"
+      ],
+      [
+        "workplaces/feldweg",
+        "records/feldweg/commute/2024-08-16/arrival",
+        "2024-08-16T09:00:00"
+      ]
+    ],
+    "cq": 5,
+    "exact": true,
+    "expected": [
+      [
+        "workplaces/feldweg",
+        "records/feldweg/commute/2024-07-16/arrival",
+        "2024-07-16T09:00:00"
+      ],
+      [
+        "workplaces/feldweg",
+        "records/feldweg/commute/2024-08-16/arrival",
+        "2024-08-16T09:00:00"
+      ]
+    ],
+    "question": "When and how often did Mara arrive at work during July and August 2024?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "people/hanna",
+        "records/atelier/salary/2023-12-25",
+        "organisations/atelier",
+        "2670",
+        "periods/atelier"
+      ],
+      [
+        "people/hanna",
+        "records/pension/pension/2024-01-25",
+        "organisations/fund",
+        "1890",
+        "periods/pension"
+      ],
+      [
+        "people/mara",
+        "records/feldweg/salary/2024-07-25",
+        "organisations/field",
+        "2880",
+        "periods/feldweg"
+      ],
+      [
+        "people/mara",
+        "records/nordlicht/salary/2024-06-25",
+        "organisations/north",
+        "2480",
+        "periods/nordlicht"
+      ]
+    ],
+    "cq": 6,
+    "exact": true,
+    "expected": [
+      [
+        "people/hanna",
+        "records/atelier/salary/2023-12-25",
+        "organisations/atelier",
+        "2670",
+        "periods/atelier"
+      ],
+      [
+        "people/hanna",
+        "records/pension/pension/2024-01-25",
+        "organisations/fund",
+        "1890",
+        "periods/pension"
+      ],
+      [
+        "people/mara",
+        "records/feldweg/salary/2024-07-25",
+        "organisations/field",
+        "2880",
+        "periods/feldweg"
+      ],
+      [
+        "people/mara",
+        "records/nordlicht/salary/2024-06-25",
+        "organisations/north",
+        "2480",
+        "periods/nordlicht"
+      ]
+    ],
+    "question": "Who paid Hanna and Mara before and after retirement and the change of employer?",
+    "supplemented": false
+  },
+  {
+    "actual": [],
+    "cq": 7,
+    "exact": false,
+    "expected": [
+      [
+        "periods/therapy",
+        "records/therapy/appointment/2024-03-08",
+        "clinic-observation",
+        "73 bpm"
+      ]
+    ],
+    "question": "Which March 2024 appointment and measurements fall within Hanna’s treatment?",
+    "supplemented": true
+  },
+  {
+    "actual": [
+      [
+        "periods/certificate",
+        "records/certificate/tutorial/2025-04-08",
+        "records/certificate/tutorial/2025-04-08/invitation"
+      ],
+      [
+        "periods/degree",
+        "records/degree/tutorial/2025-04-08",
+        "records/degree/tutorial/2025-04-08/invitation"
+      ]
+    ],
+    "cq": 8,
+    "exact": true,
+    "expected": [
+      [
+        "periods/certificate",
+        "records/certificate/tutorial/2025-04-08",
+        "records/certificate/tutorial/2025-04-08/invitation"
+      ],
+      [
+        "periods/degree",
+        "records/degree/tutorial/2025-04-08",
+        "records/degree/tutorial/2025-04-08/invitation"
+      ]
+    ],
+    "question": "Which tutorial and invitation belong to each of Noa’s enrolments in April 2025?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "records/feldweg/commute/2025-02-14",
+        "Linz",
+        "Wels",
+        "car"
+      ],
+      [
+        "records/feldweg/commute/2025-03-14",
+        "Wels",
+        "Wels",
+        "car"
+      ]
+    ],
+    "cq": 9,
+    "exact": true,
+    "expected": [
+      [
+        "records/feldweg/commute/2025-02-14",
+        "Linz",
+        "Wels",
+        "car"
+      ],
+      [
+        "records/feldweg/commute/2025-03-14",
+        "Wels",
+        "Wels",
+        "car"
+      ]
+    ],
+    "question": "What changed in Mara’s commute between February and March 2025?",
+    "supplemented": false
+  },
+  {
+    "actual": [
+      [
+        "assets/home",
+        "periods/linz",
+        "periods/house",
+        "2025-02-28",
+        "2025-09-10",
+        "records/feldweg/commute/2025-03-14",
+        "periods/car",
+        "assets/hatchback"
+      ]
+    ],
+    "cq": 10,
+    "exact": true,
+    "expected": [
+      [
+        "assets/home",
+        "periods/linz",
+        "periods/house",
+        "2025-02-28",
+        "2025-09-10",
+        "records/feldweg/commute/2025-03-14",
+        "periods/car",
+        "assets/hatchback"
+      ]
+    ],
+    "question": "When did residence and ownership of the Linz house end, and which vehicle was used after moving?",
+    "supplemented": false
+  },
+  {
+    "actual": [],
+    "cq": 11,
+    "exact": false,
+    "expected": [
+      [
+        "berlin",
+        "workshop",
+        "booking",
+        "deposit"
+      ]
+    ],
+    "question": "Which reservation and advance payment relate to Mara’s Berlin trip, and why did she travel?",
+    "supplemented": true
+  },
+  {
+    "actual": [],
+    "cq": 12,
+    "exact": false,
+    "expected": [
+      [
+        "diet",
+        "vegetarian",
+        "meal",
+        "lunch"
+      ],
+      [
+        "music",
+        "jazz",
+        "concert",
+        "ticket"
+      ]
+    ],
+    "question": "Which declared preferences correspond to Mara’s activities and purchases?",
+    "supplemented": true
+  }
+]

@@ -1,0 +1,18 @@
+# Test query 11: Where did the person live and work on each commuting date, and how did they travel?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has a work journey.
+# Reference: job, home and vehicle availability on the travel date.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?date ?commute ?home ?city ?job ?workplace ?mode ?car WHERE {
+  GRAPH graph:observed_pkg {
+    ?commute a synthpkg:Activity ; synthpkg:kind "commute" ; schema:startDate ?date ;
+             synthpkg:period ?job ; synthpkg:atHome ?home ; synthpkg:mode ?mode .
+    ?job synthpkg:owner ?persona ; synthpkg:workplace ?workplace .
+    ?home schema:addressLocality ?city .
+    OPTIONAL { ?commute synthpkg:usesVehicle/synthpkg:asset ?car }
+  }
+}
+ORDER BY ?persona ?date ?commute ?car

@@ -1,0 +1,105 @@
+{
+  "cap": 5.0,
+  "cases": [
+    "DE-frequent_traveler_S_01",
+    "DE-frequent_traveler_P_01",
+    "AT-student_S_01",
+    "AT-student_P_01",
+    "FR-healthcare_worker_S_01",
+    "FR-healthcare_worker_P_01",
+    "DE-freelancer_S_01",
+    "DE-freelancer_P_01",
+    "AT-gig_worker_S_01",
+    "AT-gig_worker_P_01",
+    "FR-expat_S_01",
+    "FR-expat_P_01"
+  ],
+  "comparators": "initial S vs P within persona; initial to structural deterministic repairs. Record counts describe coverage only.",
+  "correction": "After monthly prompt preflight, scope the booking, review and payment instructions to January. Request reservations only for outstanding journeys. Keep an empty stage and log it if all three attempts yield no valid record.",
+  "exclusions": "No planted errors or local pilot histories. Retain every completed pair including no edits. Explicitly document any failed generation.",
+  "generation": "Equal authored expense weights. One standard fixed meeting and trip. One writer and critic model. Same instructions for both planners. Automatic venue and absence checks. Two critic rounds at most.",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "period": [
+    "2026-01-01",
+    "2026-03-31"
+  ],
+  "primary_contrast": "structural to revised within each natural history. Report text edits, repairs (flag to pass), introduced flags (pass to flag), newly missing evidence, unsupported questions and flags without edits separately.",
+  "protocol": 4,
+  "rating": "No subjective realism score until human assessment. Audit all retained edits and expose matched controls.",
+  "roster": [
+    {
+      "age": 35,
+      "city": "Cologne",
+      "group": "familiar",
+      "hours": 38,
+      "job": "Regional Director",
+      "locale": "DE",
+      "persona_seed": 835027,
+      "profile": "DE-frequent_traveler",
+      "schedule_seed": 940003,
+      "template": "frequent_traveler"
+    },
+    {
+      "age": 21,
+      "city": "Salzburg",
+      "group": "familiar",
+      "hours": 18,
+      "job": "Bachelor Student",
+      "locale": "AT",
+      "persona_seed": 835455,
+      "profile": "AT-student",
+      "schedule_seed": 940431,
+      "template": "student"
+    },
+    {
+      "age": 41,
+      "city": "Montpellier",
+      "group": "transfer",
+      "hours": 38,
+      "job": "Infirmier diplômé d'État",
+      "locale": "FR",
+      "persona_seed": 835883,
+      "profile": "FR-healthcare_worker",
+      "schedule_seed": 940859,
+      "template": "healthcare_worker"
+    },
+    {
+      "age": 41,
+      "city": "Berlin",
+      "group": "transfer",
+      "hours": 38,
+      "job": "Freiberufliche Designerin",
+      "locale": "DE",
+      "persona_seed": 835990,
+      "profile": "DE-freelancer",
+      "schedule_seed": 940966,
+      "template": "freelancer"
+    },
+    {
+      "age": 33,
+      "city": "Sankt Pölten",
+      "group": "transfer",
+      "hours": 38,
+      "job": "Courier",
+      "locale": "AT",
+      "persona_seed": 836418,
+      "profile": "AT-gig_worker",
+      "schedule_seed": 941394,
+      "template": "gig_worker"
+    },
+    {
+      "age": 32,
+      "city": "Lille",
+      "group": "transfer",
+      "hours": 38,
+      "job": "Ingénieur logiciel",
+      "locale": "FR",
+      "persona_seed": 836846,
+      "profile": "FR-expat",
+      "schedule_seed": 941822,
+      "template": "expat"
+    }
+  ],
+  "separate_replication": "One fresh persona per original template, countries assigned cyclically DE, AT, FR. Same quarter, writer, planner, critic and protections as primary run. No title correction. Before running, fix contrasts as matching visit coverage and SHACL across histories, both evidence checks, flag-to-pass changes from semantic refinement, lost assessability, and order-stable preferences for every change. Count unchanged histories.",
+  "strata": "familiar and transfer templates, three countries each. No selection on model outputs. One independent profile per cell. Do not count individual messages as independent samples."
+}

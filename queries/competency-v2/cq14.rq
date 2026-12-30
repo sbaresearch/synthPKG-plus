@@ -1,0 +1,21 @@
+# Test query 14: Which appointments and invitations belonged to each course of treatment?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has a treatment period.
+# Reference: period dates, appointment records and invitations.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+PREFIX sioc: <http://rdfs.org/sioc/ns#>
+
+SELECT ?persona ?treatment ?start ?end ?appointment ?date ?invitation WHERE {
+  GRAPH graph:observed_pkg {
+    ?treatment a synthpkg:TreatmentPeriod ; synthpkg:owner ?persona ; schema:startDate ?start .
+    OPTIONAL { ?treatment schema:endDate ?end }
+    OPTIONAL {
+      ?appointment a synthpkg:Activity ; synthpkg:kind "appointment" ;
+                   synthpkg:period ?treatment ; schema:startDate ?date .
+      OPTIONAL { ?invitation a sioc:Thread ; schema:about ?appointment }
+    }
+  }
+}
+ORDER BY ?persona ?start ?treatment ?date ?appointment ?invitation

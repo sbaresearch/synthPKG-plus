@@ -1,0 +1,12 @@
+# Which personal meeting took place after a colleague relationship ended, and who sent its invitation?
+PREFIX d: <https://example.org/history/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX schema: <https://schema.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?date ?contact ?sender ?event ?thread ?relationship WHERE {
+ d:owner sp:hasPersonalRelationship ?relationship ; sp:hasEvent ?event .
+ ?relationship sp:relContact ?contact ; sp:relationshipType "colleague"^^xsd:string ; schema:endDate ?end .
+ ?event schema:attendee d:owner, ?contact ; schema:startDate ?date .
+ ?thread sp:emailCategory "personal"^^xsd:string ; schema:about ?event ; schema:sender ?sender .
+ FILTER (?date > ?end)
+}

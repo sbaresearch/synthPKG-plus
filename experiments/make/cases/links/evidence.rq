@@ -1,0 +1,25 @@
+PREFIX schema:   <https://schema.org/>
+PREFIX foaf:     <http://xmlns.com/foaf/0.1/>
+PREFIX sioc:     <http://rdfs.org/sioc/ns#>
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+
+# The attendee and sender are separate variables. Joining them by name
+# or requiring equality would discard potentially informative differences.
+SELECT DISTINCT ?owner ?event ?title ?mode ?attendee ?attendeeName
+                ?thread ?subject ?sender ?senderName
+WHERE {
+  ?owner schema:knows ?attendee, ?sender .
+  ?attendee foaf:name ?attendeeName .
+  ?sender foaf:name ?senderName .
+  ?event a schema:Event ;
+         schema:name ?title ;
+         synthpkg:meetingMode ?mode ;
+         schema:attendee ?owner, ?attendee .
+  ?thread a sioc:Thread ;
+          schema:name ?subject ;
+          schema:recipient ?owner ;
+          schema:sender ?sender ;
+          schema:about ?event .
+  FILTER (?attendee != ?owner)
+}
+ORDER BY ?event ?thread ?attendee ?sender

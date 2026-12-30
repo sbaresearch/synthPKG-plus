@@ -1,0 +1,227 @@
+{
+ "E10-001": {
+  "value": "0/10",
+  "precision": "integer ratio",
+  "text": "Frequent traveller: histories with a local meeting during a trip, with shared constraints"
+ },
+ "E10-002": {
+  "value": "6/10",
+  "precision": "integer ratio",
+  "text": "Frequent traveller: histories with conflict without shared constraints"
+ },
+ "E10-003": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Frequent traveller: conflicting pairs"
+ },
+ "E10-004": {
+  "value": "0/10",
+  "precision": "integer ratio",
+  "text": "Student: histories with a local meeting during a trip, with shared constraints"
+ },
+ "E10-005": {
+  "value": "10/10",
+  "precision": "integer ratio",
+  "text": "Student: histories with conflict without shared constraints"
+ },
+ "E10-006": {
+  "value": "72",
+  "precision": "integer",
+  "text": "Student: conflicting pairs"
+ },
+ "E10-007": {
+  "value": "11",
+  "precision": "integer",
+  "text": "11 of 11 eligible pairs overlapped (frequent traveller)"
+ },
+ "E10-008": {
+  "value": "73",
+  "precision": "integer",
+  "text": "72 of 73 eligible pairs overlapped (student): 73 eligible"
+ },
+ "E10-009": {
+  "value": "40",
+  "precision": "integer",
+  "text": "All 40 histories passed the updated study shapes"
+ },
+ "E10-010": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Ten seeds per profile and condition (10 matched pairs per profile, 20 matched pairs)"
+ },
+ "E10-011": {
+  "value": "20",
+  "precision": "integer",
+  "text": "20 matched pairs (2 profiles x 10 seeds)"
+ },
+ "E10-012": {
+  "value": "12",
+  "precision": "integer",
+  "text": "One calendar year (12 months) per seed and condition"
+ },
+ "E10-013": {
+  "value": "72001-72010",
+  "precision": "integer range",
+  "text": "Seeds 72001-72010"
+ },
+ "E10-014": {
+  "value": "771",
+  "precision": "integer",
+  "text": "Profile instantiation seed 771"
+ },
+ "E10-015": {
+  "value": "13 January 2026",
+  "precision": "date",
+  "text": "Remote review on 13 January 2026"
+ },
+ "E10-016": {
+  "value": "23-25 January",
+  "precision": "date range",
+  "text": "Trip to Vienna on 23-25 January"
+ },
+ "E10-017": {
+  "value": "four",
+  "precision": "integer",
+  "text": "Four further trips with sampled dates"
+ },
+ "E10-018": {
+  "value": "one",
+  "precision": "integer",
+  "text": "One illness episode"
+ },
+ "E10-019": {
+  "value": "four",
+  "precision": "integer",
+  "text": "Four example purchases per month"
+ },
+ "E10-020": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Six candidate profiles"
+ },
+ "E10-021": {
+  "value": "38",
+  "precision": "integer",
+  "text": "Austria, researcher: weekly hours"
+ },
+ "E10-022": {
+  "value": "48",
+  "precision": "integer",
+  "text": "Austria, researcher: % groceries"
+ },
+ "E10-023": {
+  "value": "24",
+  "precision": "integer",
+  "text": "Austria, researcher: % leisure"
+ },
+ "E10-024": {
+  "value": "28",
+  "precision": "integer",
+  "text": "Austria, researcher: % transport"
+ },
+ "E10-025": {
+  "value": "36",
+  "precision": "integer",
+  "text": "Austria, remote employee: weekly hours"
+ },
+ "E10-026": {
+  "value": "62",
+  "precision": "integer",
+  "text": "Austria, remote employee: % groceries"
+ },
+ "E10-027": {
+  "value": "28",
+  "precision": "integer",
+  "text": "Austria, remote employee: % leisure"
+ },
+ "E10-028": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Austria, remote employee: % transport"
+ },
+ "E10-029": {
+  "value": "42",
+  "precision": "integer",
+  "text": "Germany, frequent traveller: weekly hours"
+ },
+ "E10-030": {
+  "value": "30",
+  "precision": "integer",
+  "text": "Germany, frequent traveller: % groceries"
+ },
+ "E10-031": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Germany, frequent traveller: % leisure"
+ },
+ "E10-032": {
+  "value": "50",
+  "precision": "integer",
+  "text": "Germany, frequent traveller: % transport"
+ },
+ "E10-033": {
+  "value": "24",
+  "precision": "integer",
+  "text": "Germany, caregiver: weekly hours"
+ },
+ "E10-034": {
+  "value": "65",
+  "precision": "integer",
+  "text": "Germany, caregiver: % groceries"
+ },
+ "E10-035": {
+  "value": "15",
+  "precision": "integer",
+  "text": "Germany, caregiver: % leisure"
+ },
+ "E10-036": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Germany, caregiver: % transport"
+ },
+ "E10-037": {
+  "value": "18",
+  "precision": "integer",
+  "text": "France, student: weekly hours"
+ },
+ "E10-038": {
+  "value": "46",
+  "precision": "integer",
+  "text": "France, student: % groceries"
+ },
+ "E10-039": {
+  "value": "42",
+  "precision": "integer",
+  "text": "France, student: % leisure"
+ },
+ "E10-040": {
+  "value": "12",
+  "precision": "integer",
+  "text": "France, student: % transport"
+ },
+ "E10-041": {
+  "value": "44",
+  "precision": "integer",
+  "text": "France, entrepreneur: weekly hours"
+ },
+ "E10-042": {
+  "value": "44",
+  "precision": "integer",
+  "text": "France, entrepreneur: % groceries"
+ },
+ "E10-043": {
+  "value": "25",
+  "precision": "integer",
+  "text": "France, entrepreneur: % leisure"
+ },
+ "E10-044": {
+  "value": "31",
+  "precision": "integer",
+  "text": "France, entrepreneur: % transport"
+ },
+ "E10-045": {
+  "value": "0",
+  "precision": "count",
+  "text": "No eligible pairs with blocking enabled (denominator 0)"
+ }
+}

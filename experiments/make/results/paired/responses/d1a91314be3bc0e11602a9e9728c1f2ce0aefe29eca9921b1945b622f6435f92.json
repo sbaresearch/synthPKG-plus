@@ -1,0 +1,6 @@
+{
+  "content": "{\"records\": [{\"end\": \"2026-01-25T18:00\", \"id\": \"journey\", \"kind\": \"trip\", \"place\": \"Vienna\", \"start\": \"2026-01-23T09:00\", \"text\": \"Exhibition\"}]}",
+  "input_tokens": 1083,
+  "model": "qwen3:14b",
+  "output_tokens": 74
+}

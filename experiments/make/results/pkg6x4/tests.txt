@@ -1,0 +1,15 @@
+Current assessment after the housing change in 2a945cd
+47 pipeline and longitudinal tests passed including six assessment regressions.
+8 life plan narrative tests passed.
+A separate check with the released profile settings found equal plans before and after the
+housing change for 138 PKG-100 phases and 36 paired generation phases. No narrative supplied
+a moved_city override. This was a targeted check of life plans, not a new generation run.
+Offline assessment replay verified all 24 graph hashes and reproduced the published
+decision-level comparisons and tables. One timed replay took 13.05 s including archive
+extraction. No new model requests are needed for replay.
+
+Earlier generation checks at 242e2a1
+41 passed, 1 warning in 42.32s
+One pytest warning concerns a mock attribute on the RDFLib XSD namespace.
+Independent offline rerun, long03: four identical exported graph hashes, zero paid calls.
+Additional rule-only check: one year, new seed, one job change. All 2,234 earlier records preserved.

@@ -1,0 +1,7 @@
+Faker==40.83.0
+owlrl==7.1.4
+pyshacl==0.31.0
+pytest==9.2.0
+python-dotenv==1.2.4
+PyYAML==6.0.5
+rdflib==7.6.0

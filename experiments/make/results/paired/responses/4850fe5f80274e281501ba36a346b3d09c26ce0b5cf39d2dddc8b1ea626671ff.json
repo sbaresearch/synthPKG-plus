@@ -1,0 +1,6 @@
+{
+  "content": "{\"edits\": [{\"id\": \"v1\", \"field\": \"kind\", \"value\": \"meeting\"}, {\"id\": \"v3\", \"field\": \"kind\", \"value\": \"meeting\"}, {\"id\": \"journey2\", \"field\": \"start\", \"value\": \"2026-01-25T17:00\"}, {\"id\": \"journey2\", \"field\": \"end\", \"value\": \"2026-01-25T18:00\"}, {\"id\": \"journey2\", \"field\": \"text\", \"value\": \"Journey booking with Robin for the exhibition in Vienna on 25th Jan at 5:00 PM. Please confirm your travel arrangements.\"}]}",
+  "input_tokens": 3022,
+  "model": "qwen3:14b",
+  "output_tokens": 163
+}

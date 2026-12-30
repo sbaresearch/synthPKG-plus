@@ -1,0 +1,11 @@
+# Who paid Mara in the months immediately before and after the job change, and by how much did the payment change?
+PREFIX d: <https://example.org/history/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX schema: <https://schema.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?old ?new ?amount1 ?amount2 (?amount2-?amount1 AS ?change) ?pay1 ?pay2 WHERE {
+ d:owner sp:hasTransaction ?pay1, ?pay2 .
+ ?pay1 sp:transactionCategory "salary"^^xsd:string ; schema:orderDate ?a ; schema:sender ?old ; schema:price ?amount1 ; schema:priceCurrency "EUR" .
+ ?pay2 sp:transactionCategory "salary"^^xsd:string ; schema:orderDate ?b ; schema:sender ?new ; schema:price ?amount2 ; schema:priceCurrency "EUR" .
+ FILTER (SUBSTR(STR(?a),1,7)="2024-06" && SUBSTR(STR(?b),1,7)="2024-07")
+}

@@ -1,0 +1,6 @@
+{
+  "content": "{\"records\": [{\"end\": \"2026-01-13T11:00\", \"id\": \"rev2\", \"kind\": \"meeting\", \"place\": \"online\", \"start\": \"2026-01-13T10:00\", \"text\": \"Review with Alex\"}, {\"end\": \"2026-01-25T18:00\", \"id\": \"journey2\", \"kind\": \"meeting\", \"place\": \"online\", \"start\": \"2026-01-25T17:00\", \"text\": \"Journey booking with Robin\"}, {\"end\": \"2026-01-20T12:00\", \"id\": \"cafe2\", \"kind\": \"meeting\", \"place\": \"cafe\", \"start\": \"2026-01-20T11:00\", \"text\": \"Cafe visit with Sam\"}, {\"end\": \"2026-01-27T13:00\", \"id\": \"shop2\", \"kind\": \"meeting\", \"place\": \"shop\", \"start\": \"2026-01-27T12:00\", \"text\": \"Shop visit with Sam\"}]}",
+  "input_tokens": 1401,
+  "model": "qwen3:14b",
+  "output_tokens": 289
+}

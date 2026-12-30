@@ -1,0 +1,25 @@
+# Test query 17: Which former homes did the person still own when they moved into their next home?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has moved between properties.
+# Reference: successive residences and independent ownership dates.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?property ?ownership ?oldHome ?moveDate ?newHome ?sold WHERE {
+  GRAPH graph:observed_pkg {
+    ?oldHome a synthpkg:HousingPhase ; synthpkg:owner ?persona ; synthpkg:asset ?property ;
+             schema:endDate ?left .
+    ?newHome a synthpkg:HousingPhase ; synthpkg:owner ?persona ; schema:startDate ?moveDate .
+    ?ownership a synthpkg:Ownership ; synthpkg:owner ?persona ; synthpkg:asset ?property ;
+               schema:startDate ?acquired .
+    OPTIONAL { ?ownership schema:endDate ?sold }
+    FILTER (?acquired <= ?left && ?left < ?moveDate && (!BOUND(?sold) || ?moveDate <= ?sold))
+    FILTER NOT EXISTS { ?newHome synthpkg:asset ?property }
+    FILTER NOT EXISTS {
+      ?between a synthpkg:HousingPhase ; synthpkg:owner ?persona ; schema:startDate ?otherDate .
+      FILTER (?left < ?otherDate && ?otherDate < ?moveDate)
+    }
+  }
+}
+ORDER BY ?persona ?moveDate ?property ?ownership ?oldHome ?newHome

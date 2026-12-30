@@ -1,0 +1,135 @@
+[
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n5810",
+        "end": "2026-06-18T15:00",
+        "id": "n4797",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-06-18T14:30",
+        "text": "On site"
+      }
+    ],
+    "before": [
+      {
+        "end": "2026-06-18T15:00",
+        "id": "n4797",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-06-18T14:30",
+        "text": "On site"
+      }
+    ],
+    "evidence": [
+      "n4797",
+      "n5810"
+    ],
+    "ids": [
+      "n4797"
+    ],
+    "kind": "visit link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "contact": "c4",
+        "end": "2026-06-09T11:00",
+        "id": "n6888",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-06-09T10:30",
+        "text": "Course planning with Hugo"
+      }
+    ],
+    "before": [
+      {
+        "end": "2026-06-09T11:00",
+        "id": "n6888",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-06-09T10:30",
+        "text": "Course planning with Hugo"
+      }
+    ],
+    "evidence": [
+      "n6888",
+      "n8276"
+    ],
+    "ids": [
+      "n6888"
+    ],
+    "kind": "participant link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n6111",
+        "contact": "c1",
+        "id": "n1809",
+        "kind": "message",
+        "start": "2026-06-08T10:40",
+        "text": "See you on campus at 12:00 on 2026-06-10. Please take the notes along."
+      },
+      {
+        "about": "n6111",
+        "end": "2026-06-10T12:30",
+        "id": "n4208",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-06-10T12:00",
+        "text": "On site"
+      },
+      {
+        "contact": "c1",
+        "end": "2026-06-10T12:30",
+        "id": "n6111",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-06-10T12:00",
+        "text": "Workshop outline"
+      }
+    ],
+    "before": [
+      {
+        "about": "n6111",
+        "contact": "c1",
+        "id": "n1809",
+        "kind": "message",
+        "start": "2026-06-08T10:40",
+        "text": "See you on campus at 11:00 on 2026-06-10. Please take the notes along."
+      },
+      {
+        "about": "n6111",
+        "end": "2026-06-10T11:30",
+        "id": "n4208",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-06-10T11:00",
+        "text": "On site"
+      },
+      {
+        "contact": "c1",
+        "end": "2026-06-10T11:30",
+        "id": "n6111",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-06-10T11:00",
+        "text": "Workshop outline"
+      }
+    ],
+    "evidence": [
+      "n3270",
+      "n6111"
+    ],
+    "ids": [
+      "n1809",
+      "n4208",
+      "n6111"
+    ],
+    "kind": "joint rescheduling"
+  }
+]

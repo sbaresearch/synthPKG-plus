@@ -1,0 +1,57 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix synthpkg: <https://w3id.org/synthpkg/> .
+@prefix shapes: <https://w3id.org/synthpkg/shapes#> .
+
+# This profile is for scheduled meetings, not reminders, travel spans or birthdays.
+shapes:ScheduledMeeting a sh:NodeShape ;
+  sh:targetSubjectsOf synthpkg:meetingMode, synthpkg:meetingPlatform ;
+  sh:property [ sh:path synthpkg:meetingMode ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:datatype xsd:dateTime ; sh:lessThan schema:endDate ] ;
+  sh:property [ sh:path schema:endDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ;
+  sh:or (
+    [ sh:property [ sh:path synthpkg:meetingMode ; sh:hasValue "in_person"^^xsd:string ] ;
+      sh:property [ sh:path synthpkg:meetingPlatform ; sh:maxCount 0 ] ;
+      sh:property [ sh:path schema:location ; sh:minCount 1 ; sh:maxCount 1 ;
+                    sh:nodeKind sh:IRI ; sh:class schema:Place ] ;
+      sh:property [ sh:path ( schema:location schema:name ) ; sh:minCount 1 ; sh:pattern "\\S" ] ;
+      sh:property [ sh:path [ sh:inversePath schema:about ] ;
+                    sh:qualifiedValueShape [ sh:class synthpkg:LocationVisit ] ;
+                    sh:qualifiedMinCount 1 ] ]
+    [ sh:property [ sh:path synthpkg:meetingMode ; sh:hasValue "virtual"^^xsd:string ] ;
+      sh:property [ sh:path schema:location ; sh:maxCount 0 ] ;
+      sh:property [ sh:path synthpkg:meetingPlatform ; sh:minCount 1 ; sh:maxCount 1 ;
+                    sh:datatype xsd:string ; sh:pattern "\\S" ] ]
+  ) ;
+  sh:message "An in-person meeting requires a named venue and a linked visit. A remote meeting requires a platform." .
+
+# Compare the visit's place and interval with the event it references.
+shapes:ScheduledVisit a sh:NodeShape ;
+  sh:targetSubjectsOf schema:about ;
+  sh:or (
+    [ sh:not [ sh:class synthpkg:LocationVisit ] ]
+    [ sh:property [ sh:path schema:about ; sh:class schema:Event ; sh:maxCount 1 ] ;
+      sh:property [ sh:path (schema:about schema:location) ; sh:minCount 1 ; sh:equals synthpkg:visitedPlace ] ;
+      sh:property [ sh:path (schema:about schema:startDate) ; sh:minCount 1 ; sh:equals schema:startDate ] ;
+      sh:property [ sh:path (schema:about schema:endDate) ; sh:minCount 1 ; sh:equals schema:endDate ] ]
+  ) ;
+  sh:message "A scheduled visit must agree with the event's location, start and end." .
+
+shapes:Journey a sh:NodeShape ;
+  sh:targetSubjectsOf synthpkg:arrivalVisit ;
+  sh:property [ sh:path synthpkg:arrivalVisit ; sh:class synthpkg:LocationVisit ; sh:maxCount 1 ] ;
+  sh:property [ sh:path schema:startDate ; sh:minCount 1 ; sh:lessThan schema:endDate ] ;
+  sh:property [ sh:path (synthpkg:arrivalVisit schema:startDate) ; sh:minCount 1 ; sh:equals schema:endDate ] ;
+  sh:property [ sh:path (synthpkg:arrivalVisit synthpkg:visitedPlace) ; sh:minCount 1 ; sh:disjoint synthpkg:visitedPlace ] .
+
+# A missing mode must not allow a scheduled activity to escape the first shape.
+shapes:MeetingModeRequired a sh:NodeShape ;
+  sh:targetSubjectsOf synthpkg:eventCategory ;
+  sh:or (
+    [ sh:property [ sh:path schema:endDate ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path synthpkg:eventCategory ;
+          sh:not [ sh:in ("work"^^xsd:string "education"^^xsd:string "personal"^^xsd:string) ] ] ]
+    [ sh:property [ sh:path synthpkg:meetingMode ; sh:minCount 1 ] ]
+  ) .

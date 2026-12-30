@@ -1,0 +1,137 @@
+[
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n9470",
+        "end": "2026-09-23T13:30",
+        "id": "n5333",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-09-23T13:00",
+        "text": "On site"
+      }
+    ],
+    "before": [
+      {
+        "about": "n9808",
+        "end": "2026-09-23T13:30",
+        "id": "n5333",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-09-23T13:00",
+        "text": "On site"
+      }
+    ],
+    "evidence": [
+      "n5333",
+      "n9470"
+    ],
+    "ids": [
+      "n5333"
+    ],
+    "kind": "visit link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "contact": "c1",
+        "end": "2026-09-22T12:00",
+        "id": "n4533",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-09-22T11:30",
+        "text": "Poster feedback with Léo"
+      }
+    ],
+    "before": [
+      {
+        "contact": "c2",
+        "end": "2026-09-22T12:00",
+        "id": "n4533",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-09-22T11:30",
+        "text": "Poster feedback with Léo"
+      }
+    ],
+    "evidence": [
+      "n2687",
+      "n4533"
+    ],
+    "ids": [
+      "n4533"
+    ],
+    "kind": "participant link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "contact": "c1",
+        "end": "2026-09-14T15:00",
+        "id": "n1753",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-09-14T14:30",
+        "text": "Project update"
+      },
+      {
+        "about": "n1753",
+        "contact": "c1",
+        "id": "n4325",
+        "kind": "message",
+        "start": "2026-09-13T13:10",
+        "text": "See you on campus at 14:30 on 2026-09-14. Please take the notes along."
+      },
+      {
+        "about": "n1753",
+        "end": "2026-09-14T15:00",
+        "id": "n6189",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-09-14T14:30",
+        "text": "On site"
+      }
+    ],
+    "before": [
+      {
+        "contact": "c1",
+        "end": "2026-09-14T14:00",
+        "id": "n1753",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-09-14T13:30",
+        "text": "Project update"
+      },
+      {
+        "about": "n1753",
+        "contact": "c1",
+        "id": "n4325",
+        "kind": "message",
+        "start": "2026-09-13T13:10",
+        "text": "See you on campus at 13:30 on 2026-09-14. Please take the notes along."
+      },
+      {
+        "about": "n1753",
+        "end": "2026-09-14T14:00",
+        "id": "n6189",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-09-14T13:30",
+        "text": "On site"
+      }
+    ],
+    "evidence": [
+      "n1051",
+      "n1753"
+    ],
+    "ids": [
+      "n1753",
+      "n4325",
+      "n6189"
+    ],
+    "kind": "joint rescheduling"
+  }
+]

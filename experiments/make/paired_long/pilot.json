@@ -1,0 +1,19 @@
+{
+  "profile": 3,
+  "configuration": "config/longitudinal.yaml",
+  "max_usd": 12,
+  "carry_months": 2,
+  "max_monthly_appointments": 20,
+  "max_shift_minutes": 120,
+  "work_min_hour": 8,
+  "work_max_hour": 20,
+  "durations": [
+    15,
+    30,
+    45,
+    60,
+    90,
+    120
+  ],
+  "max_parallel": 4
+}

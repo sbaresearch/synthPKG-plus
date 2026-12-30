@@ -1,0 +1,9 @@
+{
+  "mode": "offline-schedule",
+  "months": 12,
+  "profiles": [
+    "DE-frequent_traveler",
+    "FR-student"
+  ],
+  "runs": 10
+}

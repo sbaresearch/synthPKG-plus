@@ -1,0 +1,105 @@
+[
+  {
+    "accepted": [
+      "n8093",
+      "n2273"
+    ],
+    "approved": [
+      "n8093",
+      "n2273"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n8093",
+        "text": "Please skim the agenda. We are meeting on 15 June 2026 at 10:00."
+      },
+      {
+        "id": "n2273",
+        "text": "You are required online for the video discussion. Have the slides ready."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n2315",
+        "id": "n8093",
+        "quote": "17 June 2026",
+        "reason": "Activity date is 15 June 2026, but record mentions 17 June 2026."
+      },
+      {
+        "activity": "n8273",
+        "id": "n2273",
+        "quote": "auditorium",
+        "reason": "Activity place is online, but record mentions auditorium."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n7426",
+      "n8161",
+      "n8276",
+      "n1809",
+      "n6263",
+      "n3375",
+      "n8093",
+      "n9429",
+      "n6274",
+      "n2273"
+    ],
+    "round": 0
+  },
+  {
+    "accepted": [
+      "n9429"
+    ],
+    "approved": [
+      "n9429"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n9429",
+        "text": "Only Rita will be on the other end of the call. Have your notes to hand."
+      },
+      {
+        "id": "n6274",
+        "text": "Only Rita will be on the other end of the call. Have your notes to hand."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n3521",
+        "id": "n9429",
+        "quote": "Only Hugo will be on the other end of the call.",
+        "reason": "The activity is with Rita, but the record states Hugo is the only person on the other end."
+      },
+      {
+        "activity": "n8559",
+        "id": "n6274",
+        "quote": "Only Rita will be on the other end of the call.",
+        "reason": "The activity is with Rita, but the record states Rita is the only person on the other end, implying a possible misstatement or confusion."
+      }
+    ],
+    "rejected": [
+      [
+        "n6274",
+        "unverified edit"
+      ]
+    ],
+    "reviewed": [
+      "n7426",
+      "n8161",
+      "n8276",
+      "n1809",
+      "n6263",
+      "n3375",
+      "n8093",
+      "n9429",
+      "n6274",
+      "n2273"
+    ],
+    "round": 1
+  }
+]

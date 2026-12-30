@@ -1,0 +1,13 @@
+# Where did Mara live and who employed her immediately before and on each change date?
+PREFIX d: <https://example.org/history/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX llmp: <https://w3id.org/llm-persona#>
+PREFIX schema: <https://schema.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?date ?city ?employer ?home ?role WHERE {
+ VALUES ?date { "2024-06-30"^^xsd:date "2024-07-01"^^xsd:date "2025-02-28"^^xsd:date "2025-03-01"^^xsd:date }
+ d:owner llmp:hasResidenceEvent ?home ; sp:hasEmploymentRole ?role .
+ ?home schema:addressLocality ?city ; schema:startDate ?hs ; schema:endDate ?he .
+ ?role schema:worksFor ?employer ; schema:startDate ?rs ; schema:endDate ?re .
+ FILTER (?rs <= ?date && ?date <= ?re && ?hs <= ?date && ?date <= ?he)
+}

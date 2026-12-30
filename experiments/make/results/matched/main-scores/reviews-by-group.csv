@@ -1,0 +1,5 @@
+group,arm,histories,eligible,reviewed,notices_reviewed,issues,round_edits,proposed_records,vetoed,retained,histories_with_retained,retained_events,flags_only,histories_with_flags_only,formal_changes,writer_interventions,writer_supplied_time,excluded_proposals,draft_exclusions
+familiar,P,6,280,280,179,50,14,29,0,11,4,11,13,5,3,52,10,27,0
+familiar,S,6,303,303,279,32,16,24,0,16,4,16,4,4,0,119,0,0,0
+transfer,P,12,330,330,194,97,18,21,0,16,4,16,61,11,1,46,4,39,0
+transfer,S,12,459,459,411,68,8,41,2,2,2,2,13,7,0,204,0,0,0

@@ -1,0 +1,23 @@
+{
+  "categories": [
+    "attendee",
+    "visit",
+    "reschedule",
+    "name",
+    "date",
+    "attendance"
+  ],
+  "model": "qwen3:14b",
+  "pairs": 2,
+  "part": "fresh",
+  "protocols": [
+    3,
+    4
+  ],
+  "rounds": [
+    3,
+    2
+  ],
+  "seed": 27390744,
+  "seed_offset": 33600
+}

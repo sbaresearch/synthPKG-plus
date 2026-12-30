@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 393,
+    "message": {
+      "content": "{\"issues\": [{\"evidence\": \"n6280\", \"id\": \"n6280\", \"reason\": \"Meeting requires physical presence but is marked as online.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n6261\", \"id\": \"n6261\", \"reason\": \"Message mentions laboratory but meeting is online.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n4492\", \"id\": \"n4492\", \"reason\": \"Message mentions laboratory but meeting is online.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n3161\", \"id\": \"n3161\", \"reason\": \"Message mentions 10 September 2026 but meeting is on 10 September 2026.\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"n4269\", \"id\": \"n4269\", \"reason\": \"Message mentions 05 September 2026 but meeting is on 07 September 2026.\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"n2687\", \"id\": \"n2687\", \"reason\": \"Message mentions Léo but meeting contact is c1.\"\n  , \"type\": \"participant\"\n  }, {\"evidence\": \"n2049\", \"id\": \"n2049\", \"reason\": \"Message mentions Claire but meeting contact is c3.\"\n  , \"type\": \"participant\"\n  }, {\"evidence\": \"n8619\", \"id\": \"n8619\", \"reason\": \"Message mentions Claire but meeting contact is c2.\"\n  , \"type\": \"participant\"\n  }]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 3151
+  }
+}

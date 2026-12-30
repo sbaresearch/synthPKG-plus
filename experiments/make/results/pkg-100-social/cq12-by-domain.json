@@ -1,0 +1,1224 @@
+{
+  "archive_sha256": "cde1e0366eea52fc58fa27b8adbfbdecaccbfa539918bd3dd8278e7737e98866",
+  "cases": {
+    "long01": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long02": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long03": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long04": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long05": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long06": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long07": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long08": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long09": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long10": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long100": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long11": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long12": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long13": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long14": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long15": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long16": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long17": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long18": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long19": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long20": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long21": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long22": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long23": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long24": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long25": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long26": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long27": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long28": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long29": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long30": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long31": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long32": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long33": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long34": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long35": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long36": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long37": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long38": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long39": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long40": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long41": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long42": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long43": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long44": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long45": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long46": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long47": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long48": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long49": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long50": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long51": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long52": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long53": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long54": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long55": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long56": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long57": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long58": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long59": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long60": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long61": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long62": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long63": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long64": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long65": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long66": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long67": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long68": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long69": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long70": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long71": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long72": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long73": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long74": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long75": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long76": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long77": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long78": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long79": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long80": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long81": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long82": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long83": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long84": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long85": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long86": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long87": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long88": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long89": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long90": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long91": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long92": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": false
+      }
+    },
+    "long93": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long94": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long95": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long96": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": false
+      }
+    },
+    "long97": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long98": {
+      "12a": {
+        "criterion_met": null,
+        "eligible": false,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      }
+    },
+    "long99": {
+      "12a": {
+        "criterion_met": true,
+        "eligible": true,
+        "topic_match": true
+      },
+      "12b": {
+        "criterion_met": false,
+        "eligible": true,
+        "topic_match": true
+      }
+    }
+  },
+  "catalogue_sha256": "11b02fdc769fdb812364aeb1db0a90a47392c3c2d1240879dea3084a891f2159",
+  "coverage": {
+    "12a": {
+      "criterion_met": 62,
+      "domain": "food",
+      "eligible": 62,
+      "excluded": 38,
+      "topic_match": 62
+    },
+    "12b": {
+      "criterion_met": 66,
+      "domain": "entertainment",
+      "eligible": 88,
+      "excluded": 12,
+      "topic_match": 69
+    }
+  },
+  "graph_sha256": "5b981e0a6203dcdb1934f6bffd237db1aef338a0199c4b8de8760a5570d2f14b",
+  "people": 100
+}

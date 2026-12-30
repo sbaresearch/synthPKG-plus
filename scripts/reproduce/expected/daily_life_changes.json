@@ -1,0 +1,527 @@
+{
+ "E2-001": {
+  "value": "13",
+  "precision": "integer",
+  "text": "Researcher: New on-site job - months compared"
+ },
+ "E2-002": {
+  "value": "117→185",
+  "precision": "integer",
+  "text": "Researcher: New on-site job - Rules commuting days (without->with)"
+ },
+ "E2-003": {
+  "value": "190→209",
+  "precision": "integer",
+  "text": "Researcher: New on-site job - LLM-assisted commuting days (without->with)"
+ },
+ "E2-004": {
+  "value": "1→69",
+  "precision": "integer",
+  "text": "Researcher: New on-site job - Rules in-person work meetings (without->with)"
+ },
+ "E2-005": {
+  "value": "96→114",
+  "precision": "integer",
+  "text": "Researcher: New on-site job - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-006": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Researcher: Move - months compared"
+ },
+ "E2-007": {
+  "value": "132→132",
+  "precision": "integer",
+  "text": "Researcher: Move - Rules commuting days (without->with)"
+ },
+ "E2-008": {
+  "value": "153→157",
+  "precision": "integer",
+  "text": "Researcher: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-009": {
+  "value": "77→77",
+  "precision": "integer",
+  "text": "Researcher: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-010": {
+  "value": "88→85",
+  "precision": "integer",
+  "text": "Researcher: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-011": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Healthcare worker: Move - months compared"
+ },
+ "E2-012": {
+  "value": "327→327",
+  "precision": "integer",
+  "text": "Healthcare worker: Move - Rules commuting days (without->with)"
+ },
+ "E2-013": {
+  "value": "326→325",
+  "precision": "integer",
+  "text": "Healthcare worker: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-014": {
+  "value": "167→167",
+  "precision": "integer",
+  "text": "Healthcare worker: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-015": {
+  "value": "162→157",
+  "precision": "integer",
+  "text": "Healthcare worker: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-016": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Healthcare worker: Retirement - months compared"
+ },
+ "E2-017": {
+  "value": "101→0",
+  "precision": "integer",
+  "text": "Healthcare worker: Retirement - Rules commuting days (without->with)"
+ },
+ "E2-018": {
+  "value": "114→0",
+  "precision": "integer",
+  "text": "Healthcare worker: Retirement - LLM-assisted commuting days (without->with)"
+ },
+ "E2-019": {
+  "value": "63→0",
+  "precision": "integer",
+  "text": "Healthcare worker: Retirement - Rules in-person work meetings (without->with)"
+ },
+ "E2-020": {
+  "value": "50→0",
+  "precision": "integer",
+  "text": "Healthcare worker: Retirement - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-021": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Parent: Move - months compared"
+ },
+ "E2-022": {
+  "value": "59→111",
+  "precision": "integer",
+  "text": "Parent: Move - Rules commuting days (without->with)"
+ },
+ "E2-023": {
+  "value": "64→106",
+  "precision": "integer",
+  "text": "Parent: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-024": {
+  "value": "44→44",
+  "precision": "integer",
+  "text": "Parent: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-025": {
+  "value": "52→50",
+  "precision": "integer",
+  "text": "Parent: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-026": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Parent: New on-site job - months compared"
+ },
+ "E2-027": {
+  "value": "145→152",
+  "precision": "integer",
+  "text": "Parent: New on-site job - Rules commuting days (without->with)"
+ },
+ "E2-028": {
+  "value": "138→150",
+  "precision": "integer",
+  "text": "Parent: New on-site job - LLM-assisted commuting days (without->with)"
+ },
+ "E2-029": {
+  "value": "71→81",
+  "precision": "integer",
+  "text": "Parent: New on-site job - Rules in-person work meetings (without->with)"
+ },
+ "E2-030": {
+  "value": "63→78",
+  "precision": "integer",
+  "text": "Parent: New on-site job - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-031": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Student: Starts hybrid job - months compared"
+ },
+ "E2-032": {
+  "value": "153→130",
+  "precision": "integer",
+  "text": "Student: Starts hybrid job - Rules commuting days (without->with)"
+ },
+ "E2-033": {
+  "value": "152→7",
+  "precision": "integer",
+  "text": "Student: Starts hybrid job - LLM-assisted commuting days (without->with)"
+ },
+ "E2-034": {
+  "value": "0→144",
+  "precision": "integer",
+  "text": "Student: Starts hybrid job - Rules in-person work meetings (without->with)"
+ },
+ "E2-035": {
+  "value": "0→7",
+  "precision": "integer",
+  "text": "Student: Starts hybrid job - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-036": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Student: Move - months compared"
+ },
+ "E2-037": {
+  "value": "130→130",
+  "precision": "integer",
+  "text": "Student: Move - Rules commuting days (without->with)"
+ },
+ "E2-038": {
+  "value": "6→3",
+  "precision": "integer",
+  "text": "Student: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-039": {
+  "value": "167→167",
+  "precision": "integer",
+  "text": "Student: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-040": {
+  "value": "5→3",
+  "precision": "integer",
+  "text": "Student: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-041": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Frequent traveller: New on-site job - months compared"
+ },
+ "E2-042": {
+  "value": "146→157",
+  "precision": "integer",
+  "text": "Frequent traveller: New on-site job - Rules commuting days (without->with)"
+ },
+ "E2-043": {
+  "value": "138→159",
+  "precision": "integer",
+  "text": "Frequent traveller: New on-site job - LLM-assisted commuting days (without->with)"
+ },
+ "E2-044": {
+  "value": "51→76",
+  "precision": "integer",
+  "text": "Frequent traveller: New on-site job - Rules in-person work meetings (without->with)"
+ },
+ "E2-045": {
+  "value": "66→82",
+  "precision": "integer",
+  "text": "Frequent traveller: New on-site job - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-046": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Frequent traveller: Move - months compared"
+ },
+ "E2-047": {
+  "value": "247→248",
+  "precision": "integer",
+  "text": "Frequent traveller: Move - Rules commuting days (without->with)"
+ },
+ "E2-048": {
+  "value": "246→245",
+  "precision": "integer",
+  "text": "Frequent traveller: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-049": {
+  "value": "118→118",
+  "precision": "integer",
+  "text": "Frequent traveller: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-050": {
+  "value": "130→135",
+  "precision": "integer",
+  "text": "Frequent traveller: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-051": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Expatriate: Move - months compared"
+ },
+ "E2-052": {
+  "value": "80→80",
+  "precision": "integer",
+  "text": "Expatriate: Move - Rules commuting days (without->with)"
+ },
+ "E2-053": {
+  "value": "113→107",
+  "precision": "integer",
+  "text": "Expatriate: Move - LLM-assisted commuting days (without->with)"
+ },
+ "E2-054": {
+  "value": "1→1",
+  "precision": "integer",
+  "text": "Expatriate: Move - Rules in-person work meetings (without->with)"
+ },
+ "E2-055": {
+  "value": "47→48",
+  "precision": "integer",
+  "text": "Expatriate: Move - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-056": {
+  "value": "14",
+  "precision": "integer",
+  "text": "Expatriate: New remote job - months compared"
+ },
+ "E2-057": {
+  "value": "99→0",
+  "precision": "integer",
+  "text": "Expatriate: New remote job - Rules commuting days (without->with)"
+ },
+ "E2-058": {
+  "value": "151→0",
+  "precision": "integer",
+  "text": "Expatriate: New remote job - LLM-assisted commuting days (without->with)"
+ },
+ "E2-059": {
+  "value": "2→0",
+  "precision": "integer",
+  "text": "Expatriate: New remote job - Rules in-person work meetings (without->with)"
+ },
+ "E2-060": {
+  "value": "70→0",
+  "precision": "integer",
+  "text": "Expatriate: New remote job - LLM-assisted in-person work meetings (without->with)"
+ },
+ "E2-061": {
+  "value": "52",
+  "precision": "integer",
+  "text": "Parent in France: +52 additional commuting days (rules), Apr-Dec 2025"
+ },
+ "E2-062": {
+  "value": "42",
+  "precision": "integer",
+  "text": "Parent in France: +42 additional commuting days (LLM-assisted)"
+ },
+ "E2-063": {
+  "value": "64→23",
+  "precision": "minutes",
+  "text": "Parent in France: assumed journey fell from 64 to 23 minutes"
+ },
+ "E2-064": {
+  "value": "24",
+  "precision": "integer",
+  "text": "Across all 24 comparisons earlier records remained unchanged"
+ },
+ "E2-065": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Six individuals, two each in Austria, France and Germany"
+ },
+ "E2-066": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Each scenario includes a move and an employment transition; four change employers"
+ },
+ "E2-067": {
+  "value": "1",
+  "precision": "integer",
+  "text": "One enters employment"
+ },
+ "E2-068": {
+  "value": "1",
+  "precision": "integer",
+  "text": "One retires"
+ },
+ "E2-069": {
+  "value": "2024-2026",
+  "precision": "year range",
+  "text": "Three-year histories (2024-2026) for six individuals"
+ },
+ "E2-070": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three histories per person and method from the same initial profile (unchanged, first change only, both)"
+ },
+ "E2-071": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three scenarios involve a new on-site job"
+ },
+ "E2-072": {
+  "value": "three",
+  "precision": "integer",
+  "text": "LLM selected online participation for all three types of recurring work meetings; rules scheduled daily stand-ups in person"
+ },
+ "E2-073": {
+  "value": "February 2025",
+  "precision": "month",
+  "text": "Researcher first change: date February 2025"
+ },
+ "E2-074": {
+  "value": "March 2026",
+  "precision": "month",
+  "text": "Researcher second change: date March 2026"
+ },
+ "E2-075": {
+  "value": "November 2024",
+  "precision": "month",
+  "text": "Healthcare worker first change: date November 2024"
+ },
+ "E2-076": {
+  "value": "July 2026",
+  "precision": "month",
+  "text": "Healthcare worker second change: date July 2026"
+ },
+ "E2-077": {
+  "value": "April 2025",
+  "precision": "month",
+  "text": "Parent first change: date April 2025"
+ },
+ "E2-078": {
+  "value": "January 2026",
+  "precision": "month",
+  "text": "Parent second change: date January 2026"
+ },
+ "E2-079": {
+  "value": "October 2025",
+  "precision": "month",
+  "text": "Student first change: date October 2025"
+ },
+ "E2-080": {
+  "value": "June 2026",
+  "precision": "month",
+  "text": "Student second change: date June 2026"
+ },
+ "E2-081": {
+  "value": "September 2024",
+  "precision": "month",
+  "text": "Frequent traveller first change: date September 2024"
+ },
+ "E2-082": {
+  "value": "August 2025",
+  "precision": "month",
+  "text": "Frequent traveller second change: date August 2025"
+ },
+ "E2-083": {
+  "value": "January 2025",
+  "precision": "month",
+  "text": "Expatriate first change: date January 2025"
+ },
+ "E2-084": {
+  "value": "November 2025",
+  "precision": "month",
+  "text": "Expatriate second change: date November 2025"
+ },
+ "E2-085": {
+  "value": "22→39",
+  "precision": "minutes",
+  "text": "Researcher: assumed one-way journey 22→39 minutes (move)"
+ },
+ "E2-086": {
+  "value": "28→56",
+  "precision": "minutes",
+  "text": "Healthcare worker: assumed one-way journey 28→56 minutes (move)"
+ },
+ "E2-087": {
+  "value": "64→23",
+  "precision": "minutes",
+  "text": "Parent: assumed one-way journey 64→23 minutes (move)"
+ },
+ "E2-088": {
+  "value": "19→42",
+  "precision": "minutes",
+  "text": "Student: assumed one-way journey 19→42 minutes (move)"
+ },
+ "E2-089": {
+  "value": "19→50",
+  "precision": "minutes",
+  "text": "Frequent traveller: assumed one-way journey 19→50 minutes (move)"
+ },
+ "E2-090": {
+  "value": "24→35",
+  "precision": "minutes",
+  "text": "Expatriate: assumed one-way journey 24→35 minutes (move)"
+ },
+ "E2-091": {
+  "value": "36",
+  "precision": "integer",
+  "text": "These 36 versions (unchanged, first change only, both changes; 6 persons x 2 methods)"
+ },
+ "E2-092": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Two comparisons per person and method"
+ },
+ "E2-093": {
+  "value": "132",
+  "precision": "integer",
+  "text": "When employment replaced study, the rules scheduled 132 daily stand-up meetings in person"
+ },
+ "E2-094": {
+  "value": "twelve",
+  "precision": "integer",
+  "text": "Twelve four-year scenarios"
+ },
+ "E2-095": {
+  "value": "36",
+  "precision": "integer",
+  "text": "36 variants (each move/job change/retirement delayed 91 days)"
+ },
+ "E2-096": {
+  "value": "91",
+  "precision": "integer",
+  "text": "Each move, job change or retirement delayed by 91 days"
+ },
+ "E2-097": {
+  "value": "216",
+  "precision": "integer",
+  "text": "All 216 expected changes occurred"
+ },
+ "E2-098": {
+  "value": "7,659",
+  "precision": "integer",
+  "text": "7,659 other comparisons showed no unintended changes"
+ },
+ "E2-099": {
+  "value": "29",
+  "precision": "day of month",
+  "text": "Scenarios include a year boundary and 29 February"
+ },
+ "E2-100": {
+  "value": "all 12 moves",
+  "precision": "count",
+  "text": "Moving home preserved income payments (all moves: salary count unchanged)"
+ },
+ "E2-101": {
+  "value": "all job changes/new jobs",
+  "precision": "count",
+  "text": "Employment transitions preserved housing and utility bills (rent count unchanged)"
+ },
+ "E2-102": {
+  "value": "0",
+  "precision": "count",
+  "text": "No in-person work meetings after the transition to remote work or retirement"
+ },
+ "E2-103": {
+  "value": "no increase",
+  "precision": "qualitative",
+  "text": "Neither planning method increased in-person work meetings after the parent's move"
+ },
+ "E2-104": {
+  "value": "3",
+  "precision": "integer",
+  "text": "PKG-6x4 covers three countries (AT, DE, FR)"
+ },
+ "E2-105": {
+  "value": "Dec 2026",
+  "precision": "month",
+  "text": "Both financial comparisons extend to December 2026 (end_exclusive 2027-01-01 for the last windows)"
+ }
+}

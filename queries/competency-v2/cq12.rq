@@ -1,0 +1,21 @@
+# Test query 12: When did care begin, who took part and which activities involved parenting?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has a care arrangement.
+# Reference: care dates, parenting status and shared participation.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?dependent ?coCarer ?arrangement ?date ?activity ?since ?parenting WHERE {
+  GRAPH graph:observed_pkg {
+    ?arrangement a synthpkg:CareArrangement ; synthpkg:owner ?persona ; synthpkg:dependent ?dependent ; schema:startDate ?since .
+    BIND (EXISTS { ?arrangement a synthpkg:Parenting } AS ?parenting)
+    ?activity a synthpkg:Activity ; synthpkg:kind "care" ; synthpkg:period ?arrangement ;
+              schema:attendee ?persona, ?dependent ; schema:startDate ?date .
+    OPTIONAL {
+      ?arrangement synthpkg:coCarer ?coCarer .
+      ?activity schema:attendee ?coCarer .
+    }
+  }
+}
+ORDER BY ?persona ?date ?activity ?coCarer

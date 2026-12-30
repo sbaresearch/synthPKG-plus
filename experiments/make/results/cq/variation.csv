@@ -1,0 +1,5 @@
+scenario,observed_triples,expected_change,observed_changes,answers_matching_scenario,failed_cqs,shape_violations
+reference,5078,,,12,,0
+reading_after_treatment,5078,7,7,12,,0
+payment_on_departure,5078,11,11,12,,0
+alternative_preference,5078,12,12,12,,0

@@ -1,0 +1,79 @@
+# Coverage study, not a population survey. All probabilities below are study settings.
+# No selection by name, generated outcome, specific employer or question response.
+seed: 20261227
+observation: {start: 2024-01-01, end: 2026-12-31}
+settings_from: longitudinal.yaml   # read only the shared 'settings' section
+locale: AT
+# All twelve templates. Repeated templates increase the opportunity for links.
+strata:
+  - {profile: academic_researcher, count: 16}
+  - {profile: healthcare_worker, count: 12}
+  - {profile: healthcare_worker, count: 4, age_range: [62, 64]}
+  - {profile: student, count: 12}
+  - {profile: frequent_traveler, count: 12}
+  - {profile: parent_caregiver, count: 10}
+  - {profile: remote_employee, count: 8}
+  - {profile: retiree, count: 6}
+  - {profile: freelancer, count: 4}
+  - {profile: tradesperson, count: 4}
+  - {profile: entrepreneur, count: 4}
+  - {profile: gig_worker, count: 4}
+  - {profile: expat, count: 4}
+housing: [rental, owned, shared]
+commute_minutes:
+  local: [10, 25]
+  suburban: [25, 45]
+  regional: [45, 80]
+  default: [15, 45]
+# Month offsets from start, inclusive. Sample once per eligible person.
+changes:
+  - {kind: move, probability: 0.4, months: [6, 29], destinations: [local, suburban]}
+  - {kind: retire, probability: 0.75, min_age: 62, months: [12, 29], tier: medium_low}
+  - kind: job_change
+    probability: 0.4
+    months: [6, 29]
+    profiles: [academic_researcher, healthcare_worker, frequent_traveler, parent_caregiver, remote_employee, expat]
+    # Another employer in the same sector serving the current work city.
+    # Retain occupation, mode and income tier. Preserve any unsuccessful draw.
+# Optional periods are independent draws, including the two education opportunities.
+# They do not specify any individual records, shared activity or required answer.
+periods:
+  - kind: study
+    probability: 0.55
+    profiles: [student, academic_researcher, remote_employee, expat, freelancer]
+    months: [3, 21]
+    days: [120, 240]
+    level: continuing_education
+    name: Business English
+    provider: Language Centre
+    interval_days: 14
+    notice_days: 4
+  - kind: study
+    probability: 0.55
+    profiles: [student, academic_researcher, remote_employee, expat, freelancer]
+    months: [3, 21]
+    days: [120, 240]
+    level: professional_cert
+    name: Data analysis
+    provider: Continuing Education Centre
+    interval_days: 21
+    notice_days: 5
+  - kind: treatment
+    probability: 0.25
+    months: [3, 28]
+    days: [42, 112]
+    name: Physiotherapy
+    provider: Rehabilitation Centre
+    interval_days: 14
+    notice_days: 3
+  - kind: vehicle
+    probability: 0.35
+    months: [0, 15]
+    days: [180, 600]
+    name: Passenger car
+    use_for_commute: true
+# The dated cohort linker samples existing virtual work meetings between colleagues
+# during overlapping employment. No pair or event is specified in this file.
+linking:
+  modes: [virtual]
+  settings_from: social_graph.yaml

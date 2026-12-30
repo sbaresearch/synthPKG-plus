@@ -1,0 +1,9 @@
+........................................................................ [ 68%]
+.................................                                        [100%]
+=============================== warnings summary ===============================
+make-study/test_journal.py: 12 warnings
+  /opt/homebrew/lib/python3.14/site-packages/rdflib/plugins/serializers/nquads.py:41: DeprecationWarning: Dataset.contexts is deprecated, use Dataset.graphs instead.
+    for context in self.store.contexts():
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+105 passed, 12 warnings in 16.38s

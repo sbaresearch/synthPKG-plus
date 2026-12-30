@@ -1,0 +1,6 @@
+{
+  "content": "{\"routine\": [{\"date\": \"2026-01-13\", \"event\": \"Secure invitation for review with team member Alex online\", \"location\": \"online\", \"time\": \"10:00-11:00\"}], \"travel\": [{\"date\": \"2026-01-23\", \"event\": \"Book exhibition trip to Vienna with client contact Robin\", \"location\": \"Vienna\", \"time\": \"09:00-18:00\"}], \"illness\": []}",
+  "input_tokens": 644,
+  "model": "qwen3:14b",
+  "output_tokens": 118
+}

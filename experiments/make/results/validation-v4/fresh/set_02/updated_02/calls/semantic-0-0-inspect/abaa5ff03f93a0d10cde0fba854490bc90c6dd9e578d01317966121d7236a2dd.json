@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 53,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"n5707\", \"id\": \"n8619\", \"quote\": \"The person you will speak to is Claire.\", \"reason\": \"The activity is with Léo, not Claire.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1305
+  }
+}

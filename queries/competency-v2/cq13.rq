@@ -1,0 +1,18 @@
+# Test query 13: Which activities did the person pursue through a club and which did they pursue independently?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has a club membership or independent hobby.
+# Reference: participation dates and the organising club, if any.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?date ?kind ?period ?interest ?activity ?since ?until ?club WHERE {
+  GRAPH graph:observed_pkg {
+    VALUES ?kind { "club" "hobby" }
+    ?period a synthpkg:Period ; synthpkg:kind ?kind ; synthpkg:owner ?persona ; schema:name ?interest ; schema:startDate ?since .
+    OPTIONAL { ?period schema:endDate ?until }
+    OPTIONAL { ?period synthpkg:agent ?club }
+    ?activity a synthpkg:Activity ; synthpkg:period ?period ; synthpkg:kind ?kind ; schema:startDate ?date .
+  }
+}
+ORDER BY ?persona ?date ?kind ?period ?activity

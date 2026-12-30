@@ -1,0 +1,172 @@
+[
+  {
+    "category": "visit",
+    "children": [
+      "n3128"
+    ],
+    "date": "2026-06-22",
+    "error": false,
+    "event": "n3518",
+    "other": "c1",
+    "site": "campus",
+    "time": "11:00",
+    "topic": "Project update",
+    "who": "c4"
+  },
+  {
+    "category": "attendance",
+    "children": [
+      "n6263"
+    ],
+    "date": "2026-06-11",
+    "error": false,
+    "event": "n8971",
+    "other": "c3",
+    "site": "online",
+    "time": "10:30",
+    "topic": "Library briefing",
+    "who": "c2"
+  },
+  {
+    "category": "visit",
+    "children": [
+      "n4797"
+    ],
+    "date": "2026-06-18",
+    "error": true,
+    "event": "n5810",
+    "other": "c2",
+    "site": "campus",
+    "time": "14:30",
+    "topic": "Project update",
+    "who": "c1"
+  },
+  {
+    "category": "reschedule",
+    "children": [
+      "n6177",
+      "n7426"
+    ],
+    "date": "2026-06-05",
+    "error": false,
+    "event": "n3864",
+    "other": "c1",
+    "site": "campus",
+    "time": "13:00",
+    "topic": "Workshop outline",
+    "who": "c3"
+  },
+  {
+    "category": "reschedule",
+    "children": [
+      "n4208",
+      "n1809"
+    ],
+    "date": "2026-06-10",
+    "error": true,
+    "event": "n6111",
+    "other": "c4",
+    "site": "campus",
+    "time": "11:00",
+    "topic": "Workshop outline",
+    "who": "c1"
+  },
+  {
+    "category": "attendee",
+    "children": [
+      "n8276"
+    ],
+    "date": "2026-06-09",
+    "error": true,
+    "event": "n6888",
+    "other": "c3",
+    "site": "online",
+    "time": "10:30",
+    "topic": "Course planning with Hugo",
+    "who": "c4"
+  },
+  {
+    "category": "attendee",
+    "children": [
+      "n8161"
+    ],
+    "date": "2026-06-08",
+    "error": false,
+    "event": "n5640",
+    "other": "c4",
+    "site": "online",
+    "time": "14:30",
+    "topic": "Library briefing with Rita",
+    "who": "c1"
+  },
+  {
+    "category": "name",
+    "children": [
+      "n9429"
+    ],
+    "date": "2026-06-24",
+    "error": true,
+    "event": "n3521",
+    "other": "c4",
+    "site": "online",
+    "time": "10:30",
+    "topic": "Workshop outline",
+    "who": "c1"
+  },
+  {
+    "category": "date",
+    "children": [
+      "n8093"
+    ],
+    "date": "2026-06-15",
+    "error": true,
+    "event": "n2315",
+    "other": "c3",
+    "site": "online",
+    "time": "10:00",
+    "topic": "Poster feedback",
+    "who": "c4"
+  },
+  {
+    "category": "date",
+    "children": [
+      "n3375"
+    ],
+    "date": "2026-06-12",
+    "error": false,
+    "event": "n9236",
+    "other": "c4",
+    "site": "online",
+    "time": "13:30",
+    "topic": "Poster feedback",
+    "who": "c3"
+  },
+  {
+    "category": "attendance",
+    "children": [
+      "n2273"
+    ],
+    "date": "2026-06-26",
+    "error": true,
+    "event": "n8273",
+    "other": "c2",
+    "site": "online",
+    "time": "13:30",
+    "topic": "Course planning",
+    "who": "c1"
+  },
+  {
+    "category": "name",
+    "children": [
+      "n6274"
+    ],
+    "date": "2026-06-25",
+    "error": false,
+    "event": "n8559",
+    "other": "c4",
+    "site": "online",
+    "time": "14:00",
+    "topic": "Library briefing",
+    "who": "c1"
+  }
+]

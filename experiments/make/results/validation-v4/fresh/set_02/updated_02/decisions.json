@@ -1,0 +1,78 @@
+[
+  {
+    "accepted": [
+      "n8619"
+    ],
+    "approved": [
+      "n8619"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n8619",
+        "text": "The person you will speak to is Léo. Save the notes for later."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n5707",
+        "id": "n8619",
+        "quote": "The person you will speak to is Claire.",
+        "reason": "The activity is with Léo, not Claire."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n4269",
+      "n3161",
+      "n4325",
+      "n6261",
+      "n6011",
+      "n7727",
+      "n2049",
+      "n2687",
+      "n8619",
+      "n4492"
+    ],
+    "round": 0
+  },
+  {
+    "accepted": [
+      "n8619"
+    ],
+    "approved": [
+      "n8619"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n8619",
+        "text": "The person you will speak to is Noé. Save the notes for later."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n5707",
+        "id": "n8619",
+        "quote": "The person you will speak to is Léo. Save the notes for later.",
+        "reason": "The activity is with Noé, but the record mentions Léo as the person to speak to."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n4269",
+      "n3161",
+      "n4325",
+      "n6261",
+      "n6011",
+      "n7727",
+      "n2049",
+      "n2687",
+      "n8619",
+      "n4492"
+    ],
+    "round": 1
+  }
+]

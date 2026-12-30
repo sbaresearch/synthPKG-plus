@@ -1,0 +1,5 @@
+history,version,triples,records,shacl,meeting,trip,away_flag,away_pass,away_exception,away_missing,hours_flag,hours_pass,hours_exception,hours_missing,overlap_flag,overlap_pass,overlap_exception,overlap_missing,travel_flag,travel_pass,travel_exception,travel_missing
+DE-frequent_traveler_P_01,initial,187,19,2,1,1,0,0,0,0,0,3,0,0,0,0,1,0,0,0,0,1
+DE-frequent_traveler_P_01,revised,187,19,2,1,1,0,0,0,0,0,3,0,0,0,0,1,0,0,0,0,1
+DE-frequent_traveler_S_01,initial,289,29,0,1,1,0,0,0,0,0,5,0,0,0,0,0,0,0,0,4,0
+DE-frequent_traveler_S_01,revised,289,29,0,1,1,0,0,0,0,0,5,0,0,0,0,0,0,0,0,4,0

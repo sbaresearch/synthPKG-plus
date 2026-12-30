@@ -1,0 +1,172 @@
+{
+  "completed": 36,
+  "distinct_histories": 36,
+  "input_hashes": {
+    "AT-expat_P_01": "7fa612812f7095b7c732568de91b1f1148821442fb420f8c7defd2047735aece",
+    "AT-expat_S_01": "7ba971af7ae0eec345fc4c6f81f5da879f24c466e5b06b250610f272aefbad03",
+    "AT-freelancer_P_01": "ae0c8b070bf528bde834910a21ff52209b5b368d229511f1e4b34e8cdc1ce0a7",
+    "AT-freelancer_S_01": "d059ff0b74abdfbf4cf07dd61b7a0ec46e01ad654b80403ac123d18a25324061",
+    "AT-frequent_traveler_P_01": "f3d8fd77726fc2646e6ea3105b93bea0a7ef0f33558f155d9c99b9e283b9efc1",
+    "AT-frequent_traveler_S_01": "56bffdfebbbc287ea6a12250c90267da5322d4ea9ead449c88234af7fb80146b",
+    "AT-gig_worker_P_01": "3226b7f082a3483c754469625b5b71a4b042cc5da69bfb79eaca51ea499fd524",
+    "AT-gig_worker_S_01": "73e5a44b1bc76cacda628585f69cd74db3aaa51c13cc4334402fd9b98c0c16e6",
+    "AT-healthcare_worker_P_01": "9fcee683cc2eb7eaee4a767b3ce754d6f661252644c5f6fb07bb28f15dc9ad84",
+    "AT-healthcare_worker_S_01": "0e5aa2929badd8e509863234f667742283b5c2860d1170e8d789bdffd85cacec",
+    "AT-student_P_01": "7ca6d13518c2db4a3ce8377d614b0bf1bca81ec191e0fa6373997017ddba01e6",
+    "AT-student_S_01": "97692cb0bb0cfcfbead7da1e4f9203ca1696d98b67971d0429cbc46c9f54f6ca",
+    "DE-expat_P_01": "be71df78394fc5737cd73c97cccbea518ef20f2c12231b03913f53d674e89630",
+    "DE-expat_S_01": "f6c6b9e4ee71440c19dbcc99f552ab88a2244ccbcf3ec01eda5408211d0fb130",
+    "DE-freelancer_P_01": "553b33a8dade885d8293eb73aec0e514c16695678e22e123daf48e3c4d45b38b",
+    "DE-freelancer_S_01": "c4d33a4ff42ee7f87edec461a03d49d3be1381724c22041ca70ffbe96ae57bba",
+    "DE-frequent_traveler_P_01": "bced1b305cce72592a54984def5f6178e1410897ff09e9d0aa2c24ac38600ff7",
+    "DE-frequent_traveler_S_01": "9d6f8fe158b4372128e4bcfb9862f18f1a26e0f025e3cb905aaa5205079fb6a3",
+    "DE-gig_worker_P_01": "f56cc0f7607a9acc4362047d47c4ea16015d1706cf3efc630b2e7b5f344c8f91",
+    "DE-gig_worker_S_01": "119306e64673e66d81c996f4bcf9e1bd8553e059380b38c1261fe0251a2fd8d0",
+    "DE-healthcare_worker_P_01": "2cae23d4417de028b6cd000c611bbd550effa1943bc441b1f62fc1db9ee3ec92",
+    "DE-healthcare_worker_S_01": "5ee5c6e1409341cdc6e0da56074ded18efa9e7bb308cdac521306828e88e950c",
+    "DE-student_P_01": "0a3f446f39ad9f0305f58e74cb453c53b81ef7919942d6633c2478b8ad019283",
+    "DE-student_S_01": "21bcf52c8b4bd95e83ead19c6d9c110e7f387da03422fc145f1f73e3a0986763",
+    "FR-expat_P_01": "2219b49b4a2a7f44c25f0917d26ded3c21893d34ff81847a5edd32b6ad0aba1a",
+    "FR-expat_S_01": "a2d26348cc820db618ed8f06b79742640b3b6626edd79f62558764a8ab4e2b85",
+    "FR-freelancer_P_01": "186a4bd7a2b406edb2f533cb5db0bc6928059b6b619ef4d1992a0837f06c4da6",
+    "FR-freelancer_S_01": "67b1214c0d11175e118f65f7e69917a18bb33bc8c990f7d1ba8d24d07cf81454",
+    "FR-frequent_traveler_P_01": "afbd8591c3ef56be82dfcc9a05b53569d2d86cc84578cecb11293fe3710c5239",
+    "FR-frequent_traveler_S_01": "8d3a44e862afff63585d3bd7c138d7b3e25232b4e0b2d496f07dc433c9083557",
+    "FR-gig_worker_P_01": "b867f6aa51be8bf6f2689d9ae9582e83b022c31dee934f73622835443c424da5",
+    "FR-gig_worker_S_01": "09e9da7b8669ce194f303808fa2cc1ca543d3551ada8c7c87e361f49d21533d7",
+    "FR-healthcare_worker_P_01": "11ec0ae4bdb1e5ca8acd36605196dc76cb626e0f756494f3ed86930577f33cdd",
+    "FR-healthcare_worker_S_01": "c2705247dc163811796b68805f35c3997f39e8c2b5f38c03838636093323bcc1",
+    "FR-student_P_01": "e1a9396da193921e640a3ebac0f9ef2cfb184ca4dca9551756292cb065f633a9",
+    "FR-student_S_01": "1fc6e938a00a4ed1e1586628db1b667512eb1489f93f75fcc6f73c7f4ca4ff3c"
+  },
+  "pending": [],
+  "planned": 36,
+  "profiles": [
+    {
+      "age": 49,
+      "city": "Berlin",
+      "job": "Regional Director",
+      "profile": "DE-frequent_traveler",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 34,
+      "city": "Dornbirn",
+      "job": "Sales Manager",
+      "profile": "AT-frequent_traveler",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 35,
+      "city": "Toulouse",
+      "job": "Directeur commercial",
+      "profile": "FR-frequent_traveler",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 23,
+      "city": "Munich",
+      "job": "Bachelor-Studentin",
+      "profile": "DE-student",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 23,
+      "city": "Klagenfurt",
+      "job": "Master Student",
+      "profile": "AT-student",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 24,
+      "city": "Nantes",
+      "job": "Étudiant en licence",
+      "profile": "FR-student",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 38,
+      "city": "Cologne",
+      "job": "Physiotherapeutin",
+      "profile": "DE-healthcare_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 42,
+      "city": "Sankt Pölten",
+      "job": "Registered Nurse",
+      "profile": "AT-healthcare_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 42,
+      "city": "Lille",
+      "job": "Technicienne de laboratoire médical",
+      "profile": "FR-healthcare_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 40,
+      "city": "Frankfurt",
+      "job": "Freiberuflicher Übersetzer",
+      "profile": "DE-freelancer",
+      "work_mode": "remote"
+    },
+    {
+      "age": 36,
+      "city": "Innsbruck",
+      "job": "Content Creator",
+      "profile": "AT-freelancer",
+      "work_mode": "remote"
+    },
+    {
+      "age": 37,
+      "city": "Toulouse",
+      "job": "Créateur de contenu",
+      "profile": "FR-freelancer",
+      "work_mode": "remote"
+    },
+    {
+      "age": 33,
+      "city": "Dortmund",
+      "job": "Lieferfahrerin",
+      "profile": "DE-gig_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 42,
+      "city": "Vienna",
+      "job": "Courier",
+      "profile": "AT-gig_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 35,
+      "city": "Lille",
+      "job": "Chauffeur-livreur",
+      "profile": "FR-gig_worker",
+      "work_mode": "onsite"
+    },
+    {
+      "age": 41,
+      "city": "Hamburg",
+      "job": "Data Scientist",
+      "profile": "DE-expat",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 28,
+      "city": "Dornbirn",
+      "job": "Research Engineer",
+      "profile": "AT-expat",
+      "work_mode": "hybrid"
+    },
+    {
+      "age": 34,
+      "city": "Montpellier",
+      "job": "Cheffe de produit",
+      "profile": "FR-expat",
+      "work_mode": "hybrid"
+    }
+  ]
+}

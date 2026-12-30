@@ -1,0 +1,13 @@
+# Who sent the invitations for the June and July 2024 internal reviews, and which employer organised each meeting?
+PREFIX d: <https://example.org/history/>
+PREFIX case: <https://example.org/case-profile/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX schema: <https://schema.org/>
+PREFIX sioc: <http://rdfs.org/sioc/ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?date ?sender ?employer ?event ?thread ?role WHERE {
+ d:owner sp:hasEvent ?event ; sp:hasEmploymentRole ?role .
+ ?event schema:startDate ?date ; case:underRole ?role ; schema:organizer ?employer .
+ ?thread a sioc:Thread ; schema:about ?event ; schema:sender ?sender ; schema:recipient d:owner .
+ FILTER (?date >= "2024-06-01"^^xsd:date && ?date < "2024-08-01"^^xsd:date)
+}

@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 64,
+    "message": {
+      "content": "{\"edits\":[{\"id\":\"n9429\",\"text\":\"Only Rita will be on the other end of the call. Have your notes to hand.\"},{\"id\":\"n6274\",\"text\":\"Only Rita will be on the other end of the call. Have your notes to hand.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 460
+  }
+}

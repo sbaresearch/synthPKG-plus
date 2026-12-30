@@ -1,0 +1,13 @@
+cq,removed,detected,false_alarm
+1,"<https://w3id.org/synthpkg/data/history/austria/periods/feldweg> <https://w3id.org/synthpkg/roleWorkMode> ""onsite""",True,False
+2,<https://w3id.org/synthpkg/data/history/austria/people/hanna> <https://w3id.org/synthpkg/hasEvent> <https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-03-21>,True,False
+3,<https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-09-17> <https://w3id.org/synthpkg/period> <https://w3id.org/synthpkg/data/history/austria/periods/rowing>,True,False
+4,<https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12/invitation> <https://schema.org/about> <https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12>,True,False
+5,<https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-08-16/arrival> <https://w3id.org/synthpkg/visitedPlace> <https://w3id.org/synthpkg/data/history/austria/workplaces/feldweg>,True,False
+6,<https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-01-25> <https://schema.org/sender> <https://w3id.org/synthpkg/data/history/austria/organisations/fund>,True,False
+7,"<https://w3id.org/synthpkg/data/history/austria/clinic-observation> <http://www.w3.org/ns/sosa/resultTime> ""2024-03-16T08:10:00""^^<http://www.w3.org/2001/XMLSchema#dateTime>",True,False
+8,<https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-04-08> <https://w3id.org/synthpkg/duringStudy> <https://w3id.org/synthpkg/data/history/austria/periods/degree>,True,False
+9,<https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-03-14> <https://w3id.org/synthpkg/atHome> <https://w3id.org/synthpkg/data/history/austria/periods/wels>,True,False
+10,<https://w3id.org/synthpkg/data/history/austria/periods/house> <https://w3id.org/synthpkg/asset> <https://w3id.org/synthpkg/data/history/austria/assets/home>,True,False
+11,<https://w3id.org/synthpkg/data/history/austria/deposit> <https://schema.org/about> <https://w3id.org/synthpkg/data/history/austria/berlin>,True,False
+12,<https://w3id.org/synthpkg/data/history/austria/ticket> <https://schema.org/about> <https://w3id.org/synthpkg/data/history/austria/concert>,True,False

@@ -1,0 +1,98 @@
+{
+  "assessment": "one comparison per request with earlier orders",
+  "broader_applied": 89,
+  "broader_proposed": 99,
+  "broader_rejected": 10,
+  "call_call_overlaps": 0,
+  "call_journey_overlaps": 0,
+  "calls": 8846,
+  "correspondence_preferred": 10,
+  "decisions_by_action": {
+    "activity": {
+      "after": 4,
+      "rejected": 1,
+      "uncertain": 1
+    },
+    "companion": {
+      "after": 19,
+      "equal": 1,
+      "rejected": 1
+    },
+    "date": {
+      "rejected": 2
+    },
+    "retailer": {
+      "after": 9,
+      "before": 16,
+      "uncertain": 3
+    },
+    "routine": {
+      "after": 33,
+      "disagreement": 1
+    },
+    "shift": {
+      "before": 1,
+      "rejected": 6,
+      "uncertain": 1
+    }
+  },
+  "graphs": 24,
+  "histories": 12,
+  "identical_controls": {
+    "equal": 24
+  },
+  "legacy_call_event_flags": 33,
+  "meeting_decisions": 41,
+  "meeting_preferred": 34,
+  "message_edits": 207,
+  "message_preferred": 29,
+  "message_repairs": 12,
+  "model_usage": {
+    "assessment": {
+      "calls": 296,
+      "input": 616248,
+      "output": 44729,
+      "summed_seconds": 1006.56230555,
+      "usd": 4.959516
+    },
+    "generation": {
+      "calls": 529,
+      "input": 912792,
+      "output": 139929,
+      "summed_seconds": 1143.41840507,
+      "usd": 1.3142745
+    },
+    "primary": {
+      "calls": 1117,
+      "input": 2277522,
+      "output": 351783,
+      "summed_seconds": 3757.55671551,
+      "usd": 10.526206
+    },
+    "refinement": {
+      "calls": 292,
+      "input": 748482,
+      "output": 167125,
+      "summed_seconds": 1607.57600488,
+      "usd": 4.2524155
+    },
+    "sensitivity_only": {
+      "calls": 47,
+      "input": 82486,
+      "output": 1917,
+      "summed_seconds": 122.756301,
+      "usd": 0.736568
+    }
+  },
+  "moved_in_generation": 1070,
+  "new_correspondence": 11,
+  "people": 6,
+  "preferred_after": 65,
+  "preferred_before": 17,
+  "preferred_disagreement": 1,
+  "preferred_equal": 1,
+  "preferred_uncertain": 5,
+  "timed_call_activity_overlaps": 0,
+  "transitions": 24,
+  "unresolved_placements": 0
+}

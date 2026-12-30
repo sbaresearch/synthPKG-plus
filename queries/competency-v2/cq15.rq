@@ -1,0 +1,19 @@
+# Test query 15: When did the person retire, and which pension payments did they receive?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person has retired.
+# Reference: retirement date and pension schedule.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?persona ?retirement ?start ?payment ?date ?payer ?amount ?currency WHERE {
+  GRAPH graph:observed_pkg {
+    ?retirement a synthpkg:RetirementPeriod ; synthpkg:owner ?persona ; schema:startDate ?start .
+    OPTIONAL {
+      ?payment a synthpkg:Payment ; synthpkg:period ?retirement ; synthpkg:kind "pension" ;
+               schema:orderDate ?date ; schema:sender ?payer ;
+               schema:price ?amount ; schema:priceCurrency ?currency .
+    }
+  }
+}
+ORDER BY ?persona ?start ?retirement ?date ?payment

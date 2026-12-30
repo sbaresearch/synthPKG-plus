@@ -1,0 +1,20 @@
+{
+  "C1": [
+    "2024-06-30|Linz|Nordlicht|home1|role0",
+    "2024-07-01|Linz|Feldweg|home1|role1",
+    "2025-02-28|Linz|Feldweg|home1|role1",
+    "2025-03-01|Wels|Feldweg|home2|role1"
+  ],
+  "C2": [
+    "2023-01-01|2024-06-30|Linz|Nordlicht|home1|role0",
+    "2024-07-01|2025-02-28|Linz|Feldweg|home1|role1",
+    "2025-03-01|2025-12-31|Wels|Feldweg|home2|role1"
+  ],
+  "C3": ["Nordlicht|Feldweg|3000.0|3300.0|300.0|salary202406|salary202407"],
+  "C4": [
+    "2024-06-12|ines|Nordlicht|event202406|thread202406|role0",
+    "2024-07-12|tom|Feldweg|event202407|thread202407|role1"
+  ],
+  "C5": [],
+  "C6": ["2024-07-23|ines|ines|lunch|personal|colleague"]
+}

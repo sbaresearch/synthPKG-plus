@@ -1,0 +1,1042 @@
+{
+ "E3-001": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Six additional individuals (PKG-6x4)"
+ },
+ "E3-002": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve histories containing both transitions refined"
+ },
+ "E3-003": {
+  "value": "24",
+  "precision": "integer",
+  "text": "24 files (six people x two methods x before/after)"
+ },
+ "E3-004": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Four versions per individual (planning method x before/after refinement)"
+ },
+ "E3-005": {
+  "value": "3.1 million",
+  "precision": "0.1 million",
+  "text": "24 files contain approx. 3.1 million RDF statements"
+ },
+ "E3-006": {
+  "value": "3,131,708",
+  "precision": "integer",
+  "text": "3,131,708 RDF statements in total"
+ },
+ "E3-007": {
+  "value": "2,860,304",
+  "precision": "integer",
+  "text": "2,860,304 statements in the observed graphs"
+ },
+ "E3-008": {
+  "value": "24",
+  "precision": "integer",
+  "text": "24 N-Quads files (one before, one after per person x method)"
+ },
+ "E3-009": {
+  "value": "24",
+  "precision": "integer",
+  "text": "24 additional histories for transition comparisons (12 unchanged + 12 first_only)"
+ },
+ "E3-010": {
+  "value": "12",
+  "precision": "integer",
+  "text": "All twelve histories satisfied SHACL before and after refinement"
+ },
+ "E3-011": {
+  "value": "0",
+  "precision": "integer",
+  "text": "No overlaps among timed calendar activities; no scheduling overlaps detected (all checks flagged none)"
+ },
+ "E3-012": {
+  "value": "254",
+  "precision": "integer",
+  "text": "All 254 links from visits and messages to the 260 affected meetings were preserved: 254 links"
+ },
+ "E3-013": {
+  "value": "260",
+  "precision": "integer",
+  "text": "260 affected (dated) meetings"
+ },
+ "E3-014": {
+  "value": "181",
+  "precision": "integer",
+  "text": "181 visit links preserved"
+ },
+ "E3-015": {
+  "value": "73",
+  "precision": "integer",
+  "text": "73 message links preserved"
+ },
+ "E3-016": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Message wording / Rule-based / Revised"
+ },
+ "E3-017": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Message wording / Rule-based / Original"
+ },
+ "E3-018": {
+  "value": "83",
+  "precision": "integer",
+  "text": "Message wording / Rule-based / No preference"
+ },
+ "E3-019": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Message wording / LLM-assisted / Revised"
+ },
+ "E3-020": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Message wording / LLM-assisted / Original"
+ },
+ "E3-021": {
+  "value": "95",
+  "precision": "integer",
+  "text": "Message wording / LLM-assisted / No preference"
+ },
+ "E3-022": {
+  "value": "30",
+  "precision": "integer",
+  "text": "Meeting arrangements / Rule-based / Revised"
+ },
+ "E3-023": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Meeting arrangements / Rule-based / Original"
+ },
+ "E3-024": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Meeting arrangements / Rule-based / No preference"
+ },
+ "E3-025": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Meeting arrangements / LLM-assisted / Revised"
+ },
+ "E3-026": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Meeting arrangements / LLM-assisted / Original"
+ },
+ "E3-027": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Meeting arrangements / LLM-assisted / No preference"
+ },
+ "E3-028": {
+  "value": "2",
+  "precision": "integer",
+  "text": "New correspondence / Rule-based / Revised"
+ },
+ "E3-029": {
+  "value": "0",
+  "precision": "integer",
+  "text": "New correspondence / Rule-based / Original"
+ },
+ "E3-030": {
+  "value": "0",
+  "precision": "integer",
+  "text": "New correspondence / Rule-based / No preference"
+ },
+ "E3-031": {
+  "value": "8",
+  "precision": "integer",
+  "text": "New correspondence / LLM-assisted / Revised"
+ },
+ "E3-032": {
+  "value": "1",
+  "precision": "integer",
+  "text": "New correspondence / LLM-assisted / Original"
+ },
+ "E3-033": {
+  "value": "0",
+  "precision": "integer",
+  "text": "New correspondence / LLM-assisted / No preference"
+ },
+ "E3-034": {
+  "value": "18",
+  "precision": "integer",
+  "text": "Added activity / Rule-based / Revised"
+ },
+ "E3-035": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Added activity / Rule-based / Original"
+ },
+ "E3-036": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Added activity / Rule-based / No preference"
+ },
+ "E3-037": {
+  "value": "15",
+  "precision": "integer",
+  "text": "Added activity / LLM-assisted / Revised"
+ },
+ "E3-038": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Added activity / LLM-assisted / Original"
+ },
+ "E3-039": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Added activity / LLM-assisted / No preference"
+ },
+ "E3-040": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Companion for an activity / Rule-based / Revised"
+ },
+ "E3-041": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Companion for an activity / Rule-based / Original"
+ },
+ "E3-042": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Companion for an activity / Rule-based / No preference"
+ },
+ "E3-043": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Companion for an activity / LLM-assisted / Revised"
+ },
+ "E3-044": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Companion for an activity / LLM-assisted / Original"
+ },
+ "E3-045": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Companion for an activity / LLM-assisted / No preference"
+ },
+ "E3-046": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Retailer / Rule-based / Revised"
+ },
+ "E3-047": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Retailer / Rule-based / Original"
+ },
+ "E3-048": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Retailer / Rule-based / No preference"
+ },
+ "E3-049": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Retailer / LLM-assisted / Revised"
+ },
+ "E3-050": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Retailer / LLM-assisted / Original"
+ },
+ "E3-051": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Retailer / LLM-assisted / No preference"
+ },
+ "E3-052": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Leisure activity / Rule-based / Revised"
+ },
+ "E3-053": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Leisure activity / Rule-based / Original"
+ },
+ "E3-054": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Leisure activity / Rule-based / No preference"
+ },
+ "E3-055": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Leisure activity / LLM-assisted / Revised"
+ },
+ "E3-056": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Leisure activity / LLM-assisted / Original"
+ },
+ "E3-057": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Leisure activity / LLM-assisted / No preference"
+ },
+ "E3-058": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Time of a personal activity / Rule-based / Revised"
+ },
+ "E3-059": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Time of a personal activity / Rule-based / Original"
+ },
+ "E3-060": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Time of a personal activity / Rule-based / No preference"
+ },
+ "E3-061": {
+  "value": "---",
+  "precision": "dash",
+  "text": "Time of a personal activity / LLM: no revisions made (dash)"
+ },
+ "E3-062": {
+  "value": "207",
+  "precision": "integer",
+  "text": "207 of the invitations and follow-up emails were revised"
+ },
+ "E3-063": {
+  "value": "92",
+  "precision": "integer",
+  "text": "Opus judged 9 of 92 revisions (rule-based) more useful"
+ },
+ "E3-064": {
+  "value": "115",
+  "precision": "integer",
+  "text": "Opus judged 20 of 115 revisions (LLM-assisted) more useful"
+ },
+ "E3-065": {
+  "value": "166",
+  "precision": "integer",
+  "text": "166 pairs equally useful"
+ },
+ "E3-066": {
+  "value": "12",
+  "precision": "integer",
+  "text": "12 pairs with inconsistent judgments (order disagreement)"
+ },
+ "E3-067": {
+  "value": "three",
+  "precision": "integer",
+  "text": "Three factual corrections in rule-based histories"
+ },
+ "E3-068": {
+  "value": "nine",
+  "precision": "integer",
+  "text": "Nine factual corrections in LLM-assisted histories"
+ },
+ "E3-069": {
+  "value": "no",
+  "precision": "integer",
+  "text": "No new contradiction flagged in both orders (0)"
+ },
+ "E3-070": {
+  "value": "702",
+  "precision": "integer",
+  "text": "702 invitations written and reviewed"
+ },
+ "E3-071": {
+  "value": "709",
+  "precision": "integer",
+  "text": "709 follow-up messages"
+ },
+ "E3-072": {
+  "value": "1,411",
+  "precision": "integer",
+  "text": "Of 1,411 invitations and follow-up emails"
+ },
+ "E3-073": {
+  "value": "1",
+  "precision": "integer",
+  "text": "207 revised messages comprised one invitation"
+ },
+ "E3-074": {
+  "value": "206",
+  "precision": "integer",
+  "text": "and 206 follow-up emails"
+ },
+ "E3-075": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve contradictions resolved"
+ },
+ "E3-076": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Five revised messages in LLM-assisted histories still contradicted the meeting details"
+ },
+ "E3-077": {
+  "value": "12,419",
+  "precision": "integer",
+  "text": "12,419 overlap checks before refinement"
+ },
+ "E3-078": {
+  "value": "12,487",
+  "precision": "integer",
+  "text": "12,487 overlap checks after refinement"
+ },
+ "E3-079": {
+  "value": "5,146",
+  "precision": "integer",
+  "text": "5,146 work or study meetings checked against periods"
+ },
+ "E3-080": {
+  "value": "702",
+  "precision": "integer",
+  "text": "702 invitations checked against dates and participants"
+ },
+ "E3-081": {
+  "value": "10,336",
+  "precision": "integer",
+  "text": "10,336 in-person activities with a linked visit before refinement"
+ },
+ "E3-082": {
+  "value": "10,404",
+  "precision": "integer",
+  "text": "10,404 in-person activities with a linked visit after refinement"
+ },
+ "E3-083": {
+  "value": "41",
+  "precision": "integer",
+  "text": "41 revisions to meeting arrangements"
+ },
+ "E3-084": {
+  "value": "39",
+  "precision": "integer",
+  "text": "39 changed the participant"
+ },
+ "E3-085": {
+  "value": "two",
+  "precision": "integer",
+  "text": "two changed the time"
+ },
+ "E3-086": {
+  "value": "30",
+  "precision": "integer",
+  "text": "Astra preferred the revised arrangement in all 30 rule-based comparisons"
+ },
+ "E3-087": {
+  "value": "11",
+  "precision": "integer",
+  "text": "and in 4 of 11 for LLM-assisted histories (11 comparisons); seven of the eleven replaced a contact in the same role"
+ },
+ "E3-088": {
+  "value": "five",
+  "precision": "integer",
+  "text": "In five cases the judgment changed when order was reversed"
+ },
+ "E3-089": {
+  "value": "two",
+  "precision": "integer",
+  "text": "In two others it found insufficient evidence"
+ },
+ "E3-090": {
+  "value": "eleven",
+  "precision": "integer",
+  "text": "Refinement also introduced eleven messages to former contacts"
+ },
+ "E3-091": {
+  "value": "ten",
+  "precision": "integer",
+  "text": "Astra favoured ten of these additions"
+ },
+ "E3-092": {
+  "value": "both (2)",
+  "precision": "integer",
+  "text": "Astra preferred the message in both rule-based cases"
+ },
+ "E3-093": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Nine LLM-assisted correspondence additions assessed (denominator of 'eight of nine')"
+ },
+ "E3-094": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Eight of the nine LLM-assisted correspondence additions preferred by Astra"
+ },
+ "E3-095": {
+  "value": "99",
+  "precision": "integer",
+  "text": "Of 99 proposed changes to other activities and purchases"
+ },
+ "E3-096": {
+  "value": "89",
+  "precision": "integer",
+  "text": "89 passed the automated checks"
+ },
+ "E3-097": {
+  "value": "six",
+  "precision": "integer",
+  "text": "Rejected six changes to activity times"
+ },
+ "E3-098": {
+  "value": "two",
+  "precision": "integer",
+  "text": "two changes to purchase dates"
+ },
+ "E3-099": {
+  "value": "one",
+  "precision": "integer",
+  "text": "one companion change"
+ },
+ "E3-100": {
+  "value": "one",
+  "precision": "integer",
+  "text": "one change of activity"
+ },
+ "E3-101": {
+  "value": "65",
+  "precision": "integer",
+  "text": "Astra preferred 65 revisions"
+ },
+ "E3-102": {
+  "value": "17",
+  "precision": "integer",
+  "text": "and 17 originals"
+ },
+ "E3-103": {
+  "value": "seven",
+  "precision": "integer",
+  "text": "with no clear preference in seven cases"
+ },
+ "E3-104": {
+  "value": "five",
+  "precision": "integer",
+  "text": "five cases with insufficient evidence"
+ },
+ "E3-105": {
+  "value": "one",
+  "precision": "integer",
+  "text": "one pair equally plausible"
+ },
+ "E3-106": {
+  "value": "once",
+  "precision": "integer",
+  "text": "one disagreement across orders"
+ },
+ "E3-107": {
+  "value": "24",
+  "precision": "integer",
+  "text": "All 24 identical pairs rated equally plausible"
+ },
+ "E3-108": {
+  "value": "50",
+  "precision": "integer",
+  "text": "Initial assessment favoured 50 revisions"
+ },
+ "E3-109": {
+  "value": "three",
+  "precision": "integer",
+  "text": "and three originals (initial batched assessment)"
+ },
+ "E3-110": {
+  "value": "28",
+  "precision": "integer",
+  "text": "retailer changes assessed: 28"
+ },
+ "E3-111": {
+  "value": "19",
+  "precision": "integer",
+  "text": "Excluding revised earlier orders Astra favoured 19 of 28 retailer changes"
+ },
+ "E3-112": {
+  "value": "nine",
+  "precision": "integer",
+  "text": "insufficient evidence in nine cases (restricted assessment)"
+ },
+ "E3-113": {
+  "value": "nine",
+  "precision": "integer",
+  "text": "With all earlier orders: nine changes favoured"
+ },
+ "E3-114": {
+  "value": "16",
+  "precision": "integer",
+  "text": "and 16 originals"
+ },
+ "E3-115": {
+  "value": "three",
+  "precision": "integer",
+  "text": "lacked evidence in three cases"
+ },
+ "E3-116": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Restriction concealed prior use of the original retailer in 17 comparisons"
+ },
+ "E3-117": {
+  "value": "14",
+  "precision": "integer",
+  "text": "In the 14 cases where the person had ordered from only one of the two retailers, always favoured the familiar one (original nine, revision five)"
+ },
+ "E3-118": {
+  "value": "9/5",
+  "precision": "integer",
+  "text": "original nine times and revision five times"
+ },
+ "E3-119": {
+  "value": "twelve",
+  "precision": "integer",
+  "text": "Parent in France: gym partner replacing paediatrician at twelve swimming sessions"
+ },
+ "E3-120": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Researcher / Rules / Messages"
+ },
+ "E3-121": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Researcher / Rules / Meetings"
+ },
+ "E3-122": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Researcher / Rules / Emails"
+ },
+ "E3-123": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Researcher / Rules / Edits"
+ },
+ "E3-124": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Researcher / Rules / Revised"
+ },
+ "E3-125": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Researcher / Rules / Original"
+ },
+ "E3-126": {
+  "value": "21",
+  "precision": "integer",
+  "text": "Researcher / LLM / Messages"
+ },
+ "E3-127": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Researcher / LLM / Meetings"
+ },
+ "E3-128": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Researcher / LLM / Emails"
+ },
+ "E3-129": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Researcher / LLM / Edits"
+ },
+ "E3-130": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Researcher / LLM / Revised"
+ },
+ "E3-131": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Researcher / LLM / Original"
+ },
+ "E3-132": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Messages"
+ },
+ "E3-133": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Meetings"
+ },
+ "E3-134": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Emails"
+ },
+ "E3-135": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Edits"
+ },
+ "E3-136": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Revised"
+ },
+ "E3-137": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Healthcare worker / Rules / Original"
+ },
+ "E3-138": {
+  "value": "15",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Messages"
+ },
+ "E3-139": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Meetings"
+ },
+ "E3-140": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Emails"
+ },
+ "E3-141": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Edits"
+ },
+ "E3-142": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Revised"
+ },
+ "E3-143": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Healthcare worker / LLM / Original"
+ },
+ "E3-144": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Parent / Rules / Messages"
+ },
+ "E3-145": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Parent / Rules / Meetings"
+ },
+ "E3-146": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Parent / Rules / Emails"
+ },
+ "E3-147": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Parent / Rules / Edits"
+ },
+ "E3-148": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Parent / Rules / Revised"
+ },
+ "E3-149": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Parent / Rules / Original"
+ },
+ "E3-150": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Parent / LLM / Messages"
+ },
+ "E3-151": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Parent / LLM / Meetings"
+ },
+ "E3-152": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Parent / LLM / Emails"
+ },
+ "E3-153": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Parent / LLM / Edits"
+ },
+ "E3-154": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Parent / LLM / Revised"
+ },
+ "E3-155": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Parent / LLM / Original"
+ },
+ "E3-156": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Student / Rules / Messages"
+ },
+ "E3-157": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Student / Rules / Meetings"
+ },
+ "E3-158": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Student / Rules / Emails"
+ },
+ "E3-159": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Student / Rules / Edits"
+ },
+ "E3-160": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Student / Rules / Revised"
+ },
+ "E3-161": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Student / Rules / Original"
+ },
+ "E3-162": {
+  "value": "24",
+  "precision": "integer",
+  "text": "Student / LLM / Messages"
+ },
+ "E3-163": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Student / LLM / Meetings"
+ },
+ "E3-164": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Student / LLM / Emails"
+ },
+ "E3-165": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Student / LLM / Edits"
+ },
+ "E3-166": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Student / LLM / Revised"
+ },
+ "E3-167": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Student / LLM / Original"
+ },
+ "E3-168": {
+  "value": "25",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Messages"
+ },
+ "E3-169": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Meetings"
+ },
+ "E3-170": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Emails"
+ },
+ "E3-171": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Edits"
+ },
+ "E3-172": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Revised"
+ },
+ "E3-173": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Frequent traveller / Rules / Original"
+ },
+ "E3-174": {
+  "value": "28",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Messages"
+ },
+ "E3-175": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Meetings"
+ },
+ "E3-176": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Emails"
+ },
+ "E3-177": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Edits"
+ },
+ "E3-178": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Revised"
+ },
+ "E3-179": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Frequent traveller / LLM / Original"
+ },
+ "E3-180": {
+  "value": "16",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Messages"
+ },
+ "E3-181": {
+  "value": "7",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Meetings"
+ },
+ "E3-182": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Emails"
+ },
+ "E3-183": {
+  "value": "14",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Edits"
+ },
+ "E3-184": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Revised"
+ },
+ "E3-185": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Expatriate / Rules / Original"
+ },
+ "E3-186": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Messages"
+ },
+ "E3-187": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Meetings"
+ },
+ "E3-188": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Emails"
+ },
+ "E3-189": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Edits"
+ },
+ "E3-190": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Revised"
+ },
+ "E3-191": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Expatriate / LLM / Original"
+ },
+ "E3-192": {
+  "value": "30/30",
+  "precision": "ratio",
+  "text": "Astra favoured every revised meeting arrangement in rule-based histories (30 of 30)"
+ },
+ "E3-193": {
+  "value": "17.4% vs 9.8%",
+  "precision": "share",
+  "text": "Opus preferred a larger share of message revisions in LLM-assisted (20/115) than rule-based (9/92) histories"
+ },
+ "E3-194": {
+  "value": "33/34",
+  "precision": "ratio",
+  "text": "Most additions to everyday routines favoured (33 of 34 applied routine additions preferred revised)"
+ },
+ "E3-195": {
+  "value": "19/20",
+  "precision": "ratio",
+  "text": "Most changes to activity companions favoured (19 of 20 revised preferred)"
+ },
+ "E3-196": {
+  "value": "166/207",
+  "precision": "ratio",
+  "text": "Message judge rated most revisions as equally useful (166 of 207)"
+ },
+ "E3-197": {
+  "value": "16/28",
+  "precision": "ratio",
+  "text": "Judge often preferred the original retailer (16 of 28 retailer decisions)"
+ },
+ "E3-198": {
+  "value": "0 failures",
+  "precision": "count",
+  "text": "No overlaps among timed calendar activities, visits match time and location, invitations match dates and participants; no violation in any consistency check (before and after)"
+ },
+ "E3-199": {
+  "value": "0 sender issues",
+  "precision": "count",
+  "text": "In both versions the sender of each linked message was a meeting participant"
+ },
+ "E3-200": {
+  "value": "10",
+  "precision": "integer",
+  "text": "10 of the 99 proposed changes did not pass the automated checks"
+ },
+ "E3-201": {
+  "value": "3 models",
+  "precision": "integer",
+  "text": "Three models with distinct roles: GPT-5.4 mini (planning, message generation/revision, routine review), Claude Opus 5.6 (proposes revisions, judges messages), GPT-6.3 Astra (judges behavioural plausibility)"
+ },
+ "E3-202": {
+  "value": "disagreement kept separate",
+  "precision": "qualitative",
+  "text": "A preference counts only if identical in both presentation orders; order disagreements fall in 'no preference'"
+ },
+ "E3-203": {
+  "value": "41 decisions / 260 meetings",
+  "precision": "integer",
+  "text": "Revisions affecting several occurrences of a recurring activity are counted once (41 decisions cover 260 meetings)"
+ },
+ "E3-204": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Only one history with both transitions per person and planning method (12 histories)"
+ },
+ "E3-206": {
+  "value": "206 follow-ups + 1 invitation",
+  "precision": "text",
+  "text": "The 207 revised messages comprised 206 follow-up emails and one invitation"
+ },
+ "E3-207": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Five revised messages in LLM-assisted histories still contradicted the meeting details"
+ },
+ "E3-208": {
+  "value": "7 of 11",
+  "precision": "text",
+  "text": "Seven of the eleven LLM-assisted meeting revisions replaced a contact with another in the same role and kept the time"
+ },
+ "E3-209": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Six of these seven comparisons were inconclusive"
+ }
+}

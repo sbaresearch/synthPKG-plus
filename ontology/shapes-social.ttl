@@ -1,0 +1,36 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix s: <https://schema.org/> .
+@prefix p: <https://w3id.org/synthpkg/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix checks: <https://w3id.org/synthpkg/shapes#> .
+
+# Evaluate on the combined cross-persona projection, not a single calendar.
+checks:SharedActivity a sh:NodeShape ;
+  sh:targetSubjectsOf p:crossPersonaLink ;
+  sh:or (
+    [ sh:class <http://xmlns.com/foaf/0.1/Person> ]
+    [ sh:class p:CallEvent ]
+    [ sh:class <http://rdfs.org/sioc/ns#Thread> ]
+    [ sh:class p:LocationVisit ]
+    [ sh:class p:Transaction ]
+    [ sh:class s:Event ;
+      sh:property [ sh:path [ sh:inversePath p:hasEvent ] ; sh:minCount 2 ] ;
+      sh:property [ sh:path s:attendee ; sh:minCount 2 ] ;
+      sh:property [ sh:path s:startDate ; sh:minCount 1 ; sh:lessThan s:endDate ] ;
+      sh:property [ sh:path s:endDate ; sh:minCount 1 ] ;
+      sh:or (
+        [ sh:property [ sh:path p:meetingMode ; sh:hasValue "virtual"^^xsd:string ] ;
+          sh:property [ sh:path p:meetingPlatform ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path p:meetingMode ; sh:hasValue "in_person"^^xsd:string ] ;
+          sh:property [ sh:path s:location ; sh:minCount 1 ; sh:maxCount 1 ] ;
+          sh:property [ sh:path [ sh:inversePath s:about ] ;
+            sh:qualifiedValueShape [ sh:class p:LocationVisit ] ; sh:qualifiedMinCount 2 ] ]
+      )
+    ]
+  ) .
+
+checks:ColleagueInterval a sh:NodeShape ;
+  sh:targetClass p:PersonalRelationship ;
+  sh:property [ sh:path p:relPerson ; sh:minCount 1 ; sh:maxCount 1 ; sh:disjoint p:relContact ] ;
+  sh:property [ sh:path p:relContact ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path s:startDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:lessThanOrEquals s:endDate ] .

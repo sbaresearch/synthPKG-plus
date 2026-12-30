@@ -1,0 +1,7 @@
+history,meetings,concerns,proposed,accepted,meetings_changed,messages_changed,visits_changed,before_flags,after_flags,shacl_before,shacl_after,evidence_same,lost_checks,new_flags,whole_history,identical_control
+DE-frequent_traveler_S_01,34,2,2,2,2,2,0,0,0,0,0,True,0,0,order-sensitive,equal
+DE-frequent_traveler_P_01,28,0,0,0,0,0,0,0,0,0,0,True,0,0,unchanged,equal
+AT-student_S_01,56,3,0,0,0,0,0,4,4,0,0,True,0,0,unchanged,equal
+AT-student_P_01,42,1,1,1,1,1,0,8,8,0,0,True,0,0,order-sensitive,equal
+FR-healthcare_worker_S_01,30,3,2,2,3,2,1,0,0,0,0,True,0,0,order-sensitive,equal
+FR-healthcare_worker_P_01,17,0,0,0,0,0,0,0,0,0,0,True,0,0,unchanged,equal

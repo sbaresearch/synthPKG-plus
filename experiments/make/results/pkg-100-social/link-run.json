@@ -1,0 +1,30 @@
+{
+  "annotations": 1931,
+  "by_mode": {
+    "in_person": 41,
+    "virtual": 113
+  },
+  "communications": {
+    "call": 27,
+    "email": 103
+  },
+  "contacts": 51,
+  "cpu_s": 75.149908,
+  "eligible_pairs": 102,
+  "engine_sha256": "658bc1d2b5c46d4c3731c4e7d4d91cb32499e517495b7db083883666c1062a79",
+  "finished_utc": "2026-12-27T13:28:53.369368+00:00",
+  "meetings": 154,
+  "modes": [
+    "virtual",
+    "in_person"
+  ],
+  "observed": 3220,
+  "pairs_with_event": 46,
+  "participants": 56,
+  "policy_sha256": "a0efa8ed8f0f8cede10416f16ad988c9dc54a4a12ed005154661fa92aa45c2e3",
+  "sha256": "9d19601e5e575c227adf4a78b7fc6478d617ee75355b74ef40463e7110e15698",
+  "source_sha256": "4fdc7411d1b5143ae02c1623b955150274a7c328a2a685a92583bc89f088a93a",
+  "started_utc": "2026-12-27T13:27:34.961653+00:00",
+  "wall_s": 78.40717562497593,
+  "workers": 1
+}

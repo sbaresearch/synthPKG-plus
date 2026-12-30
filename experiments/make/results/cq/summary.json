@@ -1,0 +1,15 @@
+{
+  "added_triples": 57,
+  "augmented_exact": 12,
+  "deletions_detected": 12,
+  "false_alarms": 0,
+  "generated_exact": 12,
+  "generated_triples": 5078,
+  "native_exact": 9,
+  "native_triples": 5015,
+  "questions": 12,
+  "records": 296,
+  "temporal_checks": 832,
+  "temporal_errors": 0,
+  "timeline_violations": []
+}

@@ -1,0 +1,212 @@
+{
+ "E4-002": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Five parallel workers"
+ },
+ "E4-004": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Linking used one worker"
+ },
+ "E4-006": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Validation used four workers"
+ },
+ "E4-008": {
+  "value": "4",
+  "precision": "integer",
+  "text": "CQ checks used four workers"
+ },
+ "E4-011": {
+  "value": "27.0.1",
+  "precision": "version",
+  "text": "macOS 27.0.1"
+ },
+ "E4-012": {
+  "value": "3.14.0",
+  "precision": "version",
+  "text": "Python 3.14.0"
+ },
+ "E4-013": {
+  "value": "0",
+  "precision": "integer",
+  "text": "PKG-100 used no LLM, refinement or paid API calls (0 API calls, 0 USD)"
+ },
+ "E4-014": {
+  "value": "10,362,058",
+  "precision": "integer",
+  "text": "10,362,058 observed triples"
+ },
+ "E4-015": {
+  "value": "65,119",
+  "precision": "integer",
+  "text": "65,119 private triples"
+ },
+ "E4-016": {
+  "value": "898,440",
+  "precision": "integer",
+  "text": "898,440 annotation triples"
+ },
+ "E4-017": {
+  "value": "244",
+  "precision": "integer",
+  "text": "244 background triples"
+ },
+ "E4-018": {
+  "value": "1,117",
+  "precision": "integer",
+  "text": "1,117 model requests"
+ },
+ "E4-019": {
+  "value": "2,277,522",
+  "precision": "integer",
+  "text": "2,277,522 input tokens"
+ },
+ "E4-020": {
+  "value": "351,783",
+  "precision": "integer",
+  "text": "351,783 output tokens"
+ },
+ "E4-021": {
+  "value": "10.53",
+  "precision": "2 d.p.",
+  "text": "Calculated API cost of USD 10.53 for the 1,117 requests in the main analysis"
+ },
+ "E4-023": {
+  "value": "529",
+  "precision": "integer",
+  "text": "Generation: 529 requests"
+ },
+ "E4-024": {
+  "value": "1.31",
+  "precision": "2 d.p.",
+  "text": "Generation: USD 1.31"
+ },
+ "E4-026": {
+  "value": "292",
+  "precision": "integer",
+  "text": "Refinement: 292 requests"
+ },
+ "E4-027": {
+  "value": "4.25",
+  "precision": "2 d.p.",
+  "text": "Refinement: USD 4.25"
+ },
+ "E4-029": {
+  "value": "296",
+  "precision": "integer",
+  "text": "Assessment: 296 requests"
+ },
+ "E4-030": {
+  "value": "4.96",
+  "precision": "2 d.p.",
+  "text": "Assessment: USD 4.96"
+ },
+ "E4-032": {
+  "value": "47",
+  "precision": "integer",
+  "text": "47 additional requests unique to the sensitivity analysis"
+ },
+ "E4-033": {
+  "value": "1,164",
+  "precision": "integer",
+  "text": "Total 1,164 requests incl. sensitivity"
+ },
+ "E4-034": {
+  "value": "11.26",
+  "precision": "2 d.p.",
+  "text": "Total USD 11.26 incl. sensitivity"
+ },
+ "E4-035": {
+  "value": "178",
+  "precision": "integer",
+  "text": "Assessment includes 178 requests for 89 distinct pairs in both orders"
+ },
+ "E4-036": {
+  "value": "24",
+  "precision": "integer",
+  "text": "and 24 for identical pairs"
+ },
+ "E4-037": {
+  "value": "202",
+  "precision": "integer",
+  "text": "These 202 requests replace the 24 initial batch requests"
+ },
+ "E4-038": {
+  "value": "24",
+  "precision": "integer",
+  "text": "Initial batch requests: 24"
+ },
+ "E4-039": {
+  "value": "0.75",
+  "precision": "USD/M tokens",
+  "text": "GPT-5.4 mini: input rate USD 0.75 per million tokens"
+ },
+ "E4-040": {
+  "value": "4.50",
+  "precision": "USD/M tokens",
+  "text": "GPT-5.4 mini: output rate USD 4.50 per million tokens"
+ },
+ "E4-041": {
+  "value": "4",
+  "precision": "USD/M tokens",
+  "text": "Claude Opus 5.6: input rate USD 4 per million tokens"
+ },
+ "E4-042": {
+  "value": "20",
+  "precision": "USD/M tokens",
+  "text": "Claude Opus 5.6: output rate USD 20 per million tokens"
+ },
+ "E4-043": {
+  "value": "8",
+  "precision": "USD/M tokens",
+  "text": "GPT-6.3 Astra: input rate USD 8 per million tokens"
+ },
+ "E4-044": {
+  "value": "40",
+  "precision": "USD/M tokens",
+  "text": "GPT-6.3 Astra: output rate USD 40 per million tokens"
+ },
+ "E4-046": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Runtime benchmark on three US profiles"
+ },
+ "E4-047": {
+  "value": "3028",
+  "precision": "integer",
+  "text": "Benchmark profile seed 3028"
+ },
+ "E4-048": {
+  "value": "4053",
+  "precision": "integer",
+  "text": "Benchmark profile seed 4053"
+ },
+ "E4-049": {
+  "value": "5027",
+  "precision": "integer",
+  "text": "Benchmark profile seed 5027"
+ },
+ "E4-050": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Median of five runs per profile after one warm-up (medians 13.87, 22.43 and 14.94 s)"
+ },
+ "E4-051": {
+  "value": "1",
+  "precision": "integer",
+  "text": "One warm-up run per profile"
+ },
+ "E4-052": {
+  "value": "365",
+  "precision": "integer",
+  "text": "365 days of sensor data, one worker"
+ },
+ "E4-053": {
+  "value": "0",
+  "precision": "count",
+  "text": "Generation and linking of PKG-100 ran offline without LLM calls (0 API calls)"
+ }
+}

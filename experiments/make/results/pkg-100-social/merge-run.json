@@ -1,0 +1,16 @@
+{
+  "bytes": 2657872680,
+  "finished_utc": "2026-12-27T13:31:44.667813+00:00",
+  "gzip_bytes": 78695811,
+  "gzip_sha256": "5b981e0a6203dcdb1934f6bffd237db1aef338a0199c4b8de8760a5570d2f14b",
+  "named_graph_sizes": {
+    "background_kg": 244,
+    "benchmark_annotations": 898440,
+    "observed_pkg": 10362058,
+    "private_truth": 65119
+  },
+  "quads": 11325861,
+  "sha256": "e63167a54b8d468e743792c52ea92b262df76806469c48571a13dcd11355656b",
+  "started_utc": "2026-12-27T13:31:20.252160+00:00",
+  "wall_s": 24.415493957931176
+}

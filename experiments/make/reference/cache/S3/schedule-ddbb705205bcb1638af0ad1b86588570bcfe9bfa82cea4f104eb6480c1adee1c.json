@@ -1,0 +1,145 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "response": {
+    "events": {
+      "E01": {
+        "outcome": "Book club sounded promising, and weekend reading was added",
+        "project": "p5",
+        "purpose": "Reconnect with a friend and reset before the workweek"
+      },
+      "E02": {
+        "outcome": "Several deals needed clearer next steps before the next review",
+        "project": "p1",
+        "purpose": "Bring updated numbers and note stalled deals"
+      },
+      "E03": {
+        "outcome": "Follow-up questions were needed before the next client touchpoint",
+        "project": "p2",
+        "purpose": "Confirm current client needs and onboarding gaps"
+      },
+      "E04": {
+        "outcome": "One major risk stayed open, and the forecast was tightened",
+        "project": "p1",
+        "purpose": "Revise forecasts after the earlier review comments"
+      },
+      "E05": {
+        "outcome": "A short mentoring outline was drafted for later team talks",
+        "project": "p4",
+        "purpose": "Share one practical example for newer colleagues"
+      },
+      "E06": {
+        "outcome": "The open risk remained, so another update was scheduled",
+        "project": "p1",
+        "purpose": "Check whether revised forecasts held up"
+      },
+      "E07": {
+        "outcome": "The mentoring notes gained a clearer example and better structure",
+        "project": "p4",
+        "purpose": "Use a stronger example from recent client work"
+      },
+      "E08": {
+        "outcome": "A platform-specific follow-up list was created",
+        "project": "p2",
+        "purpose": "Start a new client smoothly and collect missing details"
+      },
+      "E09": {
+        "outcome": "The manager asked for a cleaner summary before the next review",
+        "project": "p1",
+        "purpose": "Present the latest forecast and explain the remaining risk"
+      },
+      "E10": {
+        "outcome": "The earlier outline was refined into three useful talking points",
+        "project": "p4",
+        "purpose": "Share team lessons and keep mentoring practical"
+      },
+      "E11": {
+        "outcome": "One issue was resolved, but a smaller gap stayed under watch",
+        "project": "p1",
+        "purpose": "Show the cleaner summary and close the open risk"
+      },
+      "E12": {
+        "outcome": "The missing details were still incomplete, so more questions were sent",
+        "project": "p2",
+        "purpose": "Review onboarding progress and confirm the follow-up list"
+      },
+      "E13": {
+        "outcome": "The new client process became clearer, with one item still pending",
+        "project": "p2",
+        "purpose": "Fill the remaining onboarding gaps and confirm ownership"
+      },
+      "E14": {
+        "outcome": "Reading time felt restorative, and the next week felt easier",
+        "project": "p5",
+        "purpose": "Keep a personal pause after several work meetings"
+      },
+      "E15": {
+        "outcome": "The forecast stabilized, though one deal still needed monitoring",
+        "project": "p1",
+        "purpose": "Check the smaller gap and refresh the forecast again"
+      },
+      "E16": {
+        "outcome": "The deal moved forward, improving the month-end outlook",
+        "project": "p1",
+        "purpose": "Confirm the monitored deal and adjust the pipeline sheet"
+      },
+      "E17": {
+        "outcome": "The mentoring notes were updated with a stronger real example",
+        "project": "p4",
+        "purpose": "Offer practical guidance from recent pipeline work"
+      },
+      "E18": {
+        "outcome": "The checklist was nearly complete, with only final confirmation pending",
+        "project": "p2",
+        "purpose": "Close the remaining onboarding item and confirm next steps"
+      }
+    },
+    "projects": {
+      "p1": {
+        "constraint": "Must stay current across several meetings each week",
+        "goal": "Keep weekly numbers accurate and ready for manager reviews",
+        "name": "Pipeline tracker and forecast sheet",
+        "responsibility": "Update deal stages, risks, and next actions"
+      },
+      "p2": {
+        "constraint": "Different virtual platforms must stay organized",
+        "goal": "Make new client starts smoother and faster",
+        "name": "Client onboarding checklist and welcome packet",
+        "responsibility": "Prepare questions, handoff notes, and missing steps"
+      },
+      "p3": {
+        "constraint": "Valid travel documents must always be available",
+        "goal": "Reduce travel fatigue and avoid last-minute problems",
+        "name": "Travel document and packing kit",
+        "responsibility": "Keep documents, chargers, and essentials ready"
+      },
+      "p4": {
+        "constraint": "Advice must fit short meeting windows",
+        "goal": "Share practical experience during team conversations",
+        "name": "Mentoring notes for younger colleagues",
+        "responsibility": "Capture examples, lessons, and follow-up ideas"
+      },
+      "p5": {
+        "constraint": "Work travel and meetings can cut into free time",
+        "goal": "Keep one relaxing nonwork activity each week",
+        "name": "Personal reading and recovery time",
+        "responsibility": "Protect time for book club and community contact"
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 1320,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1280,
+    "output_tokens_details": {
+      "reasoning_tokens": 88
+    },
+    "total_tokens": 2600
+  }
+}

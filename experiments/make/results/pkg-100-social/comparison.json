@@ -1,0 +1,365 @@
+{
+  "after": {
+    "cq": {
+      "finished_utc": "2026-12-27T13:31:19.203811+00:00",
+      "individual": {
+        "1": {
+          "criterion_met": 82,
+          "eligible": 82,
+          "nonempty": 82
+        },
+        "10": {
+          "criterion_met": 54,
+          "eligible": 58,
+          "nonempty": 58
+        },
+        "11": {
+          "criterion_met": 67,
+          "eligible": 68,
+          "nonempty": 68
+        },
+        "12": {
+          "criterion_met": 40,
+          "eligible": 100,
+          "nonempty": 100
+        },
+        "3": {
+          "criterion_met": 79,
+          "eligible": 79,
+          "nonempty": 79
+        },
+        "4": {
+          "criterion_met": 66,
+          "eligible": 82,
+          "nonempty": 82
+        },
+        "5": {
+          "criterion_met": 100,
+          "eligible": 100,
+          "nonempty": 100
+        },
+        "6": {
+          "criterion_met": 18,
+          "eligible": 18,
+          "nonempty": 18
+        },
+        "7": {
+          "criterion_met": 19,
+          "eligible": 19,
+          "nonempty": 19
+        },
+        "8": {
+          "criterion_met": 12,
+          "eligible": 12,
+          "nonempty": 12
+        },
+        "9": {
+          "criterion_met": 23,
+          "eligible": 23,
+          "nonempty": 23
+        }
+      },
+      "shared_events": {
+        "exact": 154,
+        "expected": 154
+      },
+      "started_utc": "2026-12-27T13:28:58.609982+00:00",
+      "wall_s": 140.59268000000156,
+      "workers": 4
+    },
+    "links": {
+      "annotations": 1931,
+      "by_mode": {
+        "in_person": 41,
+        "virtual": 113
+      },
+      "communications": {
+        "call": 27,
+        "email": 103
+      },
+      "contacts": 51,
+      "cpu_s": 75.149908,
+      "eligible_pairs": 102,
+      "engine_sha256": "658bc1d2b5c46d4c3731c4e7d4d91cb32499e517495b7db083883666c1062a79",
+      "finished_utc": "2026-12-27T13:28:53.369368+00:00",
+      "meetings": 154,
+      "modes": [
+        "virtual",
+        "in_person"
+      ],
+      "observed": 3220,
+      "pairs_with_event": 46,
+      "participants": 56,
+      "policy_sha256": "a0efa8ed8f0f8cede10416f16ad988c9dc54a4a12ed005154661fa92aa45c2e3",
+      "sha256": "9d19601e5e575c227adf4a78b7fc6478d617ee75355b74ef40463e7110e15698",
+      "source_sha256": "4fdc7411d1b5143ae02c1623b955150274a7c328a2a685a92583bc89f088a93a",
+      "started_utc": "2026-12-27T13:27:34.961653+00:00",
+      "wall_s": 78.40717562497593,
+      "workers": 1
+    },
+    "meetings_overlapping_calls_or_journeys": 0,
+    "rdf": {
+      "bytes": 2657872680,
+      "finished_utc": "2026-12-27T13:31:44.667813+00:00",
+      "gzip_bytes": 78695811,
+      "gzip_sha256": "5b981e0a6203dcdb1934f6bffd237db1aef338a0199c4b8de8760a5570d2f14b",
+      "named_graph_sizes": {
+        "background_kg": 244,
+        "benchmark_annotations": 898440,
+        "observed_pkg": 10362058,
+        "private_truth": 65119
+      },
+      "quads": 11325861,
+      "sha256": "e63167a54b8d468e743792c52ea92b262df76806469c48571a13dcd11355656b",
+      "started_utc": "2026-12-27T13:31:20.252160+00:00",
+      "wall_s": 24.415493957931176
+    },
+    "summary": {
+      "attending_people": 56,
+      "both_conflict": 0,
+      "by_mode": {
+        "in_person": 41,
+        "virtual": 113
+      },
+      "communications": {
+        "call": 27,
+        "email": 103
+      },
+      "flagged_communications": 0,
+      "flagged_meetings": 0,
+      "guest_conflict": 0,
+      "host_conflict": 0,
+      "individual_flags": {},
+      "pairs": 46,
+      "repeat_pairs": 41,
+      "shared_meetings": 154,
+      "social_shacl_conforms": true,
+      "social_shacl_results": 0
+    },
+    "validation": {
+      "conforms": 100,
+      "finished_utc": "2026-12-27T13:32:02.915722+00:00",
+      "profiles": 100,
+      "scope": "Individual observed views including all social additions and related event and place records.",
+      "started_utc": "2026-12-27T13:28:58.625915+00:00",
+      "task_cpu_s": 641.7369060000001,
+      "violations": 0,
+      "wall_s": 184.28837945894338,
+      "workers": 4
+    }
+  },
+  "before": {
+    "cq": {
+      "finished_utc": "2026-12-27T13:26:52.055000+00:00",
+      "individual": {
+        "1": {
+          "criterion_met": 82,
+          "eligible": 82,
+          "nonempty": 82
+        },
+        "10": {
+          "criterion_met": 54,
+          "eligible": 58,
+          "nonempty": 58
+        },
+        "11": {
+          "criterion_met": 67,
+          "eligible": 68,
+          "nonempty": 68
+        },
+        "12": {
+          "criterion_met": 40,
+          "eligible": 100,
+          "nonempty": 100
+        },
+        "3": {
+          "criterion_met": 79,
+          "eligible": 79,
+          "nonempty": 79
+        },
+        "4": {
+          "criterion_met": 66,
+          "eligible": 82,
+          "nonempty": 82
+        },
+        "5": {
+          "criterion_met": 100,
+          "eligible": 100,
+          "nonempty": 100
+        },
+        "6": {
+          "criterion_met": 18,
+          "eligible": 18,
+          "nonempty": 18
+        },
+        "7": {
+          "criterion_met": 19,
+          "eligible": 19,
+          "nonempty": 19
+        },
+        "8": {
+          "criterion_met": 12,
+          "eligible": 12,
+          "nonempty": 12
+        },
+        "9": {
+          "criterion_met": 23,
+          "eligible": 23,
+          "nonempty": 23
+        }
+      },
+      "shared_events": {
+        "exact": 532,
+        "expected": 532
+      },
+      "started_utc": "2026-12-27T13:24:22.673042+00:00",
+      "wall_s": 149.38083354197443,
+      "workers": 3
+    },
+    "links": {
+      "annotations": 4973,
+      "cpu_s": 12.237714,
+      "eligible_pairs": 102,
+      "finished_utc": "2026-12-27T13:24:22.113203+00:00",
+      "meetings": 532,
+      "observed": 3294,
+      "pairs_with_event": 101,
+      "participants": 64,
+      "sha256": "b09e933d453f1fe36a2a50577be6c741ae5975042f5963687fb4fb1c41df46e2",
+      "source_sha256": "eced32e3010af2bad4ee4e6bff65e6814be57cc2f133575bae36d2592e3a93cb",
+      "started_utc": "2026-12-27T13:24:09.424518+00:00",
+      "wall_s": 12.6886078750249,
+      "workers": 1
+    },
+    "meetings_overlapping_calls_or_journeys": 63,
+    "rdf": {
+      "bytes": 2659069236,
+      "finished_utc": "2026-12-27T13:27:24.303337+00:00",
+      "gzip_bytes": 78796344,
+      "gzip_sha256": "6caf981c6632ff1c15967c6b898ade9a76c983d2276e0d269f7ed36ad37a4d33",
+      "named_graph_sizes": {
+        "background_kg": 244,
+        "benchmark_annotations": 901482,
+        "observed_pkg": 10362132,
+        "private_truth": 65119
+      },
+      "quads": 11328977,
+      "sha256": "87f198923e5d1e8393ee628f36b690187a18dfcc028234fc1332df24e8571b27",
+      "started_utc": "2026-12-27T13:26:53.327836+00:00",
+      "wall_s": 30.9753150830511
+    },
+    "summary": {
+      "attending_people": 64,
+      "both_conflict": 26,
+      "by_mode": {
+        "virtual": 532
+      },
+      "communications": {},
+      "flagged_communications": 0,
+      "flagged_meetings": 99,
+      "guest_conflict": 75,
+      "host_conflict": 50,
+      "individual_flags": {
+        "overlap_call": 32,
+        "overlap_journey": 34,
+        "overlap_visit": 43
+      },
+      "pairs": 101,
+      "repeat_pairs": 98,
+      "shared_meetings": 532,
+      "social_shacl_conforms": true,
+      "social_shacl_results": 0
+    },
+    "validation": {
+      "conforms": 100,
+      "finished_utc": "2026-12-27T13:27:05.783043+00:00",
+      "profiles": 100,
+      "scope": "Observed graph of each individual before adding the shared meeting layer.",
+      "started_utc": "2026-12-27T13:24:22.673041+00:00",
+      "task_cpu_s": 596.022589,
+      "violations": 0,
+      "wall_s": 163.1087909580674,
+      "workers": 4
+    }
+  },
+  "changed_individual_responses": {
+    "5": {
+      "long03": {
+        "added": 1,
+        "lost": 0
+      },
+      "long04": {
+        "added": 1,
+        "lost": 0
+      },
+      "long05": {
+        "added": 1,
+        "lost": 0
+      },
+      "long17": {
+        "added": 3,
+        "lost": 0
+      },
+      "long18": {
+        "added": 2,
+        "lost": 0
+      },
+      "long19": {
+        "added": 1,
+        "lost": 0
+      },
+      "long20": {
+        "added": 3,
+        "lost": 0
+      },
+      "long21": {
+        "added": 3,
+        "lost": 0
+      },
+      "long25": {
+        "added": 2,
+        "lost": 0
+      },
+      "long26": {
+        "added": 2,
+        "lost": 0
+      },
+      "long27": {
+        "added": 2,
+        "lost": 0
+      },
+      "long28": {
+        "added": 1,
+        "lost": 0
+      },
+      "long29": {
+        "added": 6,
+        "lost": 0
+      },
+      "long30": {
+        "added": 3,
+        "lost": 0
+      },
+      "long31": {
+        "added": 3,
+        "lost": 0
+      },
+      "long58": {
+        "added": 3,
+        "lost": 0
+      },
+      "long61": {
+        "added": 1,
+        "lost": 0
+      },
+      "long62": {
+        "added": 2,
+        "lost": 0
+      },
+      "long66": {
+        "added": 1,
+        "lost": 0
+      }
+    }
+  }
+}

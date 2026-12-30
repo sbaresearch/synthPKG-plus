@@ -1,0 +1,13 @@
+# During which periods did the employer and city remain unchanged?
+PREFIX d: <https://example.org/history/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX llmp: <https://w3id.org/llm-persona#>
+PREFIX schema: <https://schema.org/>
+SELECT ?start ?end ?city ?employer ?home ?role WHERE {
+ d:owner llmp:hasResidenceEvent ?home ; sp:hasEmploymentRole ?role .
+ ?home schema:addressLocality ?city ; schema:startDate ?hs ; schema:endDate ?he .
+ ?role schema:worksFor ?employer ; schema:startDate ?rs ; schema:endDate ?re .
+ BIND(IF(?hs > ?rs, ?hs, ?rs) AS ?start)
+ BIND(IF(?he < ?re, ?he, ?re) AS ?end)
+ FILTER (?start <= ?end)
+}

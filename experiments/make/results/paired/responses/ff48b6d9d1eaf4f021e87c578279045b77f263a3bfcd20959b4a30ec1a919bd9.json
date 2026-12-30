@@ -1,0 +1,6 @@
+{
+  "content": "{\"goals\": [\"Secure invitation for review with team member Alex online\", \"Book exhibition trip to Vienna with client contact Robin\", \"Make advance purchase for journey with manager Sam\", \"Reserve cafe visit in Hamburg during office hours\"], \"preferences\": [\"Avoid local meetings during trip\", \"Use EUR for all purchases\", \"Maintain hybrid work mode\"], \"constraints\": [\"No local meetings when ill or traveling\", \"Four example purchases per month\"]}",
+  "input_tokens": 550,
+  "model": "qwen3:14b",
+  "output_tokens": 90
+}

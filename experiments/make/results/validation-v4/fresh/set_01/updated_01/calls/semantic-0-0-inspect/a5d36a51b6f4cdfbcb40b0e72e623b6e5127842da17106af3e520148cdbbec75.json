@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 113,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"n2315\", \"id\": \"n8093\", \"quote\": \"17 June 2026\", \"reason\": \"Activity date is 15 June 2026, but record mentions 17 June 2026.\"}, {\"activity\": \"n8273\", \"id\": \"n2273\", \"quote\": \"auditorium\", \"reason\": \"Activity place is online, but record mentions auditorium.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1303
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "quarter": ["2024-01-01","2024-03-31"],
+  "templates":["academic_researcher","student","parent_caregiver"],
+  "personal":["friend","partner","spouse","sibling","cousin","parent","neighbour","roommate","gym partner","travel companion","acquaintance","club member"],
+  "professional":["department colleague","classmate","team member","supervisor","professor","manager","co-author","study partner","school teacher","research collaborator","teaching assistant","childminder","PhD student","other parent","conference colleague"],
+  "spending_weights":{"grocery":0.5,"leisure":0.25,"transport":0.25},
+  "combined_ceiling_usd":5.0,
+  "workers":4
+}

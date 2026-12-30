@@ -1,0 +1,150 @@
+{
+  "original": {
+    "answers": {
+      "C1": [
+        "2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|Linz|Feldweg|home1|role1",
+        "2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|Wels|Feldweg|home2|role1"
+      ],
+      "C2": [
+        "2023-01-01|2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|2025-12-31|Wels|Feldweg|home2|role1"
+      ],
+      "C3": [
+        "Nordlicht|Feldweg|3000.0|3300.0|300.0|salary202406|salary202407"
+      ],
+      "C4": [
+        "2024-06-12|ines|Nordlicht|event202406|thread202406|role0",
+        "2024-07-12|tom|Feldweg|event202407|thread202407|role1"
+      ],
+      "C5": [
+        "event202407|thread202407|role1|Feldweg",
+        "event202408|thread202408|role1|Feldweg",
+        "event202409|thread202409|role1|Feldweg",
+        "event202410|thread202410|role1|Feldweg",
+        "event202411|thread202411|role1|Feldweg",
+        "event202412|thread202412|role1|Feldweg",
+        "event202501|thread202501|role1|Feldweg",
+        "event202502|thread202502|role1|Feldweg",
+        "event202503|thread202503|role1|Feldweg",
+        "event202504|thread202504|role1|Feldweg",
+        "event202505|thread202505|role1|Feldweg",
+        "event202506|thread202506|role1|Feldweg",
+        "event202507|thread202507|role1|Feldweg",
+        "event202508|thread202508|role1|Feldweg",
+        "event202509|thread202509|role1|Feldweg",
+        "event202510|thread202510|role1|Feldweg",
+        "event202511|thread202511|role1|Feldweg",
+        "event202512|thread202512|role1|Feldweg"
+      ],
+      "C6": [
+        "2024-07-23|ines|ines|lunch|personal|colleague"
+      ]
+    },
+    "subject_errors_before_after": [
+      0,
+      18
+    ],
+    "correct_sender_thread_pairs": 36,
+    "profile_flags": []
+  },
+  "global": {
+    "answers": {
+      "C1": [
+        "2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|Linz|Feldweg|home1|role1",
+        "2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|Wels|Feldweg|home2|role1"
+      ],
+      "C2": [
+        "2023-01-01|2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|2025-12-31|Wels|Feldweg|home2|role1"
+      ],
+      "C3": [
+        "Nordlicht|Feldweg|3000.0|3300.0|300.0|salary202406|salary202407"
+      ],
+      "C4": [
+        "2024-06-12|ines|Nordlicht|event202406|thread202406|role0",
+        "2024-07-12|tom|Feldweg|event202407|thread202407|role1"
+      ],
+      "C5": [
+        "event202301|thread202301|role0|Nordlicht",
+        "event202302|thread202302|role0|Nordlicht",
+        "event202303|thread202303|role0|Nordlicht",
+        "event202304|thread202304|role0|Nordlicht",
+        "event202305|thread202305|role0|Nordlicht",
+        "event202306|thread202306|role0|Nordlicht",
+        "event202307|thread202307|role0|Nordlicht",
+        "event202308|thread202308|role0|Nordlicht",
+        "event202309|thread202309|role0|Nordlicht",
+        "event202310|thread202310|role0|Nordlicht",
+        "event202311|thread202311|role0|Nordlicht",
+        "event202312|thread202312|role0|Nordlicht",
+        "event202401|thread202401|role0|Nordlicht",
+        "event202402|thread202402|role0|Nordlicht",
+        "event202403|thread202403|role0|Nordlicht",
+        "event202404|thread202404|role0|Nordlicht",
+        "event202405|thread202405|role0|Nordlicht",
+        "event202406|thread202406|role0|Nordlicht"
+      ],
+      "C6": [
+        "2024-07-23|ines|ines|lunch|personal|colleague"
+      ]
+    },
+    "subject_errors_before_after": [
+      18,
+      0
+    ],
+    "correct_sender_thread_pairs": 36,
+    "profile_flags": []
+  },
+  "dated": {
+    "answers": {
+      "C1": [
+        "2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|Linz|Feldweg|home1|role1",
+        "2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|Wels|Feldweg|home2|role1"
+      ],
+      "C2": [
+        "2023-01-01|2024-06-30|Linz|Nordlicht|home1|role0",
+        "2024-07-01|2025-02-28|Linz|Feldweg|home1|role1",
+        "2025-03-01|2025-12-31|Wels|Feldweg|home2|role1"
+      ],
+      "C3": [
+        "Nordlicht|Feldweg|3000.0|3300.0|300.0|salary202406|salary202407"
+      ],
+      "C4": [
+        "2024-06-12|ines|Nordlicht|event202406|thread202406|role0",
+        "2024-07-12|tom|Feldweg|event202407|thread202407|role1"
+      ],
+      "C5": [],
+      "C6": [
+        "2024-07-23|ines|ines|lunch|personal|colleague"
+      ]
+    },
+    "subject_errors_before_after": [
+      0,
+      0
+    ],
+    "correct_sender_thread_pairs": 36,
+    "profile_flags": []
+  },
+  "controls": {
+    "each_isolated_fault_flagged_at": "event202406",
+    "faults": [
+      "wrong organiser",
+      "wrong role",
+      "missing role"
+    ],
+    "wrong_organiser_subject_errors": {
+      "copy_organiser": 1,
+      "guarded": 0
+    },
+    "abstained": "thread202406",
+    "remaining_organiser_error": true
+  }
+}

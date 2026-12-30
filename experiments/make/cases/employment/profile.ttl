@@ -1,0 +1,34 @@
+@prefix case: <https://example.org/case-profile/> .
+@prefix schema: <https://schema.org/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+case:underRole a owl:ObjectProperty ;
+    rdfs:domain schema:Event ; rdfs:range schema:EmployeeRole ;
+    rdfs:comment "Employment role under which the calendar owner attended this internal meeting."@en .
+
+# Local condition for the recurring internal reviews in this specific example.
+# Outside meetings and private appointments are intentionally out of scope.
+case:ReviewShape a sh:NodeShape ;
+  sh:targetClass schema:Event ;
+  sh:sparql [
+    sh:message "The internal review needs one role belonging to its owner, active on its date and matching its organiser." ;
+    sh:select """
+      PREFIX schema: <https://schema.org/>
+      PREFIX sp: <https://w3id.org/synthpkg/>
+      PREFIX case: <https://example.org/case-profile/>
+      SELECT DISTINCT $this WHERE {
+        $this schema:name "Internal team review" .
+        FILTER (
+          NOT EXISTS {
+            ?owner sp:hasEvent $this ; sp:hasEmploymentRole ?role .
+            $this case:underRole ?role ; schema:startDate ?t ; schema:organizer ?employer .
+            ?role a schema:EmployeeRole ; schema:employee ?owner ; schema:worksFor ?employer ;
+                  schema:startDate ?start ; schema:endDate ?end .
+            FILTER (?start <= ?t && ?t <= ?end)
+          } || EXISTS { $this case:underRole ?a, ?b . FILTER (?a != ?b) }
+        )
+      }
+    """
+  ] .

@@ -1,0 +1,25 @@
+# Pinned versions used to produce the paper numbers (Python 3.14).
+rdflib==7.6.0
+networkx==3.7
+Faker==40.83.0
+PyYAML==6.0.5
+pandas==3.1.2
+matplotlib==3.11.2
+anthropic==2.25.0
+openai==3.76.1
+osmnx==2.2.0
+geopy==2.5.0
+shapely==2.2.0
+python-dotenv==1.2.4
+pyshacl==0.31.0
+owlrl==7.1.4
+pytest==9.2.0
+# Viewer and test extras (pip install -e ".[dev,viewer]")
+fastapi==0.170.4
+uvicorn==0.58.0
+httpx==0.29.0
+scipy==1.18.1
+pylode==3.6.1
+pytest-cov==7.1.0
+pytest-xdist==3.9.0
+pyoxigraph==0.5.14

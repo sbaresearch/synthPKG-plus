@@ -1,0 +1,13 @@
+history,record,kind,about,before,after,old_time,new_time,old_contact,new_contact
+DE-frequent_traveler_S_01,e4,meeting,,Client Onboarding Meeting,Client Onboarding Meeting,2026-01-27T10:30,2026-01-27T10:30,Mika / manager,Kai / client contact
+DE-frequent_traveler_S_01,e11,meeting,,Regional Team Sync,Regional Team Sync,2026-03-09T15:45,2026-03-09T15:45,Kai / client contact,Dani / team member
+DE-frequent_traveler_S_01,me4,message,e4,Invitation to Client onboarding meeting,Invitation to Client onboarding meeting,2026-01-24T09:00,2026-01-24T09:00,Mika / manager,Kai / client contact
+DE-frequent_traveler_S_01,me11,message,e11,Invitation to Regional Team Sync,Invitation to Regional Team Sync,2026-03-07T08:15,2026-03-07T08:15,Kai / client contact,Dani / team member
+AT-student_P_01,m1f,meeting,,Supervisor,Supervisor,2026-01-13T11:15,2026-01-13T11:15,Pia / team member,Luca / manager
+AT-student_P_01,r1g,message,m1f,Invite supervisor,Invite supervisor,2026-01-09T09:30,2026-01-09T09:30,Pia / team member,Luca / manager
+FR-healthcare_worker_S_01,e6,meeting,,Clinical Case Discussion,Clinical Case Discussion,2026-02-23T07:00,2026-02-23T09:00,Louis / manager,Louis / manager
+FR-healthcare_worker_S_01,e16,meeting,,Monthly Lab Staff Meeting (Webex),Monthly Lab Staff Meeting (Webex),2026-02-03T14:00,2026-02-03T14:00,Camille / client contact,Léa / team member
+FR-healthcare_worker_S_01,e17,meeting,,Monthly Lab Staff Meeting (Webex),Monthly Lab Staff Meeting (Webex),2026-03-03T14:00,2026-03-03T14:00,Camille / client contact,Léa / team member
+FR-healthcare_worker_S_01,ve6,visit,e6,Attend Clinical Case Discussion,Attend Clinical Case Discussion,2026-02-23T07:00,2026-02-23T09:00,,
+FR-healthcare_worker_S_01,me16,message,e16,Invitation to Monthly Lab Staff Meeting (Webex),Invitation to Monthly Lab Staff Meeting (Webex),2026-01-25T09:00,2026-01-25T09:00,Camille / client contact,Léa / team member
+FR-healthcare_worker_S_01,me17,message,e17,Invitation to Monthly Lab Staff Meeting (Webex),Invitation to Monthly Lab Staff Meeting (Webex),2026-02-26T14:30,2026-02-26T14:30,Camille / client contact,Léa / team member

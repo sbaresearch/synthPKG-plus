@@ -1,0 +1,833 @@
+record,field,expected,ok
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-01-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-01-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-01-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-01-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-02-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-02-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-02-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-02-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-03-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-03-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-03-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-03-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-04-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-04-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-04-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-04-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-05-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-05-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-05-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-05-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-06-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-06-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-06-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-06-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-07-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-07-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-07-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-07-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-08-11,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-08-11,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-08-11,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-08-11,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-09-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-09-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-09-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-09-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-10-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-10-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-10-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-10-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-11-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-11-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-11-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-11-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-12-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-12-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-12-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/review/2023-12-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/atelier/salary/2023-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/atelier,True
+https://w3id.org/synthpkg/data/history/austria/records/car/purchase/2023-08-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/car/purchase/2023-08-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/car/sale/2025-06-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/car/sale/2025-06-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tuition/2025-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-02-07,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-02-07,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-03-07,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-03-07,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-04-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-04-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-05-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/certificate,True
+https://w3id.org/synthpkg/data/history/austria/records/certificate/tutorial/2025-05-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-10-06,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-10-06,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-11-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-11-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-12-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2023-12-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-01-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-01-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-02-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-02-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-03-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-03-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-04-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-04-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-05-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-05-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-06-07,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-06-07,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-07-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-07-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-08-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-08-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-09-06,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-09-06,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-10-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-10-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-11-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-11-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-12-06,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2024-12-06,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-01-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-01-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-02-07,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-02-07,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-03-07,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-03-07,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-04-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-04-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-05-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-05-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-06-06,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/degree,True
+https://w3id.org/synthpkg/data/history/austria/records/degree/tutorial/2025-06-06,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-07-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-07-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-07-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-07-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-08-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-08-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-08-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-08-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-09-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-09-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-09-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-09-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-10-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-10-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-10-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-10-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-11-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-11-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-11-15,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-11-15,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-12-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-12-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-12-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2024-12-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-01-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-01-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-01-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-01-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-02-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-02-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-02-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-02-14,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-03-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-03-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-03-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-03-14,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-04-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-04-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-04-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-04-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-05-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-05-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-05-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-05-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-06-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-06-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-06-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-06-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-07-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-07-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-07-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-07-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-08-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-08-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-08-15,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-08-15,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-09-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-09-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-09-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-09-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-10-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-10-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-10-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-10-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-11-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-11-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-11-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-11-14,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-12-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-12-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-12-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/commute/2025-12-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-07-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-08-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-08-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-08-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-08-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-09-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-09-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-09-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-09-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-10-11,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-10-11,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-10-11,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-10-11,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-11-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-11-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-11-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-11-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-12-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-12-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-12-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2024-12-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-01-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-01-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-01-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-01-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-02-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-02-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-02-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-02-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-03-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-03-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-03-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-03-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-04-11,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-04-11,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-04-11,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-04-11,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-05-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-05-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-05-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-05-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-06-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-06-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-06-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-06-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-07-11,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-07-11,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-07-11,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-07-11,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-08-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-08-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-08-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-08-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-09-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-09-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-09-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-09-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-10-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-10-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-10-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-10-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-11-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-11-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-11-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-11-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-12-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-12-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-12-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/review/2025-12-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2024-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/feldweg,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/feldweg/salary/2025-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/field,True
+https://w3id.org/synthpkg/data/history/austria/records/house/sale/2025-09-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/house,True
+https://w3id.org/synthpkg/data/history/austria/records/house/sale/2025-09-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-01-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-01-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-01-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-01-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-02-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-02-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-02-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-02-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-03-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-03-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-03-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-03-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-04-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-04-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-04-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-04-14,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-05-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-05-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-05-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-05-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-06-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-06-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-06-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-06-16,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-07-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-07-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-07-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-07-14,vehicle,none,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-08-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-08-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-08-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-08-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-09-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-09-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-09-15,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-09-15,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-10-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-10-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-10-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-10-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-11-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-11-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-11-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-11-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-12-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-12-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-12-15,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2023-12-15,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-01-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-01-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-01-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-01-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-02-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-02-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-02-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-02-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-03-15,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-03-15,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-03-15,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-03-15,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-04-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-04-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-04-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-04-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-05-16,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-05-16,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-05-16,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-05-16,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-06-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-06-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-06-14,https://w3id.org/synthpkg/atHome,https://w3id.org/synthpkg/data/history/austria/periods/linz,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/commute/2024-06-14,https://w3id.org/synthpkg/usesVehicle,https://w3id.org/synthpkg/data/history/austria/periods/car,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-01-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-01-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-01-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-01-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-02-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-02-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-02-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-02-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-03-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-03-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-03-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-03-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-04-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-04-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-04-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-04-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-05-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-05-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-05-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-05-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-06-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-06-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-06-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-06-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-07-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-07-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-07-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-07-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-08-11,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-08-11,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-08-11,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-08-11,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-09-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-09-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-09-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-09-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-10-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-10-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-10-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-10-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-11-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-11-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-11-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-11-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-12-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-12-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-12-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2023-12-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-01-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-01-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-01-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-01-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-02-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-02-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-02-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-02-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-03-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-03-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-03-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-03-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-04-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-04-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-04-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-04-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-05-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-05-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-05-10,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-05-10,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-06-12,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-06-12,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-06-12,https://schema.org/organizer,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/review/2024-06-12,https://w3id.org/synthpkg/underRole,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2023-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/nordlicht,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/nordlicht/salary/2024-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/north,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2024-11-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2024-11-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2024-12-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2024-12-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-01-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-01-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-02-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-02-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-03-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-03-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-04-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-04-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-05-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-05-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-06-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-06-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-07-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-07-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-08-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-08-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-09-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-09-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-10-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-10-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-11-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-11-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-12-14,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/parenting,True
+https://w3id.org/synthpkg/data/history/austria/records/parenting/care/2025-12-14,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2024-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-01-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-02-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-03-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-04-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-05-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-06-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-07-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-08-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-09-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-10-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-11-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/pension,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/pension/pension/2025-12-25,https://schema.org/sender,https://w3id.org/synthpkg/data/history/austria/organisations/fund,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-01-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-01-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-02-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-02-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-03-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-03-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-04-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-04-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-05-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-05-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-06-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-06-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-07-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-07-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-08-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-08-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-09-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-09-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-10-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-10-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-11-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-11-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-12-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2023-12-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-01-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-01-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-02-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-02-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-03-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-03-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-04-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-04-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-05-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-05-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-06-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-06-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-07-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-07-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-08-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-08-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-09-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-09-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-10-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-10-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-11-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-11-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-12-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2024-12-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-01-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-01-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-02-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-02-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-03-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-03-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-04-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-04-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-05-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-05-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-06-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-06-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-07-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-07-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-08-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-08-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-09-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-09-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-10-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-10-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-11-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-11-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-12-21,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/photos,True
+https://w3id.org/synthpkg/data/history/austria/records/photos/hobby/2025-12-21,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-03-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-03-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-04-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-04-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-05-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-05-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-06-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-06-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-07-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-07-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-08-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-08-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-09-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-09-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-10-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-10-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-11-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-11-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-12-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2023-12-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-01-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-01-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-02-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-02-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-03-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-03-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-04-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-04-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-05-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-05-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-06-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-06-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-07-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-07-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-08-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-08-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-09-17,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club/2024-09-17,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2023-12-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-01-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-01-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/rowing,True
+https://w3id.org/synthpkg/data/history/austria/records/rowing/club_fee/2024-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-02-09,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-02-09,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-03-08,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-03-08,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-04-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-04-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-05-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-05-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-06-10,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/appointment/2024-06-10,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-02-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-02-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/therapy,True
+https://w3id.org/synthpkg/data/history/austria/records/therapy/treatment_fee/2024-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-03-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-03-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-04-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-04-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-05-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-05-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-06-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-06-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-07-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-07-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-08-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-08-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-09-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-09-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-10-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-10-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-11-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-11-25,date,within period,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-12-25,https://w3id.org/synthpkg/period,https://w3id.org/synthpkg/data/history/austria/periods/wels,True
+https://w3id.org/synthpkg/data/history/austria/records/wels/rent/2025-12-25,date,within period,True

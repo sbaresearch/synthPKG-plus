@@ -1,0 +1,18 @@
+{
+  "readings": [
+    {"id":"clinic-observation","treatment":"therapy","anchor":"start","offset":44,"time":"08:10","value":"73 bpm"},
+    {"id":"outside","treatment":"therapy","anchor":"end","offset":2,"time":"08:10","value":"72 bpm"}
+  ],
+  "journeys": [
+    {"id":"berlin","person":"mara","purpose":"workshop","destination":"Berlin","departure":"2025-05-07","nights":2,"bookingLead":33,"paymentLead":32,"booking":"booking","payment":"deposit","amount":125}
+  ],
+  "interests": [
+    {"id":"music","person":"mara","category":"entertainment","topic":"jazz"},
+    {"id":"diet","person":"mara","category":"food","topic":"vegetarian"}
+  ],
+  "offers": [
+    {"id":"concert","order":"ticket","category":"entertainment","topic":"jazz","date":"2025-03-04","lead":2,"price":23},
+    {"id":"meal","order":"lunch","category":"food","topic":"vegetarian","date":"2025-03-01","lead":0,"price":12},
+    {"id":"opera-evening","order":"opera-ticket","category":"entertainment","topic":"opera","date":"2025-03-05","lead":3,"price":29}
+  ]
+}

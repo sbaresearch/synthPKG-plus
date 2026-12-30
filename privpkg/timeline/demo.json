@@ -1,0 +1,31 @@
+{
+  "id": "austria", "start": "2023-01-01", "end": "2025-12-31", "currency": "EUR",
+  "people": {"mara": "Mara Berger", "noa": "Noa Berger", "lea": "Lea Berger", "hanna": "Hanna Kern"},
+  "organisations": {
+    "north": "Nordlicht Design", "field": "Feldweg Studio", "atelier": "Atelier Abendrot",
+    "university": "Riverbank University", "institute": "Linz Design Institute",
+    "club": "Auen Rowing Club", "clinic": "Westpark Clinic", "fund": "Regional Pension Fund",
+    "rental": "Wels Housing Cooperative", "dealer": "Stadtpark Motors", "buyer": "Donau Homes"
+  },
+  "assets": {
+    "home": {"kind": "property", "name": "Linz house", "city": "Linz"},
+    "rental": {"kind": "property", "name": "Wels townhouse", "city": "Wels"},
+    "hatchback": {"kind": "car", "name": "Blue hatchback"}
+  },
+  "periods": [
+    {"id": "nordlicht", "owner": "mara", "kind": "job", "name": "Designer at Nordlicht", "agent": "north", "occupation": "Designer", "workMode": "onsite", "start": "2021-01-01", "end": "2024-06-30", "workplace": "Linz", "vehicle": "hatchback", "monthly": 2480},
+    {"id": "feldweg", "owner": "mara", "kind": "job", "name": "Lead designer at Feldweg", "agent": "field", "occupation": "Lead designer", "workMode": "onsite", "start": "2024-07-01", "workplace": "Wels", "vehicle": "hatchback", "monthly": 2880},
+    {"id": "house", "owner": "mara", "kind": "ownership", "name": "Ownership of the Linz house", "asset": "home", "start": "2020-04-15", "end": "2025-09-10", "agent": "buyer", "sale": 323000},
+    {"id": "linz", "owner": "mara", "kind": "residence", "name": "Living in Linz", "asset": "home", "tenure": "owner", "start": "2020-05-01", "end": "2025-02-28"},
+    {"id": "wels", "owner": "mara", "kind": "residence", "name": "Renting in Wels", "asset": "rental", "tenure": "rental", "start": "2025-03-01", "agent": "rental", "monthly": 1040},
+    {"id": "car", "owner": "mara", "kind": "ownership", "name": "Ownership of the hatchback", "asset": "hatchback", "start": "2023-08-15", "end": "2025-06-12", "agent": "dealer", "purchase": 11800, "sale": 8900},
+    {"id": "rowing", "owner": "mara", "kind": "club", "name": "Rowing", "interest": "Rowing", "agent": "club", "start": "2023-03-01", "end": "2024-09-30", "monthly": 32},
+    {"id": "photos", "owner": "mara", "kind": "hobby", "name": "Film photography", "interest": "Film photography", "start": "2022-10-12", "participant": "hanna"},
+    {"id": "degree", "owner": "noa", "kind": "study", "name": "Part-time university degree", "agent": "university", "start": "2023-10-01", "end": "2025-06-30"},
+    {"id": "certificate", "owner": "noa", "kind": "study", "name": "Design certificate", "agent": "institute", "start": "2025-02-01", "end": "2025-05-31", "monthly": 110},
+    {"id": "parenting", "owner": "mara", "kind": "care", "name": "Parenting Lea", "dependent": "lea", "coCarer": "noa", "parenthood": true, "start": "2024-11-05"},
+    {"id": "atelier", "owner": "hanna", "kind": "job", "name": "Work at Atelier Abendrot", "agent": "atelier", "occupation": "Artist", "workMode": "onsite", "start": "2011-04-01", "end": "2023-12-31", "workplace": "Linz", "monthly": 2670},
+    {"id": "pension", "owner": "hanna", "kind": "retirement", "name": "Retirement", "agent": "fund", "start": "2024-01-01", "monthly": 1890},
+    {"id": "therapy", "owner": "hanna", "kind": "treatment", "name": "Physiotherapy", "agent": "clinic", "start": "2024-02-01", "end": "2024-06-30", "monthly": 45}
+  ]
+}

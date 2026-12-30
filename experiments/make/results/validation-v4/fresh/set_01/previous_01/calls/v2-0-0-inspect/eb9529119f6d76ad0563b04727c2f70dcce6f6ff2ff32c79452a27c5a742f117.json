@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 531,
+    "message": {
+      "content": "{\"issues\": [{\"evidence\": \"n6177\", \"id\": \"n3864\", \"reason\": \"Meeting is online but linked visit is on campus.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n4208\", \"id\": \"n6111\", \"reason\": \"Meeting is on campus but linked visit is on campus.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n8276\", \"id\": \"n6888\", \"reason\": \"Meeting is online but message says 'set aside time for our session'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n8161\", \"id\": \"n5640\", \"reason\": \"Meeting is online but message says 'set aside time for our session'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n6263\", \"id\": \"n8971\", \"reason\": \"Meeting is online but message says 'auditorium is available'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n3375\", \"id\": \"n9236\", \"reason\": \"Meeting is online but message says 'meeting on 12 June 2026 at 13:30'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n8093\", \"id\": \"n2315\", \"reason\": \"Meeting is online but message says 'meeting on 17 June 2026 at 10:00'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n9429\", \"id\": \"n3521\", \"reason\": \"Meeting is online but message says 'Only Hugo will be on the other end of the call'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n6274\", \"id\": \"n8559\", \"reason\": \"Meeting is online but message says 'Only Rita will be on the other end of the call'.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"n2273\", \"id\": \"n8273\", \"reason\": \"Meeting is online but message says 'You are required in the auditorium'.\"\n  , \"type\": \"description\"\n  }]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 3074
+  }
+}

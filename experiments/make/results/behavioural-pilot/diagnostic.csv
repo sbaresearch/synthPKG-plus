@@ -1,0 +1,6 @@
+history,events,field,primary_full_context,focused,first,reverse,identical
+DE-frequent_traveler_S_01,e4,contact,order-sensitive,order-sensitive,before,after,equal
+DE-frequent_traveler_S_01,e11,contact,order-sensitive,order-sensitive,before,after,equal
+AT-student_P_01,m1f,contact,order-sensitive,before,before,before,equal
+FR-healthcare_worker_S_01,e16 e17,contact,order-sensitive,after,after,after,equal
+FR-healthcare_worker_S_01,e6,start,order-sensitive,after,after,after,equal

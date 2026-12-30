@@ -1,0 +1,1449 @@
+{
+  "issues": {},
+  "items": [
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100_event_meeting_248_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long95_event_meeting_2_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long72_event_rec_144_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_rec_606_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long21_event_meeting_189_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26_event_meeting_186_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long17_event_rec_741_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_meeting_190_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18_event_meeting_940_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_meeting_197_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long27_event_meeting_209_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_rec_614_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long45_event_meeting_186_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61_event_rec_607_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67_event_rec_738_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long74_event_rec_745_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long31_event_meeting_222_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66_event_rec_632_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long17_event_rec_750_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long17_event_meeting_951_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_meeting_229_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long64_event_meeting_824_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long28_event_rec_13_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67_event_rec_13_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25_event_meeting_206_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long21_event_meeting_195_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57_event_meeting_808_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long31_event_meeting_227_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57_event_meeting_812_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100_event_rec_181_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52_event_meeting_215_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13_event_meeting_281_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_rec_21_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long21_event_meeting_203_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long68_event_rec_164_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long31_event_meeting_233_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73_event_rec_461_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long11_event_meeting_292_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26_event_rec_155_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100_event_rec_185_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_rec_631_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100_event_rec_22_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15_event_meeting_289_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_176_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long02_event_meeting_261_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25_event_meeting_236_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52_event_meeting_222_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long72_event_rec_622_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long05_event_meeting_306_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_meeting_949_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long31_event_rec_159_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long72_event_rec_182_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60_event_meeting_841_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long32_event_meeting_224_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long11_event_meeting_315_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15_event_meeting_324_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15_event_meeting_326_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03_event_meeting_268_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long93_event_meeting_16_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73_event_rec_191_from_2024-07-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long28_event_rec_48_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60_event_meeting_844_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60_event_meeting_847_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_910_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_506_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_rec_663_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long74_event_rec_792_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_510_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long14_event_meeting_287_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58_event_rec_664_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_912_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long48_event_meeting_195_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58_event_rec_665_from_2025-04-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03_event_rec_66_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25_event_rec_171_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_meeting_249_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03_event_meeting_270_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_meeting_854_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long96_event_meeting_14_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18_event_meeting_970_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long94_event_meeting_50_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67_event_rec_213_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13_event_meeting_293_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_meeting_874_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long01_event_rec_224_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16_event_meeting_259_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24_event_rec_77_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_828_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49_event_rec_76_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66_event_meeting_897_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18_event_rec_834_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long08_event_rec_81_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long04_event_meeting_285_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long20_event_meeting_221_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long63_event_meeting_822_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long22_event_meeting_956_from_2025-04-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47_event_meeting_290_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67_event_rec_667_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58_event_meeting_804_from_2025-04-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_838_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long30_event_meeting_998_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52_event_meeting_233_from_2025-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62_event_rec_695_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13_event_meeting_298_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long08_event_meeting_270_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52_event_meeting_244_from_2025-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long04_event_meeting_288_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long93_event_meeting_25_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long05_event_meeting_337_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long11_event_meeting_349_from_2025-02-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long70_event_rec_689_from_2025-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47_event_meeting_304_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18_event_meeting_974_from_2025-10-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long54_event_meeting_220_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long05_event_meeting_338_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26_event_rec_173_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58_event_rec_704_from_2025-04-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29_event_rec_849_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long09_event_meeting_270_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long04_event_meeting_305_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19_event_meeting_228_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long56_event_meeting_279_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61_event_rec_700_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long09_event_meeting_279_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long56_event_meeting_291_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03_event_rec_112_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long05_event_meeting_339_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long09_event_meeting_292_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73_event_rec_399_from_2024-07-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19_event_meeting_236_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long56_event_meeting_300_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66_event_rec_739_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24_event_rec_181_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long45_event_meeting_231_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24_event_rec_129_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long53_event_meeting_274_from_2024-08-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57_event_meeting_843_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25_event_meeting_278_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52_event_meeting_277_from_2025-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57_event_meeting_861_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61_event_rec_731_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long53_event_meeting_295_from_2024-08-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24_event_meeting_254_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18_event_rec_445_from_2025-10-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long05_event_meeting_368_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58_event_meeting_828_from_2025-04-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16_event_meeting_321_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16_event_meeting_322_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long08_event_meeting_285_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15_event_meeting_409_from_2025-10-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19_event_meeting_266_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15_event_meeting_415_from_2025-10-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long08_event_meeting_295_from_2024-01-01"
+    },
+    {
+      "kind": "meeting",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03_event_meeting_273_from_2024-01-01"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13/social/long01/email/20240614T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long01/social/long13/email/20261110T1500"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long01/social/long13/email/20250124T1645"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long01/social/long13/email/20261130T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long02/social/long10/email/20240805T1230"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long02/social/long10/email/20240704T0930"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long10/social/long02/email/20241212T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03/social/long07/email/20250923T1400"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03/social/long07/email/20261210T0930"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long07/social/long03/email/20250625T1645"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long07/social/long03/email/20260304T1430"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03/social/long09/call/20250814T0900"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16/social/long03/email/20260416T1045"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16/social/long03/email/20240925T1245"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long03/social/long16/email/20250106T0945"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16/social/long03/call/20251014T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15/social/long05/email/20260324T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long07/social/long16/email/20250206T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long07/social/long16/email/20250610T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16/social/long07/email/20260819T1530"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long16/social/long07/email/20251229T1315"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long11/social/long08/call/20250404T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13/social/long08/email/20260902T1145"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13/social/long08/email/20260112T1145"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long13/social/long08/call/20261221T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/email/20240730T1245"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/email/20240516T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/email/20240417T1615"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/email/20240708T1045"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/call/20240805T1415"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long47/social/long100/call/20240822T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100/social/long72/email/20250717T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long72/social/long100/email/20261207T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100/social/long72/email/20260324T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100/social/long72/email/20260415T1500"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100/social/long72/email/20240716T1315"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_expat/long100/social/long72/email/20240905T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long72/social/long100/email/20240813T1345"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15/social/long14/email/20250117T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15/social/long14/email/20241015T1345"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long15/social/long14/email/20250124T0945"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_academic_researcher/long14/social/long15/call/20250711T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long17/social/long21/email/20240604T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long17/social/long21/email/20240222T1115"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long21/social/long17/call/20240411T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long22/social/long18/email/20260925T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18/social/long22/email/20240827T1345"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18/social/long22/call/20240603T1315"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long30/social/long18/email/20241030T1530"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18/social/long30/email/20251002T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18/social/long30/email/20250501T0945"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long18/social/long30/call/20241220T1615"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long30/social/long18/call/20251209T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25/social/long19/email/20240108T1245"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19/social/long25/email/20260701T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19/social/long25/email/20241209T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long19/social/long25/email/20260528T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66/social/long19/email/20240902T1530"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66/social/long19/email/20260312T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long66/social/long19/email/20261230T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62/social/long20/email/20240708T1600"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62/social/long20/email/20240229T1630"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58/social/long24/email/20240216T1530"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24/social/long62/email/20241114T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long24/social/long62/email/20261126T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61/social/long25/email/20250916T1115"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25/social/long61/email/20241001T1115"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25/social/long61/call/20260219T0930"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long25/social/long61/call/20260318T1215"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29/social/long26/email/20240131T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26/social/long29/email/20241028T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26/social/long29/email/20250107T1600"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26/social/long29/email/20240705T1045"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29/social/long26/call/20250218T1545"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29/social/long26/call/20240911T1645"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26/social/long31/email/20240516T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long26/social/long31/email/20240306T1115"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long27/social/long30/email/20250423T1615"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long30/social/long27/email/20240301T1400"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long30/social/long27/email/20250815T1345"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long32/social/long28/email/20250508T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long32/social/long28/email/20250610T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long28/social/long32/email/20250512T1445"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long32/social/long28/call/20250508T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_healthcare_worker/long29/social/long58/email/20250825T1445"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67/social/long45/email/20250609T1415"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long45/social/long67/email/20241030T1300"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long48/social/long68/call/20260826T1145"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73/social/long49/email/20240227T0915"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73/social/long49/email/20261109T1500"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73/social/long49/email/20250121T1015"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long49/social/long73/email/20241008T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52/social/long54/email/20260608T1500"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long52/social/long54/email/20250812T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long54/social/long52/email/20240614T1445"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long54/social/long52/call/20261117T1030"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long54/social/long52/call/20261218T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long74/social/long53/email/20261113T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long74/social/long53/email/20240828T1215"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73/social/long54/email/20260525T1330"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long73/social/long54/email/20240212T1430"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long56/social/long60/email/20260924T1245"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_frequent_traveler/long56/social/long60/email/20260518T1445"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long63/social/long57/call/20261201T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57/social/long67/email/20261008T1400"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67/social/long57/email/20261203T1315"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long57/social/long67/email/20260624T1245"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_remote_employee/long67/social/long57/email/20240613T1315"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58/social/long62/email/20250925T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58/social/long62/email/20261120T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62/social/long58/email/20240424T0945"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62/social/long58/email/20240920T1215"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long58/social/long62/call/20251030T1400"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long62/social/long58/call/20250227T1130"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long63/social/long60/email/20240619T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long64/social/long60/email/20250117T1030"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60/social/long64/email/20250523T1045"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long64/social/long60/call/20250325T1300"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60/social/long67/email/20240611T1545"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60/social/long67/email/20241030T1315"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long60/social/long67/call/20250131T0930"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61/social/long66/email/20250131T1045"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_parent_caregiver/long61/social/long66/email/20260513T1615"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long95/social/long93/call/20240606T1000"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long93/social/long95/call/20260901T1000"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long94/social/long96/email/20250819T1600"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long94/social/long96/email/20260715T1315"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long96/social/long94/email/20250729T1400"
+    },
+    {
+      "kind": "email",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long94/social/long96/email/20240930T1000"
+    },
+    {
+      "kind": "call",
+      "problems": [],
+      "record": "https://w3id.org/synthpkg/data/AT_gig_worker/long96/social/long94/call/20260226T1345"
+    }
+  ],
+  "overlaps": [],
+  "shacl": [],
+  "summary": {
+    "attending_people": 56,
+    "both_conflict": 0,
+    "by_mode": {
+      "in_person": 41,
+      "virtual": 113
+    },
+    "communications": {
+      "call": 27,
+      "email": 103
+    },
+    "flagged_communications": 0,
+    "flagged_meetings": 0,
+    "guest_conflict": 0,
+    "host_conflict": 0,
+    "individual_flags": {},
+    "pairs": 46,
+    "repeat_pairs": 41,
+    "shared_meetings": 154,
+    "social_shacl_conforms": true,
+    "social_shacl_results": 0
+  }
+}

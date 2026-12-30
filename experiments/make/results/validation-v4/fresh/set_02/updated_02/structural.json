@@ -1,0 +1,253 @@
+[
+  {
+    "about": "n7103",
+    "end": "2026-09-17T12:00",
+    "id": "n3971",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-09-17T11:30",
+    "text": "On site"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-09-22T12:00",
+    "id": "n4533",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-22T11:30",
+    "text": "Poster feedback with Léo"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-09-09T14:30",
+    "id": "n1591",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-09-09T14:00",
+    "text": "Course planning"
+  },
+  {
+    "about": "n1753",
+    "end": "2026-09-14T15:00",
+    "id": "n6189",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-09-14T14:30",
+    "text": "On site"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-09-17T12:00",
+    "id": "n7103",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-09-17T11:30",
+    "text": "Course planning"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-09-18T11:00",
+    "id": "n8052",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-18T10:30",
+    "text": "Library briefing with Claire"
+  },
+  {
+    "about": "n7103",
+    "contact": "c3",
+    "id": "n6011",
+    "kind": "message",
+    "start": "2026-09-15T11:10",
+    "text": "See you on campus at 11:30 on 2026-09-17. Please take the notes along."
+  },
+  {
+    "contact": "c3",
+    "end": "2026-09-07T15:00",
+    "id": "n6730",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-07T14:30",
+    "text": "Reading circle"
+  },
+  {
+    "about": "n6280",
+    "contact": "c1",
+    "id": "n4492",
+    "kind": "message",
+    "start": "2026-09-24T14:10",
+    "text": "For the virtual meeting, coming to the laboratory in person is compulsory. Have the slides available."
+  },
+  {
+    "about": "n5707",
+    "contact": "c2",
+    "id": "n8619",
+    "kind": "message",
+    "start": "2026-09-22T09:40",
+    "text": "The person you will speak to is Claire. Save the notes for later."
+  },
+  {
+    "about": "n8052",
+    "contact": "c3",
+    "id": "n7727",
+    "kind": "message",
+    "start": "2026-09-15T10:10",
+    "text": "Claire here. I have set aside time for our session."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-09-14T15:00",
+    "id": "n1753",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-09-14T14:30",
+    "text": "Project update"
+  },
+  {
+    "about": "n9470",
+    "end": "2026-09-23T13:30",
+    "id": "n5333",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-09-23T13:00",
+    "text": "On site"
+  },
+  {
+    "about": "n6730",
+    "contact": "c3",
+    "id": "n4269",
+    "kind": "message",
+    "start": "2026-09-06T14:10",
+    "text": "I have us down for 14:30 on 05 September 2026. The agenda is in your inbox."
+  },
+  {
+    "contact": "c2",
+    "end": "2026-09-17T10:30",
+    "id": "n7828",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-17T10:00",
+    "text": "Departmental briefing"
+  },
+  {
+    "contact": "c2",
+    "end": "2026-09-24T10:30",
+    "id": "n5707",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-24T10:00",
+    "text": "Reading circle"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-09-14T13:40",
+    "id": "n1051",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-14T13:10",
+    "text": "Departmental briefing"
+  },
+  {
+    "about": "n5093",
+    "contact": "c3",
+    "id": "n2049",
+    "kind": "message",
+    "start": "2026-09-19T09:40",
+    "text": "The person you will speak to is Claire. Save the notes for later."
+  },
+  {
+    "contact": "c3",
+    "end": "2026-09-23T16:30",
+    "id": "n9808",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-23T16:00",
+    "text": "Language practice"
+  },
+  {
+    "about": "n3534",
+    "contact": "c2",
+    "id": "n3161",
+    "kind": "message",
+    "start": "2026-09-07T10:10",
+    "text": "I have us down for 10:30 on 10 September 2026. The agenda is in your inbox."
+  },
+  {
+    "about": "n4533",
+    "contact": "c1",
+    "id": "n2687",
+    "kind": "message",
+    "start": "2026-09-21T11:10",
+    "text": "Léo here. I have set aside time for our session."
+  },
+  {
+    "about": "n1753",
+    "contact": "c1",
+    "id": "n4325",
+    "kind": "message",
+    "start": "2026-09-13T13:10",
+    "text": "See you on campus at 14:30 on 2026-09-14. Please take the notes along."
+  },
+  {
+    "about": "n1591",
+    "end": "2026-09-09T14:30",
+    "id": "n2834",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-09-09T14:00",
+    "text": "On site"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-09-23T13:30",
+    "id": "n9470",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-09-23T13:00",
+    "text": "Reading circle"
+  },
+  {
+    "contact": "c2",
+    "end": "2026-09-10T11:00",
+    "id": "n3534",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-10T10:30",
+    "text": "Poster feedback"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-09-15T13:30",
+    "id": "n6493",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-15T13:00",
+    "text": "Project update"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-09-25T15:00",
+    "id": "n6280",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-25T14:30",
+    "text": "Reading circle"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-09-21T10:30",
+    "id": "n5093",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-09-21T10:00",
+    "text": "Poster feedback"
+  },
+  {
+    "about": "n6493",
+    "contact": "c1",
+    "id": "n6261",
+    "kind": "message",
+    "start": "2026-09-13T12:40",
+    "text": "The laboratory is one option for logging in to the virtual meeting. Have the slides available."
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "content": "{\"texts\":{\"e0\":\"Invitation to Client Onboarding Call\",\"e1\":\"Invitation to Sales Pipeline Review (Google Meet)\",\"e2\":\"Invitation to Regional Team Sync\",\"e3\":\"Invitation to Quarterly Business Review (Google Meet)\",\"e4\":\"Invitation to Weekly Sales Pipeline Review\",\"e5\":\"Invitation to Weekly Sales Pipeline Review\",\"e6\":\"Invitation to Weekly Sales Pipeline Review\",\"e7\":\"Invitation to Monthly Business Review (Webex)\",\"me0\":\"Invitation to Client Onboarding Call\",\"me1\":\"Invitation to Sales Pipeline Review (Google Meet)\",\"me2\":\"Invitation to Regional Team Sync\",\"me4\":\"Invitation to Weekly Sales Pipeline Review\",\"me5\":\"Invitation to Weekly Sales Pipeline Review\",\"me6\":\"Invitation to Weekly Sales Pipeline Review\",\"me7\":\"Invitation to Monthly Business Review (Webex)\",\"mreview\":\"Invitation to Project review\"}}",
+  "input_tokens": 2306,
+  "model": "qwen3:14b",
+  "output_tokens": 187
+}

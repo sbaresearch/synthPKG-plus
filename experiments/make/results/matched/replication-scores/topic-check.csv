@@ -1,0 +1,144 @@
+history,stage,id,event,title,place,ward_round,project_review,online,message
+FR-healthcare_worker_P_01,structural,m1b,w1a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,structural,m1c,w2a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,structural,m1d,w3a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,structural,m1e,w4a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,structural,m03_a1m3x,m03_m3a1,ward round,office,1,0,0,Invite Ward Round
+FR-healthcare_worker_P_01,revised,m1b,w1a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,revised,m1c,w2a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,revised,m1d,w3a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,revised,m1e,w4a,ward round,office,1,0,0,Inv: ward round
+FR-healthcare_worker_P_01,revised,m03_a1m3x,m03_m3a1,ward round,office,1,0,0,Invite Ward Round
+FR-healthcare_worker_S_01,structural,me3,e3,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me7,e7,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me11,e11,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me15,e15,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me17,e17,staff meeting,office,0,0,1,Invitation for the staff meeting with Léa on 2026-02-04 at 10:15 online.
+FR-healthcare_worker_S_01,structural,me22,e22,ward round,office,1,0,0,Invitation for the ward round with Léa on 2026-02-12 at 17:45 at the office.
+FR-healthcare_worker_S_01,structural,me26,e26,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-20 at 15:30 at the office.
+FR-healthcare_worker_S_01,structural,me30,e30,ward round,office,1,0,0,Invitation for the ward round with Léa on 2026-03-10 at 16:45 at the office.
+FR-healthcare_worker_S_01,structural,me35,e35,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-05 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me36,e36,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-12 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me37,e37,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-03-30 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me38,e38,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-06 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me39,e39,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-13 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me40,e40,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-20 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me41,e41,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-27 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me42,e42,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-03 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me43,e43,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-10 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me44,e44,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-17 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me45,e45,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-24 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me46,e46,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-03-10 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me47,e47,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-19 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me48,e48,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-03-17 at 08:00 at the office.
+FR-healthcare_worker_S_01,structural,me49,e49,ward round,office,1,0,1,"Invitation to the ward round on 24 March 2026 at 08:00, online."
+FR-healthcare_worker_S_01,structural,me50,e50,ward round,office,1,0,1,"Invitation to the ward round on 31 March 2026 at 08:00, online."
+FR-healthcare_worker_S_01,structural,me51,e51,ward round,office,1,0,0,"Invitation to the ward round on 7 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me52,e52,ward round,office,1,0,0,"Invitation to the ward round on 14 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me53,e53,ward round,office,1,0,0,"Invitation to the ward round on 21 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me54,e54,ward round,office,1,0,0,"Invitation to the ward round on 28 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me55,e55,ward round,office,1,0,0,"Invitation to the ward round on 4 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me56,e56,ward round,office,1,0,0,"Invitation to the ward round on 11 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me57,e57,ward round,office,1,0,0,"Invitation to the ward round on 18 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me58,e58,ward round,office,1,0,0,"Invitation to the ward round on 26 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me59,e59,ward round,office,1,0,0,"Invitation to the ward round on 25 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me60,e60,ward round,office,1,0,0,"Invitation to the ward round on 4 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me61,e61,ward round,office,1,0,0,"Invitation to the ward round on 11 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me62,e62,ward round,office,1,0,0,"Invitation to the ward round on 18 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me63,e63,ward round,office,1,0,0,"Invitation to the ward round on 25 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me64,e64,ward round,office,0,1,0,"Invitation to the project review on 8 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me65,e65,ward round,office,0,1,0,"Invitation to the project review on 15 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me66,e66,ward round,office,0,1,0,"Invitation to the project review on 22 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me67,e67,ward round,office,0,1,0,"Invitation to the project review on 29 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me68,e68,ward round,office,0,1,0,"Invitation to the project review on 5 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me69,e69,ward round,office,0,1,0,"Invitation to the project review on 2 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me70,e70,ward round,office,0,1,0,"Invitation to the project review on 12 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me71,e71,ward round,office,0,1,0,"Invitation to the project review on 19 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me72,e72,ward round,office,0,1,0,"Invitation to the project review on 26 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me73,e73,ward round,office,0,1,0,"Invitation to the project review on 5 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me74,e74,ward round,office,0,1,0,"Invitation to the project review on 12 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me75,e75,ward round,office,0,1,0,"Invitation to the project review on 19 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me76,e76,ward round,office,0,1,0,"Invitation to the project review on 26 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me77,e77,ward round,office,0,1,0,"Invitation to the project review on 2 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me78,e78,ward round,office,0,1,0,"Invitation to the project review on 9 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me79,e79,ward round,office,0,1,0,"Invitation to the project review on 16 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me80,e80,ward round,office,0,1,0,"Invitation to the project review on 9 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,structural,me81,e81,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me82,e82,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me83,e83,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me84,e84,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me85,e85,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me86,e86,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me87,e87,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me88,e88,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me89,e89,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me91,e91,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me102,e102,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me105,e105,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,structural,me106,e106,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me3,e3,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me7,e7,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me11,e11,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me15,e15,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me22,e22,ward round,office,1,0,0,Invitation for the ward round with Léa on 2026-02-12 at 17:45 at the office.
+FR-healthcare_worker_S_01,revised,me26,e26,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-20 at 15:30 at the office.
+FR-healthcare_worker_S_01,revised,me30,e30,ward round,office,1,0,0,Invitation for the ward round with Léa on 2026-03-10 at 16:45 at the office.
+FR-healthcare_worker_S_01,revised,me35,e35,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-05 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me36,e36,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-12 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me37,e37,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-03-30 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me38,e38,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-06 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me39,e39,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-13 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me40,e40,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-20 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me41,e41,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-01-27 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me42,e42,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-03 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me43,e43,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-10 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me44,e44,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-17 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me45,e45,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-02-24 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me46,e46,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-03-10 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me47,e47,ward round,office,1,0,0,Invitation for the ward round with Camille on 2026-01-19 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me48,e48,ward round,office,1,0,0,Invitation for the ward round with Louis on 2026-03-17 at 08:00 at the office.
+FR-healthcare_worker_S_01,revised,me49,e49,ward round,office,1,0,0,"Invitation to the ward round on 24 March 2026 at 08:00, office."
+FR-healthcare_worker_S_01,revised,me50,e50,ward round,office,1,0,0,"Invitation to the ward round on 31 March 2026 at 08:00, office."
+FR-healthcare_worker_S_01,revised,me51,e51,ward round,office,1,0,0,"Invitation to the ward round on 7 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me52,e52,ward round,office,1,0,0,"Invitation to the ward round on 14 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me53,e53,ward round,office,1,0,0,"Invitation to the ward round on 21 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me54,e54,ward round,office,1,0,0,"Invitation to the ward round on 28 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me55,e55,ward round,office,1,0,0,"Invitation to the ward round on 4 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me56,e56,ward round,office,1,0,0,"Invitation to the ward round on 11 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me57,e57,ward round,office,1,0,0,"Invitation to Léa to the ward round on 18 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me58,e58,ward round,office,1,0,0,"Invitation to the ward round on 26 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me59,e59,ward round,office,1,0,0,"Invitation to the ward round on 25 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me60,e60,ward round,office,1,0,0,"Invitation to the ward round on 4 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me61,e61,ward round,office,1,0,0,"Invitation to the ward round on 11 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me62,e62,ward round,office,1,0,0,"Invitation to the ward round on 18 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me63,e63,ward round,office,1,0,0,"Invitation to the ward round on 25 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me64,e64,ward round,office,1,0,0,"Ward Round with Camille on 8 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me65,e65,ward round,office,1,0,0,"Invitation to the Ward Round on 15 January 2026 at 08:00, in the office with Camille."
+FR-healthcare_worker_S_01,revised,me66,e66,ward round,office,1,0,0,"Invitation to the Ward Round on 22 January 2026 at 08:00, in the office with Camille."
+FR-healthcare_worker_S_01,revised,me67,e67,ward round,office,1,0,0,"Invitation to the Ward Round on 29 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me68,e68,ward round,office,1,0,0,"Invitation to the Ward Round on 5 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me69,e69,ward round,office,1,0,0,"Invitation to the Ward Round on 2 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me70,e70,ward round,office,1,0,0,"Invitation to the Ward Round on 12 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me71,e71,ward round,office,1,0,0,"Invitation to Ward Round on 19 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me72,e72,ward round,office,1,0,0,"Invitation to the Ward Round on 26 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me73,e73,ward round,office,1,0,0,"Invitation to the Ward Round on 5 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me74,e74,ward round,office,1,0,0,"Invitation to the Ward Round on 12 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me75,e75,ward round,office,1,0,0,"Invitation to the ward round on 19 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me76,e76,ward round,office,1,0,0,"Invitation to the ward round on 26 March 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me77,e77,ward round,office,1,0,0,"Ward Round with Léa on 2 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me78,e78,ward round,office,1,0,0,"Ward Round with Léa on 9 January 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me79,e79,ward round,office,1,0,0,"Invitation to the Ward Round on 16 January 2026 at 08:00, in the office with Léa."
+FR-healthcare_worker_S_01,revised,me80,e80,ward round,office,1,0,0,"Invitation to the Ward Round on 9 February 2026 at 08:00, in the office."
+FR-healthcare_worker_S_01,revised,me81,e81,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me82,e82,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me83,e83,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me84,e84,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me85,e85,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me86,e86,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me87,e87,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me88,e88,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me89,e89,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me91,e91,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me102,e102,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me105,e105,ward round,office,1,0,0,Invitation to Ward Round
+FR-healthcare_worker_S_01,revised,me106,e106,ward round,office,1,0,0,Invitation to Ward Round

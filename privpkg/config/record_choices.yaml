@@ -1,0 +1,92 @@
+# Optional content catalogue for dated histories. General simulation assumptions,
+# not reference frequencies. The original profile sampler and schedules are unchanged.
+# A detail may be absent, and a recorded choice may be unrelated to a preference.
+detail_probability: {event: 0.65, visit: 0.15, transaction: 0.20, order: 0.55}
+preference_probability: 0.60
+events:
+  Dinner: meals
+  Family dinner: meals
+  Cinema night: films
+  Concert evening: music
+  Book club: books
+  Book Club: books
+  Library visit: books
+visits: {restaurant: meals}
+purchases:
+  grocery: groceries
+  organic_food: groceries
+  books: books
+  music: music
+  entertainment: films
+# Category alone does not distinguish cinema from a pub or a game store.
+seller_filter:
+  entertainment: '(?i)cinema|kino|cineplexx|megaplex'
+  books: '(?i)bookshop|buchhandlung|thalia(?! kinder)|morawa|weltbild|tyrolia|bücher|amazon|audible'
+# The rows below describe menu choices and products, not a customer's diagnosis,
+# religious affiliation or diet. Empty preference sets mean no positive bias.
+food:
+  - topic: pulses
+    meal: [Chickpea salad, Lentil stew, White bean soup]
+    item: [Chickpeas, Red lentils, Dried white beans]
+    favoured: [vegan, vegetarian, diabetic, halal, kosher]
+  - topic: rice
+    meal: [Vegetable rice bowl, Mushroom rice, Rice with roasted peppers]
+    item: [Brown rice, Basmati rice, Risotto rice]
+    favoured: [gluten-free]
+  - topic: fresh vegetables
+    meal: [Garden salad, Herb-roasted vegetables, Tomato and cucumber salad]
+    item: [Fresh tomatoes, Courgettes, Salad greens]
+    favoured: [low-sodium, vegetarian, diabetic, vegan]
+  - topic: unsalted nuts
+    meal: [Salad with unsalted walnuts, Rice bowl with unsalted cashews]
+    item: [Unsalted almonds, Unsalted cashews, Unsalted walnuts]
+    favoured: [low-sodium]
+  - topic: maize
+    meal: [Polenta with mushrooms, Corn tortillas with beans]
+    item: [Polenta, Corn tortillas]
+    favoured: [gluten-free]
+  - topic: tofu
+    meal: [Tofu stir-fry, Sesame tofu bowl]
+    item: [Firm tofu, Silken tofu]
+    favoured: [vegan]
+  - topic: cheese
+    meal: [Cheese omelette, Tomato and mozzarella salad]
+    item: [Mozzarella, Cottage cheese]
+    favoured: [vegetarian]
+    exclude: [vegan, low-sodium, kosher]
+  - topic: poultry
+    meal: [Grilled chicken with vegetables, Chicken and rice]
+    item: [Chicken breast, Turkey fillet]
+    favoured: []
+    exclude: [vegetarian, vegan, kosher, halal]
+  - topic: whole grains
+    meal: [Barley and vegetable stew, Wholemeal pasta with tomatoes]
+    item: [Wholemeal pasta, Pearl barley]
+    favoured: [diabetic]
+    exclude: [gluten-free]
+# Topics describe the content selected, regardless of what motivated it.
+media:
+  music:
+    jazz: [Jazz quartet, Swing ensemble]
+    classical music: [String quartet, Chamber orchestra]
+    indie music: [Indie band, Indie singer-songwriter]
+    world music: [Afrobeat ensemble, Latin American folk group]
+    ambient music: [Ambient electronic set, Ambient soundscapes]
+    lo-fi music: [Lo-fi instrumental set, Lo-fi beats]
+    hip-hop music: [Hip-hop collective, Hip-hop set]
+    pop music: [Pop duo, Pop band]
+    rock music: [Rock band, Acoustic rock set]
+  films:
+    documentary films: [Nature documentary, Historical documentary]
+    travel documentaries: [Travel documentary, Documentary on rail journeys]
+    international films: [International film programme, Foreign-language drama]
+    action films: [Action feature, Adventure film]
+    comedy: [Comedy feature, Romantic comedy]
+  books:
+    non-fiction books: [Science essay collection, Narrative history]
+    business books: [Book on entrepreneurship, Management handbook]
+    sci-fi novels: [Space opera novel, Science fiction anthology]
+    fantasy novels: [Epic fantasy novel, Fantasy anthology]
+    thriller novels: [Crime thriller, Mystery novel]
+    biography books: [Musician biography, Historical biography]
+    contemporary fiction: [Short story collection, Contemporary novel]

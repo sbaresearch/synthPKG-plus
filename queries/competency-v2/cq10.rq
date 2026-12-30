@@ -1,0 +1,22 @@
+# Test query 10: When courses overlap, which course and invitation correspond to each tutorial?
+# Graphs read: observed_pkg. Bind ?persona through initBindings.
+# Applicable when: the person is enrolled in a course with tutorials.
+# Reference: enrolments, tutorial assignments and invitation threads.
+PREFIX synthpkg: <https://w3id.org/synthpkg/>
+PREFIX graph: <https://w3id.org/synthpkg/graph/>
+PREFIX schema: <https://schema.org/>
+PREFIX sioc: <http://rdfs.org/sioc/ns#>
+
+SELECT ?persona ?date ?tutorial ?study ?invitation ?otherStudy ?enrolled ?provider WHERE {
+  GRAPH graph:observed_pkg {
+    ?tutorial a synthpkg:RequiredTutorial ; synthpkg:duringStudy ?study ; schema:startDate ?date .
+    ?study synthpkg:owner ?persona ; schema:startDate ?enrolled ; schema:provider ?provider .
+    OPTIONAL { ?invitation a sioc:Thread ; schema:about ?tutorial }
+    OPTIONAL {
+      ?otherStudy a synthpkg:EducationPhase ; synthpkg:owner ?persona ; schema:startDate ?start .
+      OPTIONAL { ?otherStudy schema:endDate ?end }
+      FILTER (?otherStudy != ?study && ?start <= ?date && (!BOUND(?end) || ?date <= ?end))
+    }
+  }
+}
+ORDER BY ?persona ?date ?tutorial ?invitation ?otherStudy

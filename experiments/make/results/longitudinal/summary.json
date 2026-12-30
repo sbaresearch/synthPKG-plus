@@ -1,0 +1,1825 @@
+{
+  "final_audit_checks": {
+    "all_months_calendar": 6,
+    "all_months_threads": 6,
+    "all_months_transactions": 6,
+    "all_months_visits": 6,
+    "arrival_when_active": 2662,
+    "bill_dwelling": 864,
+    "commute_arrival": 2662,
+    "commute_destination": 2662,
+    "commute_home": 2662,
+    "direct_journey": 1666,
+    "housing_months": 18,
+    "in_person_visit": 4637,
+    "income": 227,
+    "income_months": 18,
+    "local_shopping": 2526,
+    "meeting_mail": 348,
+    "meeting_period": 2578,
+    "meeting_workplace": 1207,
+    "mention_source": 8774,
+    "new_team_attendee": 1364,
+    "one_locality": 163,
+    "one_place_name": 227,
+    "phase_count": 6,
+    "phase_dates": 18,
+    "phase_sources": 18,
+    "record_in_window": 85690,
+    "reference_resolves": 231690,
+    "scheduled_overlap": 5613,
+    "tenure": 216,
+    "transition_set": 6,
+    "transition_target": 12
+  },
+  "final_record_counts": {
+    "bills": 864,
+    "calendar": 5721,
+    "calls": 4423,
+    "derived_commutes": 2662,
+    "documents": 74,
+    "medical": 52,
+    "observations": 22351,
+    "orders": 644,
+    "scheduled": 5619,
+    "threads": 9207,
+    "transactions": 8320,
+    "trips": 19,
+    "visits": 31405
+  },
+  "profiles": [
+    {
+      "contexts": [
+        {
+          "city": "Graz",
+          "employer": "Graz University of Technology",
+          "home": "Graz",
+          "income_tier": "medium_high",
+          "job": "Senior Researcher",
+          "kind": "initial",
+          "minutes": 22,
+          "start": "2024-01-01",
+          "template": "academic_researcher",
+          "tenure": "rental",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Graz",
+          "employer": "University of Graz",
+          "home": "Graz",
+          "income_tier": "high",
+          "job": "Research Group Leader",
+          "kind": "job_change",
+          "minutes": 22,
+          "start": "2025-02-01",
+          "template": "academic_researcher",
+          "tenure": "rental",
+          "work_mode": "onsite"
+        },
+        {
+          "city": "Graz",
+          "employer": "University of Graz",
+          "home": "Gratkorn",
+          "income_tier": "high",
+          "job": "Research Group Leader",
+          "kind": "move",
+          "minutes": 39,
+          "start": "2026-03-01",
+          "template": "academic_researcher",
+          "tenure": "owned",
+          "work_mode": "onsite"
+        }
+      ],
+      "country": "AT",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 0,
+          "observed": 108374,
+          "quads": 115540,
+          "sha256": "7edd3772612c161ad039765875b7931f087a404a7f8ad447edfc80727041cdb7"
+        },
+        "history": {
+          "crossing_threads": 0,
+          "observed": 108559,
+          "quads": 115793,
+          "sha256": "708c36eb801852194c6b80a9987ae13b9c8969029ce438012bbd8c69263247e5"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 101252,
+          "quads": 107946,
+          "sha256": "d68c2b8a95d275854f5d4187cce41a3305f1a0b1b468eabd69ebddeffd7bc6b2"
+        }
+      },
+      "id": "long01",
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 35,
+        "documents": 16,
+        "orders": 28,
+        "threads": 36,
+        "transactions": 36,
+        "trips": 4,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2025-02-01",
+            "job_change",
+            {
+              "employer": "University of Graz",
+              "job_title": "Research Group Leader",
+              "mode": "onsite",
+              "tier": "high"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 5000,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 13,
+          "start": "2025-02-01",
+          "stop_exclusive": "2026-03-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 23,
+              "control": 23,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 69,
+              "control": 69,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              117,
+              185
+            ],
+            "direct_minutes_median": [
+              22.0,
+              22.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              21,
+              21
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              142,
+              142
+            ],
+            "rent_median": [
+              1150.0,
+              1150.0
+            ],
+            "salary_median": [
+              3421.6,
+              4704.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              96,
+              96
+            ],
+            "work_email": [
+              145,
+              143
+            ],
+            "work_in_person": [
+              1,
+              69
+            ],
+            "work_virtual": [
+              95,
+              27
+            ]
+          }
+        },
+        {
+          "change": [
+            "2026-03-01",
+            "move",
+            {
+              "home": "Gratkorn",
+              "minutes": 39,
+              "tenure": "owned"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 10186,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 10,
+          "start": "2026-03-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 12,
+              "control": 12,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              132,
+              132
+            ],
+            "direct_minutes_median": [
+              22.0,
+              39.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              500.0
+            ],
+            "meeting_threads": [
+              18,
+              18
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              62,
+              62
+            ],
+            "rent_median": [
+              1150.0,
+              null
+            ],
+            "salary_median": [
+              4704.0,
+              4704.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              114,
+              114
+            ],
+            "work_email": [
+              133,
+              137
+            ],
+            "work_in_person": [
+              77,
+              77
+            ],
+            "work_virtual": [
+              37,
+              37
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 736,
+        "calls": 499,
+        "derived_commutes": 429,
+        "documents": 17,
+        "medical": 8,
+        "observations": 3775,
+        "orders": 150,
+        "scheduled": 718,
+        "threads": 947,
+        "transactions": 2000,
+        "trips": 4,
+        "visits": 4933
+      },
+      "seed": 1379501777
+    },
+    {
+      "contexts": [
+        {
+          "city": "Berlin",
+          "employer": "Charité Berlin",
+          "home": "Berlin",
+          "income_tier": "medium",
+          "job": "Medizinisch-technische Assistenz",
+          "kind": "initial",
+          "minutes": 28,
+          "start": "2024-01-01",
+          "template": "healthcare_worker",
+          "tenure": "rental",
+          "work_mode": "onsite"
+        },
+        {
+          "city": "Berlin",
+          "employer": "Charité Berlin",
+          "home": "Potsdam",
+          "income_tier": "medium",
+          "job": "Medizinisch-technische Assistenz",
+          "kind": "move",
+          "minutes": 56,
+          "start": "2024-11-01",
+          "template": "healthcare_worker",
+          "tenure": "owned",
+          "work_mode": "onsite"
+        },
+        {
+          "city": "Berlin",
+          "employer": "",
+          "home": "Potsdam",
+          "income_tier": "medium_low",
+          "job": "Retired",
+          "kind": "retire",
+          "minutes": 56,
+          "start": "2026-07-01",
+          "template": "retiree",
+          "tenure": "owned",
+          "work_mode": null
+        }
+      ],
+      "country": "DE",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 0,
+          "observed": 111634,
+          "quads": 117965,
+          "sha256": "3fc4fce0529954109398cfe3e7b875ca8caaa62c998ef8c4842f867b1126d004"
+        },
+        "history": {
+          "crossing_threads": 1,
+          "observed": 106959,
+          "quads": 113208,
+          "sha256": "a817314cebd5879a9374bcdcce5095f6533372d006586a84bdac87f0e8bf926e"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 111363,
+          "quads": 117687,
+          "sha256": "2f2640cb046a0a5942d54a7c1f926818747dd6894c702f7da1e55dd0fa565381"
+        }
+      },
+      "id": "long02",
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 34,
+        "documents": 11,
+        "orders": 27,
+        "threads": 36,
+        "transactions": 36,
+        "trips": 3,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2024-11-01",
+            "move",
+            {
+              "home": "Potsdam",
+              "minutes": 56,
+              "tenure": "owned"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 4273,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 20,
+          "start": "2024-11-01",
+          "stop_exclusive": "2026-07-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 29,
+              "control": 29,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              327,
+              327
+            ],
+            "direct_minutes_median": [
+              28.0,
+              56.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              320.0
+            ],
+            "meeting_threads": [
+              30,
+              30
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              301,
+              301
+            ],
+            "rent_median": [
+              1050.0,
+              null
+            ],
+            "salary_median": [
+              2940.0,
+              2940.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              167,
+              167
+            ],
+            "work_email": [
+              164,
+              165
+            ],
+            "work_in_person": [
+              167,
+              167
+            ],
+            "work_virtual": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "change": [
+            "2026-07-01",
+            "retire",
+            {
+              "tier": "medium_low"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 12310,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 6,
+          "start": "2026-07-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 6,
+              "control": 6,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 18,
+              "control": 18,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              101,
+              0
+            ],
+            "direct_minutes_median": [
+              56.0,
+              null
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              320.0,
+              320.0
+            ],
+            "meeting_threads": [
+              12,
+              0
+            ],
+            "pension_median": [
+              null,
+              1900.0
+            ],
+            "personal": [
+              57,
+              117
+            ],
+            "rent_median": [
+              null,
+              null
+            ],
+            "salary_median": [
+              2940.0,
+              null
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              65,
+              0
+            ],
+            "work_email": [
+              61,
+              0
+            ],
+            "work_in_person": [
+              63,
+              0
+            ],
+            "work_virtual": [
+              2,
+              0
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 856,
+        "calls": 719,
+        "derived_commutes": 499,
+        "documents": 13,
+        "medical": 16,
+        "observations": 3775,
+        "orders": 149,
+        "scheduled": 832,
+        "threads": 657,
+        "transactions": 1386,
+        "trips": 3,
+        "visits": 5564
+      },
+      "seed": 1871906608
+    },
+    {
+      "contexts": [
+        {
+          "city": "Paris",
+          "employer": "Criteo",
+          "home": "Melun",
+          "income_tier": "medium_high",
+          "job": "Ingénieur logiciel",
+          "kind": "initial",
+          "minutes": 64,
+          "start": "2024-01-01",
+          "template": "parent_caregiver",
+          "tenure": "rental",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Paris",
+          "employer": "Criteo",
+          "home": "Paris",
+          "income_tier": "medium_high",
+          "job": "Ingénieur logiciel",
+          "kind": "move",
+          "minutes": 23,
+          "start": "2025-04-01",
+          "template": "parent_caregiver",
+          "tenure": "owned",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Paris",
+          "employer": "Doctolib",
+          "home": "Paris",
+          "income_tier": "high",
+          "job": "Responsable technique",
+          "kind": "job_change",
+          "minutes": 23,
+          "start": "2026-01-01",
+          "template": "parent_caregiver",
+          "tenure": "owned",
+          "work_mode": "onsite"
+        }
+      ],
+      "country": "FR",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 0,
+          "observed": 126536,
+          "quads": 142454,
+          "sha256": "c41e30864429cfc96b457fd86a2d9172838b643ae6b138cb0145ad77b183f61c"
+        },
+        "history": {
+          "crossing_threads": 4,
+          "observed": 128404,
+          "quads": 144314,
+          "sha256": "e081ffefa300e275d826a7436c88e8cb3cd6c2c84eba833a91ae14ce7bc4da05"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 123267,
+          "quads": 139783,
+          "sha256": "1ceedb6c47b80f5f912ea6e36d7b6445632d52c20fc4d67e23f2deed15bd61d1"
+        }
+      },
+      "id": "long03",
+      "illustrative_morning": {
+        "history": [
+          [
+            "2025-04-02T08:00:00",
+            "School Drop-off",
+            "Paris School"
+          ],
+          [
+            "2025-04-02T09:27:00",
+            "commute_depart",
+            "Paris School"
+          ],
+          [
+            "2025-04-02T09:50:00",
+            "commute_arrive",
+            "Criteo"
+          ],
+          [
+            "2025-04-02T10:00:00",
+            "Weekly Team Sync",
+            "Criteo"
+          ]
+        ],
+        "unchanged": [
+          [
+            "2025-04-02T08:00:00",
+            "School Drop-off",
+            "Melun School"
+          ],
+          [
+            "2025-04-02T08:46:00",
+            "commute_depart",
+            "Melun School"
+          ],
+          [
+            "2025-04-02T09:50:00",
+            "commute_arrive",
+            "Criteo"
+          ],
+          [
+            "2025-04-02T10:00:00",
+            "Weekly Team Sync",
+            "Criteo"
+          ]
+        ]
+      },
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 35,
+        "documents": 10,
+        "orders": 20,
+        "threads": 36,
+        "transactions": 36,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2025-04-01",
+            "move",
+            {
+              "home": "Paris",
+              "minutes": 23,
+              "tenure": "owned"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 6727,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 9,
+          "start": "2025-04-01",
+          "stop_exclusive": "2026-01-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 21,
+              "control": 21,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              58,
+              110
+            ],
+            "direct_minutes_median": [
+              64.0,
+              23.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              450.0
+            ],
+            "meeting_threads": [
+              14,
+              14
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              256,
+              256
+            ],
+            "rent_median": [
+              1190.0,
+              null
+            ],
+            "salary_median": [
+              2984.8,
+              2984.8
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {
+                "Melun School": 146
+              },
+              {
+                "Paris School": 146
+              }
+            ],
+            "work": [
+              48,
+              48
+            ],
+            "work_email": [
+              273,
+              256
+            ],
+            "work_in_person": [
+              42,
+              42
+            ],
+            "work_virtual": [
+              6,
+              6
+            ]
+          }
+        },
+        {
+          "change": [
+            "2026-01-01",
+            "job_change",
+            {
+              "employer": "Doctolib",
+              "job_title": "Responsable technique",
+              "mode": "onsite",
+              "tier": "high"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 10773,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 12,
+          "start": "2026-01-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 12,
+              "control": 12,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 36,
+              "control": 36,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              140,
+              163
+            ],
+            "direct_minutes_median": [
+              23.0,
+              23.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              450.0,
+              450.0
+            ],
+            "meeting_threads": [
+              19,
+              20
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              330,
+              330
+            ],
+            "rent_median": [
+              null,
+              null
+            ],
+            "salary_median": [
+              2984.8,
+              4368.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {
+                "Paris School": 203
+              },
+              {
+                "Paris School": 203
+              }
+            ],
+            "work": [
+              93,
+              122
+            ],
+            "work_email": [
+              364,
+              352
+            ],
+            "work_in_person": [
+              66,
+              110
+            ],
+            "work_virtual": [
+              27,
+              12
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 1328,
+        "calls": 683,
+        "derived_commutes": 359,
+        "documents": 10,
+        "medical": 6,
+        "observations": 3665,
+        "orders": 53,
+        "scheduled": 1317,
+        "threads": 2116,
+        "transactions": 896,
+        "visits": 6828
+      },
+      "seed": 1586803229
+    },
+    {
+      "contexts": [
+        {
+          "city": "Klagenfurt",
+          "employer": "",
+          "home": "Klagenfurt",
+          "income_tier": "low",
+          "job": "Master's student in Computer Science",
+          "kind": "initial",
+          "minutes": 19,
+          "start": "2024-01-01",
+          "template": "student",
+          "tenure": "shared",
+          "work_mode": null
+        },
+        {
+          "city": "Klagenfurt",
+          "employer": "Bitmovin",
+          "home": "Klagenfurt",
+          "income_tier": "medium",
+          "job": "Junior Software Developer",
+          "kind": "start_job",
+          "minutes": 19,
+          "start": "2025-10-01",
+          "template": "remote_employee",
+          "tenure": "shared",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Klagenfurt",
+          "employer": "Bitmovin",
+          "home": "Velden am Wörthersee",
+          "income_tier": "medium",
+          "job": "Junior Software Developer",
+          "kind": "move",
+          "minutes": 42,
+          "start": "2026-06-01",
+          "template": "remote_employee",
+          "tenure": "rental",
+          "work_mode": "hybrid"
+        }
+      ],
+      "country": "AT",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 0,
+          "observed": 121087,
+          "quads": 130306,
+          "sha256": "0b14494ad11ba7a778e221bbff8ca8c0a4b50bbb1d0cb24ce9791b95bf2ff9e4"
+        },
+        "history": {
+          "crossing_threads": 0,
+          "observed": 121166,
+          "quads": 130392,
+          "sha256": "4df156bcdc5baea8ab17db052af5a37ff90eaa128df3864e861261868e3bef1c"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 111571,
+          "quads": 117429,
+          "sha256": "666b219a15c8a76c56c2e871fdd066abaf17ab3971edfabd9664f71447539694"
+        }
+      },
+      "id": "long04",
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 36,
+        "documents": 8,
+        "orders": 21,
+        "threads": 36,
+        "transactions": 36,
+        "trips": 3,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2025-10-01",
+            "start_job",
+            {
+              "employer": "Bitmovin",
+              "job_title": "Junior Software Developer",
+              "mode": "hybrid",
+              "sector": "tech_company",
+              "template": "remote_employee",
+              "tier": "medium"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 8736,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 8,
+          "start": "2025-10-01",
+          "stop_exclusive": "2026-06-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 15,
+              "control": 15,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 45,
+              "control": 45,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              153,
+              130
+            ],
+            "direct_minutes_median": [
+              19.0,
+              19.0
+            ],
+            "education": [
+              115,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              4,
+              8
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              70,
+              69
+            ],
+            "rent_median": [
+              290.0,
+              290.0
+            ],
+            "salary_median": [
+              null,
+              1963.5
+            ],
+            "scholarship_median": [
+              750.0,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              0,
+              226
+            ],
+            "work_email": [
+              79,
+              217
+            ],
+            "work_in_person": [
+              0,
+              144
+            ],
+            "work_virtual": [
+              0,
+              82
+            ]
+          }
+        },
+        {
+          "change": [
+            "2026-06-01",
+            "move",
+            {
+              "home": "Velden am Wörthersee",
+              "minutes": 42,
+              "tenure": "rental"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 12285,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 7,
+          "start": "2026-06-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 9,
+              "control": 9,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              130,
+              130
+            ],
+            "direct_minutes_median": [
+              19.0,
+              42.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              15,
+              15
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              7,
+              7
+            ],
+            "rent_median": [
+              290.0,
+              790.0
+            ],
+            "salary_median": [
+              1963.5,
+              1963.5
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              251,
+              251
+            ],
+            "work_email": [
+              222,
+              222
+            ],
+            "work_in_person": [
+              167,
+              167
+            ],
+            "work_virtual": [
+              84,
+              84
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 1140,
+        "calls": 730,
+        "derived_commutes": 681,
+        "documents": 11,
+        "medical": 5,
+        "observations": 3698,
+        "orders": 65,
+        "scheduled": 1127,
+        "threads": 1383,
+        "transactions": 1212,
+        "trips": 3,
+        "visits": 5761
+      },
+      "seed": 201100336
+    },
+    {
+      "contexts": [
+        {
+          "city": "Cologne",
+          "employer": "DeepL",
+          "home": "Cologne",
+          "income_tier": "medium_high",
+          "job": "Sales Manager",
+          "kind": "initial",
+          "minutes": 19,
+          "start": "2024-01-01",
+          "template": "frequent_traveler",
+          "tenure": "shared",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Cologne",
+          "employer": "Deutsche Telekom",
+          "home": "Cologne",
+          "income_tier": "high",
+          "job": "Account Director",
+          "kind": "job_change",
+          "minutes": 19,
+          "start": "2024-09-01",
+          "template": "frequent_traveler",
+          "tenure": "shared",
+          "work_mode": "onsite"
+        },
+        {
+          "city": "Cologne",
+          "employer": "Deutsche Telekom",
+          "home": "Bonn",
+          "income_tier": "high",
+          "job": "Account Director",
+          "kind": "move",
+          "minutes": 50,
+          "start": "2025-08-01",
+          "template": "frequent_traveler",
+          "tenure": "rental",
+          "work_mode": "onsite"
+        }
+      ],
+      "country": "DE",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 2,
+          "observed": 125637,
+          "quads": 136745,
+          "sha256": "e3b63ec67f86b193657b005ddd54f83749be13d236c541d9d2e86083cf04855c"
+        },
+        "history": {
+          "crossing_threads": 2,
+          "observed": 124025,
+          "quads": 135190,
+          "sha256": "095c4ed421d738c39d34299afb202bab5fd2e7f2817b7e35125143c3f3e31407"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 120512,
+          "quads": 131901,
+          "sha256": "fe407cf8bcdb2afdc889105c7efa3a3102fd711b6637768507c75795eaf43a34"
+        }
+      },
+      "id": "long05",
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 36,
+        "documents": 12,
+        "orders": 30,
+        "threads": 36,
+        "transactions": 36,
+        "trips": 7,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2024-09-01",
+            "job_change",
+            {
+              "employer": "Deutsche Telekom",
+              "job_title": "Account Director",
+              "mode": "onsite",
+              "tier": "high"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 3452,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 11,
+          "start": "2024-09-01",
+          "stop_exclusive": "2025-08-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 28,
+              "control": 28,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 84,
+              "control": 84,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              146,
+              157
+            ],
+            "direct_minutes_median": [
+              19.0,
+              19.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              19,
+              19
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              163,
+              163
+            ],
+            "rent_median": [
+              830.0,
+              830.0
+            ],
+            "salary_median": [
+              3640.0,
+              5040.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              67,
+              77
+            ],
+            "work_email": [
+              246,
+              232
+            ],
+            "work_in_person": [
+              51,
+              76
+            ],
+            "work_virtual": [
+              16,
+              1
+            ]
+          }
+        },
+        {
+          "change": [
+            "2025-08-01",
+            "move",
+            {
+              "home": "Bonn",
+              "minutes": 50,
+              "tenure": "rental"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 8485,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 17,
+          "start": "2025-08-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 17,
+              "control": 17,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              247,
+              248
+            ],
+            "direct_minutes_median": [
+              19.0,
+              50.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              28,
+              28
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              226,
+              224
+            ],
+            "rent_median": [
+              830.0,
+              1950.0
+            ],
+            "salary_median": [
+              5040.0,
+              5040.0
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              121,
+              121
+            ],
+            "work_email": [
+              355,
+              371
+            ],
+            "work_in_person": [
+              118,
+              118
+            ],
+            "work_virtual": [
+              3,
+              3
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 821,
+        "calls": 958,
+        "derived_commutes": 523,
+        "documents": 13,
+        "medical": 6,
+        "observations": 3762,
+        "orders": 126,
+        "scheduled": 803,
+        "threads": 1662,
+        "transactions": 1904,
+        "trips": 7,
+        "visits": 5417
+      },
+      "seed": 6401637
+    },
+    {
+      "contexts": [
+        {
+          "city": "Bordeaux",
+          "employer": "Accenture France",
+          "home": "Bordeaux",
+          "income_tier": "medium_high",
+          "job": "Data Scientist",
+          "kind": "initial",
+          "minutes": 24,
+          "start": "2024-01-01",
+          "template": "expat",
+          "tenure": "shared",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Bordeaux",
+          "employer": "Accenture France",
+          "home": "Mérignac",
+          "income_tier": "medium_high",
+          "job": "Data Scientist",
+          "kind": "move",
+          "minutes": 35,
+          "start": "2025-01-01",
+          "template": "expat",
+          "tenure": "rental",
+          "work_mode": "hybrid"
+        },
+        {
+          "city": "Bordeaux",
+          "employer": "Atelier Gironde",
+          "home": "Mérignac",
+          "income_tier": "medium",
+          "job": "Data Engineer",
+          "kind": "job_change",
+          "minutes": 35,
+          "start": "2025-11-01",
+          "template": "remote_employee",
+          "tenure": "rental",
+          "work_mode": "remote"
+        }
+      ],
+      "country": "FR",
+      "graphs": {
+        "first_only": {
+          "crossing_threads": 0,
+          "observed": 100220,
+          "quads": 114693,
+          "sha256": "d87ff0f2fbe289b4e2d0f342b416ca803f8239d5dc67490f8c88ba6651a6ae3a"
+        },
+        "history": {
+          "crossing_threads": 0,
+          "observed": 102876,
+          "quads": 119228,
+          "sha256": "3a148f0a3076a0787e9f73c119a47625d8a5e52894626b345bb318de8473a236"
+        },
+        "unchanged": {
+          "crossing_threads": 0,
+          "observed": 100153,
+          "quads": 114619,
+          "sha256": "b332a5dade932002dc57b95c60596f5734e1d49dbaf63d7321a2fbdcad9b7648"
+        }
+      },
+      "id": "long06",
+      "months": {
+        "bills": 36,
+        "calendar": 36,
+        "calls": 36,
+        "documents": 8,
+        "orders": 26,
+        "threads": 36,
+        "transactions": 36,
+        "trips": 2,
+        "visits": 36
+      },
+      "pairs": [
+        {
+          "change": [
+            "2025-01-01",
+            "move",
+            {
+              "home": "Mérignac",
+              "minutes": 35,
+              "tenure": "rental"
+            }
+          ],
+          "control": "unchanged",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 4346,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 10,
+          "start": "2025-01-01",
+          "stop_exclusive": "2025-11-01",
+          "unaffected_finances": {
+            "income": {
+              "added": 0,
+              "changed": 24,
+              "control": 24,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              80,
+              80
+            ],
+            "direct_minutes_median": [
+              24.0,
+              35.0
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              19,
+              19
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              79,
+              79
+            ],
+            "rent_median": [
+              900.0,
+              1190.0
+            ],
+            "salary_median": [
+              2984.8,
+              2984.8
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              67,
+              67
+            ],
+            "work_email": [
+              324,
+              324
+            ],
+            "work_in_person": [
+              1,
+              1
+            ],
+            "work_virtual": [
+              66,
+              66
+            ]
+          }
+        },
+        {
+          "change": [
+            "2025-11-01",
+            "job_change",
+            {
+              "employer": "Atelier Gironde",
+              "job_title": "Data Engineer",
+              "mode": "remote",
+              "sector": "tech_company",
+              "template": "remote_employee",
+              "tier": "medium"
+            }
+          ],
+          "control": "first_only",
+          "earlier_records": {
+            "added": 0,
+            "differing_ids": [],
+            "earlier": 7843,
+            "lost": 0,
+            "modified": 0
+          },
+          "months": 14,
+          "start": "2025-11-01",
+          "stop_exclusive": "2027-01-01",
+          "unaffected_finances": {
+            "housing": {
+              "added": 0,
+              "changed": 14,
+              "control": 14,
+              "removed": 0
+            },
+            "utilities": {
+              "added": 0,
+              "changed": 42,
+              "control": 42,
+              "removed": 0
+            }
+          },
+          "without_and_with": {
+            "commute_days": [
+              99,
+              0
+            ],
+            "direct_minutes_median": [
+              35.0,
+              null
+            ],
+            "education": [
+              0,
+              0
+            ],
+            "housing_costs_median": [
+              null,
+              null
+            ],
+            "meeting_threads": [
+              21,
+              21
+            ],
+            "pension_median": [
+              null,
+              null
+            ],
+            "personal": [
+              83,
+              70
+            ],
+            "rent_median": [
+              1190.0,
+              1190.0
+            ],
+            "salary_median": [
+              2984.8,
+              2195.2
+            ],
+            "scholarship_median": [
+              null,
+              null
+            ],
+            "school": [
+              {},
+              {}
+            ],
+            "work": [
+              106,
+              382
+            ],
+            "work_email": [
+              499,
+              466
+            ],
+            "work_in_person": [
+              2,
+              0
+            ],
+            "work_virtual": [
+              104,
+              382
+            ]
+          }
+        }
+      ],
+      "records": {
+        "bills": 144,
+        "calendar": 840,
+        "calls": 834,
+        "derived_commutes": 171,
+        "documents": 10,
+        "medical": 11,
+        "observations": 3676,
+        "orders": 101,
+        "scheduled": 822,
+        "threads": 2442,
+        "transactions": 922,
+        "trips": 2,
+        "visits": 2902
+      },
+      "seed": 683791736
+    }
+  ],
+  "totals": {
+    "conforming_graphs": 6,
+    "observed_triples": 691989,
+    "transitions_preserving_earlier_records": 12
+  },
+  "unchanged_financial_records": {
+    "housing": 98,
+    "income": 112,
+    "utilities": 294
+  }
+}

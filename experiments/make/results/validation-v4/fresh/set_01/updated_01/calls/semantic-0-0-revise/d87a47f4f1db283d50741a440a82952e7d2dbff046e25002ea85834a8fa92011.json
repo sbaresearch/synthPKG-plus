@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 68,
+    "message": {
+      "content": "{\"edits\":[{\"id\":\"n8093\",\"text\":\"Please skim the agenda. We are meeting on 15 June 2026 at 10:00.\"},{\"id\":\"n2273\",\"text\":\"You are required online for the video discussion. Have the slides ready.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 444
+  }
+}

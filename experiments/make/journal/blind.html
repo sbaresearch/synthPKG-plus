@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Personal records • Independent review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px;max-width:880px;background:#f4f6f7;color:#163244;font:16px/1.45 system-ui}h1{font-size:26px;margin:6px 0} h2{font-size:19px;margin:0} header,section,footer{margin:12px 0;padding:20px;background:white;border-radius:12px;border:1px solid #d5dfe6}article{padding:10px 0;border-top:1px solid #dae2e8}small,aside{color:#426073;display:block}article p{margin:5px 0}label{display:block;font-weight:600;margin:12px 0 4px}select,textarea,button{padding:10px;font:inherit;border:1px solid #8093a1;border-radius:7px;background:white;color:#163244}select,textarea{width:100%}button{cursor:pointer}button:disabled{opacity:.42;cursor:default}#next,#download{background:#086a67;color:white}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}progress{width:100%;accent-color:#086a67}#details{margin:10px 0 15px}#reason{min-height:75px}
+</style><header><small>PERSONAL RECORDS · INDEPENDENT REVIEW</small><h1>Do these records fit together?</h1>
+<p>Read each case independently. All records concern a fictional calendar owner. Each shared meeting has one counterpart. In this study, that person sends the associated invitations. A message can arrive well before the event. The time shown on a message is its sending time.</p>
+<details><summary>How to rate a case</summary>
+<p>For consistency, look for conflicting facts or a missing connection needed to understand the activity. For plausibility, judge whether the activities make sense in context. An unusual routine may be plausible. Choose “Unclear” when evidence is insufficient. Support your judgment with record numbers. Similar cases can recur. Please work independently and avoid comparing answers with the other reviewer.</p>
+<p>The form works offline. Your browser may keep a local draft. Leave this tab open until you have saved the completed review. Send only the downloaded answers to the coordinator.</p></details>
+</header><section><small id="count"></small><progress id="done"></progress><h2 id="profile"></h2><div id="details"></div>
+<label for="consistent">Are the records internally consistent?</label><select id="consistent"><option value="">Select</option><option value="yes">Yes</option><option value="no">No</option><option value="unclear">Unclear</option></select>
+<label for="plausible">How plausible is the activity or sequence?</label><select id="plausible"><option value="">Select</option><option value="1">1 · Clearly implausible</option><option value="2">2 · Somewhat implausible</option><option value="3">3 · Neither plausible nor implausible</option><option value="4">4 · Somewhat plausible</option><option value="5">5 · Clearly plausible</option><option value="unclear">Unclear</option></select>
+<label for="reason">Which records support your judgment, and why?</label><textarea id="reason"></textarea><nav><button id="back">Previous</button><button id="next">Next</button><button id="gap">First unanswered</button><button id="download" disabled>Save completed review</button></nav><aside id="status"></aside></section>
+<script>
+const data=__PAYLOAD__, $=x=>document.getElementById(x), fields=['consistent','plausible','reason'],items=data.items,storeKey='pkg-v3-'+data.person+'-'+items[0].id;
+let answers={},i=0;
+try{answers=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch{}
+function complete(item){return fields.every(k=>answers[item.id]?.[k]?.trim())}
+function update(){const n=items.filter(complete).length;$('count').textContent='Reviewer '+data.person+' · Case '+(i+1)+' of '+items.length+' · '+items[i].id+' · '+n+' complete';$('done').max=items.length;$('done').value=n;$('download').disabled=n!==items.length;$('back').disabled=i===0;$('next').disabled=i===items.length-1}
+function show(index){i=index;const item=items[i];$('profile').textContent=item.profile;$('details').replaceChildren();for(const r of item.records){let el=document.createElement('article');for(const [tag,value] of [['strong',r.code+' · '+r.kind],['small',r.facts],['p',r.text]]){let x=document.createElement(tag);x.textContent=value;el.append(x)}$('details').append(el)}
+for(const k of fields)$(k).value=answers[item.id]?.[k]||'';update()}
+for(const k of fields)$(k).oninput=()=>{answers[items[i].id]=Object.fromEntries(fields.map(x=>[x,$(x).value]));try{localStorage.setItem(storeKey,JSON.stringify(answers))}catch{$('status').textContent='Draft storage is unavailable. Keep this page open.'}update()};
+function go(index){show(index);$('count').scrollIntoView()}
+$('back').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);$('gap').onclick=()=>{let idx=items.findIndex(v=>!complete(v));if(idx>=0)go(idx)};
+$('download').onclick=()=>{if(!items.every(complete))return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({person:data.person,answers},null,2)],{type:'application/json'}));a.download='review-'+data.person+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};show(0);
+</script></html>

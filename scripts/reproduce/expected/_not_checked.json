@@ -1,0 +1,154 @@
+[
+ {
+  "id": "E3-205",
+  "reason": "class c"
+ },
+ {
+  "id": "E4-001",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-003",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-005",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-007",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-009",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-010",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-022",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-025",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-028",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-031",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-045",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E6-019",
+  "reason": "class c"
+ },
+ {
+  "id": "E12-001",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-002",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-003",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-004",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-005",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-006",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-007",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-008",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-009",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-010",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-011",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-012",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-013",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-014",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-015",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-016",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-017",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-018",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E4-054",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-055",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-056",
+  "reason": "timing (reported only)"
+ },
+ {
+  "id": "E4-057",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E4-058",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-019",
+  "reason": "out_of_scope"
+ },
+ {
+  "id": "E12-020",
+  "reason": "out_of_scope"
+ }
+]

@@ -1,0 +1,287 @@
+{
+ "E11-001": {
+  "value": "3.60",
+  "precision": "2 d.p.",
+  "text": "Austria / Survey: mean nights abroad minus domestic"
+ },
+ "E11-002": {
+  "value": "0.81",
+  "precision": "2 d.p.",
+  "text": "Austria / Original: mean nights abroad minus domestic"
+ },
+ "E11-003": {
+  "value": "0.49",
+  "precision": "2 d.p.",
+  "text": "Austria / Shuffled: mean nights abroad minus domestic"
+ },
+ "E11-004": {
+  "value": "3.47",
+  "precision": "2 d.p.",
+  "text": "Austria / Simpler rule: mean nights abroad minus domestic"
+ },
+ "E11-005": {
+  "value": "3.54",
+  "precision": "2 d.p.",
+  "text": "Austria / Adjusted: mean nights abroad minus domestic"
+ },
+ "E11-006": {
+  "value": "5.17",
+  "precision": "2 d.p.",
+  "text": "Germany / Survey: mean nights abroad minus domestic"
+ },
+ "E11-007": {
+  "value": "0.18",
+  "precision": "2 d.p.",
+  "text": "Germany / Original: mean nights abroad minus domestic"
+ },
+ "E11-008": {
+  "value": "1.18",
+  "precision": "2 d.p.",
+  "text": "Germany / Shuffled: mean nights abroad minus domestic"
+ },
+ "E11-009": {
+  "value": "2.76",
+  "precision": "2 d.p.",
+  "text": "Germany / Simpler rule: mean nights abroad minus domestic"
+ },
+ "E11-010": {
+  "value": "3.20",
+  "precision": "2 d.p.",
+  "text": "Germany / Adjusted: mean nights abroad minus domestic"
+ },
+ "E11-011": {
+  "value": "3.19",
+  "precision": "2 d.p.",
+  "text": "France / Survey: mean nights abroad minus domestic"
+ },
+ "E11-012": {
+  "value": "-0.74",
+  "precision": "2 d.p.",
+  "text": "France / Original: mean nights abroad minus domestic"
+ },
+ "E11-013": {
+  "value": "0.27",
+  "precision": "2 d.p.",
+  "text": "France / Shuffled: mean nights abroad minus domestic"
+ },
+ "E11-014": {
+  "value": "2.20",
+  "precision": "2 d.p.",
+  "text": "France / Simpler rule: mean nights abroad minus domestic"
+ },
+ "E11-015": {
+  "value": "2.32",
+  "precision": "2 d.p.",
+  "text": "France / Adjusted: mean nights abroad minus domestic"
+ },
+ "E11-016": {
+  "value": "120",
+  "precision": "integer",
+  "text": "120 personas per country in 2025"
+ },
+ "E11-017": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three countries (AT, DE, FR)"
+ },
+ "E11-018": {
+  "value": "ten",
+  "precision": "integer",
+  "text": "Ten people per template"
+ },
+ "E11-019": {
+  "value": "77",
+  "precision": "integer",
+  "text": "AT: 77 people contributed"
+ },
+ "E11-020": {
+  "value": "118",
+  "precision": "integer",
+  "text": "AT: 118 trips"
+ },
+ "E11-021": {
+  "value": "74",
+  "precision": "integer",
+  "text": "DE: 74 people contributed"
+ },
+ "E11-022": {
+  "value": "129",
+  "precision": "integer",
+  "text": "DE: 129 trips"
+ },
+ "E11-023": {
+  "value": "68",
+  "precision": "integer",
+  "text": "FR: 68 people contributed"
+ },
+ "E11-024": {
+  "value": "113",
+  "precision": "integer",
+  "text": "FR: 113 trips"
+ },
+ "E11-025": {
+  "value": "75-1500",
+  "precision": "km range",
+  "text": "Distance d bounded to 75-1500 km"
+ },
+ "E11-026": {
+  "value": "250",
+  "precision": "integer",
+  "text": "Adjustment factor (d/250)^(1/4)"
+ },
+ "E11-027": {
+  "value": "0.85",
+  "precision": "2 d.p.",
+  "text": "Factor 0.85 for family visits"
+ },
+ "E11-028": {
+  "value": "3.2",
+  "precision": "1 d.p.",
+  "text": "Austrian mean domestic stay 3.2 nights"
+ },
+ "E11-029": {
+  "value": "6.8",
+  "precision": "1 d.p.",
+  "text": "Austrian mean foreign stay 6.8 nights"
+ },
+ "E11-030": {
+  "value": "0.716484",
+  "precision": "6 d.p.",
+  "text": "Domestic multiplier 0.716484"
+ },
+ "E11-031": {
+  "value": "1.045554",
+  "precision": "6 d.p.",
+  "text": "Foreign multiplier 1.045554"
+ },
+ "E11-032": {
+  "value": "1",
+  "precision": "integer",
+  "text": "Rounded to the nearest night with a minimum of one"
+ },
+ "E11-033": {
+  "value": "10,000",
+  "precision": "integer",
+  "text": "10,000 random reassignments of adjusted durations (shuffles)"
+ },
+ "E11-034": {
+  "value": "10,000",
+  "precision": "integer",
+  "text": "10,000 bootstrap resamples of personas within templates"
+ },
+ "E11-035": {
+  "value": "3.02",
+  "precision": "2 d.p.",
+  "text": "Absolute discrepancy fell by 3.02 nights in Germany"
+ },
+ "E11-036": {
+  "value": "2.65",
+  "precision": "2 d.p.",
+  "text": "Germany: 95% interval lower bound 2.65"
+ },
+ "E11-037": {
+  "value": "3.46",
+  "precision": "2 d.p.",
+  "text": "Germany: 95% interval upper bound 3.46"
+ },
+ "E11-038": {
+  "value": "3.05",
+  "precision": "2 d.p.",
+  "text": "Absolute discrepancy fell by 3.05 nights in France"
+ },
+ "E11-039": {
+  "value": "1.71",
+  "precision": "2 d.p.",
+  "text": "France: 95% interval lower bound 1.71"
+ },
+ "E11-040": {
+  "value": "3.47",
+  "precision": "2 d.p.",
+  "text": "France: 95% interval upper bound 3.47"
+ },
+ "E11-041": {
+  "value": "0.44",
+  "precision": "2 d.p.",
+  "text": "Additional reduction from distance and purpose in Germany: 0.44 nights"
+ },
+ "E11-042": {
+  "value": "0.06",
+  "precision": "2 d.p.",
+  "text": "Germany: interval lower 0.06"
+ },
+ "E11-043": {
+  "value": "0.90",
+  "precision": "2 d.p.",
+  "text": "Germany: interval upper 0.90"
+ },
+ "E11-044": {
+  "value": "0.12",
+  "precision": "2 d.p.",
+  "text": "Additional reduction from distance and purpose in France: 0.12 nights"
+ },
+ "E11-045": {
+  "value": "-0.46",
+  "precision": "2 d.p.",
+  "text": "France: interval lower -0.46"
+ },
+ "E11-046": {
+  "value": "0.50",
+  "precision": "2 d.p.",
+  "text": "France: interval upper 0.50"
+ },
+ "E11-047": {
+  "value": "22",
+  "precision": "integer",
+  "text": "Only 22 German personas contributed trips abroad"
+ },
+ "E11-048": {
+  "value": "15",
+  "precision": "integer",
+  "text": "and 15 French personas"
+ },
+ "E11-049": {
+  "value": "five",
+  "precision": "integer",
+  "text": "Five templates in each country offered only domestic destinations"
+ },
+ "E11-050": {
+  "value": "15.1%",
+  "precision": "0.1 pp",
+  "text": "Share abroad among 1-3 night German trips before: 15.1%"
+ },
+ "E11-051": {
+  "value": "4.5%",
+  "precision": "0.1 pp",
+  "text": "after: 4.5%"
+ },
+ "E11-052": {
+  "value": "17.5%",
+  "precision": "0.1 pp",
+  "text": "survey: 17.5%"
+ },
+ "E11-053": {
+  "value": "18.6%",
+  "precision": "0.1 pp",
+  "text": "Share abroad among 1-3 night French trips before: 18.6%"
+ },
+ "E11-054": {
+  "value": "6.3%",
+  "precision": "0.1 pp",
+  "text": "after: 6.3%"
+ },
+ "E11-055": {
+  "value": "7.4%",
+  "precision": "0.1 pp",
+  "text": "survey: 7.4%"
+ },
+ "E11-056": {
+  "value": "2025",
+  "precision": "year",
+  "text": "Eurostat 2025 overnight totals; trips starting and ending in 2025"
+ },
+ "E11-057": {
+  "value": "May",
+  "precision": "month",
+  "text": "The first eligible departures were in late May"
+ }
+}

@@ -1,0 +1,1072 @@
+@prefix case: <https://example.org/case-profile/> .
+@prefix d: <https://example.org/history/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix schema: <https://schema.org/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+@prefix sp: <https://w3id.org/synthpkg/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+d:personal a sioc:Thread ;
+    schema:about d:lunch ;
+    schema:dateCreated "2024-07-18"^^xsd:date ;
+    schema:name "Lunch after the Nordlicht project" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "personal"^^xsd:string .
+
+d:thread202301 a sioc:Thread ;
+    schema:about d:event202301 ;
+    schema:dateCreated "2023-01-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202302 a sioc:Thread ;
+    schema:about d:event202302 ;
+    schema:dateCreated "2023-02-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202303 a sioc:Thread ;
+    schema:about d:event202303 ;
+    schema:dateCreated "2023-03-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202304 a sioc:Thread ;
+    schema:about d:event202304 ;
+    schema:dateCreated "2023-04-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202305 a sioc:Thread ;
+    schema:about d:event202305 ;
+    schema:dateCreated "2023-05-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202306 a sioc:Thread ;
+    schema:about d:event202306 ;
+    schema:dateCreated "2023-06-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202307 a sioc:Thread ;
+    schema:about d:event202307 ;
+    schema:dateCreated "2023-07-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202308 a sioc:Thread ;
+    schema:about d:event202308 ;
+    schema:dateCreated "2023-08-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202309 a sioc:Thread ;
+    schema:about d:event202309 ;
+    schema:dateCreated "2023-09-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202310 a sioc:Thread ;
+    schema:about d:event202310 ;
+    schema:dateCreated "2023-10-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202311 a sioc:Thread ;
+    schema:about d:event202311 ;
+    schema:dateCreated "2023-11-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202312 a sioc:Thread ;
+    schema:about d:event202312 ;
+    schema:dateCreated "2023-12-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202401 a sioc:Thread ;
+    schema:about d:event202401 ;
+    schema:dateCreated "2024-01-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202402 a sioc:Thread ;
+    schema:about d:event202402 ;
+    schema:dateCreated "2024-02-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202403 a sioc:Thread ;
+    schema:about d:event202403 ;
+    schema:dateCreated "2024-03-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202404 a sioc:Thread ;
+    schema:about d:event202404 ;
+    schema:dateCreated "2024-04-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202405 a sioc:Thread ;
+    schema:about d:event202405 ;
+    schema:dateCreated "2024-05-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202406 a sioc:Thread ;
+    schema:about d:event202406 ;
+    schema:dateCreated "2024-06-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:ines ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202407 a sioc:Thread ;
+    schema:about d:event202407 ;
+    schema:dateCreated "2024-07-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202408 a sioc:Thread ;
+    schema:about d:event202408 ;
+    schema:dateCreated "2024-08-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202409 a sioc:Thread ;
+    schema:about d:event202409 ;
+    schema:dateCreated "2024-09-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202410 a sioc:Thread ;
+    schema:about d:event202410 ;
+    schema:dateCreated "2024-10-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202411 a sioc:Thread ;
+    schema:about d:event202411 ;
+    schema:dateCreated "2024-11-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202412 a sioc:Thread ;
+    schema:about d:event202412 ;
+    schema:dateCreated "2024-12-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202501 a sioc:Thread ;
+    schema:about d:event202501 ;
+    schema:dateCreated "2025-01-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202502 a sioc:Thread ;
+    schema:about d:event202502 ;
+    schema:dateCreated "2025-02-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202503 a sioc:Thread ;
+    schema:about d:event202503 ;
+    schema:dateCreated "2025-03-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202504 a sioc:Thread ;
+    schema:about d:event202504 ;
+    schema:dateCreated "2025-04-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202505 a sioc:Thread ;
+    schema:about d:event202505 ;
+    schema:dateCreated "2025-05-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202506 a sioc:Thread ;
+    schema:about d:event202506 ;
+    schema:dateCreated "2025-06-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202507 a sioc:Thread ;
+    schema:about d:event202507 ;
+    schema:dateCreated "2025-07-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202508 a sioc:Thread ;
+    schema:about d:event202508 ;
+    schema:dateCreated "2025-08-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202509 a sioc:Thread ;
+    schema:about d:event202509 ;
+    schema:dateCreated "2025-09-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202510 a sioc:Thread ;
+    schema:about d:event202510 ;
+    schema:dateCreated "2025-10-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202511 a sioc:Thread ;
+    schema:about d:event202511 ;
+    schema:dateCreated "2025-11-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:thread202512 a sioc:Thread ;
+    schema:about d:event202512 ;
+    schema:dateCreated "2025-12-08"^^xsd:date ;
+    schema:name "Nordlicht | Internal team review" ;
+    schema:recipient d:owner ;
+    schema:sender d:tom ;
+    sp:emailCategory "work"^^xsd:string .
+
+d:colleague a sp:PersonalRelationship ;
+    schema:endDate "2024-06-30"^^xsd:date ;
+    schema:startDate "2023-01-01"^^xsd:date ;
+    sp:introducedIn d:phase1 ;
+    sp:relContact d:ines ;
+    sp:relPerson d:owner ;
+    sp:relationshipType "colleague"^^xsd:string .
+
+d:home1 a sp:HousingPhase ;
+    schema:addressLocality "Linz"@en ;
+    schema:endDate "2025-02-28"^^xsd:date ;
+    schema:startDate "2023-01-01"^^xsd:date ;
+    sp:housingTenure "rental"^^xsd:string .
+
+d:home2 a sp:HousingPhase ;
+    schema:addressLocality "Wels"@en ;
+    schema:endDate "2025-12-31"^^xsd:date ;
+    schema:startDate "2025-03-01"^^xsd:date ;
+    sp:housingTenure "rental"^^xsd:string .
+
+d:phase3 a sp:LifePhase ;
+    schema:endDate "2025-12-31"^^xsd:date ;
+    schema:startDate "2025-03-01"^^xsd:date ;
+    sp:phaseOrdinal 3 ;
+    sp:phaseType "post_relocation"^^xsd:string .
+
+d:salary202301 a sp:Transaction ;
+    schema:orderDate "2023-01-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202302 a sp:Transaction ;
+    schema:orderDate "2023-02-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202303 a sp:Transaction ;
+    schema:orderDate "2023-03-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202304 a sp:Transaction ;
+    schema:orderDate "2023-04-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202305 a sp:Transaction ;
+    schema:orderDate "2023-05-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202306 a sp:Transaction ;
+    schema:orderDate "2023-06-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202307 a sp:Transaction ;
+    schema:orderDate "2023-07-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202308 a sp:Transaction ;
+    schema:orderDate "2023-08-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202309 a sp:Transaction ;
+    schema:orderDate "2023-09-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202310 a sp:Transaction ;
+    schema:orderDate "2023-10-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202311 a sp:Transaction ;
+    schema:orderDate "2023-11-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202312 a sp:Transaction ;
+    schema:orderDate "2023-12-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202401 a sp:Transaction ;
+    schema:orderDate "2024-01-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202402 a sp:Transaction ;
+    schema:orderDate "2024-02-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202403 a sp:Transaction ;
+    schema:orderDate "2024-03-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202404 a sp:Transaction ;
+    schema:orderDate "2024-04-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202405 a sp:Transaction ;
+    schema:orderDate "2024-05-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202406 a sp:Transaction ;
+    schema:orderDate "2024-06-25"^^xsd:date ;
+    schema:price 3000.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Nordlicht ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202407 a sp:Transaction ;
+    schema:orderDate "2024-07-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202408 a sp:Transaction ;
+    schema:orderDate "2024-08-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202409 a sp:Transaction ;
+    schema:orderDate "2024-09-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202410 a sp:Transaction ;
+    schema:orderDate "2024-10-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202411 a sp:Transaction ;
+    schema:orderDate "2024-11-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202412 a sp:Transaction ;
+    schema:orderDate "2024-12-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202501 a sp:Transaction ;
+    schema:orderDate "2025-01-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202502 a sp:Transaction ;
+    schema:orderDate "2025-02-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202503 a sp:Transaction ;
+    schema:orderDate "2025-03-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202504 a sp:Transaction ;
+    schema:orderDate "2025-04-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202505 a sp:Transaction ;
+    schema:orderDate "2025-05-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202506 a sp:Transaction ;
+    schema:orderDate "2025-06-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202507 a sp:Transaction ;
+    schema:orderDate "2025-07-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202508 a sp:Transaction ;
+    schema:orderDate "2025-08-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202509 a sp:Transaction ;
+    schema:orderDate "2025-09-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202510 a sp:Transaction ;
+    schema:orderDate "2025-10-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202511 a sp:Transaction ;
+    schema:orderDate "2025-11-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:salary202512 a sp:Transaction ;
+    schema:orderDate "2025-12-25"^^xsd:date ;
+    schema:price 3300.0 ;
+    schema:priceCurrency "EUR" ;
+    schema:recipient d:owner ;
+    schema:sender d:Feldweg ;
+    sp:incomeTransaction true ;
+    sp:transactionCategory "salary"^^xsd:string .
+
+d:event202301 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-01-12"^^xsd:date .
+
+d:event202302 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-02-12"^^xsd:date .
+
+d:event202303 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-03-12"^^xsd:date .
+
+d:event202304 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-04-12"^^xsd:date .
+
+d:event202305 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-05-12"^^xsd:date .
+
+d:event202306 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-06-12"^^xsd:date .
+
+d:event202307 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-07-12"^^xsd:date .
+
+d:event202308 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-08-12"^^xsd:date .
+
+d:event202309 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-09-12"^^xsd:date .
+
+d:event202310 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-10-12"^^xsd:date .
+
+d:event202311 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-11-12"^^xsd:date .
+
+d:event202312 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2023-12-12"^^xsd:date .
+
+d:event202401 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-01-12"^^xsd:date .
+
+d:event202402 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-02-12"^^xsd:date .
+
+d:event202403 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-03-12"^^xsd:date .
+
+d:event202404 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-04-12"^^xsd:date .
+
+d:event202405 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-05-12"^^xsd:date .
+
+d:event202406 a schema:Event ;
+    case:underRole d:role0 ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Nordlicht ;
+    schema:startDate "2024-06-12"^^xsd:date .
+
+d:event202407 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-07-12"^^xsd:date .
+
+d:event202408 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-08-12"^^xsd:date .
+
+d:event202409 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-09-12"^^xsd:date .
+
+d:event202410 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-10-12"^^xsd:date .
+
+d:event202411 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-11-12"^^xsd:date .
+
+d:event202412 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2024-12-12"^^xsd:date .
+
+d:event202501 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-01-12"^^xsd:date .
+
+d:event202502 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-02-12"^^xsd:date .
+
+d:event202503 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-03-12"^^xsd:date .
+
+d:event202504 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-04-12"^^xsd:date .
+
+d:event202505 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-05-12"^^xsd:date .
+
+d:event202506 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-06-12"^^xsd:date .
+
+d:event202507 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-07-12"^^xsd:date .
+
+d:event202508 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-08-12"^^xsd:date .
+
+d:event202509 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-09-12"^^xsd:date .
+
+d:event202510 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-10-12"^^xsd:date .
+
+d:event202511 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-11-12"^^xsd:date .
+
+d:event202512 a schema:Event ;
+    case:underRole d:role1 ;
+    schema:attendee d:owner,
+        d:tom ;
+    schema:name "Internal team review" ;
+    schema:organizer d:Feldweg ;
+    schema:startDate "2025-12-12"^^xsd:date .
+
+d:lunch a schema:Event ;
+    schema:attendee d:ines,
+        d:owner ;
+    schema:name "Lunch with Ines" ;
+    schema:startDate "2024-07-23"^^xsd:date .
+
+d:phase2 a sp:LifePhase ;
+    schema:endDate "2025-02-28"^^xsd:date ;
+    schema:startDate "2024-07-01"^^xsd:date ;
+    sp:phaseOrdinal 2 ;
+    sp:phaseType "post_job_change"^^xsd:string .
+
+d:phase1 a sp:LifePhase ;
+    schema:endDate "2024-06-30"^^xsd:date ;
+    schema:startDate "2023-01-01"^^xsd:date ;
+    sp:phaseOrdinal 1 ;
+    sp:phaseType "initial"^^xsd:string .
+
+d:role0 a schema:EmployeeRole ;
+    schema:employee d:owner ;
+    schema:endDate "2024-06-30"^^xsd:date ;
+    schema:startDate "2023-01-01"^^xsd:date ;
+    schema:worksFor d:Nordlicht ;
+    sp:introducedIn d:phase1 .
+
+d:role1 a schema:EmployeeRole ;
+    schema:employee d:owner ;
+    schema:endDate "2025-12-31"^^xsd:date ;
+    schema:startDate "2024-07-01"^^xsd:date ;
+    schema:worksFor d:Feldweg ;
+    sp:introducedIn d:phase2 .
+
+d:Feldweg a schema:Organization ;
+    schema:name "Feldweg"@en .
+
+d:Nordlicht a schema:Organization ;
+    schema:name "Nordlicht"@en .
+
+d:tom a foaf:Person ;
+    foaf:name "Tom" .
+
+d:ines a foaf:Person ;
+    foaf:name "Ines" .
+
+d:owner a foaf:Person ;
+    foaf:name "Mara Kern" ;
+    schema:knows d:ines,
+        d:tom ;
+    llmp:hasLifeEvent d:phase1,
+        d:phase2,
+        d:phase3 ;
+    llmp:hasResidenceEvent d:home1,
+        d:home2 ;
+    sp:hasEmploymentRole d:role0,
+        d:role1 ;
+    sp:hasEvent d:event202301,
+        d:event202302,
+        d:event202303,
+        d:event202304,
+        d:event202305,
+        d:event202306,
+        d:event202307,
+        d:event202308,
+        d:event202309,
+        d:event202310,
+        d:event202311,
+        d:event202312,
+        d:event202401,
+        d:event202402,
+        d:event202403,
+        d:event202404,
+        d:event202405,
+        d:event202406,
+        d:event202407,
+        d:event202408,
+        d:event202409,
+        d:event202410,
+        d:event202411,
+        d:event202412,
+        d:event202501,
+        d:event202502,
+        d:event202503,
+        d:event202504,
+        d:event202505,
+        d:event202506,
+        d:event202507,
+        d:event202508,
+        d:event202509,
+        d:event202510,
+        d:event202511,
+        d:event202512,
+        d:lunch ;
+    sp:hasPersonalRelationship d:colleague ;
+    sp:hasTransaction d:salary202301,
+        d:salary202302,
+        d:salary202303,
+        d:salary202304,
+        d:salary202305,
+        d:salary202306,
+        d:salary202307,
+        d:salary202308,
+        d:salary202309,
+        d:salary202310,
+        d:salary202311,
+        d:salary202312,
+        d:salary202401,
+        d:salary202402,
+        d:salary202403,
+        d:salary202404,
+        d:salary202405,
+        d:salary202406,
+        d:salary202407,
+        d:salary202408,
+        d:salary202409,
+        d:salary202410,
+        d:salary202411,
+        d:salary202412,
+        d:salary202501,
+        d:salary202502,
+        d:salary202503,
+        d:salary202504,
+        d:salary202505,
+        d:salary202506,
+        d:salary202507,
+        d:salary202508,
+        d:salary202509,
+        d:salary202510,
+        d:salary202511,
+        d:salary202512 .

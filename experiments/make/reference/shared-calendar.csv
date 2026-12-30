@@ -1,0 +1,7 @@
+history,entries,violations,no_end,shared_timed,pairs,overlaps
+S1,17,0,2,11,1,0
+PC1,68,0,0,22,18,2
+S2,41,0,1,29,9,0
+PC2,60,0,0,28,27,9
+S3,26,0,2,18,3,0
+PC3,68,0,0,16,7,3

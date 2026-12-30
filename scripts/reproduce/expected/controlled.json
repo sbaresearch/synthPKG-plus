@@ -1,0 +1,162 @@
+{
+ "E8-001": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Tested the 17 modules"
+ },
+ "E8-002": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three fictional profiles (student, parent, retiree)"
+ },
+ "E8-003": {
+  "value": "42",
+  "precision": "integer",
+  "text": "Random seed 42"
+ },
+ "E8-004": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Two days of sensor observations"
+ },
+ "E8-005": {
+  "value": "17",
+  "precision": "integer",
+  "text": "Together the profiles covered all 17 domains"
+ },
+ "E8-006": {
+  "value": "13",
+  "precision": "integer",
+  "text": "Observed records covered 13 domains for the student"
+ },
+ "E8-007": {
+  "value": "11",
+  "precision": "integer",
+  "text": "Observed records covered 11 domains for the parent"
+ },
+ "E8-008": {
+  "value": "15",
+  "precision": "integer",
+  "text": "Observed records covered 15 domains for the retiree"
+ },
+ "E8-009": {
+  "value": "3",
+  "precision": "integer",
+  "text": "All three observed graphs passed SHACL (3)"
+ },
+ "E8-010": {
+  "value": "2023-2025",
+  "precision": "year range",
+  "text": "Mara Kern employment example covers January 2023 to December 2025"
+ },
+ "E8-011": {
+  "value": "2024-07-01",
+  "precision": "date",
+  "text": "Employer change on 1 July 2024"
+ },
+ "E8-012": {
+  "value": "2025-03-01",
+  "precision": "date",
+  "text": "Move from Linz to Wels on 1 March 2025"
+ },
+ "E8-013": {
+  "value": "8/12/25",
+  "precision": "day of month",
+  "text": "Invitation on the 8th, review on the 12th and salary on the 25th (monthly)"
+ },
+ "E8-014": {
+  "value": "36",
+  "precision": "integer",
+  "text": "All 36 reviews / meeting-thread pairs (18+18 months)"
+ },
+ "E8-015": {
+  "value": "23 July 2024",
+  "precision": "date",
+  "text": "23 July 2024 personal lunch (former colleague)"
+ },
+ "E8-016": {
+  "value": "0/18",
+  "precision": "integer ratio",
+  "text": "Original employer throughout: 0/18 wrong before the change"
+ },
+ "E8-017": {
+  "value": "18/18",
+  "precision": "integer ratio",
+  "text": "Original employer throughout: 18/18 wrong after the change"
+ },
+ "E8-018": {
+  "value": "18/18",
+  "precision": "integer ratio",
+  "text": "Latest employer throughout: 18/18 wrong before the change"
+ },
+ "E8-019": {
+  "value": "0/18",
+  "precision": "integer ratio",
+  "text": "Latest employer throughout: 0/18 wrong after the change"
+ },
+ "E8-020": {
+  "value": "0/18",
+  "precision": "integer ratio",
+  "text": "Employer on the meeting date: 0/18 before"
+ },
+ "E8-021": {
+  "value": "0/18",
+  "precision": "integer ratio",
+  "text": "Employer on the meeting date: 0/18 after"
+ },
+ "E8-022": {
+  "value": "18",
+  "precision": "integer",
+  "text": "Each period contains 18 internal reviews (also: 18 invitations corrected, 18 errors introduced)"
+ },
+ "E8-023": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Six tests C1-C6 (all six returned expected results for the date-aware version)"
+ },
+ "E8-024": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three versions compared (original, global, dated)"
+ },
+ "E8-025": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three isolated structural faults detected individually"
+ },
+ "E8-026": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three structural errors detected individually (three)"
+ },
+ "E8-027": {
+  "value": "2-6",
+  "precision": "integer range",
+  "text": "Enumerated all n! assignments for n = 2,...,6"
+ },
+ "E8-028": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Senders shared by consecutive pairs (pairs of two), one unpaired thread for odd n"
+ },
+ "E8-029": {
+  "value": "n!",
+  "precision": "formula",
+  "text": "n! mappings enumerated per n (2, 6, 24, 120, 720) - formula M=prod m_s!, D=n!/M, H"
+ },
+ "E8-030": {
+  "value": "0 changed senders",
+  "precision": "count",
+  "text": "Swapping invitations between meetings with the same sender left the sender unchanged"
+ },
+ "E8-031": {
+  "value": "3 conformant",
+  "precision": "count",
+  "text": "Changing only the invitation subject left all three versions SHACL-conformant"
+ },
+ "E8-032": {
+  "value": "36",
+  "precision": "integer",
+  "text": "All 36 meeting-thread pairs present (correct sender-thread pairs: 36 in each version)"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 135,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"n3521\", \"id\": \"n9429\", \"quote\": \"Only Hugo will be on the other end of the call.\", \"reason\": \"The activity is with Rita, but the record states Hugo is the only person on the other end.\"}, {\"activity\": \"n8559\", \"id\": \"n6274\", \"quote\": \"Only Rita will be on the other end of the call.\", \"reason\": \"The activity is with Rita, but the record states Rita is the only person on the other end, implying a possible misstatement or confusion.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1300
+  }
+}

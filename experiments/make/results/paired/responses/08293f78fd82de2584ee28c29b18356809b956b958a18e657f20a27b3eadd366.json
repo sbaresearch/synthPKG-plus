@@ -1,0 +1,6 @@
+{
+  "content": "{\n  \"resolved\": false,\n  \"new_conflict\": true,\n  \"reason\": \"The edits to the start times of records me0, me4, me5, me6, mreview, pjourney, and bjourney are inconsistent with the original data and may conflict with existing records. Specifically, the timing of the invitation for 'me0' is now on 2026-01-07T09:00, which is the same day as the meeting, and the timing for 'pjourney' and 'bjourney' is inconsistent with the trip 'journey' and may not align with standard practices.\"\n}",
+  "input_tokens": 5828,
+  "model": "qwen3:14b",
+  "output_tokens": 140
+}

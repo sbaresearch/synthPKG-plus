@@ -1,0 +1,21 @@
+# Query over a single three-day excerpt. Bind ?contact and ?day before execution.
+# A reference to a date in the communication text is distinct from its sending date.
+PREFIX schema: <https://schema.org/>
+PREFIX ex: <urn:calendar-audit:>
+SELECT DISTINCT ?entryID ?communicationID
+WHERE {
+  ?entry a schema:Event ; schema:identifier ?entryID ;
+         schema:attendee ?contact ; schema:startDate ?start .
+  FILTER(SUBSTR(STR(?start), 1, 10) = STR(?day))
+  FILTER NOT EXISTS {
+    ?other a schema:Event ; schema:attendee ?contact ; schema:startDate ?otherStart .
+    FILTER(?other != ?entry && SUBSTR(STR(?otherStart), 1, 10) = STR(?day))
+  }
+  OPTIONAL {
+    ?communication a ex:Communication ;
+                   schema:identifier ?communicationID ;
+                   ex:contact ?contact ;
+                   ex:mentionedDay ?day .
+  }
+}
+ORDER BY ?entryID ?communicationID

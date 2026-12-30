@@ -1,0 +1,23 @@
+[
+  {
+    "candidate": "You are required online for the video discussion. Have the slides ready.",
+    "id": "n2273",
+    "original": "You are required in the auditorium for the video discussion. Have the slides ready.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Please skim the agenda. We are meeting on 15 June 2026 at 10:00.",
+    "id": "n8093",
+    "original": "Please skim the agenda. We are meeting on 17 June 2026 at 10:00.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Only Rita will be on the other end of the call. Have your notes to hand.",
+    "id": "n9429",
+    "original": "Only Hugo will be on the other end of the call. Have your notes to hand.",
+    "published": true,
+    "reasons": []
+  }
+]

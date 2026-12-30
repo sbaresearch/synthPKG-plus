@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 314,
+    "message": {
+      "content": "{\"edits\": [{\"id\": \"n2273\", \"text\": \"You are required in the online meeting for the video discussion. Have the slides ready.\"}, {\"id\": \"n3375\", \"text\": \"Please skim the agenda. We are meeting on 12 June 2026 at 13:30 online.\"}, {\"id\": \"n4208\", \"text\": \"On site\"}, {\"id\": \"n6177\", \"text\": \"On site\"}, {\"id\": \"n6263\", \"text\": \"The online meeting is available if convenient. Show your slides online from wherever you are.\"}, {\"id\": \"n6274\", \"text\": \"Only Rita will be on the other end of the online meeting. Have your notes to hand.\"}, {\"id\": \"n8093\", \"text\": \"Please skim the agenda. We are meeting online on 17 June 2026 at 10:00.\"}, {\"id\": \"n8161\", \"text\": \"Rita here. I have set aside time for our online session.\"}, {\"id\": \"n8276\", \"text\": \"Hugo here. I have set aside time for our online session.\"}, {\"id\": \"n9429\", \"text\": \"Only Hugo will be on the other end of the online meeting. Have your notes to hand.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 2650
+  }
+}

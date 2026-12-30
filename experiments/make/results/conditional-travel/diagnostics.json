@@ -1,0 +1,1339 @@
+{
+  "AT": {
+    "by_template_omitted": {
+      "academic_researcher": {
+        "after": {
+          "abroad": 6.96969696969697,
+          "abroad_gap_pp": 42.94117647058823,
+          "domestic": 3.1794871794871793,
+          "long_abroad_pct": 52.94117647058823,
+          "night_gap": 3.7902097902097904,
+          "short_abroad_pct": 10.0
+        },
+        "before": {
+          "abroad": 6.0,
+          "abroad_gap_pp": 2.8888888888888893,
+          "domestic": 4.910256410256411,
+          "long_abroad_pct": 30.666666666666668,
+          "night_gap": 1.0897435897435894,
+          "short_abroad_pct": 27.77777777777778
+        }
+      },
+      "entrepreneur": {
+        "after": {
+          "abroad": 6.72972972972973,
+          "abroad_gap_pp": 44.937106918238996,
+          "domestic": 3.1578947368421053,
+          "long_abroad_pct": 56.60377358490566,
+          "night_gap": 3.5718349928876245,
+          "short_abroad_pct": 11.666666666666666
+        },
+        "before": {
+          "abroad": 5.702702702702703,
+          "abroad_gap_pp": 0.46230440967282505,
+          "domestic": 4.881578947368421,
+          "long_abroad_pct": 32.89473684210526,
+          "night_gap": 0.8211237553342814,
+          "short_abroad_pct": 32.432432432432435
+        }
+      },
+      "expat": {
+        "after": {
+          "abroad": 6.806451612903226,
+          "abroad_gap_pp": 48.343815513626836,
+          "domestic": 3.1044776119402986,
+          "long_abroad_pct": 57.77777777777778,
+          "night_gap": 3.7019740009629274,
+          "short_abroad_pct": 9.433962264150944
+        },
+        "before": {
+          "abroad": 5.67741935483871,
+          "abroad_gap_pp": -0.9147809340394808,
+          "domestic": 4.8059701492537314,
+          "long_abroad_pct": 31.34328358208955,
+          "night_gap": 0.8714492055849785,
+          "short_abroad_pct": 32.25806451612903
+        }
+      },
+      "freelancer": {
+        "after": {
+          "abroad": 6.72972972972973,
+          "abroad_gap_pp": 46.3235294117647,
+          "domestic": 3.1714285714285713,
+          "long_abroad_pct": 58.8235294117647,
+          "night_gap": 3.5583011583011586,
+          "short_abroad_pct": 12.5
+        },
+        "before": {
+          "abroad": 5.702702702702703,
+          "abroad_gap_pp": 0.43650793650793673,
+          "domestic": 4.9,
+          "long_abroad_pct": 34.72222222222222,
+          "night_gap": 0.8027027027027023,
+          "short_abroad_pct": 34.285714285714285
+        }
+      },
+      "frequent_traveler": {
+        "after": {
+          "abroad": 6.72972972972973,
+          "abroad_gap_pp": 41.81818181818182,
+          "domestic": 3.287671232876712,
+          "long_abroad_pct": 54.54545454545455,
+          "night_gap": 3.4420584968530177,
+          "short_abroad_pct": 12.727272727272727
+        },
+        "before": {
+          "abroad": 5.702702702702703,
+          "abroad_gap_pp": -0.952380952380949,
+          "domestic": 5.068493150684931,
+          "long_abroad_pct": 33.333333333333336,
+          "night_gap": 0.6342095520177713,
+          "short_abroad_pct": 34.285714285714285
+        }
+      },
+      "gig_worker": {
+        "after": {
+          "abroad": 6.742857142857143,
+          "abroad_gap_pp": 41.35477884317971,
+          "domestic": 3.2025316455696204,
+          "long_abroad_pct": 52.83018867924528,
+          "night_gap": 3.5403254972875224,
+          "short_abroad_pct": 11.475409836065573
+        },
+        "before": {
+          "abroad": 5.714285714285714,
+          "abroad_gap_pp": -1.3157894736842088,
+          "domestic": 4.9113924050632916,
+          "long_abroad_pct": 30.263157894736842,
+          "night_gap": 0.8028933092224229,
+          "short_abroad_pct": 31.57894736842105
+        }
+      },
+      "healthcare_worker": {
+        "after": {
+          "abroad": 6.72972972972973,
+          "abroad_gap_pp": 45.12836374884009,
+          "domestic": 3.1818181818181817,
+          "long_abroad_pct": 56.60377358490566,
+          "night_gap": 3.547911547911548,
+          "short_abroad_pct": 11.475409836065573
+        },
+        "before": {
+          "abroad": 5.702702702702703,
+          "abroad_gap_pp": 1.3157894736842088,
+          "domestic": 4.896103896103896,
+          "long_abroad_pct": 32.89473684210526,
+          "night_gap": 0.8065988065988066,
+          "short_abroad_pct": 31.57894736842105
+        }
+      },
+      "parent_caregiver": {
+        "after": {
+          "abroad": 6.545454545454546,
+          "abroad_gap_pp": 44.0,
+          "domestic": 3.168831168831169,
+          "long_abroad_pct": 54.0,
+          "night_gap": 3.376623376623377,
+          "short_abroad_pct": 10.0
+        },
+        "before": {
+          "abroad": 5.515151515151516,
+          "abroad_gap_pp": 4.479822288041465,
+          "domestic": 4.8441558441558445,
+          "long_abroad_pct": 31.506849315068493,
+          "night_gap": 0.670995670995671,
+          "short_abroad_pct": 27.027027027027028
+        }
+      },
+      "remote_employee": {
+        "after": {
+          "abroad": 6.333333333333333,
+          "abroad_gap_pp": 43.03844718178425,
+          "domestic": 3.112676056338028,
+          "long_abroad_pct": 55.319148936170215,
+          "night_gap": 3.220657276995305,
+          "short_abroad_pct": 12.280701754385966
+        },
+        "before": {
+          "abroad": 5.363636363636363,
+          "abroad_gap_pp": 1.7973856209150298,
+          "domestic": 4.71830985915493,
+          "long_abroad_pct": 32.35294117647059,
+          "night_gap": 0.6453265044814334,
+          "short_abroad_pct": 30.555555555555557
+        }
+      },
+      "retiree": {
+        "after": {
+          "abroad": 6.580645161290323,
+          "abroad_gap_pp": 38.56382978723404,
+          "domestic": 3.1527777777777777,
+          "long_abroad_pct": 51.06382978723404,
+          "night_gap": 3.4278673835125453,
+          "short_abroad_pct": 12.5
+        },
+        "before": {
+          "abroad": 5.67741935483871,
+          "abroad_gap_pp": 1.82186234817814,
+          "domestic": 4.791666666666667,
+          "long_abroad_pct": 30.76923076923077,
+          "night_gap": 0.885752688172043,
+          "short_abroad_pct": 28.94736842105263
+        }
+      },
+      "student": {
+        "after": {
+          "abroad": 7.333333333333333,
+          "abroad_gap_pp": 41.663442940038685,
+          "domestic": 3.2666666666666666,
+          "long_abroad_pct": 48.93617021276596,
+          "night_gap": 4.066666666666666,
+          "short_abroad_pct": 7.2727272727272725
+        },
+        "before": {
+          "abroad": 6.148148148148148,
+          "abroad_gap_pp": 2.1428571428571423,
+          "domestic": 4.986666666666666,
+          "long_abroad_pct": 27.142857142857142,
+          "night_gap": 1.1614814814814816,
+          "short_abroad_pct": 25.0
+        }
+      },
+      "tradesperson": {
+        "after": {
+          "abroad": 6.638888888888889,
+          "abroad_gap_pp": 42.85257435241446,
+          "domestic": 3.223684210526316,
+          "long_abroad_pct": 54.716981132075475,
+          "night_gap": 3.4152046783625734,
+          "short_abroad_pct": 11.864406779661017
+        },
+        "before": {
+          "abroad": 5.611111111111111,
+          "abroad_gap_pp": -1.7543859649122844,
+          "domestic": 4.934210526315789,
+          "long_abroad_pct": 31.57894736842105,
+          "night_gap": 0.6769005847953213,
+          "short_abroad_pct": 33.333333333333336
+        }
+      }
+    },
+    "changed": 107,
+    "common": {
+      "after": {
+        "abroad": 6.72972972972973,
+        "abroad_gap_pp": 43.43434343434343,
+        "domestic": 3.185185185185185,
+        "long_abroad_pct": 54.54545454545455,
+        "night_gap": 3.5445445445445447,
+        "short_abroad_pct": 11.11111111111111
+      },
+      "before": {
+        "abroad": 5.702702702702703,
+        "abroad_gap_pp": 0.8763388510223962,
+        "domestic": 4.888888888888889,
+        "long_abroad_pct": 31.645569620253166,
+        "night_gap": 0.8138138138138133,
+        "short_abroad_pct": 30.76923076923077
+      }
+    },
+    "common_eligible": 118,
+    "counts": {
+      "after": {
+        "abroad": 37,
+        "all_trips": 211,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 4,
+            "domestic": 3
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "expat": {
+            "abroad": 6,
+            "domestic": 14
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 11
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 8
+          },
+          "gig_worker": {
+            "abroad": 2,
+            "domestic": 2
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 4
+          },
+          "parent_caregiver": {
+            "abroad": 4,
+            "domestic": 4
+          },
+          "remote_employee": {
+            "abroad": 4,
+            "domestic": 10
+          },
+          "retiree": {
+            "abroad": 6,
+            "domestic": 9
+          },
+          "student": {
+            "abroad": 10,
+            "domestic": 6
+          },
+          "tradesperson": {
+            "abroad": 1,
+            "domestic": 5
+          }
+        },
+        "contributors": 77,
+        "domestic": 81,
+        "eligible": 118,
+        "exclusions": {
+          "purpose_conference": 93
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 32,
+        "foreign_share": 31.35593220338983,
+        "last_end": "2025-12-21",
+        "long": 55,
+        "long_abroad": 30,
+        "mixed_templates": 8,
+        "observed_triples": 3276502,
+        "personas": 120,
+        "purposes": {
+          "family": 31,
+          "leisure": 87
+        },
+        "short": 63,
+        "short_abroad": 7
+      },
+      "before": {
+        "abroad": 37,
+        "all_trips": 211,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 4,
+            "domestic": 3
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "expat": {
+            "abroad": 6,
+            "domestic": 14
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 11
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 8
+          },
+          "gig_worker": {
+            "abroad": 2,
+            "domestic": 2
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 4
+          },
+          "parent_caregiver": {
+            "abroad": 4,
+            "domestic": 4
+          },
+          "remote_employee": {
+            "abroad": 4,
+            "domestic": 10
+          },
+          "retiree": {
+            "abroad": 6,
+            "domestic": 9
+          },
+          "student": {
+            "abroad": 10,
+            "domestic": 6
+          },
+          "tradesperson": {
+            "abroad": 1,
+            "domestic": 5
+          }
+        },
+        "contributors": 77,
+        "domestic": 81,
+        "eligible": 118,
+        "exclusions": {
+          "purpose_conference": 93
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 32,
+        "foreign_share": 31.35593220338983,
+        "last_end": "2025-12-19",
+        "long": 79,
+        "long_abroad": 25,
+        "mixed_templates": 8,
+        "observed_triples": 3274659,
+        "personas": 120,
+        "purposes": {
+          "family": 31,
+          "leisure": 87
+        },
+        "short": 39,
+        "short_abroad": 12
+      }
+    },
+    "eligibility_change": 0,
+    "exact": {
+      "after": {
+        "abroad_gap_pp": {
+          "allocations": 137155926212585280000,
+          "expected_sum": 17.395238095238096,
+          "observed_sum": 7,
+          "two_sided_p": 9.118738063493448e-06
+        },
+        "night_gap": {
+          "allocations": 137155926212585280000,
+          "expected_sum": 171.7047619047619,
+          "observed_sum": 249,
+          "two_sided_p": 1.6835216761681015e-08
+        }
+      },
+      "before": {
+        "abroad_gap_pp": {
+          "allocations": 137155926212585280000,
+          "expected_sum": 11.746428571428572,
+          "observed_sum": 12,
+          "two_sided_p": 1.0
+        },
+        "night_gap": {
+          "allocations": 137155926212585280000,
+          "expected_sum": 191.475,
+          "observed_sum": 211,
+          "two_sided_p": 0.12899890163892883
+        }
+      }
+    },
+    "leisure_only": {
+      "after": {
+        "abroad": 6.72972972972973,
+        "abroad_gap_pp": 42.803437164339414,
+        "domestic": 3.48,
+        "long_abroad_pct": 61.224489795918366,
+        "night_gap": 3.24972972972973,
+        "short_abroad_pct": 18.42105263157895
+      },
+      "before": {
+        "abroad": 5.702702702702703,
+        "abroad_gap_pp": -5.170239596469102,
+        "domestic": 5.06,
+        "long_abroad_pct": 40.98360655737705,
+        "night_gap": 0.642702702702703,
+        "short_abroad_pct": 46.15384615384615
+      }
+    },
+    "lengthened": 28,
+    "paired_bootstrap_draws": 10000,
+    "people_changed": 75,
+    "shortened": 79
+  },
+  "DE": {
+    "by_template_omitted": {
+      "academic_researcher": {
+        "after": {
+          "abroad": 6.55,
+          "abroad_gap_pp": 28.189116859946473,
+          "domestic": 3.4791666666666665,
+          "long_abroad_pct": 31.57894736842105,
+          "night_gap": 3.0708333333333333,
+          "short_abroad_pct": 3.389830508474576
+        },
+        "before": {
+          "abroad": 5.1,
+          "abroad_gap_pp": 7.523897625655259,
+          "domestic": 4.895833333333333,
+          "long_abroad_pct": 20.28985507246377,
+          "night_gap": 0.2041666666666666,
+          "short_abroad_pct": 12.76595744680851
+        }
+      },
+      "entrepreneur": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 34.20062695924765,
+          "domestic": 3.4482758620689653,
+          "long_abroad_pct": 39.6551724137931,
+          "night_gap": 3.1671087533156497,
+          "short_abroad_pct": 5.454545454545454
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 9.47436729396496,
+          "domestic": 4.7701149425287355,
+          "long_abroad_pct": 26.865671641791046,
+          "night_gap": 0.1914235190097262,
+          "short_abroad_pct": 17.391304347826086
+        }
+      },
+      "expat": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 38.039083557951486,
+          "domestic": 3.4096385542168677,
+          "long_abroad_pct": 43.39622641509434,
+          "night_gap": 3.2057460611677473,
+          "short_abroad_pct": 5.357142857142857
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 10.347222222222221,
+          "domestic": 4.72289156626506,
+          "long_abroad_pct": 28.125,
+          "night_gap": 0.23864689527340133,
+          "short_abroad_pct": 17.77777777777778
+        }
+      },
+      "freelancer": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 34.9676724137931,
+          "domestic": 3.2708333333333335,
+          "long_abroad_pct": 39.6551724137931,
+          "night_gap": 3.3445512820512815,
+          "short_abroad_pct": 4.6875
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 10.32967032967033,
+          "domestic": 4.604166666666667,
+          "long_abroad_pct": 25.714285714285715,
+          "night_gap": 0.3573717948717947,
+          "short_abroad_pct": 15.384615384615385
+        }
+      },
+      "frequent_traveler": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 33.160919540229884,
+          "domestic": 3.5652173913043477,
+          "long_abroad_pct": 38.333333333333336,
+          "night_gap": 3.0501672240802673,
+          "short_abroad_pct": 5.172413793103448
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 6.142506142506139,
+          "domestic": 5.0,
+          "long_abroad_pct": 24.324324324324323,
+          "night_gap": -0.038461538461538325,
+          "short_abroad_pct": 18.181818181818183
+        }
+      },
+      "gig_worker": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 34.9676724137931,
+          "domestic": 3.375,
+          "long_abroad_pct": 39.6551724137931,
+          "night_gap": 3.240384615384615,
+          "short_abroad_pct": 4.6875
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 10.32967032967033,
+          "domestic": 4.739583333333333,
+          "long_abroad_pct": 25.714285714285715,
+          "night_gap": 0.22195512820512864,
+          "short_abroad_pct": 15.384615384615385
+        }
+      },
+      "healthcare_worker": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 33.15946348733234,
+          "domestic": 3.4158415841584158,
+          "long_abroad_pct": 37.704918032786885,
+          "night_gap": 3.199543031226199,
+          "short_abroad_pct": 4.545454545454546
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 8.615384615384615,
+          "domestic": 4.782178217821782,
+          "long_abroad_pct": 24.0,
+          "night_gap": 0.1793602437166797,
+          "short_abroad_pct": 15.384615384615385
+        }
+      },
+      "parent_caregiver": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 33.41530054644809,
+          "domestic": 3.431578947368421,
+          "long_abroad_pct": 38.333333333333336,
+          "night_gap": 3.183805668016194,
+          "short_abroad_pct": 4.918032786885246
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 7.990867579908674,
+          "domestic": 4.821052631578947,
+          "long_abroad_pct": 24.65753424657534,
+          "night_gap": 0.14048582995951442,
+          "short_abroad_pct": 16.666666666666668
+        }
+      },
+      "remote_employee": {
+        "after": {
+          "abroad": 6.176470588235294,
+          "abroad_gap_pp": 23.80952380952381,
+          "domestic": 3.3684210526315788,
+          "long_abroad_pct": 28.571428571428573,
+          "night_gap": 2.8080495356037156,
+          "short_abroad_pct": 4.761904761904762
+        },
+        "before": {
+          "abroad": 4.411764705882353,
+          "abroad_gap_pp": 4.157119476268413,
+          "domestic": 4.7368421052631575,
+          "long_abroad_pct": 16.923076923076923,
+          "night_gap": -0.32507739938080427,
+          "short_abroad_pct": 12.76595744680851
+        }
+      },
+      "retiree": {
+        "after": {
+          "abroad": 6.869565217391305,
+          "abroad_gap_pp": 33.7171052631579,
+          "domestic": 3.3979591836734695,
+          "long_abroad_pct": 36.8421052631579,
+          "night_gap": 3.471606033717835,
+          "short_abroad_pct": 3.125
+        },
+        "before": {
+          "abroad": 5.130434782608695,
+          "abroad_gap_pp": 11.943661971830984,
+          "domestic": 4.76530612244898,
+          "long_abroad_pct": 23.943661971830984,
+          "night_gap": 0.3651286601597157,
+          "short_abroad_pct": 12.0
+        }
+      },
+      "student": {
+        "after": {
+          "abroad": 6.777777777777778,
+          "abroad_gap_pp": 27.490542244640608,
+          "domestic": 3.431578947368421,
+          "long_abroad_pct": 30.76923076923077,
+          "night_gap": 3.3461988304093566,
+          "short_abroad_pct": 3.278688524590164
+        },
+        "before": {
+          "abroad": 5.111111111111111,
+          "abroad_gap_pp": 5.96153846153846,
+          "domestic": 4.831578947368421,
+          "long_abroad_pct": 18.46153846153846,
+          "night_gap": 0.2795321637426893,
+          "short_abroad_pct": 12.5
+        }
+      },
+      "tradesperson": {
+        "after": {
+          "abroad": 6.615384615384615,
+          "abroad_gap_pp": 34.43759630200308,
+          "domestic": 3.4242424242424243,
+          "long_abroad_pct": 38.983050847457626,
+          "night_gap": 3.1911421911421907,
+          "short_abroad_pct": 4.545454545454546
+        },
+        "before": {
+          "abroad": 4.961538461538462,
+          "abroad_gap_pp": 9.272918861959957,
+          "domestic": 4.767676767676767,
+          "long_abroad_pct": 24.65753424657534,
+          "night_gap": 0.19386169386169438,
+          "short_abroad_pct": 15.384615384615385
+        }
+      }
+    },
+    "changed": 117,
+    "common": {
+      "after": {
+        "abroad": 6.615384615384615,
+        "abroad_gap_pp": 32.619162253249876,
+        "domestic": 3.4174757281553396,
+        "long_abroad_pct": 37.096774193548384,
+        "night_gap": 3.1979088872292754,
+        "short_abroad_pct": 4.477611940298507
+      },
+      "before": {
+        "abroad": 4.961538461538462,
+        "abroad_gap_pp": 8.589870903674282,
+        "domestic": 4.786407766990291,
+        "long_abroad_pct": 23.68421052631579,
+        "night_gap": 0.17513069454817032,
+        "short_abroad_pct": 15.09433962264151
+      }
+    },
+    "common_eligible": 129,
+    "counts": {
+      "after": {
+        "abroad": 26,
+        "all_trips": 180,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 6,
+            "domestic": 7
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 16
+          },
+          "expat": {
+            "abroad": 0,
+            "domestic": 20
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 11
+          },
+          "gig_worker": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 2
+          },
+          "parent_caregiver": {
+            "abroad": 0,
+            "domestic": 8
+          },
+          "remote_employee": {
+            "abroad": 9,
+            "domestic": 8
+          },
+          "retiree": {
+            "abroad": 3,
+            "domestic": 5
+          },
+          "student": {
+            "abroad": 8,
+            "domestic": 8
+          },
+          "tradesperson": {
+            "abroad": 0,
+            "domestic": 4
+          }
+        },
+        "contributors": 74,
+        "domestic": 103,
+        "eligible": 129,
+        "exclusions": {
+          "purpose_conference": 49,
+          "purpose_medical": 2
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 22,
+        "foreign_share": 20.155038759689923,
+        "last_end": "2025-12-18",
+        "long": 62,
+        "long_abroad": 23,
+        "mixed_templates": 4,
+        "observed_triples": 3252700,
+        "personas": 120,
+        "purposes": {
+          "family": 42,
+          "leisure": 87
+        },
+        "short": 67,
+        "short_abroad": 3
+      },
+      "before": {
+        "abroad": 26,
+        "all_trips": 180,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 6,
+            "domestic": 7
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 16
+          },
+          "expat": {
+            "abroad": 0,
+            "domestic": 20
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 11
+          },
+          "gig_worker": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 2
+          },
+          "parent_caregiver": {
+            "abroad": 0,
+            "domestic": 8
+          },
+          "remote_employee": {
+            "abroad": 9,
+            "domestic": 8
+          },
+          "retiree": {
+            "abroad": 3,
+            "domestic": 5
+          },
+          "student": {
+            "abroad": 8,
+            "domestic": 8
+          },
+          "tradesperson": {
+            "abroad": 0,
+            "domestic": 4
+          }
+        },
+        "contributors": 74,
+        "domestic": 103,
+        "eligible": 129,
+        "exclusions": {
+          "purpose_conference": 49,
+          "purpose_medical": 2
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 22,
+        "foreign_share": 20.155038759689923,
+        "last_end": "2025-12-14",
+        "long": 76,
+        "long_abroad": 18,
+        "mixed_templates": 4,
+        "observed_triples": 3251662,
+        "personas": 120,
+        "purposes": {
+          "family": 42,
+          "leisure": 87
+        },
+        "short": 53,
+        "short_abroad": 8
+      }
+    },
+    "eligibility_change": 0,
+    "exact": {
+      "after": {
+        "abroad_gap_pp": {
+          "allocations": 30065526691200,
+          "expected_sum": 9.934954751131222,
+          "observed_sum": 3,
+          "two_sided_p": 0.00012343425804964267
+        },
+        "night_gap": {
+          "allocations": 30065526691200,
+          "expected_sum": 130.01753393665157,
+          "observed_sum": 172,
+          "two_sided_p": 7.699397664892886e-06
+        }
+      },
+      "before": {
+        "abroad_gap_pp": {
+          "allocations": 30065526691200,
+          "expected_sum": 9.570701357466064,
+          "observed_sum": 8,
+          "two_sided_p": 0.41968094430949027
+        },
+        "night_gap": {
+          "allocations": 30065526691200,
+          "expected_sum": 123.80486425339366,
+          "observed_sum": 129,
+          "two_sided_p": 0.5165291585063586
+        }
+      }
+    },
+    "leisure_only": {
+      "after": {
+        "abroad": 6.615384615384615,
+        "abroad_gap_pp": 39.04403866809882,
+        "domestic": 3.80327868852459,
+        "long_abroad_pct": 46.93877551020408,
+        "night_gap": 2.812105926860025,
+        "short_abroad_pct": 7.894736842105263
+      },
+      "before": {
+        "abroad": 4.961538461538462,
+        "abroad_gap_pp": 3.448275862068968,
+        "domestic": 4.950819672131147,
+        "long_abroad_pct": 31.03448275862069,
+        "night_gap": 0.01071878940731441,
+        "short_abroad_pct": 27.586206896551722
+      }
+    },
+    "lengthened": 25,
+    "paired_bootstrap_draws": 10000,
+    "people_changed": 72,
+    "shortened": 92
+  },
+  "FR": {
+    "by_template_omitted": {
+      "academic_researcher": {
+        "after": {
+          "abroad": 7.15,
+          "abroad_gap_pp": 24.223602484472053,
+          "domestic": 4.651685393258427,
+          "long_abroad_pct": 28.571428571428573,
+          "night_gap": 2.498314606741573,
+          "short_abroad_pct": 4.3478260869565215
+        },
+        "before": {
+          "abroad": 5.15,
+          "abroad_gap_pp": 2.736318407960198,
+          "domestic": 5.752808988764045,
+          "long_abroad_pct": 19.402985074626866,
+          "night_gap": -0.6028089887640444,
+          "short_abroad_pct": 16.666666666666668
+        }
+      },
+      "entrepreneur": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 25.060532687651335,
+          "domestic": 4.670886075949367,
+          "long_abroad_pct": 32.20338983050848,
+          "night_gap": 2.283659378596087,
+          "short_abroad_pct": 7.142857142857143
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 2.0678246484698093,
+          "domestic": 5.7974683544303796,
+          "long_abroad_pct": 22.580645161290324,
+          "night_gap": -0.7974683544303796,
+          "short_abroad_pct": 20.512820512820515
+        }
+      },
+      "expat": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 26.611498257839724,
+          "domestic": 4.373333333333333,
+          "long_abroad_pct": 33.92857142857143,
+          "night_gap": 2.581212121212121,
+          "short_abroad_pct": 7.317073170731708
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 2.6761819803746647,
+          "domestic": 5.4,
+          "long_abroad_pct": 23.728813559322035,
+          "night_gap": -0.40000000000000036,
+          "short_abroad_pct": 21.05263157894737
+        }
+      },
+      "freelancer": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 23.978494623655912,
+          "domestic": 4.682352941176471,
+          "long_abroad_pct": 30.64516129032258,
+          "night_gap": 2.2721925133689833,
+          "short_abroad_pct": 6.666666666666667
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 0.8955223880597032,
+          "domestic": 5.811764705882353,
+          "long_abroad_pct": 20.895522388059703,
+          "night_gap": -0.8117647058823527,
+          "short_abroad_pct": 20.0
+        }
+      },
+      "frequent_traveler": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 21.913696060037523,
+          "domestic": 4.857142857142857,
+          "long_abroad_pct": 29.23076923076923,
+          "night_gap": 2.0974025974025974,
+          "short_abroad_pct": 7.317073170731708
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": -2.2222222222222214,
+          "domestic": 6.011904761904762,
+          "long_abroad_pct": 20.0,
+          "night_gap": -1.0119047619047619,
+          "short_abroad_pct": 22.22222222222222
+        }
+      },
+      "gig_worker": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 23.978494623655912,
+          "domestic": 4.6,
+          "long_abroad_pct": 30.64516129032258,
+          "night_gap": 2.3545454545454545,
+          "short_abroad_pct": 6.666666666666667
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 0.8955223880597032,
+          "domestic": 5.682352941176471,
+          "long_abroad_pct": 20.895522388059703,
+          "night_gap": -0.6823529411764708,
+          "short_abroad_pct": 20.0
+        }
+      },
+      "healthcare_worker": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 23.49206349206349,
+          "domestic": 4.6395348837209305,
+          "long_abroad_pct": 30.158730158730158,
+          "night_gap": 2.3150105708245237,
+          "short_abroad_pct": 6.666666666666667
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 0.5882352941176485,
+          "domestic": 5.767441860465116,
+          "long_abroad_pct": 20.58823529411765,
+          "night_gap": -0.7674418604651159,
+          "short_abroad_pct": 20.0
+        }
+      },
+      "parent_caregiver": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 25.416666666666668,
+          "domestic": 4.604651162790698,
+          "long_abroad_pct": 31.666666666666668,
+          "night_gap": 2.3498942917547563,
+          "short_abroad_pct": 6.25
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 2.9338103756708414,
+          "domestic": 5.686046511627907,
+          "long_abroad_pct": 21.53846153846154,
+          "night_gap": -0.6860465116279073,
+          "short_abroad_pct": 18.6046511627907
+        }
+      },
+      "remote_employee": {
+        "after": {
+          "abroad": 6.6,
+          "abroad_gap_pp": 10.09433962264151,
+          "domestic": 4.795180722891566,
+          "long_abroad_pct": 15.09433962264151,
+          "night_gap": 1.8048192771084333,
+          "short_abroad_pct": 5.0
+        },
+        "before": {
+          "abroad": 5.1,
+          "abroad_gap_pp": 2.5757575757575744,
+          "domestic": 5.927710843373494,
+          "long_abroad_pct": 11.666666666666666,
+          "night_gap": -0.8277108433734943,
+          "short_abroad_pct": 9.090909090909092
+        }
+      },
+      "retiree": {
+        "after": {
+          "abroad": 6.55,
+          "abroad_gap_pp": 23.69047619047619,
+          "domestic": 4.45679012345679,
+          "long_abroad_pct": 30.357142857142858,
+          "night_gap": 2.0932098765432094,
+          "short_abroad_pct": 6.666666666666667
+        },
+        "before": {
+          "abroad": 4.6,
+          "abroad_gap_pp": 1.2913640032284093,
+          "domestic": 5.506172839506172,
+          "long_abroad_pct": 20.338983050847457,
+          "night_gap": -0.9061728395061728,
+          "short_abroad_pct": 19.047619047619047
+        }
+      },
+      "student": {
+        "after": {
+          "abroad": 7.4375,
+          "abroad_gap_pp": 20.015948963317385,
+          "domestic": 4.7176470588235295,
+          "long_abroad_pct": 24.56140350877193,
+          "night_gap": 2.7198529411764705,
+          "short_abroad_pct": 4.545454545454546
+        },
+        "before": {
+          "abroad": 5.25,
+          "abroad_gap_pp": 0.744416873449131,
+          "domestic": 5.823529411764706,
+          "long_abroad_pct": 16.129032258064516,
+          "night_gap": -0.5735294117647056,
+          "short_abroad_pct": 15.384615384615385
+        }
+      },
+      "tradesperson": {
+        "after": {
+          "abroad": 6.954545454545454,
+          "abroad_gap_pp": 25.681650700073696,
+          "domestic": 4.566265060240964,
+          "long_abroad_pct": 32.20338983050848,
+          "night_gap": 2.3882803943044904,
+          "short_abroad_pct": 6.521739130434782
+        },
+        "before": {
+          "abroad": 5.0,
+          "abroad_gap_pp": 2.362804878048781,
+          "domestic": 5.626506024096385,
+          "long_abroad_pct": 21.875,
+          "night_gap": -0.6265060240963853,
+          "short_abroad_pct": 19.51219512195122
+        }
+      }
+    },
+    "changed": 85,
+    "common": {
+      "after": {
+        "abroad": 6.954545454545454,
+        "abroad_gap_pp": 22.98076923076923,
+        "domestic": 4.637362637362638,
+        "long_abroad_pct": 29.23076923076923,
+        "night_gap": 2.3171828171828164,
+        "short_abroad_pct": 6.25
+      },
+      "before": {
+        "abroad": 5.0,
+        "abroad_gap_pp": 1.3953488372093013,
+        "domestic": 5.736263736263736,
+        "long_abroad_pct": 20.0,
+        "night_gap": -0.7362637362637363,
+        "short_abroad_pct": 18.6046511627907
+      }
+    },
+    "common_eligible": 113,
+    "counts": {
+      "after": {
+        "abroad": 22,
+        "all_trips": 168,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 2,
+            "domestic": 2
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 12
+          },
+          "expat": {
+            "abroad": 0,
+            "domestic": 16
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 6
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "gig_worker": {
+            "abroad": 0,
+            "domestic": 6
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "parent_caregiver": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "remote_employee": {
+            "abroad": 12,
+            "domestic": 8
+          },
+          "retiree": {
+            "abroad": 2,
+            "domestic": 10
+          },
+          "student": {
+            "abroad": 6,
+            "domestic": 6
+          },
+          "tradesperson": {
+            "abroad": 0,
+            "domestic": 8
+          }
+        },
+        "contributors": 68,
+        "domestic": 91,
+        "eligible": 113,
+        "exclusions": {
+          "purpose_conference": 55
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 15,
+        "foreign_share": 19.469026548672566,
+        "last_end": "2025-12-22",
+        "long": 65,
+        "long_abroad": 19,
+        "mixed_templates": 4,
+        "observed_triples": 3152968,
+        "personas": 120,
+        "purposes": {
+          "family": 38,
+          "leisure": 75
+        },
+        "short": 48,
+        "short_abroad": 3
+      },
+      "before": {
+        "abroad": 22,
+        "all_trips": 168,
+        "by_template": {
+          "academic_researcher": {
+            "abroad": 2,
+            "domestic": 2
+          },
+          "entrepreneur": {
+            "abroad": 0,
+            "domestic": 12
+          },
+          "expat": {
+            "abroad": 0,
+            "domestic": 16
+          },
+          "freelancer": {
+            "abroad": 0,
+            "domestic": 6
+          },
+          "frequent_traveler": {
+            "abroad": 0,
+            "domestic": 7
+          },
+          "gig_worker": {
+            "abroad": 0,
+            "domestic": 6
+          },
+          "healthcare_worker": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "parent_caregiver": {
+            "abroad": 0,
+            "domestic": 5
+          },
+          "remote_employee": {
+            "abroad": 12,
+            "domestic": 8
+          },
+          "retiree": {
+            "abroad": 2,
+            "domestic": 10
+          },
+          "student": {
+            "abroad": 6,
+            "domestic": 6
+          },
+          "tradesperson": {
+            "abroad": 0,
+            "domestic": 8
+          }
+        },
+        "contributors": 68,
+        "domestic": 91,
+        "eligible": 113,
+        "exclusions": {
+          "purpose_conference": 55
+        },
+        "first_start": "2025-05-26",
+        "foreign_contributors": 15,
+        "foreign_share": 19.469026548672566,
+        "last_end": "2025-12-20",
+        "long": 70,
+        "long_abroad": 14,
+        "mixed_templates": 4,
+        "observed_triples": 3152709,
+        "personas": 120,
+        "purposes": {
+          "family": 38,
+          "leisure": 75
+        },
+        "short": 43,
+        "short_abroad": 8
+      }
+    },
+    "eligibility_change": 0,
+    "exact": {
+      "after": {
+        "abroad_gap_pp": {
+          "allocations": 46092926880,
+          "expected_sum": 8.3,
+          "observed_sum": 3,
+          "two_sided_p": 0.0014504160296448503
+        },
+        "night_gap": {
+          "allocations": 46092926880,
+          "expected_sum": 116.93333333333334,
+          "observed_sum": 153,
+          "two_sided_p": 0.0003887386680097066
+        }
+      },
+      "before": {
+        "abroad_gap_pp": {
+          "allocations": 46092926880,
+          "expected_sum": 8.666666666666666,
+          "observed_sum": 8,
+          "two_sided_p": 0.7500992299753909
+        },
+        "night_gap": {
+          "allocations": 46092926880,
+          "expected_sum": 104.06666666666666,
+          "observed_sum": 110,
+          "two_sided_p": 0.5145031947903934
+        }
+      }
+    },
+    "leisure_only": {
+      "after": {
+        "abroad": 6.954545454545454,
+        "abroad_gap_pp": 26.0,
+        "domestic": 5.245283018867925,
+        "long_abroad_pct": 38.0,
+        "night_gap": 1.7092624356775294,
+        "short_abroad_pct": 12.0
+      },
+      "before": {
+        "abroad": 5.0,
+        "abroad_gap_pp": 1.215805471124618,
+        "domestic": 5.943396226415095,
+        "long_abroad_pct": 29.78723404255319,
+        "night_gap": -0.9433962264150946,
+        "short_abroad_pct": 28.571428571428573
+      }
+    },
+    "lengthened": 20,
+    "paired_bootstrap_draws": 10000,
+    "people_changed": 57,
+    "shortened": 65
+  }
+}

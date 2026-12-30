@@ -1,0 +1,13 @@
+person,mode,calls,moved,configuration_hash_lines,old_timed,old_trip,new_timed,new_trip,final_timed,final_trip
+long01,LLM,499,53,2,31,2,0,2,0,2
+long01,Rule,499,38,2,22,4,0,4,0,4
+long02,LLM,719,91,2,43,1,0,1,0,1
+long02,Rule,719,74,2,40,1,0,1,0,1
+long03,LLM,683,111,2,59,2,0,2,0,2
+long03,Rule,683,86,2,37,0,0,0,0,0
+long04,LLM,730,103,2,65,5,0,5,0,5
+long04,Rule,730,86,2,49,5,0,5,0,5
+long05,LLM,958,154,2,87,5,0,5,0,5
+long05,Rule,958,125,2,61,3,0,3,0,3
+long06,LLM,834,90,2,52,2,0,2,0,2
+long06,Rule,834,59,2,32,3,0,3,0,3

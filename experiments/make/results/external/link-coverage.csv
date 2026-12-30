@@ -1,0 +1,13 @@
+case,history,shared_events,communications,unique,ambiguous,nonempty
+V01,S2,4,7,4,0,0
+V02,PC1,1,77,2,0,0
+V03,PC3,3,81,3,1,3
+V04,S1,2,4,2,0,1
+V05,S2,3,2,3,0,0
+V06,S3,2,6,2,0,2
+V07,PC3,1,76,1,0,1
+V08,PC2,2,73,2,0,1
+V09,S3,1,2,1,0,0
+V10,PC1,1,78,1,0,1
+V11,S1,4,3,4,0,1
+V12,PC2,1,77,2,0,1

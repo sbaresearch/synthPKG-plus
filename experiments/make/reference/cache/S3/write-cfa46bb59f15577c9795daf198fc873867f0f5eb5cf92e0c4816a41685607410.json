@@ -1,0 +1,113 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "response": {
+    "records": {
+      "E01": {
+        "document": "",
+        "message": "Looking forward to hearing what you picked; I’ll bring a short book list and keep it low-key.",
+        "note": "Bring the book club title and one weekend read idea, then leave room for an easy catch-up."
+      },
+      "E02": {
+        "document": "I flagged the stalled deals and tightened the review list. Next round will focus only on actions that can move before the following check-in.",
+        "message": "Please bring the refreshed numbers and call out the stalled deals so we can pin down next steps.",
+        "note": "Update the pipeline sheet before noon and mark any deal that still needs a decision."
+      },
+      "E03": {
+        "document": "I left with follow-up questions instead of assumptions. The next client touchpoint needs clearer answers on setup, support, and ownership.",
+        "message": "Come with the latest client status and the onboarding gaps you still need to confirm.",
+        "note": "Review current client gaps and jot two questions about onboarding before the meeting starts."
+      },
+      "E04": {
+        "document": "",
+        "message": "",
+        "note": "Carry the revised forecast and keep one backup option ready for the open risk."
+      },
+      "E05": {
+        "document": "I drafted a short mentoring outline around that example. It should fit the next team talk without taking over the agenda.",
+        "message": "Send one concrete example I can use with newer colleagues, especially something simple they can repeat.",
+        "note": "Prepare one short example from recent work and keep the mentoring point practical."
+      },
+      "E06": {
+        "document": "",
+        "message": "",
+        "note": "Check the revised forecast against the open risk and bring any change since last week."
+      },
+      "E07": {
+        "document": "",
+        "message": "",
+        "note": "Bring the stronger client example and trim the notes to one clear lesson."
+      },
+      "E08": {
+        "document": "I kept the follow-up list tied to the platform notes. That should make the next onboarding step quicker and easier to hand off.",
+        "message": "The call went well; I’ve created a platform-specific follow-up list and noted the missing details we still need.",
+        "note": "Gather the missing onboarding details and note which platform items still block setup."
+      },
+      "E09": {
+        "document": "I will tighten the forecast summary before the next review. The remaining risk stays visible, but the update now reads more cleanly.",
+        "message": "The summary needs to be cleaner before the next review, with the remaining risk stated up front.",
+        "note": "Keep the forecast summary clean and be ready to explain the remaining risk plainly."
+      },
+      "E10": {
+        "document": "",
+        "message": "",
+        "note": "Turn the recent example into three short talking points and keep them practical."
+      },
+      "E11": {
+        "document": "",
+        "message": "",
+        "note": "Bring the cleaner summary and be ready to show what changed on the open risk."
+      },
+      "E12": {
+        "document": "The onboarding gap is still unresolved, so I added more questions instead of closing it. The next review will need a fuller answer set.",
+        "message": "The details are still incomplete, so I sent more questions and kept the follow-up list open.",
+        "note": "Review the onboarding list again and send any missing answers before the next review."
+      },
+      "E13": {
+        "document": "The process is clearer now, which should help the handoff. One pending item still needs a named owner before onboarding can finish.",
+        "message": "We’ve clarified the process more, but one item is still pending and needs ownership before we can close it.",
+        "note": "Confirm the remaining onboarding gap and note who owns the last open item."
+      },
+      "E14": {
+        "document": "The reading break helped reset the week. I should keep protecting this pause after heavy work days, since it makes the next week easier.",
+        "message": "Glad you made time for this; I’ll keep it easy and leave work at the door.",
+        "note": "Keep the book club light and bring one thought from the reading, not a work update."
+      },
+      "E15": {
+        "document": "",
+        "message": "",
+        "note": "Refresh the forecast and check the smaller gap before the manager review starts."
+      },
+      "E16": {
+        "document": "",
+        "message": "",
+        "note": "Confirm the deal movement and update the month-end sheet with the latest stage."
+      },
+      "E17": {
+        "document": "",
+        "message": "",
+        "note": "Use the strongest real example and keep the mentoring note focused on one lesson."
+      },
+      "E18": {
+        "document": "",
+        "message": "",
+        "note": "Close the last onboarding item and be ready with next steps if confirmation is still pending."
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 2461,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1092,
+    "output_tokens_details": {
+      "reasoning_tokens": 228
+    },
+    "total_tokens": 3553
+  }
+}

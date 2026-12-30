@@ -1,0 +1,35 @@
+# Illustration for software tests only. Paste the "periods" list into one profile
+# of a copy of longitudinal.yaml. The frozen six histories use no additional periods.
+periods:
+  - id: language
+    kind: study
+    name: Business English
+    level: continuing_education
+    provider: Language Centre
+    start: 2025-02-01
+    end: 2025-06-30
+    interval_days: 14
+    notice_days: 4
+  - id: design
+    kind: study
+    name: Design certificate
+    level: professional_cert
+    provider: Design Institute
+    start: 2025-03-01
+    end: 2025-05-31
+    interval_days: 21
+    notice_days: 3
+  - id: therapy
+    kind: treatment
+    name: Physiotherapy
+    provider: Rehabilitation Centre
+    start: 2025-03-01
+    end: 2025-06-30
+    interval_days: 14
+    notice_days: 5
+  - id: hatchback
+    kind: vehicle
+    name: Hatchback
+    start: 2025-01-01
+    end: 2025-08-31
+    use_for_commute: true

@@ -1,0 +1,6 @@
+{
+  "content": "{\"records\":[{\"contact\":\"c1\",\"id\":\"msg1\",\"kind\":\"message\",\"start\":\"2026-01-05T10:00\",\"text\":\"Invitation for review with Alex online on 13th Jan\",\"about\":\"review\"},{\"contact\":\"c2\",\"id\":\"msg2\",\"kind\":\"message\",\"start\":\"2026-01-08T14:00\",\"text\":\"Advance purchase for journey to Vienna with Robin\",\"about\":\"journey\"},{\"contact\":\"c2\",\"id\":\"msg3\",\"kind\":\"message\",\"start\":\"2026-01-12T16:00\",\"text\":\"Confirming cafe visit with Sam in Hamburg on 20th Jan\",\"about\":\"cafe2\"},{\"contact\":\"c4\",\"id\":\"msg4\",\"kind\":\"message\",\"start\":\"2026-01-22T11:00\",\"text\":\"Journey to Vienna booked with Robin\",\"about\":\"journey\"},{\"contact\":\"c2\",\"id\":\"msg5\",\"kind\":\"message\",\"start\":\"2026-01-26T10:00\",\"text\":\"Shop visit with Sam on 27th Jan confirmed\",\"about\":\"shop2\"}]}",
+  "input_tokens": 1376,
+  "model": "qwen3:14b",
+  "output_tokens": 263
+}

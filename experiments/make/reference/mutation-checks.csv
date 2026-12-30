@@ -1,0 +1,41 @@
+persona,case,expected_flag,flagged
+1,intact in-person event,False,False
+1,missing location,True,True
+1,missing mode,True,True
+1,visit at wrong place,True,True
+1,visit at wrong time,True,True
+1,missing visit link,True,True
+1,intact online meeting,False,False
+1,missing structured platform,True,True
+1,"wrong venue type, structural check alone",False,False
+1,"wrong venue type, activity check",True,True
+1,"transfer gap 5 min, 30 min screen",True,True
+1,"transfer gap 30 min, 30 min screen",False,False
+1,"transfer gap 60 min, 30 min screen",False,False
+2,intact in-person event,False,False
+2,missing location,True,True
+2,missing mode,True,True
+2,visit at wrong place,True,True
+2,visit at wrong time,True,True
+2,missing visit link,True,True
+2,intact online meeting,False,False
+2,missing structured platform,True,True
+2,"wrong venue type, structural check alone",False,False
+2,"wrong venue type, activity check",True,True
+2,"transfer gap 5 min, 30 min screen",True,True
+2,"transfer gap 30 min, 30 min screen",False,False
+2,"transfer gap 60 min, 30 min screen",False,False
+2,campus arrival after class begins,True,True
+3,intact in-person event,False,False
+3,missing location,True,True
+3,missing mode,True,True
+3,visit at wrong place,True,True
+3,visit at wrong time,True,True
+3,missing visit link,True,True
+3,intact online meeting,False,False
+3,missing structured platform,True,True
+3,"wrong venue type, structural check alone",False,False
+3,"wrong venue type, activity check",True,True
+3,"transfer gap 5 min, 30 min screen",True,True
+3,"transfer gap 30 min, 30 min screen",False,False
+3,"transfer gap 60 min, 30 min screen",False,False

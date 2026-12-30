@@ -1,0 +1,16 @@
+history,condition,step,model,input_tokens,output_tokens
+S1,Plan and write,schedule,gpt-5.4-mini-2026-03-17,968,1228
+S1,Plan and write,write,gpt-5.4-mini-2026-03-17,1691,749
+S1,Standard,critic,gpt-5.4-mini-2026-03-17,1466,577
+S2,Plan and write,schedule,gpt-5.4-mini-2026-03-17,1797,1652
+S2,Plan and write,write,gpt-5.4-mini-2026-03-17,3435,1561
+S2,Standard,critic,gpt-5.4-mini-2026-03-17,3136,1713
+S2,Standard,verify,gpt-4.1-mini-2025-04-14,3259,325
+S3,Plan and write,schedule,gpt-5.4-mini-2026-03-17,1320,1280
+S3,Plan and write,write,gpt-5.4-mini-2026-03-17,2461,1092
+S3,Standard,critic,gpt-5.4-mini-2026-03-17,2168,736
+S1,Date cues,grounded,gpt-5.4-mini-2026-03-17,1693,383
+S1,Date cues,verify,gpt-4.1-mini-2025-04-14,1555,123
+S2,Date cues,grounded,gpt-5.4-mini-2026-03-17,3421,1203
+S2,Date cues,verify,gpt-4.1-mini-2025-04-14,3203,55
+S3,Date cues,grounded,gpt-5.4-mini-2026-03-17,2406,816

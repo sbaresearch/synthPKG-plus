@@ -1,0 +1,140 @@
+[
+  {
+    "n": 2,
+    "senders": "distinct",
+    "mappings": 2,
+    "event_answers": 4,
+    "changed_thread_answers": 2,
+    "changed_sender_answers": 2,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 2,
+    "unchanged_sender_vectors": 1,
+    "best_flat_correct_senders": 2,
+    "best_flat_exact_vectors": 1,
+    "swapped_senders": [
+      "Eva",
+      "Nora"
+    ]
+  },
+  {
+    "n": 2,
+    "senders": "paired",
+    "mappings": 2,
+    "event_answers": 4,
+    "changed_thread_answers": 2,
+    "changed_sender_answers": 0,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 1,
+    "unchanged_sender_vectors": 2,
+    "best_flat_correct_senders": 4,
+    "best_flat_exact_vectors": 2,
+    "swapped_senders": [
+      "Nora",
+      "Nora"
+    ]
+  },
+  {
+    "n": 3,
+    "senders": "distinct",
+    "mappings": 6,
+    "event_answers": 18,
+    "changed_thread_answers": 12,
+    "changed_sender_answers": 12,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 6,
+    "unchanged_sender_vectors": 1,
+    "best_flat_correct_senders": 6,
+    "best_flat_exact_vectors": 1
+  },
+  {
+    "n": 3,
+    "senders": "paired",
+    "mappings": 6,
+    "event_answers": 18,
+    "changed_thread_answers": 12,
+    "changed_sender_answers": 8,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 3,
+    "unchanged_sender_vectors": 2,
+    "best_flat_correct_senders": 12,
+    "best_flat_exact_vectors": 2
+  },
+  {
+    "n": 4,
+    "senders": "distinct",
+    "mappings": 24,
+    "event_answers": 96,
+    "changed_thread_answers": 72,
+    "changed_sender_answers": 72,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 24,
+    "unchanged_sender_vectors": 1,
+    "best_flat_correct_senders": 24,
+    "best_flat_exact_vectors": 1
+  },
+  {
+    "n": 4,
+    "senders": "paired",
+    "mappings": 24,
+    "event_answers": 96,
+    "changed_thread_answers": 72,
+    "changed_sender_answers": 48,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 6,
+    "unchanged_sender_vectors": 4,
+    "best_flat_correct_senders": 48,
+    "best_flat_exact_vectors": 4
+  },
+  {
+    "n": 5,
+    "senders": "distinct",
+    "mappings": 120,
+    "event_answers": 600,
+    "changed_thread_answers": 480,
+    "changed_sender_answers": 480,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 120,
+    "unchanged_sender_vectors": 1,
+    "best_flat_correct_senders": 120,
+    "best_flat_exact_vectors": 1
+  },
+  {
+    "n": 5,
+    "senders": "paired",
+    "mappings": 120,
+    "event_answers": 600,
+    "changed_thread_answers": 480,
+    "changed_sender_answers": 384,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 30,
+    "unchanged_sender_vectors": 4,
+    "best_flat_correct_senders": 240,
+    "best_flat_exact_vectors": 4
+  },
+  {
+    "n": 6,
+    "senders": "distinct",
+    "mappings": 720,
+    "event_answers": 4320,
+    "changed_thread_answers": 3600,
+    "changed_sender_answers": 3600,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 720,
+    "unchanged_sender_vectors": 1,
+    "best_flat_correct_senders": 720,
+    "best_flat_exact_vectors": 1
+  },
+  {
+    "n": 6,
+    "senders": "paired",
+    "mappings": 720,
+    "event_answers": 4320,
+    "changed_thread_answers": 3600,
+    "changed_sender_answers": 2880,
+    "changed_attendee_answers": 0,
+    "unique_sender_vectors": 90,
+    "unchanged_sender_vectors": 8,
+    "best_flat_correct_senders": 1440,
+    "best_flat_exact_vectors": 8
+  }
+]

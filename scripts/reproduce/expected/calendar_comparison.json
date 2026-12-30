@@ -1,0 +1,147 @@
+{
+ "E9-001": {
+  "value": "84",
+  "precision": "integer",
+  "text": "Entries checked - SynthPKG (rules)"
+ },
+ "E9-002": {
+  "value": "196",
+  "precision": "integer",
+  "text": "Entries checked - P-ContextBench"
+ },
+ "E9-003": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Violations of shared SHACL constraints - SynthPKG (rules)"
+ },
+ "E9-004": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Violations of shared SHACL constraints - P-ContextBench"
+ },
+ "E9-005": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Entries without an end time - SynthPKG (rules)"
+ },
+ "E9-006": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Entries without an end time - P-ContextBench"
+ },
+ "E9-007": {
+  "value": "58",
+  "precision": "integer",
+  "text": "Timed entries with another participant - SynthPKG (rules)"
+ },
+ "E9-008": {
+  "value": "66",
+  "precision": "integer",
+  "text": "Timed entries with another participant - P-ContextBench"
+ },
+ "E9-009": {
+  "value": "0/1",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 1 - SynthPKG"
+ },
+ "E9-010": {
+  "value": "2/18",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 1 - P-ContextBench"
+ },
+ "E9-011": {
+  "value": "0/9",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 2 - SynthPKG"
+ },
+ "E9-012": {
+  "value": "9/27",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 2 - P-ContextBench"
+ },
+ "E9-013": {
+  "value": "0/3",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 3 - SynthPKG"
+ },
+ "E9-014": {
+  "value": "3/7",
+  "precision": "integer ratio",
+  "text": "Overlaps in history pair 3 - P-ContextBench"
+ },
+ "E9-015": {
+  "value": "0/13",
+  "precision": "integer ratio",
+  "text": "Overlaps across all three histories - SynthPKG"
+ },
+ "E9-016": {
+  "value": "14/52",
+  "precision": "integer ratio",
+  "text": "Overlaps across all three histories - P-ContextBench"
+ },
+ "E9-017": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Three public P-ContextBench histories and three SynthPKG histories (3 pairs)"
+ },
+ "E9-018": {
+  "value": "6",
+  "precision": "integer",
+  "text": "All six calendars flagged the introduced five-minute overlap (6)"
+ },
+ "E9-019": {
+  "value": "5",
+  "precision": "integer",
+  "text": "Five-minute overlap (5 min)"
+ },
+ "E9-020": {
+  "value": "6",
+  "precision": "integer",
+  "text": "None of the six consecutive pairs flagged (6)"
+ },
+ "E9-021": {
+  "value": "6",
+  "precision": "integer",
+  "text": "None of the six title-only changes flagged (6)"
+ },
+ "E9-022": {
+  "value": "4",
+  "precision": "integer",
+  "text": "At least one message mentioned the meeting date for 4 of 16 unambiguous pairs (SynthPKG)"
+ },
+ "E9-023": {
+  "value": "16",
+  "precision": "integer",
+  "text": "of 16 unambiguous meeting-contact pairs (SynthPKG)"
+ },
+ "E9-024": {
+  "value": "7",
+  "precision": "integer",
+  "text": "7 of 11 in P-ContextBench (7)"
+ },
+ "E9-025": {
+  "value": "11",
+  "precision": "integer",
+  "text": "11 unambiguous pairs in P-ContextBench"
+ },
+ "E9-026": {
+  "value": "1",
+  "precision": "integer",
+  "text": "One P-ContextBench contact and date matched more than one meeting (excluded)"
+ },
+ "E9-027": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve excerpts (two matching three-day periods per pair of histories)"
+ },
+ "E9-028": {
+  "value": "28",
+  "precision": "integer",
+  "text": "1-28 March 2026 window; 28-day comparison"
+ },
+ "E9-029": {
+  "value": "3",
+  "precision": "integer",
+  "text": "Two matching three-day periods per pair, one in each half of the 28-day window"
+ }
+}

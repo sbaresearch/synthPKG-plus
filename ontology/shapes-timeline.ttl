@@ -1,0 +1,130 @@
+@prefix synthpkg:     <https://w3id.org/synthpkg/> .
+@prefix schema: <https://schema.org/> .
+@prefix foaf:   <http://xmlns.com/foaf/0.1/> .
+@prefix sioc:   <http://rdfs.org/sioc/ns#> .
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# The profile validates only the longitudinal records. The generator
+# asserts types explicitly, so validation needs no imports or inference.
+synthpkg:HistoryShape a sh:NodeShape ;
+    sh:targetClass synthpkg:History ;
+    sh:property [ sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:date ; sh:lessThanOrEquals schema:endDate ] ;
+    sh:property [ sh:path schema:endDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] .
+
+synthpkg:PeriodShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Period ;
+    sh:property [ sh:path synthpkg:owner ; sh:minCount 1 ; sh:maxCount 1 ; sh:class foaf:Person ] ;
+    sh:property [ sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:date ; sh:lessThanOrEquals schema:endDate ] ;
+    sh:property [ sh:path schema:endDate ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+    sh:property [ sh:path synthpkg:kind ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:or (
+        [ sh:class schema:EmployeeRole ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "job" ] ;
+          sh:property [ sh:path schema:worksFor ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ]
+        [ sh:class synthpkg:EducationPhase ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "study" ] ;
+          sh:property [ sh:path schema:provider ; sh:minCount 1 ; sh:nodeKind sh:Literal ] ]
+        [ sh:class synthpkg:HousingPhase ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "residence" ] ;
+          sh:property [ sh:path synthpkg:asset ; sh:maxCount 1 ; sh:class schema:House ] ]
+        [ sh:class synthpkg:CareArrangement ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "care" ] ;
+          sh:property [ sh:path synthpkg:dependent ; sh:minCount 1 ; sh:class foaf:Person ] ;
+          sh:property [ sh:path synthpkg:coCarer ; sh:class foaf:Person ] ]
+        [ sh:class synthpkg:ClubMembership ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "club" ] ]
+        [ sh:class synthpkg:HobbyPeriod ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "hobby" ] ]
+        [ sh:class synthpkg:TreatmentPeriod ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "treatment" ] ]
+        [ sh:class synthpkg:RetirementPeriod ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "retirement" ] ]
+        [ sh:class synthpkg:Ownership ; sh:property [ sh:path synthpkg:kind ; sh:hasValue "ownership" ] ;
+          sh:property [ sh:path synthpkg:asset ; sh:minCount 1 ; sh:maxCount 1 ;
+                        sh:or ( [ sh:class schema:House ] [ sh:class schema:Car ] ) ] ]
+    ) ;
+    # Run the joins once per period. sh:value identifies the offending record.
+    sh:sparql [
+        sh:message "The activity or payment falls outside a referenced period." ;
+        sh:select """
+          PREFIX synthpkg: <https://w3id.org/synthpkg/>
+          PREFIX schema: <https://schema.org/>
+          SELECT DISTINCT $this ?value WHERE {
+            $this schema:startDate ?start .
+            OPTIONAL { $this schema:endDate ?end }
+            ?value (synthpkg:period|synthpkg:atHome|synthpkg:usesVehicle) $this ;
+                   (schema:startDate|schema:orderDate) ?date .
+            FILTER (?date < ?start || (BOUND(?end) && ?date > ?end))
+          }
+        """
+    ] ;
+    sh:sparql [
+        sh:message "The owner must attend the activity and hold its referenced residence or vehicle ownership." ;
+        sh:select """
+          PREFIX synthpkg: <https://w3id.org/synthpkg/>
+          PREFIX schema: <https://schema.org/>
+          SELECT DISTINCT $this ?value WHERE {
+            $this synthpkg:owner ?owner .
+            ?value synthpkg:period $this ; a synthpkg:Activity .
+            FILTER (NOT EXISTS { ?value schema:attendee ?owner } ||
+                    EXISTS { ?value (synthpkg:atHome|synthpkg:usesVehicle)/synthpkg:owner ?other .
+                             FILTER (?other != ?owner) })
+          }
+        """
+    ] .
+
+synthpkg:RecordShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Activity, synthpkg:Payment ;
+    sh:targetSubjectsOf synthpkg:period ;
+    sh:xone ( [ sh:class synthpkg:Activity ] [ sh:class synthpkg:Payment ] ) ;
+    sh:property [ sh:path synthpkg:period ; sh:minCount 1 ; sh:maxCount 1 ; sh:class synthpkg:Period ] ;
+    sh:property [ sh:path synthpkg:kind ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+
+synthpkg:OwnedAssetShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Ownership ;
+    sh:property [
+        sh:path [ sh:inversePath synthpkg:period ] ;
+        sh:node [ sh:property [ sh:path ( synthpkg:period synthpkg:asset ) ; sh:equals synthpkg:asset ] ] ;
+        sh:message "Each record of this ownership must reference the same asset."
+    ] .
+
+synthpkg:ActivityShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Activity ; sh:class schema:Event ;
+    # Dropping a specialised type must not bypass the required evidence.
+    sh:or (
+        [ sh:property [ sh:path synthpkg:kind ; sh:not [ sh:in ( "review" "tutorial" ) ] ] ]
+        [ sh:class synthpkg:InternalReview ]
+        [ sh:class synthpkg:RequiredTutorial ]
+    ) ;
+    sh:property [ sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+    sh:property [ sh:path synthpkg:atHome ; sh:maxCount 1 ; sh:class synthpkg:HousingPhase ; sh:class synthpkg:Period ] ;
+    sh:property [ sh:path synthpkg:usesVehicle ; sh:maxCount 1 ; sh:class synthpkg:Ownership ; sh:class synthpkg:Period ;
+                  sh:node [ sh:property [ sh:path synthpkg:asset ; sh:class schema:Car ] ] ] .
+
+synthpkg:ReviewShape a sh:NodeShape ;
+    sh:targetClass synthpkg:InternalReview ; sh:class synthpkg:Activity ;
+    sh:property [ sh:path synthpkg:kind ; sh:hasValue "review" ] ;
+    sh:property [ sh:path synthpkg:underRole ; sh:equals synthpkg:period ; sh:class schema:EmployeeRole ] ;
+    sh:property [ sh:path ( synthpkg:period schema:worksFor ) ; sh:equals schema:organizer ] .
+
+synthpkg:TutorialShape a sh:NodeShape ;
+    sh:targetClass synthpkg:RequiredTutorial ; sh:class synthpkg:Activity ;
+    sh:property [ sh:path synthpkg:kind ; sh:hasValue "tutorial" ] ;
+    sh:property [ sh:path synthpkg:duringStudy ; sh:equals synthpkg:period ; sh:class synthpkg:EducationPhase ] .
+
+synthpkg:PaymentShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Payment ; sh:class synthpkg:Transaction ;
+    sh:property [ sh:path schema:orderDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+    sh:property [ sh:path schema:sender ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path schema:recipient ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path schema:price ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path schema:priceCurrency ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path synthpkg:kind ; sh:hasValue "salary" ] ] ]
+        [ sh:property [ sh:path synthpkg:period ; sh:class schema:EmployeeRole ] ;
+          sh:property [ sh:path ( synthpkg:period schema:worksFor ) ; sh:equals schema:sender ] ;
+          sh:property [ sh:path ( synthpkg:period synthpkg:owner ) ; sh:equals schema:recipient ] ]
+    ) .
+
+synthpkg:InvitationShape a sh:NodeShape ;
+    sh:targetClass synthpkg:Invitation ; sh:class sioc:Thread ;
+    sh:property [ sh:path schema:about ; sh:minCount 1 ; sh:maxCount 1 ; sh:class synthpkg:Activity ] .
+
+synthpkg:RoleWorkModeShape a sh:NodeShape ;
+    sh:targetClass schema:EmployeeRole ;
+    sh:property [ sh:path synthpkg:roleWorkMode ; sh:maxCount 1 ; sh:datatype xsd:string ] .

@@ -1,0 +1,24 @@
+{
+  "all_trips": 211,
+  "bootstrap_draws": 10000,
+  "discarded_bootstrap": 0,
+  "eligible": 118,
+  "eligible_abroad": 37,
+  "eligible_domestic": 81,
+  "eligible_purposes": {
+    "family": 31,
+    "leisure": 87
+  },
+  "excluded": {
+    "purpose_conference": 93
+  },
+  "long": 79,
+  "mixed_templates": 8,
+  "observed_triples": 3274659,
+  "participants": 77,
+  "people": 120,
+  "permutations": 10000,
+  "series": 380,
+  "series_events": 13809,
+  "short": 39
+}

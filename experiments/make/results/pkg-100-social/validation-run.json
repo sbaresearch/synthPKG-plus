@@ -1,0 +1,11 @@
+{
+  "conforms": 100,
+  "finished_utc": "2026-12-27T13:32:02.915722+00:00",
+  "profiles": 100,
+  "scope": "Individual observed views including all social additions and related event and place records.",
+  "started_utc": "2026-12-27T13:28:58.625915+00:00",
+  "task_cpu_s": 641.7369060000001,
+  "violations": 0,
+  "wall_s": 184.28837945894338,
+  "workers": 4
+}

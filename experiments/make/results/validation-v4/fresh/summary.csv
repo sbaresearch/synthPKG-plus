@@ -1,0 +1,7 @@
+method,stage,errors,controls,repaired,damaged,valid_changed,attendee,visit,reschedule,name,date,attendance
+previous,structural,12,12,6,0,0,2,2,2,0,0,0
+previous,model,12,12,6,0,4,2,2,2,0,0,0
+previous,final,12,12,6,0,4,2,2,2,0,0,0
+updated,structural,12,12,6,0,0,2,2,2,0,0,0
+updated,model,12,12,10,0,0,2,2,2,2,1,1
+updated,final,12,12,10,0,0,2,2,2,2,1,1

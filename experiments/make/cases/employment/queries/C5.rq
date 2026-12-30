@@ -1,0 +1,12 @@
+# Which review invitations name an employer other than the one active on the meeting date?
+PREFIX d: <https://example.org/history/>
+PREFIX sp: <https://w3id.org/synthpkg/>
+PREFIX schema: <https://schema.org/>
+SELECT ?event ?thread ?role ?employer WHERE {
+ d:owner sp:hasEvent ?event ; sp:hasEmploymentRole ?role .
+ ?event schema:name "Internal team review" ; schema:startDate ?date .
+ ?thread schema:about ?event ; schema:name ?subject .
+ ?role schema:startDate ?start ; schema:endDate ?end ; schema:worksFor ?employer .
+ ?employer schema:name ?label .
+ FILTER (?start <= ?date && ?date <= ?end && STRBEFORE(STR(?subject)," | ") != STR(?label))
+}

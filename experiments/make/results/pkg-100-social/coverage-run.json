@@ -1,0 +1,67 @@
+{
+  "finished_utc": "2026-12-27T13:31:19.203811+00:00",
+  "individual": {
+    "1": {
+      "criterion_met": 82,
+      "eligible": 82,
+      "nonempty": 82
+    },
+    "3": {
+      "criterion_met": 79,
+      "eligible": 79,
+      "nonempty": 79
+    },
+    "4": {
+      "criterion_met": 66,
+      "eligible": 82,
+      "nonempty": 82
+    },
+    "5": {
+      "criterion_met": 100,
+      "eligible": 100,
+      "nonempty": 100
+    },
+    "6": {
+      "criterion_met": 18,
+      "eligible": 18,
+      "nonempty": 18
+    },
+    "7": {
+      "criterion_met": 19,
+      "eligible": 19,
+      "nonempty": 19
+    },
+    "8": {
+      "criterion_met": 12,
+      "eligible": 12,
+      "nonempty": 12
+    },
+    "9": {
+      "criterion_met": 23,
+      "eligible": 23,
+      "nonempty": 23
+    },
+    "10": {
+      "criterion_met": 54,
+      "eligible": 58,
+      "nonempty": 58
+    },
+    "11": {
+      "criterion_met": 67,
+      "eligible": 68,
+      "nonempty": 68
+    },
+    "12": {
+      "criterion_met": 40,
+      "eligible": 100,
+      "nonempty": 100
+    }
+  },
+  "shared_events": {
+    "exact": 154,
+    "expected": 154
+  },
+  "started_utc": "2026-12-27T13:28:58.609982+00:00",
+  "wall_s": 140.59268000000156,
+  "workers": 4
+}

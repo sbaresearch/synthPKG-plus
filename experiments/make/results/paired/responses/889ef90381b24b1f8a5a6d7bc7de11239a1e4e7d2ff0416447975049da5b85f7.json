@@ -1,0 +1,6 @@
+{
+  "content": "{\"records\":[{\"id\":\"s1\",\"kind\":\"sensor\",\"start\":\"2026-01-01T00:00\",\"text\":\"Step count: 3,500 - Low activity day, mostly sedentary work at office.\"}]}\n\n",
+  "input_tokens": 1950,
+  "model": "qwen3:14b",
+  "output_tokens": 58
+}

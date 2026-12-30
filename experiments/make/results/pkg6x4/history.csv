@@ -1,0 +1,13 @@
+﻿person,mode,locale,profile,input_seed,calls,moved_in_generation,unresolved_placements,timed_call_activity_overlaps,call_journey_overlaps,call_call_overlaps,legacy_call_event_flags,message_edits,message_preferred,message_repairs,meeting_decisions,meeting_preferred,new_correspondence,correspondence_preferred,broader_proposed,broader_applied,broader_rejected,preferred_after,preferred_before,preferred_uncertain,preferred_equal,preferred_disagreement
+long01,Rule,AT,academic_researcher,962008,499,38,0,0,0,0,4,20,1,1,2,2,0,0,7,7,0,4,2,1,0,0
+long01,LLM,AT,academic_researcher,962008,499,53,0,0,0,0,2,21,4,0,3,1,1,1,6,4,2,1,2,1,0,0
+long02,Rule,DE,healthcare_worker,962805,719,74,0,0,0,0,1,17,2,0,7,7,1,1,7,7,0,6,1,0,0,0
+long02,LLM,DE,healthcare_worker,962805,719,91,0,0,0,0,1,15,1,0,1,1,1,1,7,7,0,5,1,1,0,0
+long03,Rule,FR,parent_caregiver,963602,683,86,0,0,0,0,0,10,1,1,1,1,0,0,10,9,1,8,1,0,0,0
+long03,LLM,FR,parent_caregiver,963602,683,111,0,0,0,0,2,10,1,1,4,1,2,2,4,4,0,4,0,0,0,0
+long04,Rule,AT,student,964399,730,86,0,0,0,0,5,4,0,0,8,8,1,1,3,3,0,2,0,0,0,1
+long04,LLM,AT,student,964399,730,103,0,0,0,0,5,24,2,2,1,1,2,2,5,4,1,3,0,0,1,0
+long05,Rule,DE,frequent_traveler,965196,958,125,0,0,0,0,3,25,4,1,5,5,0,0,11,11,0,7,4,0,0,0
+long05,LLM,DE,frequent_traveler,965196,958,154,0,0,0,0,5,28,6,3,2,0,1,1,14,10,4,5,4,1,0,0
+long06,Rule,FR,expat,965993,834,59,0,0,0,0,3,16,1,0,7,7,0,0,16,14,2,11,2,1,0,0
+long06,LLM,FR,expat,965993,834,90,0,0,0,0,2,17,6,3,0,0,2,1,9,9,0,9,0,0,0,0

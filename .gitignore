@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Caches and generated output
+/.osm_cache*
+.synthpkg_cache/
+/cache
+/runs/
+/out*/
+synthpkg_output/
+mplconfig/
+/tools/
+
+# Downloaded release data (see scripts/reproduce/download_data.sh)
+/data/*
+!/data/SHA256SUMS
+!/data/SHA256SUMS-inner
+
+# Symlinks created by download_data.sh into the frozen results tree
+/experiments/make/results/pkg-100-social/PKG-100.nq.gz
+/experiments/make/results/pkg-100-social/PKG-100-reproduction.zip
+/experiments/make/results/pkg6x4/PKG-6x4-*.zip
+/experiments/make/results/pkg6x4/assessment/responses.zip
+
+# Secrets
+.env
+!.env.example
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+.~lock.*#
+
+# Private review material must never be committed
+experiments/make/human_review/**/*key*.json
+experiments/make/human_review/**/Rater-*.html
+experiments/make/human_review/**/Reviewer-*.zip
+experiments/make/human_review/**/runs/
+
+# Output of scripts/reproduce/*.sh
+/results/reproduce/
+
+# Raw 1024 px portraits (web-size copies live in assets/portraits)
+/portraits-raw/

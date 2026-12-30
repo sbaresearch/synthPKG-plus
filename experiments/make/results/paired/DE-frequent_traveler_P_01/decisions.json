@@ -1,0 +1,152 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": false,
+        "critique": {
+          "issues": [
+            {
+              "ids": [
+                "rev2",
+                "msg1",
+                "review",
+                "v1"
+              ],
+              "reason": "Multiple records describe the same event (the project review with Alex on 13th Jan at 10:00 AM). This includes a meeting ('review'), a message ('msg1'), and a visit ('v1') with identical start and end times, place, and text. This redundancy may indicate data duplication or lack of normalization."
+            },
+            {
+              "ids": [
+                "cafe2",
+                "msg3",
+                "pur3",
+                "v2"
+              ],
+              "reason": "Multiple records describe the same event (the cafe visit with Sam in Hamburg on 20th Jan at 11:00 AM). This includes a meeting ('cafe2'), a message ('msg3'), a purchase ('pur3'), and a visit ('v2') with identical start and end times, place, and text. This redundancy may indicate data duplication or lack of normalization."
+            },
+            {
+              "ids": [
+                "journey",
+                "book1",
+                "msg2",
+                "msg4",
+                "pur1",
+                "pur4",
+                "journey2"
+              ],
+              "reason": "Multiple records describe the same event (the journey to Vienna with Robin on 23rd Jan). This includes a trip ('journey'), a booking ('book1'), two messages ('msg2', 'msg4'), and two purchases ('pur1', 'pur4'), as well as a meeting ('journey2') with identical or closely related start and end times, place, and text. This redundancy may indicate data duplication or lack of normalization."
+            },
+            {
+              "ids": [
+                "shop2",
+                "msg5",
+                "pur2",
+                "v3"
+              ],
+              "reason": "Multiple records describe the same event (the shop visit with Sam on 27th Jan at 12:00 PM). This includes a meeting ('shop2'), a message ('msg5'), a purchase ('pur2'), and a visit ('v3') with identical start and end times, place, and text. This redundancy may indicate data duplication or lack of normalization."
+            },
+            {
+              "ids": [
+                "pur1",
+                "pur4"
+              ],
+              "reason": "Both purchases ('pur1' and 'pur4') are related to the journey to Vienna, but they are not clearly differentiated in terms of purpose or timing. 'pur1' is labeled as a train ticket to Vienna, and 'pur4' is an advance ticket to Vienna. However, without additional details (e.g., different routes, dates, or ticket types), it is unclear if these are two separate purchases or duplicates."
+            },
+            {
+              "ids": [
+                "review",
+                "rev2",
+                "v1"
+              ],
+              "reason": "The meeting ('review') and the visit ('v1') both describe the same event (the project review with Alex on 13th Jan at 10:00 AM). The only difference is the 'kind' field, which is 'meeting' for 'review' and 'visit' for 'v1'. This inconsistency may indicate a lack of standardization in categorizing events."
+            },
+            {
+              "ids": [
+                "journey2"
+              ],
+              "reason": "The meeting ('journey2') is described as a 'Journey booking with Robin for the exhibition in Vienna on 25th Jan at 5:00 PM'. However, the actual journey to Vienna is scheduled for 23rd Jan, and the trip ends on 25th Jan. This may be a misalignment in the timing of the event, or it may be a separate meeting related to the journey."
+            }
+          ],
+          "reviewed": [
+            "rev2",
+            "msg1",
+            "review",
+            "v1",
+            "cafe2",
+            "msg3",
+            "pur3",
+            "v2",
+            "book1",
+            "journey",
+            "msg2",
+            "msg4",
+            "pur1",
+            "pur4",
+            "journey2",
+            "msg5",
+            "pur2",
+            "shop2",
+            "v3"
+          ]
+        },
+        "focus": [
+          "book1",
+          "cafe2",
+          "journey",
+          "journey2",
+          "msg1",
+          "msg2",
+          "msg3",
+          "msg4",
+          "msg5",
+          "pur1",
+          "pur2",
+          "pur3",
+          "pur4",
+          "rev2",
+          "review",
+          "shop2",
+          "v1",
+          "v2",
+          "v3"
+        ],
+        "proposed": [
+          {
+            "field": "kind",
+            "id": "v1",
+            "value": "meeting"
+          },
+          {
+            "field": "kind",
+            "id": "v3",
+            "value": "meeting"
+          },
+          {
+            "field": "start",
+            "id": "journey2",
+            "value": "2026-01-25T17:00"
+          },
+          {
+            "field": "end",
+            "id": "journey2",
+            "value": "2026-01-25T18:00"
+          },
+          {
+            "field": "text",
+            "id": "journey2",
+            "value": "Journey booking with Robin for the exhibition in Vienna on 25th Jan at 5:00 PM. Please confirm your travel arrangements."
+          }
+        ],
+        "reason": "Protected, duplicate, absent or ineffective edit"
+      }
+    ],
+    "coverage": {
+      "booking": 1,
+      "meeting": 5,
+      "message": 5,
+      "purchase": 4,
+      "trip": 1,
+      "visit": 3
+    },
+    "round": 1
+  }
+]

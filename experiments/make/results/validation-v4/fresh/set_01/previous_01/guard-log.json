@@ -1,0 +1,60 @@
+[
+  {
+    "candidate": "You are required in the online meeting for the video discussion. Have the slides ready.",
+    "id": "n2273",
+    "original": "You are required in the auditorium for the video discussion. Have the slides ready.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Please skim the agenda. We are meeting online on 17 June 2026 at 10:00.",
+    "id": "n8093",
+    "original": "Please skim the agenda. We are meeting on 17 June 2026 at 10:00.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Only Hugo will be on the other end of the online meeting. Have your notes to hand.",
+    "id": "n9429",
+    "original": "Only Hugo will be on the other end of the call. Have your notes to hand.",
+    "published": false,
+    "reasons": [
+      "unverified participant"
+    ]
+  },
+  {
+    "candidate": "The online meeting is available if convenient. Show your slides online from wherever you are.",
+    "id": "n6263",
+    "original": "The auditorium is available if convenient. Show your slides online from wherever you are.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Hugo here. I have set aside time for our online session.",
+    "id": "n8276",
+    "original": "Hugo here. I have set aside time for our session.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Please skim the agenda. We are meeting on 12 June 2026 at 13:30 online.",
+    "id": "n3375",
+    "original": "Please skim the agenda. We are meeting on 12 June 2026 at 13:30.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Rita here. I have set aside time for our online session.",
+    "id": "n8161",
+    "original": "Rita here. I have set aside time for our session.",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Only Rita will be on the other end of the online meeting. Have your notes to hand.",
+    "id": "n6274",
+    "original": "Only Rita will be on the other end of the call. Have your notes to hand.",
+    "published": true,
+    "reasons": []
+  }
+]

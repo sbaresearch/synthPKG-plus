@@ -1,0 +1,39 @@
+{
+  "choices": {
+    "attempts": 32,
+    "refinement_seconds_by_case": {
+      "AT-student_P_01": 7.770270208828151,
+      "AT-student_S_01": 9.41781875002198,
+      "DE-frequent_traveler_P_01": 2.2384422081522644,
+      "DE-frequent_traveler_S_01": 12.956957542104647,
+      "FR-healthcare_worker_P_01": 2.0348581250291318,
+      "FR-healthcare_worker_S_01": 18.477988084079698
+    },
+    "reserved": {},
+    "tokens_in": 79738,
+    "tokens_out": 8890,
+    "used": 0.0998085
+  },
+  "focused": {
+    "attempts": 15,
+    "reserved": {},
+    "tokens_in": 27406,
+    "tokens_out": 1282,
+    "used": 0.0263235
+  },
+  "open": {
+    "attempts": 23,
+    "refinement_seconds_by_case": {
+      "AT-student_P_01": 5.236402792157605,
+      "AT-student_S_01": 6.383532833075151,
+      "DE-frequent_traveler_P_01": 5.2329947501420975,
+      "DE-frequent_traveler_S_01": 6.380940041970462,
+      "FR-healthcare_worker_P_01": 3.6204773751087487,
+      "FR-healthcare_worker_S_01": 4.6355020420160145
+    },
+    "reserved": {},
+    "tokens_in": 105391,
+    "tokens_out": 4255,
+    "used": 0.09819075
+  }
+}

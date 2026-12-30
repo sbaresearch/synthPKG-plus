@@ -1,0 +1,51 @@
+{
+  "periods_by_domain": {
+    "asset_ownership": 2,
+    "clubs": 1,
+    "education": 2,
+    "family_care": 1,
+    "health": 1,
+    "hobbies": 1,
+    "housing": 2,
+    "retirement": 1,
+    "work": 3
+  },
+  "version": "1.0+make.dev",
+  "scenario": "austria",
+  "start": "2023-01-01",
+  "end": "2025-12-31",
+  "observed_triples": 5015,
+  "people": 4,
+  "periods": 14,
+  "activities": 183,
+  "payments": 113,
+  "invitations": 97,
+  "private_transitions": 11,
+  "graph_sizes": {
+    "observed_pkg": 5015,
+    "private_truth": 88,
+    "background_kg": 22,
+    "benchmark_annotations": 72
+  },
+  "local_shacl_conforms": true,
+  "query_rows": {
+    "cq1": 4,
+    "cq2": 6,
+    "cq3": 2,
+    "cq4": 17,
+    "cq5": 2,
+    "cq6": 72,
+    "cq7": 0,
+    "cq8": 0,
+    "cq9": 48,
+    "cq10": 25,
+    "cq11": 36,
+    "cq12": 14,
+    "cq13": 55,
+    "cq14": 5,
+    "cq15": 24,
+    "cq16": 2,
+    "cq17": 1,
+    "cq18": 22
+  }
+}

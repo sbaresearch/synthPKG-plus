@@ -1,0 +1,653 @@
+{
+  "bootstrap_seed": 291751,
+  "draws": 10000,
+  "eligible_purposes": [
+    "leisure",
+    "family"
+  ],
+  "inclusion": "One unique observed overnight trip starting and ending in 2025 with known destination country.",
+  "locale": "AT",
+  "null": "Randomly permute eligible trip lengths within each template, preserving destinations and template composition.",
+  "official": {
+    "abroad": 6.8,
+    "abroad_gap_pp": 38.6,
+    "domestic": 3.2,
+    "long_abroad_pct": 73.0,
+    "night_gap": 3.6,
+    "short_abroad_pct": 34.4
+  },
+  "per_template": 10,
+  "permutation_seed": 983051,
+  "persona_seed": 47518291,
+  "primary": "Mean nights abroad minus mean domestic nights.",
+  "roster": [
+    {
+      "persona": "persona_001",
+      "seed": 119085472,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_002",
+      "seed": 1146093839,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_003",
+      "seed": 664643141,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_004",
+      "seed": 1904119114,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_005",
+      "seed": 1449370145,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_006",
+      "seed": 965829726,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_007",
+      "seed": 1525399936,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_008",
+      "seed": 1491217406,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_009",
+      "seed": 272833223,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_010",
+      "seed": 750468488,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_011",
+      "seed": 1467807293,
+      "template": "student"
+    },
+    {
+      "persona": "persona_012",
+      "seed": 1022454808,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_013",
+      "seed": 898249543,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_014",
+      "seed": 928735989,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_015",
+      "seed": 268970984,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_016",
+      "seed": 828378761,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_017",
+      "seed": 1096811390,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_018",
+      "seed": 524193225,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_019",
+      "seed": 343102854,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_020",
+      "seed": 1239780844,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_021",
+      "seed": 1550183336,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_022",
+      "seed": 30895078,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_023",
+      "seed": 1053584084,
+      "template": "student"
+    },
+    {
+      "persona": "persona_024",
+      "seed": 1642954359,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_025",
+      "seed": 1028694391,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_026",
+      "seed": 101423054,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_027",
+      "seed": 528278688,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_028",
+      "seed": 636959405,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_029",
+      "seed": 1768280326,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_030",
+      "seed": 1246778899,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_031",
+      "seed": 94048417,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_032",
+      "seed": 458991505,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_033",
+      "seed": 766981236,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_034",
+      "seed": 1467883889,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_035",
+      "seed": 1998823046,
+      "template": "student"
+    },
+    {
+      "persona": "persona_036",
+      "seed": 1899708501,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_037",
+      "seed": 1994978784,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_038",
+      "seed": 1059189129,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_039",
+      "seed": 1006513775,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_040",
+      "seed": 1110625300,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_041",
+      "seed": 401323762,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_042",
+      "seed": 513979997,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_043",
+      "seed": 948672677,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_044",
+      "seed": 1242665247,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_045",
+      "seed": 1438712633,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_046",
+      "seed": 1496626517,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_047",
+      "seed": 1600427366,
+      "template": "student"
+    },
+    {
+      "persona": "persona_048",
+      "seed": 521187331,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_049",
+      "seed": 450006085,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_050",
+      "seed": 600278966,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_051",
+      "seed": 2136248448,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_052",
+      "seed": 128747739,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_053",
+      "seed": 1893088088,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_054",
+      "seed": 180231156,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_055",
+      "seed": 1999815485,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_056",
+      "seed": 1210241798,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_057",
+      "seed": 1111540156,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_058",
+      "seed": 1051060453,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_059",
+      "seed": 1263246251,
+      "template": "student"
+    },
+    {
+      "persona": "persona_060",
+      "seed": 1400910989,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_061",
+      "seed": 131091242,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_062",
+      "seed": 182334201,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_063",
+      "seed": 1383719133,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_064",
+      "seed": 1211716286,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_065",
+      "seed": 2060906008,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_066",
+      "seed": 1548301549,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_067",
+      "seed": 1529219364,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_068",
+      "seed": 1489357599,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_069",
+      "seed": 653417029,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_070",
+      "seed": 1113559619,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_071",
+      "seed": 472893801,
+      "template": "student"
+    },
+    {
+      "persona": "persona_072",
+      "seed": 1956419775,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_073",
+      "seed": 591261422,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_074",
+      "seed": 657747454,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_075",
+      "seed": 1078467105,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_076",
+      "seed": 1130630674,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_077",
+      "seed": 528836417,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_078",
+      "seed": 1040245490,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_079",
+      "seed": 1507034211,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_080",
+      "seed": 1890101474,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_081",
+      "seed": 1825701958,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_082",
+      "seed": 1762216186,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_083",
+      "seed": 1802378949,
+      "template": "student"
+    },
+    {
+      "persona": "persona_084",
+      "seed": 168210368,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_085",
+      "seed": 150004832,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_086",
+      "seed": 1689319327,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_087",
+      "seed": 305043609,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_088",
+      "seed": 961613346,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_089",
+      "seed": 560941346,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_090",
+      "seed": 432265408,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_091",
+      "seed": 1814182773,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_092",
+      "seed": 227002589,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_093",
+      "seed": 1644352187,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_094",
+      "seed": 1380116682,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_095",
+      "seed": 1570996412,
+      "template": "student"
+    },
+    {
+      "persona": "persona_096",
+      "seed": 1859492625,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_097",
+      "seed": 653095403,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_098",
+      "seed": 971733238,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_099",
+      "seed": 1993825367,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_100",
+      "seed": 709006906,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_101",
+      "seed": 66831338,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_102",
+      "seed": 906730911,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_103",
+      "seed": 92288113,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_104",
+      "seed": 1475090736,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_105",
+      "seed": 1978653327,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_106",
+      "seed": 1953802838,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_107",
+      "seed": 1845835300,
+      "template": "student"
+    },
+    {
+      "persona": "persona_108",
+      "seed": 1224381829,
+      "template": "tradesperson"
+    },
+    {
+      "persona": "persona_109",
+      "seed": 417136449,
+      "template": "academic_researcher"
+    },
+    {
+      "persona": "persona_110",
+      "seed": 2039646023,
+      "template": "entrepreneur"
+    },
+    {
+      "persona": "persona_111",
+      "seed": 983918850,
+      "template": "expat"
+    },
+    {
+      "persona": "persona_112",
+      "seed": 972700696,
+      "template": "freelancer"
+    },
+    {
+      "persona": "persona_113",
+      "seed": 1352459018,
+      "template": "frequent_traveler"
+    },
+    {
+      "persona": "persona_114",
+      "seed": 849197170,
+      "template": "gig_worker"
+    },
+    {
+      "persona": "persona_115",
+      "seed": 411075108,
+      "template": "healthcare_worker"
+    },
+    {
+      "persona": "persona_116",
+      "seed": 881885992,
+      "template": "parent_caregiver"
+    },
+    {
+      "persona": "persona_117",
+      "seed": 431418684,
+      "template": "remote_employee"
+    },
+    {
+      "persona": "persona_118",
+      "seed": 1150992843,
+      "template": "retiree"
+    },
+    {
+      "persona": "persona_119",
+      "seed": 168854986,
+      "template": "student"
+    },
+    {
+      "persona": "persona_120",
+      "seed": 1433989984,
+      "template": "tradesperson"
+    }
+  ],
+  "scheduling": "Regular offline SynthPKG, explicit series identifiers, no travel parameter overrides.",
+  "secondary": "Percentage travelling abroad among trips of 4+ nights minus percentage among trips of 1-3 nights.",
+  "sensitivity": "Report boundary clipping and template counts. Report the two-sided permutation tail relative to the conditional mean.",
+  "settings": {
+    "anchor_date": "2025-01-01",
+    "birthday_base_year": 2025,
+    "persona_offset_max_days": 0,
+    "sensor_days": 365,
+    "use_osm": false,
+    "window_days": 365
+  },
+  "source": "https://www.statistik.at/fileadmin/publications/Reiseverhalten-2025_barr.pdf#page=12",
+  "templates": [
+    "academic_researcher",
+    "entrepreneur",
+    "expat",
+    "freelancer",
+    "frequent_traveler",
+    "gig_worker",
+    "healthcare_worker",
+    "parent_caregiver",
+    "remote_employee",
+    "retiree",
+    "student",
+    "tradesperson"
+  ],
+  "unit": "Trip weighted. Retain all personas when resampling within profile templates.",
+  "year": 2025
+}

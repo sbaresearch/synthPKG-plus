@@ -1,0 +1,747 @@
+{
+ "E1-001": {
+  "value": "100",
+  "precision": "integer",
+  "text": "100 fictional individuals in PKG-100"
+ },
+ "E1-002": {
+  "value": "2024-2026",
+  "precision": "year range",
+  "text": "Observation period 2024-2026 (three years)"
+ },
+ "E1-003": {
+  "value": "12",
+  "precision": "integer",
+  "text": "All twelve profile templates included"
+ },
+ "E1-004": {
+  "value": "0.5",
+  "precision": "1 d.p.",
+  "text": "Colleague probability 0.5 per period of shared employment"
+ },
+ "E1-005": {
+  "value": "11.3 million",
+  "precision": "0.1 million",
+  "text": "PKG-100 approx. 11.3 million RDF statements"
+ },
+ "E1-006": {
+  "value": "10.4 million",
+  "precision": "0.1 million",
+  "text": "10.4 million triples in observed graph"
+ },
+ "E1-007": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve competency questions"
+ },
+ "E1-008": {
+  "value": "82/82",
+  "precision": "integer ratio",
+  "text": "CQ1 criterion met / eligible cases"
+ },
+ "E1-009": {
+  "value": "154/154",
+  "precision": "integer ratio",
+  "text": "CQ2 criterion met / eligible cases"
+ },
+ "E1-010": {
+  "value": "79/79",
+  "precision": "integer ratio",
+  "text": "CQ3 criterion met / eligible cases"
+ },
+ "E1-011": {
+  "value": "66/82",
+  "precision": "integer ratio",
+  "text": "CQ4 criterion met / eligible cases"
+ },
+ "E1-012": {
+  "value": "100/100",
+  "precision": "integer ratio",
+  "text": "CQ5 criterion met / eligible cases"
+ },
+ "E1-013": {
+  "value": "18/18",
+  "precision": "integer ratio",
+  "text": "CQ6 criterion met / eligible cases"
+ },
+ "E1-014": {
+  "value": "19/19",
+  "precision": "integer ratio",
+  "text": "CQ7 criterion met / eligible cases"
+ },
+ "E1-015": {
+  "value": "12/12",
+  "precision": "integer ratio",
+  "text": "CQ8 criterion met / eligible cases"
+ },
+ "E1-016": {
+  "value": "23/23",
+  "precision": "integer ratio",
+  "text": "CQ9 criterion met / eligible cases"
+ },
+ "E1-017": {
+  "value": "54/58",
+  "precision": "integer ratio",
+  "text": "CQ10 criterion met / eligible cases"
+ },
+ "E1-018": {
+  "value": "67/68",
+  "precision": "integer ratio",
+  "text": "CQ11 criterion met / eligible cases"
+ },
+ "E1-019": {
+  "value": "62/62",
+  "precision": "integer ratio",
+  "text": "CQ12a (food) confirmed influence 62/62"
+ },
+ "E1-020": {
+  "value": "66/88",
+  "precision": "integer ratio",
+  "text": "CQ12b (entertainment) confirmed influence 66/88"
+ },
+ "E1-021": {
+  "value": "82",
+  "precision": "integer",
+  "text": "CQ1 retrieved employment information for 82 individuals"
+ },
+ "E1-022": {
+  "value": "154",
+  "precision": "integer",
+  "text": "154 shared meetings (CQ2)"
+ },
+ "E1-023": {
+  "value": "79",
+  "precision": "integer",
+  "text": "hobbies and memberships for 79 individuals"
+ },
+ "E1-024": {
+  "value": "0",
+  "precision": "integer",
+  "text": "None of the 154 shared meetings conflicted (0 conflicts)"
+ },
+ "E1-025": {
+  "value": "41",
+  "precision": "integer",
+  "text": "All 41 in-person meetings had both participants at the workplace"
+ },
+ "E1-026": {
+  "value": "16",
+  "precision": "integer",
+  "text": "16 individuals with income from invoices/withdrawals/gig work (CQ4 shortfall)"
+ },
+ "E1-027": {
+  "value": "4",
+  "precision": "integer",
+  "text": "four vehicle owners had no recorded commutes (CQ10 shortfall)"
+ },
+ "E1-028": {
+  "value": "1",
+  "precision": "integer",
+  "text": "one family trip had a reservation but no payment (CQ11 shortfall)"
+ },
+ "E1-029": {
+  "value": "62",
+  "precision": "integer",
+  "text": "CQ12a: all 62 individuals with a dietary preference had a confirmed activity and purchase"
+ },
+ "E1-030": {
+  "value": "69",
+  "precision": "integer",
+  "text": "CQ12b: 69 of the individuals had activity and purchase on the same topic"
+ },
+ "E1-031": {
+  "value": "88",
+  "precision": "integer",
+  "text": "88 individuals with an entertainment interest covered by the catalogue"
+ },
+ "E1-032": {
+  "value": "66",
+  "precision": "integer",
+  "text": "Private graph confirmed same interest influenced both choices for 66 individuals"
+ },
+ "E1-033": {
+  "value": "100",
+  "precision": "integer",
+  "text": "SHACL: no violations in observed records of the 100 individuals (all 100 passed)"
+ },
+ "E1-034": {
+  "value": "0",
+  "precision": "integer",
+  "text": "SHACL: no violations in shared meetings"
+ },
+ "E1-035": {
+  "value": "12",
+  "precision": "integer",
+  "text": "In separate ontology tests all twelve SPARQL queries retrieved expected answers (12/12)"
+ },
+ "E1-036": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Four competency questions had incomplete coverage"
+ },
+ "E1-038": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Four named graphs (observed, background, private, annotation)"
+ },
+ "E1-039": {
+  "value": "all matched",
+  "precision": "count",
+  "text": "All retrieved CQ1-CQ3 answers and supporting identifiers matched the reference answers (no mismatch)"
+ },
+ "E1-040": {
+  "value": "Austria, rule-based",
+  "precision": "qualitative",
+  "text": "PKG-100 is a single-locale (Austria), rule-based cohort"
+ },
+ "E5-001": {
+  "value": "16",
+  "precision": "integer",
+  "text": "Quota of academic researchers"
+ },
+ "E5-002": {
+  "value": "16",
+  "precision": "integer",
+  "text": "Quota of healthcare workers"
+ },
+ "E5-003": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Quota of students"
+ },
+ "E5-004": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Quota of frequent travellers"
+ },
+ "E5-005": {
+  "value": "10",
+  "precision": "integer",
+  "text": "Quota of parents with care responsibilities"
+ },
+ "E5-006": {
+  "value": "8",
+  "precision": "integer",
+  "text": "Quota of remote employees"
+ },
+ "E5-007": {
+  "value": "6",
+  "precision": "integer",
+  "text": "Quota of retirees"
+ },
+ "E5-008": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Quota of freelancers"
+ },
+ "E5-009": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Quota of tradespeople"
+ },
+ "E5-010": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Quota of entrepreneurs"
+ },
+ "E5-011": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Quota of gig workers"
+ },
+ "E5-012": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Quota of expatriates"
+ },
+ "E5-013": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Four healthcare workers start at ages 62-64"
+ },
+ "E5-014": {
+  "value": "62-64",
+  "precision": "integer",
+  "text": "Healthcare worker age range 62-64"
+ },
+ "E5-015": {
+  "value": "100",
+  "precision": "integer",
+  "text": "100 fictional people in Austria from 1 Jan 2024 to 31 Dec 2026"
+ },
+ "E5-016": {
+  "value": "20261227",
+  "precision": "integer",
+  "text": "Master seed 20261227"
+ },
+ "E5-017": {
+  "value": "20",
+  "precision": "integer",
+  "text": "Move: realised count"
+ },
+ "E5-018": {
+  "value": "0.40",
+  "precision": "2 d.p.",
+  "text": "Move: probability"
+ },
+ "E5-019": {
+  "value": "6-29",
+  "precision": "integer range",
+  "text": "Move: month window"
+ },
+ "E5-020": {
+  "value": "14",
+  "precision": "integer",
+  "text": "Change of job: realised count"
+ },
+ "E5-021": {
+  "value": "0.40",
+  "precision": "2 d.p.",
+  "text": "Change of job: probability"
+ },
+ "E5-022": {
+  "value": "6-29",
+  "precision": "integer range",
+  "text": "Change of job: month window"
+ },
+ "E5-023": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Retirement: realised count"
+ },
+ "E5-024": {
+  "value": "0.75",
+  "precision": "2 d.p.",
+  "text": "Retirement: probability"
+ },
+ "E5-025": {
+  "value": "12-29",
+  "precision": "integer range",
+  "text": "Retirement: month window"
+ },
+ "E5-026": {
+  "value": "40",
+  "precision": "integer",
+  "text": "Study: realised count"
+ },
+ "E5-027": {
+  "value": "0.55",
+  "precision": "2 d.p.",
+  "text": "Study: probability"
+ },
+ "E5-028": {
+  "value": "3-21",
+  "precision": "integer range",
+  "text": "Study: month window"
+ },
+ "E5-029": {
+  "value": "19",
+  "precision": "integer",
+  "text": "Treatment: realised count"
+ },
+ "E5-030": {
+  "value": "0.25",
+  "precision": "2 d.p.",
+  "text": "Treatment: probability"
+ },
+ "E5-031": {
+  "value": "3-28",
+  "precision": "integer range",
+  "text": "Treatment: month window"
+ },
+ "E5-032": {
+  "value": "36",
+  "precision": "integer",
+  "text": "Car ownership: realised count"
+ },
+ "E5-033": {
+  "value": "0.35",
+  "precision": "2 d.p.",
+  "text": "Car ownership: probability"
+ },
+ "E5-034": {
+  "value": "0-15",
+  "precision": "integer range",
+  "text": "Car ownership: month window"
+ },
+ "E5-035": {
+  "value": "42-112",
+  "precision": "integer range",
+  "text": "Treatment duration 42-112 days"
+ },
+ "E5-036": {
+  "value": "180-600",
+  "precision": "integer range",
+  "text": "Car ownership duration 180-600 days"
+ },
+ "E5-037": {
+  "value": "62",
+  "precision": "integer",
+  "text": "Retirement requires initial age at least 62"
+ },
+ "E5-038": {
+  "value": "120-240",
+  "precision": "integer range",
+  "text": "Study enrolment duration 120-240 days (Business English / Data Analysis)"
+ },
+ "E5-039": {
+  "value": "two",
+  "precision": "integer",
+  "text": "Two independent course opportunities (Business English, Data Analysis)"
+ },
+ "E5-040": {
+  "value": "0.50",
+  "precision": "2 d.p.",
+  "text": "Colleague relationship probability 0.50 per interval"
+ },
+ "E5-041": {
+  "value": "0.80",
+  "precision": "2 d.p.",
+  "text": "Probability of sharing meetings 0.80"
+ },
+ "E5-042": {
+  "value": "1-3",
+  "precision": "integer range",
+  "text": "One to three shared meetings requested"
+ },
+ "E5-043": {
+  "value": "0.75",
+  "precision": "2 d.p.",
+  "text": "Email probability 0.75"
+ },
+ "E5-044": {
+  "value": "1-4",
+  "precision": "integer range",
+  "text": "One to four emails"
+ },
+ "E5-045": {
+  "value": "0.50",
+  "precision": "2 d.p.",
+  "text": "Call probability 0.50"
+ },
+ "E5-046": {
+  "value": "1-2",
+  "precision": "integer range",
+  "text": "One or two calls"
+ },
+ "E5-047": {
+  "value": "60-600",
+  "precision": "integer range",
+  "text": "Calls last 60-600 seconds"
+ },
+ "E5-048": {
+  "value": "09:00-17:00",
+  "precision": "hours",
+  "text": "Mutually available weekday slots between 09:00 and 17:00"
+ },
+ "E5-049": {
+  "value": "102",
+  "precision": "integer",
+  "text": "102 eligible pairs"
+ },
+ "E5-050": {
+  "value": "104",
+  "precision": "integer",
+  "text": "104 periods of shared employment"
+ },
+ "E5-051": {
+  "value": "51",
+  "precision": "integer",
+  "text": "51 periods selected"
+ },
+ "E5-052": {
+  "value": "50",
+  "precision": "integer",
+  "text": "50 pairs selected"
+ },
+ "E5-053": {
+  "value": "1",
+  "precision": "integer",
+  "text": "One pair worked together at two different employers (51 periods vs 50 pairs)"
+ },
+ "E5-054": {
+  "value": "46",
+  "precision": "integer",
+  "text": "46 pairs shared meetings"
+ },
+ "E5-055": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Two pairs exchanged only emails or calls"
+ },
+ "E5-056": {
+  "value": "2",
+  "precision": "integer",
+  "text": "Two pairs had no recorded interaction"
+ },
+ "E5-057": {
+  "value": "103",
+  "precision": "integer",
+  "text": "Colleagues exchanged 103 emails"
+ },
+ "E5-058": {
+  "value": "27",
+  "precision": "integer",
+  "text": "27 calls"
+ },
+ "E5-059": {
+  "value": "62",
+  "precision": "integer",
+  "text": "CQ12a applicable cases: 62 with a dietary preference or restriction"
+ },
+ "E5-060": {
+  "value": "62/62",
+  "precision": "integer ratio",
+  "text": "Food: matching topics 62/62"
+ },
+ "E5-061": {
+  "value": "69/88",
+  "precision": "integer ratio",
+  "text": "Entertainment: matching topics 69/88"
+ },
+ "E5-062": {
+  "value": "38",
+  "precision": "integer",
+  "text": "38 unrestricted diets excluded from CQ12a"
+ },
+ "E5-063": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve individuals had no supported entertainment interest"
+ },
+ "E5-064": {
+  "value": "19",
+  "precision": "integer",
+  "text": "Of the 88 eligible individuals, 19 lacked an activity and a purchase on the same topic"
+ },
+ "E5-065": {
+  "value": "3",
+  "precision": "integer",
+  "text": "For three of the remaining 69, private records did not confirm the interest (69-66)"
+ },
+ "E5-066": {
+  "value": "23",
+  "precision": "integer",
+  "text": "Restricting food activities to calendar entries would reduce confirmed pairs from 62 to 23"
+ },
+ "E5-067": {
+  "value": "62",
+  "precision": "integer",
+  "text": "Entertainment: 62 people had a confirmed pair involving an online order"
+ },
+ "E5-068": {
+  "value": "25",
+  "precision": "integer",
+  "text": "Entertainment: 25 people had a confirmed pair involving a transaction"
+ },
+ "E5-069": {
+  "value": "0.65",
+  "precision": "2 d.p.",
+  "text": "Detail recorded for an eligible calendar event: 0.65"
+ },
+ "E5-070": {
+  "value": "0.15",
+  "precision": "2 d.p.",
+  "text": "Detail recorded for an eligible restaurant visit: 0.15"
+ },
+ "E5-071": {
+  "value": "0.20",
+  "precision": "2 d.p.",
+  "text": "Detail recorded for an eligible transaction: 0.20"
+ },
+ "E5-072": {
+  "value": "0.55",
+  "precision": "2 d.p.",
+  "text": "Detail recorded for an eligible online order: 0.55"
+ },
+ "E5-073": {
+  "value": "0.60",
+  "precision": "2 d.p.",
+  "text": "Preference-guided draw replaces neutral draw with probability 0.60"
+ },
+ "E5-074": {
+  "value": "70",
+  "precision": "integer",
+  "text": "Initial release: private graph recorded same entertainment interest for 70 people"
+ },
+ "E5-075": {
+  "value": "100 + conforms",
+  "precision": "count",
+  "text": "All 100 individual views and the combined shared-event checks conformed to SHACL"
+ },
+ "E5-076": {
+  "value": "0",
+  "precision": "count",
+  "text": "No shared meeting failed the separate audit (0 flagged)"
+ },
+ "E5-077": {
+  "value": "CQ1-CQ3",
+  "precision": "qualitative",
+  "text": "Only CQ1-CQ3 have exact reference answers for the specified scope"
+ },
+ "E5-078": {
+  "value": "0",
+  "precision": "count",
+  "text": "Narrower original query returned no match in either release (0 rows)"
+ },
+ "E5-079": {
+  "value": "unchanged",
+  "precision": "qualitative",
+  "text": "All answers and supporting identifiers for CQ1-CQ11 unchanged between the two releases"
+ },
+ "E5-080": {
+  "value": "0",
+  "precision": "count",
+  "text": "Initial release lacked the visible topic links needed for a pair in either domain (0 visible pairs)"
+ },
+ "E5-081": {
+  "value": "0 persons with more than one",
+  "precision": "count",
+  "text": "At most one employment transition per person"
+ },
+ "E5-082": {
+  "value": "6",
+  "precision": "integer",
+  "text": "The six individual examples of longitudinal.yaml are excluded from PKG-100"
+ },
+ "E7-001": {
+  "value": "4",
+  "precision": "integer",
+  "text": "Four linked histories"
+ },
+ "E7-002": {
+  "value": "5015",
+  "precision": "integer",
+  "text": "5015 observed triples (period-only graph)"
+ },
+ "E7-003": {
+  "value": "9",
+  "precision": "integer",
+  "text": "Nine queries matched the reference answers"
+ },
+ "E7-004": {
+  "value": "57",
+  "precision": "integer",
+  "text": "57 test triples added for CQ7, CQ11 and CQ12"
+ },
+ "E7-005": {
+  "value": "5078",
+  "precision": "integer",
+  "text": "Regenerated graph has 5078 observed triples"
+ },
+ "E7-006": {
+  "value": "12",
+  "precision": "integer",
+  "text": "All twelve queries matched on the regenerated graph"
+ },
+ "E7-007": {
+  "value": "14",
+  "precision": "integer",
+  "text": "14 specified periods"
+ },
+ "E7-008": {
+  "value": "44",
+  "precision": "integer",
+  "text": "Reading moved from day 44 to day 165 of the treatment timeline (44)"
+ },
+ "E7-009": {
+  "value": "165",
+  "precision": "integer",
+  "text": "Reading moved to day 165"
+ },
+ "E7-010": {
+  "value": "32",
+  "precision": "integer",
+  "text": "Payment lead time 32 days"
+ },
+ "E7-011": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Payment lead time changed to zero"
+ },
+ "E7-012": {
+  "value": "3",
+  "precision": "integer",
+  "text": "In three separate runs each change affected only the intended answer (three runs)"
+ },
+ "E7-013": {
+  "value": "opera",
+  "precision": "text",
+  "text": "Replace jazz with opera (preference change)"
+ },
+ "E7-014": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Removing one supporting triple changed the query result for each question (12 of 12)"
+ },
+ "E7-015": {
+  "value": "0",
+  "precision": "integer",
+  "text": "Adding an unrelated name left all answers unchanged (0 false alarms)"
+ },
+ "E7-016": {
+  "value": "183",
+  "precision": "integer",
+  "text": "Dates and period links for all 183 activities agree with the scenario"
+ },
+ "E7-017": {
+  "value": "113",
+  "precision": "integer",
+  "text": "and 113 payments"
+ },
+ "E7-018": {
+  "value": "Yes",
+  "precision": "yes/no",
+  "text": "CQ8 None: SHACL check passes"
+ },
+ "E7-019": {
+  "value": "Yes",
+  "precision": "yes/no",
+  "text": "CQ8 None: exact CQ8 answer"
+ },
+ "E7-020": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Remove the study link: SHACL check passes"
+ },
+ "E7-021": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Remove the study link: exact CQ8 answer"
+ },
+ "E7-022": {
+  "value": "Yes",
+  "precision": "yes/no",
+  "text": "CQ8 Reassign both links to the certificate course: SHACL check passes"
+ },
+ "E7-023": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Reassign both links to the certificate course: exact CQ8 answer"
+ },
+ "E7-024": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Add the other enrolment as a second study link: SHACL check passes"
+ },
+ "E7-025": {
+  "value": "Yes",
+  "precision": "yes/no",
+  "text": "CQ8 Add the other enrolment as a second study link: exact CQ8 answer"
+ },
+ "E7-026": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Replace the study link with an employment role: SHACL check passes"
+ },
+ "E7-027": {
+  "value": "No",
+  "precision": "yes/no",
+  "text": "CQ8 Replace the study link with an employment role: exact CQ8 answer"
+ },
+ "E7-028": {
+  "value": "12",
+  "precision": "integer",
+  "text": "Twelve reference cases (one per CQ) in the four-person test"
+ }
+}

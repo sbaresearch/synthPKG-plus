@@ -1,0 +1,17 @@
+{
+  "S1": {
+    "generated": "2d50add1ad8cdc899b67e356a4dce5394048c7104abeac0228b8ec731c48e9d1",
+    "refined": "2d50add1ad8cdc899b67e356a4dce5394048c7104abeac0228b8ec731c48e9d1",
+    "unassisted": "2d50add1ad8cdc899b67e356a4dce5394048c7104abeac0228b8ec731c48e9d1"
+  },
+  "S2": {
+    "generated": "77a5def04a24b165c0d349cf69895e2e206aa9f63ef478a00606443310409e2c",
+    "refined": "77a5def04a24b165c0d349cf69895e2e206aa9f63ef478a00606443310409e2c",
+    "unassisted": "2df44ccc7b193f0dea580acf771d34319671480b7fcf03c1daee364a2898fb55"
+  },
+  "S3": {
+    "generated": "8acfe0ae01bb1caa63d45cd90ea7a9e851e062b66925d64cd5f35c75284c0ef7",
+    "refined": "8acfe0ae01bb1caa63d45cd90ea7a9e851e062b66925d64cd5f35c75284c0ef7",
+    "unassisted": "8acfe0ae01bb1caa63d45cd90ea7a9e851e062b66925d64cd5f35c75284c0ef7"
+  }
+}

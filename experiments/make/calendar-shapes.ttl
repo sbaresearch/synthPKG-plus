@@ -1,0 +1,22 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix audit: <urn:calendar-audit:> .
+
+audit:Entry a sh:NodeShape ;
+    sh:targetClass schema:Event ;
+    sh:property [
+      sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ;
+      sh:datatype xsd:string ; sh:pattern "\\S"
+    ] ;
+    sh:property [
+      sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ;
+      sh:datatype xsd:string ; sh:pattern "\\S"
+    ] ;
+    sh:property [
+      sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ;
+      sh:datatype xsd:dateTime ; sh:lessThan schema:endDate
+    ] ;
+    sh:property [
+      sh:path schema:endDate ; sh:maxCount 1 ; sh:datatype xsd:dateTime
+    ] .

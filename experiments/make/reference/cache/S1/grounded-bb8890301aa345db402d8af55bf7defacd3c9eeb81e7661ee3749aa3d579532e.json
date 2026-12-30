@@ -1,0 +1,37 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "response": {
+    "edits": [
+      {
+        "id": "E01",
+        "patch": {
+          "message": "Thanks for meeting. I heard the neighborhood group meets every week, and I can send the place name if you want it again."
+        },
+        "reason": "The follow-up message uses \"today,\" which points to the sent date rather than the meeting date, creating a day-reference mismatch."
+      },
+      {
+        "id": "E07",
+        "patch": {
+          "message": "Good talking. The nearby community board sounds useful, and I’ll remember to look there for regular notices."
+        },
+        "reason": "The follow-up message uses \"today,\" but this message was sent after the meetup, so the relative word refers to the wrong day."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1693,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 383,
+    "output_tokens_details": {
+      "reasoning_tokens": 243
+    },
+    "total_tokens": 2076
+  }
+}

@@ -1,0 +1,29 @@
+history,id,stage,expected,mentioned,wrong,text
+AT-student_P_01,a1b2,before,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1b2,after,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1b3,before,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,a1b3,after,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,a1b4,before,Friday,fri,0,Invite: seminar Fri 14:00 campus.
+AT-student_P_01,a1b4,after,Friday,fri,0,Invite: seminar Fri 14:00 campus.
+AT-student_P_01,a1b5,before,Monday,tue,1,Invite: supervisor Tue 11:00 campus.
+AT-student_P_01,a1b5,after,Monday,mon,0,Invite: supervisor Mon 11:00 campus.
+AT-student_P_01,a1b6,before,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1b6,after,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1b8,before,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,a1b8,after,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,a1b9,before,Friday,fri,0,Invite: seminar Fri 14:00 campus.
+AT-student_P_01,a1b9,after,Friday,fri,0,Invite: seminar Fri 14:00 campus.
+AT-student_P_01,a1c1,before,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1c1,after,Monday,mon,0,Invite: lecture Mon 10:00 campus.
+AT-student_P_01,a1c2,before,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,a1c2,after,Wednesday,wed,0,Invite: lecture Wed 10:00 campus.
+AT-student_P_01,m02_j1k2l3,before,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_j1k2l3,after,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_s1t2u3,before,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_s1t2u3,after,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_e5f6g7,before,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_e5f6g7,after,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_n5o6p7,before,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m02_n5o6p7,after,Friday,fri,0,Reminder: Seminar on Friday
+AT-student_P_01,m03_n1a4,before,Monday,mon,0,Reminder: lecture Monday
+AT-student_P_01,m03_n1a4,after,Monday,mon,0,Reminder: lecture Monday

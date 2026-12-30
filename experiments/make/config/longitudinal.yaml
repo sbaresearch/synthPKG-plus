@@ -1,0 +1,123 @@
+# Copy this file to design another cohort. Dates are inclusive.
+# Each profile has its own input seed. List order determines the long01, long02, ... IDs.
+observation: {start: 2024-01-01, end: 2026-12-31}
+
+profiles:
+  - locale: AT
+    profile: academic_researcher
+    seed: 962008
+    housing: rental
+    commute_minutes: 22
+    changes:
+      - date: 2025-02-01
+        kind: job_change
+        employer: University of Graz
+        job_title: Research Group Leader
+        mode: onsite
+        tier: high
+      - {date: 2026-03-01, kind: move, home: Gratkorn, tenure: owned, minutes: 39}
+
+  - locale: DE
+    profile: healthcare_worker
+    seed: 962805
+    age_range: [63, 63]
+    housing: rental
+    commute_minutes: 28
+    changes:
+      - {date: 2024-11-01, kind: move, home: Potsdam, tenure: owned, minutes: 56}
+      - {date: 2026-07-01, kind: retire, tier: medium_low}
+
+  - locale: FR
+    profile: parent_caregiver
+    seed: 963602
+    housing: rental
+    commute_minutes: 64
+    changes:
+      - {date: 2025-04-01, kind: move, home: Paris, tenure: owned, minutes: 23}
+      - date: 2026-01-01
+        kind: job_change
+        employer: Doctolib
+        job_title: Responsable technique
+        mode: onsite
+        tier: high
+
+  - locale: AT
+    profile: student
+    seed: 964399
+    job_title: Master's student in Computer Science
+    housing: shared
+    commute_minutes: 19
+    changes:
+      - date: 2025-10-01
+        kind: start_job
+        template: remote_employee
+        employer: Bitmovin
+        job_title: Junior Software Developer
+        sector: tech_company
+        mode: hybrid
+        tier: medium
+      - {date: 2026-06-01, kind: move, home: Velden am Wörthersee, tenure: rental, minutes: 42}
+
+  - locale: DE
+    profile: frequent_traveler
+    seed: 965196
+    housing: shared
+    commute_minutes: 19
+    changes:
+      - date: 2024-09-01
+        kind: job_change
+        employer: Deutsche Telekom
+        job_title: Account Director
+        mode: onsite
+        tier: high
+      - {date: 2025-08-01, kind: move, home: Bonn, tenure: rental, minutes: 50}
+
+  - locale: FR
+    profile: expat
+    seed: 965993
+    housing: shared
+    commute_minutes: 24
+    changes:
+      - {date: 2025-01-01, kind: move, home: Mérignac, tenure: rental, minutes: 35}
+      - date: 2025-11-01
+        kind: job_change
+        template: remote_employee
+        employer: Atelier Gironde
+        job_title: Data Engineer
+        sector: tech_company
+        mode: remote
+        tier: medium
+
+# Shared assumptions for this study. Other settings come from SynthPKG+'s generation.yaml
+# and country files. The dated generator uses a common start date and city-level locations.
+settings:
+  calendar:
+    personal_routines: true
+    venue_aware: true
+    school_break_months: [7, 8]    # Assumption, not an official school calendar.
+    return_gap_minutes: 120
+    fallback_venues:
+      school: "{city} School"
+      paediatrics: "{city} Children's Practice"
+    venue_hours:
+      school: ["07:00", "21:00"]
+      paediatrics: ["08:00", "18:00"]
+    activity_venues:
+      Volunteer Committee Meeting: [community_centre]
+      Community Centre Event: [community_centre]
+      Book Club: [library, club]
+      School Drop-off: [school]
+      Monthly Parent-Teacher Meeting: [school]
+      School Parent Evening: [school]
+      Pediatrician Appointment: [paediatrics]
+      Local Expat Meetup: [club, restaurant]
+      Language Exchange Session: [community_centre, library]
+      Freelancer Network Meetup: [club, community_centre]
+  communication:
+    persistent_contacts: true
+    meeting_followups_per_year: 20
+  additional_meeting_caps:
+    - {pattern: "(?i)pediatrician appointment|school parent evening", cap: 3}
+
+# Optional figure/table example. Profile numbers start at 1.
+illustration: {profile: 3, date: 2025-04-02, until: "10:00"}

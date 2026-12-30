@@ -1,0 +1,33 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "response": {
+    "checks": {
+      "E01": {
+        "better": "A",
+        "preserves": true,
+        "reason": "Version A includes the word 'today' in a natural way that matches the recent meeting context; B is more abrupt. Both share the same note, so A preserves all relevant details."
+      },
+      "E07": {
+        "better": "A",
+        "preserves": true,
+        "reason": "Version A's 'Good talking today.' fits better with the event dated 2026-03-15 and sent on 2026-03-16, implying just-met context. Version B is less natural without 'today.' Both have identical notes."
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 1555,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 123,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1678
+  }
+}

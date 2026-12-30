@@ -1,0 +1,30 @@
+# Invented examples only. The local namespace identifies individuals, never new terms.
+@prefix ex:       <https://example.org/fixture/> .
+@prefix schema:   <https://schema.org/> .
+@prefix foaf:     <http://xmlns.com/foaf/0.1/> .
+@prefix sioc:     <http://rdfs.org/sioc/ns#> .
+@prefix synthpkg: <https://w3id.org/synthpkg/> .
+
+ex:p a foaf:Person ; schema:knows ex:c1, ex:c2 .
+ex:c1 a foaf:Person ; foaf:name "Eva" .
+ex:c2 a foaf:Person ; foaf:name "Nora" .
+
+ex:e1 a schema:Event ;
+    schema:name "1:1 with Eva" ;
+    synthpkg:meetingMode "virtual" ;
+    schema:attendee ex:p, ex:c2 .
+ex:e2 a schema:Event ;
+    schema:name "Discuss Eva’s proposal" ;
+    synthpkg:meetingMode "virtual" ;
+    schema:attendee ex:p, ex:c2 .
+
+ex:t7 a sioc:Thread ;
+    schema:name "Follow-up notes" ;
+    schema:recipient ex:p ;
+    schema:sender ex:c2 ;
+    schema:about ex:e1 .
+ex:t4 a sioc:Thread ;
+    schema:name "Background material" ;
+    schema:recipient ex:p ;
+    schema:sender ex:c1 ;
+    schema:about ex:e2 .

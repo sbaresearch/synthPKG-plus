@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "public_id": "bernadette_gangaram",
+    "age": 28,
+    "sex": "female",
+    "P_occupation": "industrial_truck_or_tractor_operator",
+    "template": "tradesperson",
+    "S_title": "HVAC Technician",
+    "S_city": "Atlanta",
+    "S_seed": 3028,
+    "persona_id": "persona_001",
+    "dates": {
+      "start_date": "2026-03-01",
+      "end_date": "2026-03-31"
+    },
+    "public_revision": "ccc77a196aade3b286c24462b9ea6f5f843882f6"
+  },
+  {
+    "id": 2,
+    "public_id": "kyle_joffrion",
+    "age": 18,
+    "sex": "male",
+    "P_occupation": "not_in_workforce",
+    "template": "student",
+    "S_title": "Undergraduate Student",
+    "S_city": "Chicago",
+    "S_seed": 4053,
+    "persona_id": "persona_001",
+    "dates": {
+      "start_date": "2026-03-01",
+      "end_date": "2026-03-31"
+    },
+    "public_revision": "ccc77a196aade3b286c24462b9ea6f5f843882f6"
+  },
+  {
+    "id": 3,
+    "public_id": "arianna_deluca",
+    "age": 62,
+    "sex": "female",
+    "P_occupation": "insurance_sales_agent",
+    "template": "frequent_traveler",
+    "S_title": "Regional Sales Director",
+    "S_city": "Boston",
+    "S_seed": 5027,
+    "persona_id": "persona_001",
+    "dates": {
+      "start_date": "2026-03-01",
+      "end_date": "2026-03-31"
+    },
+    "public_revision": "ccc77a196aade3b286c24462b9ea6f5f843882f6"
+  }
+]

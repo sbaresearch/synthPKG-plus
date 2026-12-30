@@ -1,0 +1,6 @@
+{
+  "content": "{\n  \"texts\": {\n    \"cafe2\": \"Cafe visit with Sam in Hamburg on 20th Jan at 11:00 AM. Please confirm your attendance.\",\n    \"journey2\": \"Journey booking with Robin for the exhibition in Vienna on 25th Jan at 5:00 PM. Please confirm your travel arrangements.\",\n    \"msg1\": \"Invitation for review with Alex online on 13th Jan at 10:00 AM. Please confirm your participation.\",\n    \"msg2\": \"Advance purchase for journey to Vienna with Robin on 23rd Jan. Your ticket has been reserved.\",\n    \"msg3\": \"Confirming cafe visit with Sam in Hamburg on 20th Jan at 11:00 AM. Please let us know if you can attend.\",\n    \"msg4\": \"Journey to Vienna booked with Robin on 23rd Jan. Your travel arrangements have been confirmed.\",\n    \"msg5\": \"Shop visit with Sam on 27th Jan at 12:00 PM. Please confirm your attendance.\",\n    \"rev2\": \"Review with Alex online on 13th Jan at 10:00 AM. Please confirm your participation.\",\n    \"shop2\": \"Shop visit with Sam in Hamburg on 27th Jan at 12:00 PM. Please confirm your attendance.\"\n  }\n}",
+  "input_tokens": 1545,
+  "model": "qwen3:14b",
+  "output_tokens": 298
+}
