@@ -1,0 +1,31 @@
+# Extension-point markers for synthpkg: terms that are declared in synthpkg.ttl but that
+# the generator, the shipped queries and the released sample do not exercise today.
+# They are kept in this separate file so that synthpkg.ttl (and the triple counts the
+# paper reports for it) stays untouched. scripts/vocab_closure.py reads this file together
+# with synthpkg.ttl and privpkg-config.ttl. Remove a marker when the term starts being used.
+
+@prefix synthpkg: <https://w3id.org/synthpkg/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+synthpkg:CompetencyQuestion synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: reserved for downstream studies that publish competency questions as RDF resources; the shipped questions live in queries/."@en .
+synthpkg:PrivacyMetric synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: a downstream privacy evaluation can type its metrics with this class; the generator emits none."@en .
+synthpkg:SanitizationMethod synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: a downstream study can describe the sanitizer that produced a sanitized view; the generator emits none."@en .
+synthpkg:SanitizedView synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: a downstream study can type the output of a sanitizer with this class; the generator emits none."@en .
+synthpkg:Transition synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: a downstream timeline study can reify a change between life phases; the generator emits none today."@en .
+synthpkg:affectedPeriod synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: links a Transition to the periods it affects; unused until Transition is emitted."@en .
+synthpkg:calledPersona synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: cross-persona call links for coordinated multi-persona studies; not emitted by the current generator."@en .
+synthpkg:coMeetingWith synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: cross-persona co-meeting links for coordinated multi-persona studies; not emitted by the current generator."@en .
+synthpkg:isPrivateContact synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: lets a downstream study flag a contact as private; the generator does not set it."@en .
+synthpkg:participant synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: participants of a period or transition for downstream timeline studies; not emitted by the current generator."@en .
+synthpkg:sourcePeriod synthpkg:termStatus "extension-point" ;
+    skos:note "Extension point: links a derived life phase to the periods it comes from; not emitted by the current generator."@en .

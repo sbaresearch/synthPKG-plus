@@ -10,6 +10,11 @@ repo_root() { (cd "$_REPRO_DIR/../.." && pwd); }
 
 PY="${PY:-$(repo_root)/.venv/bin/python}"
 [ -x "$PY" ] || PY="$(command -v python3)"
+# A relative interpreter path (PY=.venv/bin/python) must survive the scripts' later `cd`.
+case "$PY" in
+  /*) ;;
+  */*) PY="$(cd "$(dirname "$PY")" && pwd)/$(basename "$PY")" ;;
+esac
 
 # skip <paper> <observed>: final SKIP line, exit 2.
 skip() {

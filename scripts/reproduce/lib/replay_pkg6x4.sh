@@ -8,7 +8,7 @@ replay_pkg6x4() {
   step "Verify shipped data (SHA-256)"
   (cd data && sha256sum --check --ignore-missing SHA256SUMS)
   # The inner archives (frozen code + stored responses) are listed in data/SHA256SUMS-inner, which was generated
-  # from the v1.0 release assets because the release ships no inner manifest. No --ignore-missing: all must exist.
+  # from datasets/PKG-6x4.zip because it ships no inner manifest. No --ignore-missing: all must exist.
   (cd data && sha256sum --check SHA256SUMS-inner)
   if [ "${REPRO_REUSE:-}" = 1 ] && [ -f "$SRC/runs/replay/results/transitions.csv" ]; then
     step "Reusing the replay in $SRC (REPRO_REUSE=1)"

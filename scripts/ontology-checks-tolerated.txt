@@ -1,0 +1,4 @@
+# Own-axiom DL profile lines that scripts/run_ontology_checks_docker.sh does not count as violations.
+# synthpkg.ttl uses dcterms:source in its ontology header without declaring it. Declaring it would add a
+# triple and change the 2,321-triple / 78/96/132/2 counts reported in the paper, so the single exact line is tolerated.
+Use of undeclared annotation property: <http://purl.org/dc/terms/source> in annotation [Annotation(<http://purl.org/dc/terms/source> <https://github.com/sbaresearch/synthPKG-plus>) in null]

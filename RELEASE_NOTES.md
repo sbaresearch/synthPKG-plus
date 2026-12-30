@@ -9,12 +9,12 @@ SynthPKG+ provides ontology-guided generation and LLM refinement of synthetic pe
 - The study code and results (`experiments/make/`) and the claims file `docs/paper-claims.json` (755 claims: 717 reproduced, 22 out of scope, 14 timing, 2 unmapped).
 - Reproduce scripts (`scripts/reproduce/`). They run offline at $0 and use no API key.
 
-## The two datasets (release assets)
+## The two datasets (`datasets/`)
 
 - **PKG-100.zip**: 100 personas across 17 domains (about 11.3 million statements).
 - **PKG-6x4.zip**: 6 people with 4 histories each (rule-based or LLM-assisted planning, before and after LLM-guided refinement), used for the refinement experiments.
 
-Check them against `data/SHA256SUMS` after download (`scripts/reproduce/download_data.sh` does this).
+Check them against `data/SHA256SUMS`: `scripts/reproduce/download_data.sh` does this and unpacks them into `data/`.
 
 ## Limitations
 

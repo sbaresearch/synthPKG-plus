@@ -42,7 +42,10 @@ PRIVPKG_NS = "https://w3id.org/synthpkg/"
 CONFIG_NS = "https://w3id.org/synthpkg/config/"
 
 #: The ontology files that may declare a term.
-ONTOLOGIES = ("ontology/synthpkg.ttl", "ontology/privpkg-config.ttl")
+#: ontology/extension-points.ttl holds only termStatus markers for synthpkg.ttl terms
+#: (kept apart so synthpkg.ttl and its published triple counts stay unchanged).
+ONTOLOGIES = ("ontology/synthpkg.ttl", "ontology/privpkg-config.ttl",
+              "ontology/extension-points.ttl")
 
 #: Vendored external vocabularies whose terms the benchmark reuses. Only their
 #: *declaration* is checked (every external term in use must exist upstream);

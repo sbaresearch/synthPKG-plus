@@ -29,7 +29,7 @@ def env(tmp_path):
                 z.writestr(member, data)
         lines.append(f"{hashlib.sha256((dist / name).read_bytes()).hexdigest()}  {name}")
     (tmp_path / "SHA256SUMS").write_text("\n".join(lines) + "\n")
-    e = dict(os.environ, SYNTHPKG_DATA_DIR=str(tmp_path / "data"), SYNTHPKG_SUMS=str(tmp_path / "SHA256SUMS"),
+    e = dict(os.environ, SYNTHPKG_DATASETS=str(dist), SYNTHPKG_DATA_DIR=str(tmp_path / "data"), SYNTHPKG_SUMS=str(tmp_path / "SHA256SUMS"),
              SYNTHPKG_LINK_ROOT=str(tmp_path / "repo"))
     return tmp_path, e
 
@@ -49,13 +49,20 @@ def test_download_from_local_dir(env):
     assert (tmp / "repo/experiments/make/results/pkg-100-social/PKG-100.nq.gz").read_bytes() == b"g100"
 
 
+def test_default_source_is_offline_datasets_dir(env):
+    tmp, e = env
+    r = run(e)
+    assert r.returncode == 0, r.stderr
+    assert (tmp / "data/PKG-100").is_dir() and (tmp / "data/PKG-6x4").is_dir()
+
+
 def test_download_rejects_corrupt_file(env):
     tmp, e = env
     asset = tmp / "dist/PKG-6x4.zip"
     data = bytearray(asset.read_bytes())
     data[len(data) // 2] ^= 0xFF
     asset.write_bytes(bytes(data))
-    r = run(e, "--from", str(tmp / "dist"))
+    r = run(e)
     assert r.returncode != 0
     assert "PKG-6x4.zip" in r.stderr
 

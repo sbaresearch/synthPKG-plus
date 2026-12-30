@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the release assets PKG-100.zip and PKG-6x4.zip plus SHA256SUMS.
+"""Build the dataset zips PKG-100.zip and PKG-6x4.zip plus SHA256SUMS.
 
 Usage: package_release.py --source <PKG-Generator-code checkout> --out dist/
 

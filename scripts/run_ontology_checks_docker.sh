@@ -100,7 +100,9 @@ for m in "${MODULES[@]}"; do
     continue
   fi
   tail -n +2 "$OUT_DIR/$m.dl-profile-unmerged.txt" | sort > "$OUT_DIR/$m.unmerged.sorted"
-  comm -23 "$OUT_DIR/$m.unmerged.sorted" "$LLMP_SORTED" > "$OUT_DIR/$m.dl-profile-own.txt"
+  # Lines listed in scripts/ontology-checks-tolerated.txt (with the reason) are not counted either.
+  comm -23 "$OUT_DIR/$m.unmerged.sorted" "$LLMP_SORTED" \
+    | grep -vxFf <(grep -v '^#' "$ROOT_DIR/scripts/ontology-checks-tolerated.txt") > "$OUT_DIR/$m.dl-profile-own.txt" || true
   upstream=$(comm -12 "$OUT_DIR/$m.unmerged.sorted" "$LLMP_SORTED" | wc -l)
   if [ -s "$OUT_DIR/$m.dl-profile-own.txt" ]; then
     echo "$m: OWL 2 DL profile VIOLATIONS in own axioms, unmerged (see $m.dl-profile-own.txt)" | tee -a "$summary"

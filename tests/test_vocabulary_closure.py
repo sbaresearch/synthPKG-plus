@@ -100,7 +100,7 @@ def test_bench_imports_llmp():
     from rdflib import OWL, URIRef
 
     _declared, onto = vocab_closure.declared_terms(REPO)
-    assert (URIRef(PRIV), OWL.imports, URIRef(LLMP_IRI)) in onto
+    assert (URIRef("https://w3id.org/synthpkg-plus/"), OWL.imports, URIRef(LLMP_IRI)) in onto
 
 
 def test_llmp_extension_terms_declared():

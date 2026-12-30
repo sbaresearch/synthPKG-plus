@@ -19,7 +19,7 @@ to the generator, ontology, and datasets.
 |---|---|
 | `ontology/synthpkg.ttl` and the two other modules (`ontology/calibration.ttl` and `ontology/privpkg-config.ttl`) | Term IRIs of SynthPKG v1.0 and SynthPKG+ v1.0 are stable. From SynthPKG+ v1.0 on, a term is never repurposed; a removed term is first deprecated with `owl:deprecated true` and `dcterms:isReplacedBy`. |
 | `https://w3id.org/synthpkg/` | The registered w3id PURL, which outlives any hosting choice. The redirect target can move without changing a single emitted triple. |
-| Released datasets | PKG-100 and PKG-6×4 are published as SynthPKG+ v1.0 GitHub release assets, checked by `data/SHA256SUMS`. |
+| Released datasets | PKG-100 and PKG-6×4 are shipped in `datasets/`, checked by `data/SHA256SUMS`. |
 | Generator | Maintained by the authors (planned maintenance, see Who); the release tags remain installable from source regardless. |
 
 ## Versioning
@@ -53,7 +53,7 @@ as a surprise to users:
    location changes, the redirect is re-pointed and the emitted IRIs
    (`https://w3id.org/synthpkg/...`) stay stable.
 2. **Small maintainer team.** Mitigated only by the artifact being self-checking and
-   by the datasets being published independently of the code (GitHub release assets).
+   by the datasets being published independently of the code (the zips live in `datasets/`).
 3. **LLM-dependent results** need API keys and a provider that still serves the
    pinned model snapshots. The rule-based path is fully offline and is what the
    test suite exercises, so the artifact works without a key.

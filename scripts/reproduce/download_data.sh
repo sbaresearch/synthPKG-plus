@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Fetch the release assets, verify them against data/SHA256SUMS, unpack into data/
+# Verify the dataset zips in datasets/ against data/SHA256SUMS, unpack into data/
 # and link the large frozen files into experiments/make/results/ where the frozen
 # drivers (replay.py, paired100, human_review) expect them.
-# Usage: download_data.sh [--from DIR|URL]
+# Default source: the repo's datasets/ folder (no network). Usage: download_data.sh [--from DIR|URL]
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 DATA="${SYNTHPKG_DATA_DIR:-$ROOT/data}"
 SUMS="${SYNTHPKG_SUMS:-$ROOT/data/SHA256SUMS}"
 LINKROOT="${SYNTHPKG_LINK_ROOT:-$ROOT}"
-SRC="https://github.com/sbaresearch/synthPKG-plus/releases/download/v1.0/"
+SRC="${SYNTHPKG_DATASETS:-$ROOT/datasets}"
 ASSETS=(PKG-100.zip PKG-6x4.zip)
 # data path -> in-repo path, relative to experiments/make/results
 LINKS=(
@@ -22,6 +22,7 @@ LINKS=(
 
 while [ $# -gt 0 ]; do
   case "$1" in
+    -h|--help) sed -n '2,/^set -e/p' "${BASH_SOURCE[0]}" | grep '^#' | sed 's/^# \{0,1\}//'; exit 0 ;;
     --from) SRC="${2:?--from needs DIR or URL}"; shift 2 ;;
     *) echo "unknown argument: $1" >&2; exit 2 ;;
   esac

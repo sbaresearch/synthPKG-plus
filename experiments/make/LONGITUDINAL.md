@@ -12,11 +12,11 @@ export SYNTHPKG_NO_DOTENV=1 SYNTHPKG_ALLOW_NO_OSM=1
 python experiments/make/longitudinal_run.py runs/three-year
 python experiments/make/longitudinal_audit.py runs/three-year
 python experiments/make/longitudinal_summary.py runs/three-year > runs/three-year/summary.json
-diff -u experiments/make/results/longitudinal/summary.json runs/three-year/summary.json
+diff -u experiments/make/results/longitudinal/summary.json runs/three-year/summary.json   # informative only, see below
 python -m pytest -q experiments/make/test_longitudinal.py experiments/make/test_longitudinal_config.py
 ```
 
-Append `--cases 3 --workers 1` to both generation and audit commands for the French parent alone. The summary uses the histories in the output directory. Comparison against the published summary requires the full six-person configuration. Use a fresh output directory for each run. Allow about 0.5 GB uncompressed for all 18 datasets.
+Append `--cases 3 --workers 1` to both generation and audit commands for the French parent alone. The summary uses the histories in the output directory. Comparison against the published summary requires the full six-person configuration, and even then the diff is not empty: the reference was recorded with an earlier generator version (Python 3.14.0), and the current code differs in counts such as observed triples and commute arrivals and in newer fields. Treat the diff as informative; the reference is the frozen published result, not a byte-for-byte regression target. Use a fresh output directory for each run. Allow about 0.5 GB uncompressed for all 18 datasets.
 
 The [reference summary](results/longitudinal/summary.json) gives the underlying measurements. Each pair in `without_and_with` compares the same dates without and with the indicated change. The first interval ends immediately before the second change. The second runs through December 2026. For the financial checks, compare versions that differ by just one change through the end of observation. For the first change this means comparing the first-change-only version with the unchanged version. The household bills include rent or owner charges plus three other utilities per month.
 

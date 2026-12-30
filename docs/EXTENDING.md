@@ -76,7 +76,9 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
 # smallest useful run — fully rule-based, no API key needed
-synthpkg generate --count 3 --no-llm --output ./out --per-persona-dirs   # first run needs network (OpenStreetMap); add --strict-offline to stay offline
+synthpkg generate --count 3 --no-llm --output ./out --per-persona-dirs   # first run needs network (OpenStreetMap)
+# fully offline: fix archetype, locale and seed so the bundled OSM cache is used (random personas fail with --strict-offline)
+synthpkg generate -n 1 -a retiree -l AT --seed 18 --no-llm --strict-offline --output ./out
 
 # what you get
 ls ./out

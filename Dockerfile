@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.14-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /app
@@ -12,6 +12,8 @@ RUN pip install -e ".[viewer]"
 COPY viewer ./viewer
 COPY scripts ./scripts
 COPY ontology ./ontology
+# Bundled OSM cache: without it the offline persona (-a retiree -l AT --seed 18) is grounded differently.
+COPY assets/osm_cache_mini ./assets/osm_cache_mini
 
 # Run as any non-root UID (docker run --user): HOME and the OSM cache (.osm_cache, relative to /app) must be writable.
 ENV HOME=/tmp MPLCONFIGDIR=/tmp/.mpl XDG_CACHE_HOME=/tmp/.cache
