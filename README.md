@@ -18,7 +18,7 @@ SynthPKG+ extends the SynthPKG ontology (`https://w3id.org/synthpkg/`). What it 
 - **Life changes**: moves, job changes and retirement. They are modelled as periods, transitions and life phases, so later records follow the change.
 - **Optional LLM help**: LLM-assisted planning (instead of rules) and LLM-guided refinement of the finished graph. Both are optional. The default is rule-based and needs no key.
 
-The paper: *Ontology-Guided Generation and LLM Refinement of Synthetic Personal Knowledge Graphs* (Ekelhart, Veas, Ekaputra), submitted to MDPI *Machine Learning and Knowledge Extraction* (under review).
+The paper: *Ontology-Guided Generation and LLM Refinement of Synthetic Personal Knowledge Graphs* (Ekelhart, Veas, Ekaputra).
 
 ## See it now
 
@@ -120,13 +120,11 @@ Ontology terms use the prefix `https://w3id.org/synthpkg/`. The SynthPKG+ ontolo
 ## Cite
 
 ```bibtex
-@article{ekelhart2026synthpkgplus,
+@software{synthpkgplus2026,
   author  = {Ekelhart, Andreas and Veas, Crist{\'o}bal and Ekaputra, Fajar J.},
-  title   = {Ontology-Guided Generation and {LLM} Refinement of Synthetic Personal Knowledge Graphs},
-  journal = {Machine Learning and Knowledge Extraction},
-  publisher = {MDPI},
+  title   = {{SynthPKG+}: Ontology-Guided Generation and {LLM} Refinement of Synthetic Personal Knowledge Graphs},
   year    = {2026},
-  note    = {Under review},
+  version = {1.0},
   url     = {https://github.com/sbaresearch/synthPKG-plus}
 }
 ```

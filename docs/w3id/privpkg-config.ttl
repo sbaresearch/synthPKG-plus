@@ -57,7 +57,7 @@ pkgc:Domain a owl:Class ;
 
 pkgc:declaresDomain a owl:ObjectProperty ;
     rdfs:label "declares domain"@en ;
-    rdfs:comment "Relates an instantiation to a domain it emits. The release configuration has ten domains and the extended MAKE configuration has seventeen. Each declares its own set."@en ;
+    rdfs:comment "Relates an instantiation to a domain it emits. The release configuration has ten domains and the SynthPKG+ configuration has seventeen. Each declares its own set."@en ;
     rdfs:domain pkgc:Instantiation ;
     rdfs:range pkgc:Domain ;
     .
