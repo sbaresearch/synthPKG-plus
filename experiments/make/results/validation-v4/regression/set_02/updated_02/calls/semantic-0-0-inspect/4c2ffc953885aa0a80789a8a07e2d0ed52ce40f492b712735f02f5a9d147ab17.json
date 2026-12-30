@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 71,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"n8777\", \"id\": \"n1251\", \"quote\": \"21 May 2026\", \"reason\": \"The activity date is 22 May 2026, but the record mentions 21 May 2026.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1298
+  }
+}

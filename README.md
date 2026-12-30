@@ -103,9 +103,9 @@ All scripts are in [`scripts/reproduce/`](scripts/reproduce/). Each takes `--hel
 - **Travel graphs (Supplement S6) are not regenerated.** The frozen sources changed after the freeze. The statistics are recomputed from hash-pinned extracts of the trips.
 - **Calendar-comparison histories (Supplement S2) differ in bytes.** The regenerated S1-S3 calendar histories do not have the same bytes as the shipped digests, because the generator version changed. The derived tables are equal to the references, and that is what the claims check.
 - **controlled.sh domain counts.** A fresh `domain_check` run gives slightly different triple counts than the stored `domains.json`. The paper prints only the coverage, and the coverage is equal.
-- **The human assessment was not run** (the paper: human ratings are pending). Only its protocol is shipped.
+- **The human assessment was run** with two researchers (30 items each), and the paper reports the results. The answer key and the individual responses are not part of the repository because they contain the reference answers, so these numbers cannot be recomputed from public files. Its 40 claims are marked `withheld`. The protocol and the materials are shipped.
 - **Two statements are not scripted**: the development case (the French parent used as development case) and the ROBOT version in the text. The eight SynthPKG v1.0 queries are run by `ontology.sh`.
-- **Timings are reported, not checked.** 14 timing claims (computational requirements) are printed, not compared. 22 further claims are out of scope: 20 about the human assessment and 2 in the computational-requirements section.
+- **Timings are reported, not checked.** 14 timing claims (computational requirements) are printed, not compared. 2 further claims are out of scope (computational-requirements section), and 40 claims about the human assessment are withheld (reported in the paper, inputs confidential).
 - **LLM output** is not regenerated. The stored model responses are replayed. A fresh LLM run would give different text.
 
 The full list of unchecked claims is in [`scripts/reproduce/expected/_not_checked.json`](scripts/reproduce/expected/_not_checked.json).

@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 86,
+    "message": {
+      "content": "{\"edits\":[{\"id\":\"msg18\",\"text\":\"Reminder: Weekly sales pipeline review on 2026-01-28\"},{\"id\":\"msg19\",\"text\":\"Reminder: Project review meeting on 2026-01-30\"},{\"id\":\"msg20\",\"text\":\"Reminder: Weekly sales pipeline review on 2026-01-30\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 657
+  }
+}

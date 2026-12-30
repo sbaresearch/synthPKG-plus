@@ -1,0 +1,6 @@
+{
+  "content": "{\n  \"issues\": []\n}",
+  "input_tokens": 1121,
+  "model": "qwen3:14b",
+  "output_tokens": 8
+}

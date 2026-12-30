@@ -3,7 +3,7 @@
 
 Checked claims: status mapped, suspect, pass or fail (pass/fail = already reproduced), or unmapped with reproduce_class a|b
 (suspect claims of class c are excluded). Timing claims are reported only;
-out_of_scope and class c claims are excluded. Both lists go to _not_checked.json.
+out_of_scope, withheld and class c claims are excluded. Both lists go to _not_checked.json.
 """
 import json
 import sys
@@ -25,8 +25,8 @@ def classify(claim):
     status, cls = claim["status"], claim.get("reproduce_class")
     if status == "timing":
         return None, "timing (reported only)"
-    if status == "out_of_scope":
-        return None, "out_of_scope"
+    if status in ("out_of_scope", "withheld"):
+        return None, status
     if cls == "c":
         return None, "class c"
     if status in ("mapped", "suspect", "pass", "fail") or (status == "unmapped" and cls in ("a", "b")):

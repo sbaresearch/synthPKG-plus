@@ -2,32 +2,33 @@
 
 Generated from `docs/paper-claims.json` by `scripts/claims_to_md.py`. Do not edit by hand.
 
-Each row is one distinct reported number (table cell or in-text number). Repeated mentions share one row and list several locations. Status values: **pass** (a committed result file or the reproduction scripts recompute the value and it equals the paper value at paper precision), **unmapped** (nothing committed computes it), **timing** (hardware-dependent time), **out_of_scope** (E12 human assessment, not executed). E1-E12 are internal claim IDs of this repository (the paper uses section names). `reproduce_class` of an unmapped claim: a = small new script from shipped data/code (method in note), b = rule-based offline regeneration, c = cannot reproduce (reason in note). `evidence_kind` is result (committed output file), config (input setting in a config/data file), code_literal (input literal in source code, see config_file) or narrative (README prose only). Result paths are relative to the repository root. The cohort drivers write to `runs/...`; the files under `results/pkg-100-social/` are renamed copies of their outputs (hashes equal the zip `reference/`). `--verify`/`--assess` must be run from the unpacked `PKG-6x4-reproduction.zip` root; `runs/cq-final` is not committed (committed copy: `results/cq/`). 
+Each row is one distinct reported number (table cell or in-text number). Repeated mentions share one row and list several locations. Status values: **pass** (a committed result file or the reproduction scripts recompute the value and it equals the paper value at paper precision), **unmapped** (nothing committed computes it), **timing** (hardware-dependent time), **out_of_scope** (not checked here), **withheld** (E12 human assessment: reported in the paper; inputs confidential). E1-E12 are internal claim IDs of this repository (the paper uses section names). `reproduce_class` of an unmapped claim: a = small new script from shipped data/code (method in note), b = rule-based offline regeneration, c = cannot reproduce (reason in note). `evidence_kind` is result (committed output file), config (input setting in a config/data file), code_literal (input literal in source code, see config_file) or narrative (README prose only). Result paths are relative to the repository root. The cohort drivers write to `runs/...`; the files under `results/pkg-100-social/` are renamed copies of their outputs (hashes equal the zip `reference/`). `--verify`/`--assess` must be run from the unpacked `PKG-6x4-reproduction.zip` root; `runs/cq-final` is not committed (committed copy: `results/cq/`). 
 ## Summary
 
-Total claims: 755
+Total claims: 775
 
 | Status | Count |
 |---|---:|
 | pass | 717 |
 | unmapped | 2 |
 | timing | 14 |
-| out_of_scope | 22 |
+| out_of_scope | 2 |
+| withheld | 40 |
 
-| Experiment | Description | Claims | pass | unmapped | timing | out_of_scope |
-|---|---|---:|---:|---:|---:|---:|
-| E1 | PKG-100 CQ coverage and semantic consistency (main 5.1) | 40 | 40 | 0 | 0 | 0 |
-| E2 | Changes in daily life across three years (main 5.2; supp S4) | 105 | 105 | 0 | 0 | 0 |
-| E3 | Effects of LLM-guided refinement on PKG-6x4 (main 5.3; supp S4) | 209 | 208 | 1 | 0 | 0 |
-| E4 | Computational requirements (main 5.4; supp S5) | 58 | 42 | 0 | 14 | 2 |
-| E5 | PKG-100 details (supp S1) | 82 | 82 | 0 | 0 | 0 |
-| E6 | Ontology counts and v1.0 compatibility (supp S1; main Table ontologyStats) | 50 | 49 | 1 | 0 | 0 |
-| E7 | Four-person CQ reference scenario (supp S1) | 28 | 28 | 0 | 0 | 0 |
-| E8 | Controlled experiments (supp S2) | 32 | 32 | 0 | 0 | 0 |
-| E9 | P-ContextBench comparison (supp S2) | 29 | 29 | 0 | 0 | 0 |
-| E10 | Scheduling experiment (supp S3) | 45 | 45 | 0 | 0 | 0 |
-| E11 | Travel duration and destination (supp S6) | 57 | 57 | 0 | 0 | 0 |
-| E12 | Human assessment protocol (supp S5; not executed) | 20 | 0 | 0 | 0 | 20 |
+| Experiment | Description | Claims | pass | unmapped | timing | out_of_scope | withheld |
+|---|---|---:|---:|---:|---:|---:|---:|
+| E1 | PKG-100 CQ coverage and semantic consistency (main 5.1) | 40 | 40 | 0 | 0 | 0 | 0 |
+| E2 | Changes in daily life across three years (main 5.2; supp S4) | 105 | 105 | 0 | 0 | 0 | 0 |
+| E3 | Effects of LLM-guided refinement on PKG-6x4 (main 5.3; supp S4) | 209 | 208 | 1 | 0 | 0 | 0 |
+| E4 | Computational requirements (main 5.4; supp S5) | 58 | 42 | 0 | 14 | 2 | 0 |
+| E5 | PKG-100 details (supp S1) | 82 | 82 | 0 | 0 | 0 | 0 |
+| E6 | Ontology counts and v1.0 compatibility (supp S1; main Table ontologyStats) | 50 | 49 | 1 | 0 | 0 | 0 |
+| E7 | Four-person CQ reference scenario (supp S1) | 28 | 28 | 0 | 0 | 0 | 0 |
+| E8 | Controlled experiments (supp S2) | 32 | 32 | 0 | 0 | 0 | 0 |
+| E9 | P-ContextBench comparison (supp S2) | 29 | 29 | 0 | 0 | 0 | 0 |
+| E10 | Scheduling experiment (supp S3) | 45 | 45 | 0 | 0 | 0 | 0 |
+| E11 | Travel duration and destination (supp S6) | 57 | 57 | 0 | 0 | 0 | 0 |
+| E12 | Human assessment (supp S5; results in the paper, inputs withheld) | 40 | 0 | 0 | 0 | 0 | 40 |
 
 Reproduce class of unmapped claims: c 2
 
@@ -929,31 +930,51 @@ Drivers (offline commands; see the driver column):
 | E11-056 | supp | S6 intro | Eurostat 2025 overnight totals; trips starting and ending in 2025 | 2025 | year | pass | D1 | experiments/make/results/conditional-travel/freeze.json (`design.anchor_date / stats/*-2025.json`) | Reference year of the travel experiment |
 | E11-057 | supp | S6 results | The first eligible departures were in late May | May | month | pass | D1 | experiments/make/results/conditional-travel/paired-trips.csv (`min(start) over eligible trips = 2025-05-26 in every country`) | Earliest eligible departure is 26 May 2025 in AT, DE and FR |
 
-## E12: Human assessment protocol (supp S5; not executed)
+## E12: Human assessment (supp S5; results in the paper, inputs withheld)
 
 Drivers (offline commands; see the driver column):
 
-- D1: `Human assessment not executed; protocol only (supp S5; experiments/make/human_review/README.md)`
+- D1: `Human assessment run (two researchers, 30 items each); results in the paper; answer key and responses withheld (experiments/make/human_review/README.md)`
 
 | ID | Src | Location | Claim | Value | Precision | Status | Driver | Result file (key) | Note |
 |---|---|---|---|---|---|---|---|---|---|
-| E12-001 | main | sec:human; supp S5 | Two researchers independently review | two | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-002 | supp | supp S5 (main removed) | The same 30 items for each researcher | 30 | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-003 | supp | supp S5 | Protocol allows up to 30 minutes per researcher | 30 min | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-004 | main | sec:human; supp S5 | Plausibility rated on a five-point scale (1 to 5) | five | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-005 | main | supp S5 Daily routines (removed from main in v2) | Daily routine summaries cover 28 days before and 28 days from the transition | 28 | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only. The main-text description of the side-by-side summaries was removed in v2; supplement still states 28 days before/after. |
-| E12-006 | main | supp S5 Revisions (main: sec:human, no count) | One revision per history is compared with the original | one | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-007 | main | supp S5 Revisions (main sec:human no longer states the split) | Three follow-up email pairs judged for usefulness to the recipient | three | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-008 | main | supp S5 Revisions (main sec:human no longer states the split) | Nine changes to activities or purchases judged for plausibility (three meeting participants, two routine additions, companion, retailer, activity time, leisure activity) | nine | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-009 | main | removed from main and supp S5 in v2 | Two identical pairs as controls (one message pair, one participant-role pair) | two | integer | out_of_scope | D1 |  | Removed in v2 (no control pairs in the protocol); human assessment not executed |
-| E12-010 | main | sec:design; supp S5 Competency questions | Two researchers independently select an answer for each of twelve PKG-100 excerpts, one per CQ; supporting records scored for nine of them | twelve | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-011 | supp | supp S5 Daily routines | One move and one employment transition per country | one | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-012 | supp | supp S5 Revisions | Seven types of change covered | seven | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-013 | supp | supp S5 Revisions | Three meeting-participant changes, two additions to daily routines, one each of companion, retailer, activity time, leisure | 3/2/1 | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-014 | supp | supp S5 Daily routines | Rating scale 1 (clearly implausible) to 5 (clearly plausible) | 1-5 | integer | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-015 | main | sec:results; supp S5 | Independent human ratings are pending (no results) | pending | text | out_of_scope | D1 |  | E12 human assessment is not executed; protocol parameter only |
-| E12-016 | supp | S5 Human assessment | Forms conceal planning method, model identities and revision status; order reversed between researchers | protocol | qualitative | out_of_scope |  |  | E12 protocol design fact; human assessment not executed |
-| E12-017 | supp | S5 Daily routines | One move and one employment transition selected per country (six routine pairs) | 6 pairs | qualitative | out_of_scope |  |  | E12 protocol design fact; human assessment not executed |
-| E12-018 | supp | S5 Human assessment | Omissions reported separately; only completed items scored | protocol | qualitative | out_of_scope |  |  | E12 protocol design fact |
-| E12-019 | supp | supp S5 Revisions | Retailer comparison: researchers assess one book order; the model assesses the same retailer choice across nine orders | 1 vs 9 | text | out_of_scope | D1 |  | E12 protocol design fact (new in v2); human assessment not executed; the nine-order model side is E3-110 area |
-| E12-020 | supp | supp S5 Competency questions | Supporting records scored for nine questions; CQ1, CQ6 and CQ9 scored on the answer only | nine | integer | out_of_scope | D1 |  | E12 protocol parameter only; new in v2 |
+| E12-001 | main | sec:human; supp S5 | Two researchers independently review | two | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-002 | supp | supp S5 (main removed) | The same 30 items for each researcher | 30 | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-003 | supp | supp S5 | Protocol allows up to 30 minutes per researcher | 30 min | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-004 | main | sec:human; supp S5 | Plausibility rated on a five-point scale (1 to 5) | five | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-005 | main | supp S5 Daily routines (removed from main in v2) | Daily routine summaries cover 28 days before and 28 days from the transition | 28 | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential. The main-text description of the side-by-side summaries was removed in v2; supplement still states 28 days before/after. |
+| E12-006 | main | supp S5 Revisions (main: sec:human, no count) | One revision per history is compared with the original | one | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-007 | main | supp S5 Revisions (main sec:human no longer states the split) | Three follow-up email pairs judged for usefulness to the recipient | three | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-008 | main | supp S5 Revisions (main sec:human no longer states the split) | Nine changes to activities or purchases judged for plausibility (three meeting participants, two routine additions, companion, retailer, activity time, leisure activity) | nine | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-009 | main | removed from main and supp S5 in v2 | Two identical pairs as controls (one message pair, one participant-role pair) | two | integer | withheld | D1 |  | Removed in v2 (no control pairs in the protocol); the assessment was run, inputs confidential |
+| E12-010 | main | sec:design; supp S5 Competency questions | Two researchers independently select an answer for each of twelve PKG-100 excerpts, one per CQ; supporting records scored for nine of them | twelve | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-011 | supp | supp S5 Daily routines | One move and one employment transition per country | one | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-012 | supp | supp S5 Revisions | Seven types of change covered | seven | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-013 | supp | supp S5 Revisions | Three meeting-participant changes, two additions to daily routines, one each of companion, retailer, activity time, leisure | 3/2/1 | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-014 | supp | supp S5 Daily routines | Rating scale 1 (clearly implausible) to 5 (clearly plausible) | 1-5 | integer | withheld | D1 |  | E12 protocol parameter; the assessment was run, results reported in the paper, inputs confidential |
+| E12-015 | main | sec:results; supp S5 | Human assessment run with two researchers (30 items each); results reported in the paper | run | text | withheld | D1 |  | Reported in the paper; answer key and individual responses confidential |
+| E12-016 | supp | S5 Human assessment | Forms conceal planning method, model identities and revision status; order reversed between researchers | protocol | qualitative | withheld |  |  | E12 protocol design fact |
+| E12-017 | supp | S5 Daily routines | One move and one employment transition selected per country (six routine pairs) | 6 pairs | qualitative | withheld |  |  | E12 protocol design fact |
+| E12-018 | supp | S5 Human assessment | Omissions reported separately; only completed items scored | protocol | qualitative | withheld |  |  | E12 protocol design fact |
+| E12-019 | supp | supp S5 Revisions | Retailer comparison: researchers assess one book order; the model assesses the same retailer choice across nine orders | 1 vs 9 | text | withheld | D1 |  | E12 protocol design fact (new in v2); the assessment was run, inputs confidential; the nine-order model side is E3-110 area |
+| E12-020 | supp | supp S5 Competency questions | Supporting records scored for nine questions; CQ1, CQ6 and CQ9 scored on the answer only | nine | integer | withheld | D1 |  | E12 protocol parameter only; new in v2 |
+| E12-021 | main | sec:results; supp S5 | Competency questions answered correctly, researcher A (of 12) | 9 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-022 | main | sec:results; supp S5 | Competency questions answered correctly, researcher B (of 12) | 11 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-023 | main | sec:results; supp S5 | Competency questions with the same answer from both researchers (of 12) | 8 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-024 | main | sec:results; supp S5 | Exact supporting records identified, researcher A (of 9) | 6 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-025 | main | sec:results; supp S5 | Exact supporting records identified, researcher B (of 9) | 6 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-026 | main | sec:results; supp S5 | Supporting-record sets in agreement between researchers (of 9) | 5 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-027 | main | sec:results; supp S5 | Mean routine plausibility rating, researcher A, rule-based planning | 4.5 | 1 d.p. | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-028 | main | sec:results; supp S5 | Mean routine plausibility rating, researcher A, LLM-assisted planning | 4.2 | 1 d.p. | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-029 | main | sec:results; supp S5 | Mean routine plausibility rating, researcher B, rule-based planning | 3.7 | 1 d.p. | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-030 | main | sec:results; supp S5 | Mean routine plausibility rating, researcher B, LLM-assisted planning | 3.8 | 1 d.p. | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-031 | main | sec:results; supp S5 | Routines given the same rating by both researchers (of 12) | 4 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-032 | main | sec:results; supp S5 | Linear-weighted Cohen's kappa for routine ratings (n=12) | -0.05 | 2 d.p. | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-033 | main | sec:results; supp S5 | Revision judgments, researcher A: revised/original/tie/insufficient | 3/1/6/2 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-034 | main | sec:results; supp S5 | Revision judgments, researcher B: revised/original/tie/insufficient | 6/2/0/4 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-035 | main | sec:results; supp S5 | Revisions assessable by both researchers | 7 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-036 | main | sec:results; supp S5 | Revisions on which both researchers agreed (of 7 jointly assessable) | 2 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-037 | main | sec:results; supp S5 | Researcher A agreement with model judgments (revisions) | 4 of 9 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-038 | main | sec:results; supp S5 | Researcher B agreement with model judgments (revisions) | 3 of 7 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-039 | main | sec:results; supp S5 | Daily-routine ratings per researcher (6 people x 2 planning methods) | 12 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |
+| E12-040 | main | sec:results; supp S5 | Revision judgments per researcher | 12 | integer | withheld | D1 |  | Reported in the paper; inputs (answer key, individual responses) confidential, not recomputable from public files |

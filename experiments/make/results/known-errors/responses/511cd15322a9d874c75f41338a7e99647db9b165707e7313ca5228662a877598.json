@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"evidence\": \"b152\", \"id\": \"a495\", \"reason\": \"Message says to bring printed draft for online meeting.\"\n  , \"type\": \"description\"}]\n}",
+  "input_tokens": 2102,
+  "model": "qwen3:14b",
+  "output_tokens": 49
+}

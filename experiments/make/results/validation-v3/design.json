@@ -1,0 +1,18 @@
+{
+  "categories": [
+    "attendee",
+    "visit",
+    "reschedule",
+    "name",
+    "date",
+    "attendance"
+  ],
+  "model": "qwen3:14b",
+  "pairs": 2,
+  "protocols": [
+    "previous",
+    "updated"
+  ],
+  "rounds": 3,
+  "seed": 28692040
+}

@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 40,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"meet1\", \"id\": \"pur2\", \"quote\": \"Grocery shopping\", \"reason\": \"Purchase record is unrelated to the linked activity\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1301
+  }
+}

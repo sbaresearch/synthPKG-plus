@@ -1,0 +1,6 @@
+{
+  "content": "{\"checks\":[{\"id\":\"b244\",\"new_conflict\":false,\"reason\":\"Date in message now matches the meeting date.\",\"resolved\":true},{\"id\":\"b360\",\"new_conflict\":false,\"reason\":\"Date in message now matches the meeting date.\",\"resolved\":true},{\"id\":\"b888\",\"new_conflict\":false,\"reason\":\"Message now correctly identifies the meeting contact.\",\"resolved\":true},{\"id\":\"b902\",\"new_conflict\":false,\"reason\":\"Message now correctly specifies the meeting is online.\",\"resolved\":true}]}",
+  "input_tokens": 1682,
+  "model": "qwen3:14b",
+  "output_tokens": 116
+}

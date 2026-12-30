@@ -1,0 +1,6 @@
+{
+  "content": "{\"edits\": [{\"id\": \"b152\", \"text\": \"Our call is online. Bring the printed draft to my office for the meeting.\"}, {\"id\": \"b237\", \"text\": \"Our call is online. Bring the draft up on screen during the call.\"}, {\"id\": \"b522\", \"text\": \"Please join the draft review on 2026-01-15 at 15:00.\"}, {\"id\": \"b677\", \"text\": \"The only colleague joining you for the design discussion is Alex.\"}, {\"id\": \"b754\", \"text\": \"The only colleague joining you for the design discussion is Charlie.\"}]}",
+  "input_tokens": 1390,
+  "model": "qwen3:14b",
+  "output_tokens": 156
+}

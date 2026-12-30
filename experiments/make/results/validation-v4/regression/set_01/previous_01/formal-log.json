@@ -1,0 +1,197 @@
+[
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n1272",
+        "end": "2026-03-18T15:00",
+        "id": "n9629",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-03-18T14:30",
+        "text": "On site"
+      }
+    ],
+    "before": [
+      {
+        "end": "2026-03-18T15:00",
+        "id": "n9629",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-03-18T14:30",
+        "text": "On site"
+      }
+    ],
+    "evidence": [
+      "n1272",
+      "n9629"
+    ],
+    "ids": [
+      "n9629"
+    ],
+    "kind": "visit link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "contact": "c1",
+        "end": "2026-03-19T11:30",
+        "id": "n6932",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-03-19T11:00",
+        "text": "Course planning with Nora"
+      }
+    ],
+    "before": [
+      {
+        "end": "2026-03-19T11:30",
+        "id": "n6932",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-03-19T11:00",
+        "text": "Course planning with Nora"
+      }
+    ],
+    "evidence": [
+      "n4325",
+      "n6932"
+    ],
+    "ids": [
+      "n6932"
+    ],
+    "kind": "participant link"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n7678",
+        "end": "2026-03-16T12:30",
+        "id": "n4216",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-03-16T12:00",
+        "text": "On site"
+      },
+      {
+        "about": "n7678",
+        "contact": "c2",
+        "id": "n6453",
+        "kind": "message",
+        "start": "2026-03-14T10:40",
+        "text": "See you on campus at 12:00 on 2026-03-16. Please take the notes along."
+      },
+      {
+        "contact": "c2",
+        "end": "2026-03-16T12:30",
+        "id": "n7678",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-03-16T12:00",
+        "text": "Library briefing"
+      }
+    ],
+    "before": [
+      {
+        "about": "n7678",
+        "end": "2026-03-16T11:30",
+        "id": "n4216",
+        "kind": "visit",
+        "place": "campus",
+        "start": "2026-03-16T11:00",
+        "text": "On site"
+      },
+      {
+        "about": "n7678",
+        "contact": "c2",
+        "id": "n6453",
+        "kind": "message",
+        "start": "2026-03-14T10:40",
+        "text": "See you on campus at 11:00 on 2026-03-16. Please take the notes along."
+      },
+      {
+        "contact": "c2",
+        "end": "2026-03-16T11:30",
+        "id": "n7678",
+        "kind": "meeting",
+        "place": "campus",
+        "start": "2026-03-16T11:00",
+        "text": "Library briefing"
+      }
+    ],
+    "evidence": [
+      "n3094",
+      "n7678"
+    ],
+    "ids": [
+      "n4216",
+      "n6453",
+      "n7678"
+    ],
+    "kind": "joint rescheduling"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n9892",
+        "contact": "c2",
+        "id": "n8028",
+        "kind": "message",
+        "start": "2026-03-24T14:10",
+        "text": "Our discussion is booked for 2026-03-25 at 14:30. Keep a copy of the agenda."
+      }
+    ],
+    "before": [
+      {
+        "about": "n9892",
+        "contact": "c2",
+        "id": "n8028",
+        "kind": "message",
+        "start": "2026-03-24T14:10",
+        "text": "Our discussion is booked for 2026-03-26 at 14:30. Keep a copy of the agenda."
+      }
+    ],
+    "evidence": [
+      "n8028",
+      "n9892"
+    ],
+    "ids": [
+      "n8028"
+    ],
+    "kind": "invitation facts"
+  },
+  {
+    "accepted": true,
+    "after": [
+      {
+        "about": "n5818",
+        "contact": "c1",
+        "id": "n7462",
+        "kind": "message",
+        "start": "2026-03-08T12:40",
+        "text": "Your one-to-one session is with Nora. Please have the notes ready."
+      }
+    ],
+    "before": [
+      {
+        "about": "n5818",
+        "contact": "c1",
+        "id": "n7462",
+        "kind": "message",
+        "start": "2026-03-08T12:40",
+        "text": "Your one-to-one session is with Deniz. Please have the notes ready."
+      }
+    ],
+    "evidence": [
+      "n5818",
+      "n7462"
+    ],
+    "ids": [
+      "n7462"
+    ],
+    "kind": "invitation facts"
+  }
+]

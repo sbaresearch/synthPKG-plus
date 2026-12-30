@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"evidence\": \"b902\", \"id\": \"a897\", \"reason\": \"Meeting requires a linked visit for in-person event, but none exists.\",\"type\": \"description\"}]}",
+  "input_tokens": 2103,
+  "model": "qwen3:14b",
+  "output_tokens": 48
+}

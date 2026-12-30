@@ -1,6 +1,6 @@
 # Two-session human review · v7
 
-This folder describes the protocol of the human assessment. The study design is public, but the assessment has not been run. The answer key (reference answers that identify the planners, message versions and activity alternatives) is withheld and is not part of this repository. If you also rate the material, open only your own reviewer archive until both independent submissions are complete.
+The human assessment was carried out with two researchers (30 items each), and the paper reports the results. This folder contains the materials for running it. The answer key (reference answers that identify the planners, message versions and activity alternatives) and the individual responses are withheld and are not part of this repository, so the reported numbers cannot be recomputed from public files. If you also rate the material, open only your own reviewer archive until both independent submissions are complete.
 
 ## Distribution
 

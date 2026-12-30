@@ -1,0 +1,152 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": false,
+        "critique": {
+          "issues": [
+            {
+              "ids": [
+                "b244"
+              ],
+              "reason": "The message record 'b244' references a meeting 'a822' scheduled for 2026-01-06 at 16:00, but the message itself was sent on 2026-01-01 and states 'Please join the draft review on 2026-01-05 at 16:00.' This creates a discrepancy in the meeting date between the message and the meeting record."
+            },
+            {
+              "ids": [
+                "b902"
+              ],
+              "reason": "The message record 'b902' references a meeting 'a897' scheduled for 2026-01-09 at 16:00, but the message itself states 'For our video meeting, meet me in person in the conference room.' This suggests an in-person meeting, but the meeting record 'a897' is marked as 'online.' This inconsistency in meeting location between the message and the meeting record is a concern."
+            },
+            {
+              "ids": [
+                "b360"
+              ],
+              "reason": "The message record 'b360' references a meeting 'a755' scheduled for 2026-01-14 at 16:00, but the message itself was sent on 2026-01-02. This is not inherently problematic, but the message content is consistent with the meeting record, so no conflict is identified."
+            },
+            {
+              "ids": [
+                "b399",
+                "b137"
+              ],
+              "reason": "Both 'b399' (a visit) and 'b137' (another visit) reference the same meeting 'a994' on 2026-01-15 at 16:00. According to the protocol, 'Record a physical visit per in-person meeting only.' This implies that only one visit record should be created for a single in-person meeting. Having two visit records for the same meeting is a conflict."
+            },
+            {
+              "ids": [
+                "a591",
+                "b888"
+              ],
+              "reason": "The meeting 'a591' is a 'Design discussion' on 2026-01-05 at 16:00 with contact 'c3' (Charlie), and the message 'b888' states 'The only colleague joining you for the design discussion is Robin.' However, the message 'b748' (also about 'a591') states 'The only colleague joining you for the design discussion is Charlie.' This creates a contradiction in the colleague attending the meeting between two message records."
+            },
+            {
+              "ids": [
+                "a199",
+                "b888"
+              ],
+              "reason": "The meeting 'a199' is a 'Design discussion' on 2026-01-08 at 16:00 with contact 'c3' (Charlie), and the message 'b888' states 'The only colleague joining you for the design discussion is Robin.' This creates a contradiction in the colleague attending the meeting between the message and the meeting record."
+            },
+            {
+              "ids": [
+                "a897",
+                "b902"
+              ],
+              "reason": "The meeting 'a897' is marked as 'online,' but the message 'b902' states 'For our video meeting, meet me in person in the conference room.' This is a contradiction in the meeting location between the message and the meeting record."
+            },
+            {
+              "ids": [
+                "a294",
+                "b137"
+              ],
+              "reason": "The meeting 'a294' is a 'Budget review' on 2026-01-16 at 16:00 with contact 'c3' (Charlie), and the visit 'b137' also references the same meeting. However, the visit record 'b137' does not specify a contact, which is inconsistent with the meeting record that explicitly lists 'c3' as the contact. This lack of contact information in the visit record is a concern."
+            }
+          ],
+          "reviewed": [
+            "a591",
+            "b748",
+            "a822",
+            "b244",
+            "a524",
+            "b107",
+            "a199",
+            "b888",
+            "a897",
+            "b902",
+            "a386",
+            "review",
+            "a725",
+            "a755",
+            "b360",
+            "a994",
+            "b399",
+            "a294",
+            "b137"
+          ]
+        },
+        "focus": [
+          "a199",
+          "a294",
+          "a386",
+          "a524",
+          "a591",
+          "a725",
+          "a755",
+          "a822",
+          "a897",
+          "a994",
+          "b107",
+          "b137",
+          "b244",
+          "b360",
+          "b399",
+          "b748",
+          "b888",
+          "b902",
+          "review"
+        ],
+        "proposed": [
+          {
+            "field": "text",
+            "id": "b244",
+            "value": "Please join the draft review on 2026-01-06 at 16:00."
+          },
+          {
+            "field": "text",
+            "id": "b902",
+            "value": "For our video meeting, join online."
+          },
+          {
+            "field": "id",
+            "id": "b399",
+            "value": "b137"
+          },
+          {
+            "field": "text",
+            "id": "a591",
+            "value": "Design discussion with Robin"
+          },
+          {
+            "field": "text",
+            "id": "a199",
+            "value": "Design discussion with Robin"
+          },
+          {
+            "field": "place",
+            "id": "a897",
+            "value": "office"
+          },
+          {
+            "field": "contact",
+            "id": "b137",
+            "value": "c3"
+          }
+        ],
+        "reason": "Protected, duplicate, absent or ineffective edit"
+      }
+    ],
+    "coverage": {
+      "meeting": 11,
+      "message": 6,
+      "visit": 2
+    },
+    "round": 1
+  }
+]

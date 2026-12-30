@@ -1,0 +1,2322 @@
+{
+  "AT-expat": {
+    "age": 41,
+    "city": "Dornbirn",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Pia",
+        "team member"
+      ],
+      "c2": [
+        "Luca",
+        "manager"
+      ],
+      "c3": [
+        "Eva",
+        "friend"
+      ],
+      "c4": [
+        "Jonas",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01",
+      "2026-01-06"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      },
+      "2026-01-06": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Research Engineer",
+    "meetings_per_quarter": [
+      28,
+      50
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "AT-expat",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 30,
+        "frequency": "weekly",
+        "hour": 9,
+        "title": "Weekly Team Standup"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 60,
+        "frequency": "monthly",
+        "hour": 16,
+        "title": "Monthly Home-Office Check-in"
+      },
+      {
+        "day_of_week": 2,
+        "duration_min": 60,
+        "frequency": "biweekly",
+        "hour": 10,
+        "title": "Bi-weekly 1:1 with Manager"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "18:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "hybrid"
+  },
+  "AT-freelancer": {
+    "age": 40,
+    "city": "Dornbirn",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Eva",
+        "team member"
+      ],
+      "c2": [
+        "Jonas",
+        "manager"
+      ],
+      "c3": [
+        "Pia",
+        "friend"
+      ],
+      "c4": [
+        "Luca",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01",
+      "2026-01-06"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      },
+      "2026-01-06": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Freelance Developer",
+    "meetings_per_quarter": [
+      15,
+      35
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "AT-freelancer",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 1,
+        "duration_min": 60,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Weekly Client Check-in"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 30,
+        "frequency": "monthly",
+        "hour": 15,
+        "title": "Monthly Invoicing Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "18:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "remote"
+  },
+  "AT-frequent_traveler": {
+    "age": 44,
+    "city": "Dornbirn",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Jonas",
+        "team member"
+      ],
+      "c2": [
+        "Pia",
+        "manager"
+      ],
+      "c3": [
+        "Luca",
+        "friend"
+      ],
+      "c4": [
+        "Eva",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01",
+      "2026-01-06"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      },
+      "2026-01-06": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Sales Manager",
+    "meetings_per_quarter": [
+      25,
+      45
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "AT-frequent_traveler",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 60,
+        "frequency": "weekly",
+        "hour": 9,
+        "title": "Weekly Sales Pipeline Review"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 90,
+        "frequency": "monthly",
+        "hour": 10,
+        "title": "Monthly Business Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "18:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "hybrid"
+  },
+  "AT-healthcare_worker": {
+    "age": 38,
+    "city": "Vienna",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Luca",
+        "team member"
+      ],
+      "c2": [
+        "Eva",
+        "manager"
+      ],
+      "c3": [
+        "Jonas",
+        "friend"
+      ],
+      "c4": [
+        "Pia",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01",
+      "2026-01-06"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      },
+      "2026-01-06": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Physiotherapist",
+    "meetings_per_quarter": [
+      12,
+      25
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "AT-healthcare_worker",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 2,
+        "duration_min": 30,
+        "frequency": "weekly",
+        "hour": 8,
+        "title": "Therapy Team Meeting"
+      },
+      {
+        "day_of_month": 3,
+        "duration_min": 60,
+        "frequency": "monthly",
+        "hour": 14,
+        "title": "Monthly Case Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "18:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "onsite"
+  },
+  "DE-expat": {
+    "age": 28,
+    "city": "Hamburg",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Mika",
+        "team member"
+      ],
+      "c2": [
+        "Iris",
+        "manager"
+      ],
+      "c3": [
+        "Kai",
+        "friend"
+      ],
+      "c4": [
+        "Dani",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Produktmanagerin",
+    "meetings_per_quarter": [
+      28,
+      50
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "DE-expat",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 30,
+        "frequency": "weekly",
+        "hour": 9,
+        "title": "Weekly Team Standup"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 60,
+        "frequency": "monthly",
+        "hour": 16,
+        "title": "Monthly Home-Office Check-in"
+      },
+      {
+        "day_of_week": 2,
+        "duration_min": 60,
+        "frequency": "biweekly",
+        "hour": 10,
+        "title": "Bi-weekly 1:1 with Manager"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "hybrid"
+  },
+  "DE-gig_worker": {
+    "age": 33,
+    "city": "Essen",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Dani",
+        "team member"
+      ],
+      "c2": [
+        "Mika",
+        "manager"
+      ],
+      "c3": [
+        "Iris",
+        "friend"
+      ],
+      "c4": [
+        "Kai",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Lieferfahrer",
+    "meetings_per_quarter": [
+      2,
+      8
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "DE-gig_worker",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "onsite"
+  },
+  "DE-healthcare_worker": {
+    "age": 52,
+    "city": "Cologne",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Iris",
+        "team member"
+      ],
+      "c2": [
+        "Kai",
+        "manager"
+      ],
+      "c3": [
+        "Dani",
+        "friend"
+      ],
+      "c4": [
+        "Mika",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Physiotherapeutin",
+    "meetings_per_quarter": [
+      12,
+      25
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "DE-healthcare_worker",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 2,
+        "duration_min": 30,
+        "frequency": "weekly",
+        "hour": 8,
+        "title": "Therapy Team Meeting"
+      },
+      {
+        "day_of_month": 3,
+        "duration_min": 60,
+        "frequency": "monthly",
+        "hour": 14,
+        "title": "Monthly Case Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "onsite"
+  },
+  "DE-student": {
+    "age": 26,
+    "city": "Dresden",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Mika",
+        "team member"
+      ],
+      "c2": [
+        "Iris",
+        "manager"
+      ],
+      "c3": [
+        "Kai",
+        "friend"
+      ],
+      "c4": [
+        "Dani",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "study groups",
+      "photography"
+    ],
+    "job": "Doktorand",
+    "meetings_per_quarter": [
+      8,
+      20
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "DE-student",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Lecture"
+      },
+      {
+        "day_of_week": 2,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Lecture"
+      },
+      {
+        "day_of_week": 4,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 14,
+        "title": "Seminar"
+      },
+      {
+        "day_of_week": 1,
+        "duration_min": 60,
+        "frequency": "biweekly",
+        "hour": 11,
+        "title": "Supervisor Meeting"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 18,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        [
+          "07:00",
+          "21:00"
+        ],
+        []
+      ]
+    },
+    "work_mode": "onsite"
+  },
+  "FR-freelancer": {
+    "age": 27,
+    "city": "Montpellier",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Louis",
+        "team member"
+      ],
+      "c2": [
+        "Noé",
+        "manager"
+      ],
+      "c3": [
+        "Camille",
+        "friend"
+      ],
+      "c4": [
+        "Léa",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Consultant indépendant",
+    "meetings_per_quarter": [
+      15,
+      35
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "FR-freelancer",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 1,
+        "duration_min": 60,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Weekly Client Check-in"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 30,
+        "frequency": "monthly",
+        "hour": 15,
+        "title": "Monthly Invoicing Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "09:00",
+          "12:30"
+        ]
+      ]
+    },
+    "work_mode": "remote"
+  },
+  "FR-frequent_traveler": {
+    "age": 47,
+    "city": "Montpellier",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Noé",
+        "team member"
+      ],
+      "c2": [
+        "Camille",
+        "manager"
+      ],
+      "c3": [
+        "Léa",
+        "friend"
+      ],
+      "c4": [
+        "Louis",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Directeur régional",
+    "meetings_per_quarter": [
+      25,
+      45
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "FR-frequent_traveler",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 60,
+        "frequency": "weekly",
+        "hour": 9,
+        "title": "Weekly Sales Pipeline Review"
+      },
+      {
+        "day_of_month": 1,
+        "duration_min": 90,
+        "frequency": "monthly",
+        "hour": 10,
+        "title": "Monthly Business Review"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "09:00",
+          "12:30"
+        ]
+      ]
+    },
+    "work_mode": "hybrid"
+  },
+  "FR-gig_worker": {
+    "age": 32,
+    "city": "Paris",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Noé",
+        "team member"
+      ],
+      "c2": [
+        "Camille",
+        "manager"
+      ],
+      "c3": [
+        "Léa",
+        "friend"
+      ],
+      "c4": [
+        "Louis",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "coffee with friends",
+      "photography"
+    ],
+    "job": "Coursière",
+    "meetings_per_quarter": [
+      2,
+      8
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "FR-gig_worker",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 38,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "09:00",
+          "12:30"
+        ]
+      ]
+    },
+    "work_mode": "onsite"
+  },
+  "FR-student": {
+    "age": 24,
+    "city": "Lille",
+    "commitments": [
+      {
+        "contact": "c1",
+        "end": "2026-01-13T11:00",
+        "id": "review",
+        "kind": "meeting",
+        "place": "online",
+        "start": "2026-01-13T10:00",
+        "text": "Project review"
+      },
+      {
+        "end": "2026-01-25T18:00",
+        "id": "journey",
+        "kind": "trip",
+        "place": "Vienna",
+        "start": "2026-01-23T09:00",
+        "text": "Exhibition"
+      }
+    ],
+    "contacts": {
+      "c1": [
+        "Camille",
+        "team member"
+      ],
+      "c2": [
+        "Léa",
+        "manager"
+      ],
+      "c3": [
+        "Louis",
+        "friend"
+      ],
+      "c4": [
+        "Noé",
+        "client contact"
+      ]
+    },
+    "end": "2026-03-31",
+    "holiday_dates": [
+      "2026-01-01"
+    ],
+    "holiday_hours": {
+      "2026-01-01": {
+        "shop": []
+      }
+    },
+    "interests": [
+      "study groups",
+      "photography"
+    ],
+    "job": "Doctorante",
+    "meetings_per_quarter": [
+      8,
+      20
+    ],
+    "min_transfer_minutes": {
+      "cafe-campus": 30,
+      "cafe-client": 30,
+      "cafe-office": 30,
+      "cafe-shop": 20,
+      "cafe-studio": 20,
+      "campus-client": 30,
+      "campus-office": 30,
+      "campus-shop": 30,
+      "campus-studio": 30,
+      "client-office": 30,
+      "client-shop": 30,
+      "client-studio": 30,
+      "office-shop": 30,
+      "office-studio": 30,
+      "shop-studio": 20
+    },
+    "opening_hours": {
+      "cafe": [
+        8,
+        19
+      ],
+      "campus": [
+        7,
+        22
+      ],
+      "client": [
+        7,
+        20
+      ],
+      "office": [
+        7,
+        21
+      ],
+      "shop": [
+        8,
+        20
+      ],
+      "studio": [
+        9,
+        22
+      ]
+    },
+    "profile": "FR-student",
+    "protocol": 2,
+    "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+    "series": [
+      {
+        "day_of_week": 0,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Lecture"
+      },
+      {
+        "day_of_week": 2,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 10,
+        "title": "Lecture"
+      },
+      {
+        "day_of_week": 4,
+        "duration_min": 90,
+        "frequency": "weekly",
+        "hour": 14,
+        "title": "Seminar"
+      },
+      {
+        "day_of_week": 1,
+        "duration_min": 60,
+        "frequency": "biweekly",
+        "hour": 11,
+        "title": "Supervisor Meeting"
+      }
+    ],
+    "shares": {
+      "grocery": 0.3333333333333333,
+      "leisure": 0.3333333333333333,
+      "transport": 0.3333333333333333
+    },
+    "start": "2026-01-01",
+    "targets": "Include an invitation for review and a reservation and advance purchase for journey. Use the same participants and places as each commitment. Avoid local meetings while travelling or ill. Use roughly four example purchases per month. Times are local. Currency EUR.",
+    "transfer_source": "configured estimates, not measured routes",
+    "weekly_hours": 18,
+    "weekly_hours_by_site": {
+      "cafe": [
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ],
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "shop": [
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "08:30",
+          "20:00"
+        ],
+        [
+          "09:00",
+          "12:30"
+        ]
+      ]
+    },
+    "work_mode": "onsite"
+  }
+}

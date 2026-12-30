@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 37,
+    "message": {
+      "content": "{\"edits\": [{\"id\": \"n2714\", \"text\": \"For the video session you must report physically to the lecture theatre with your slides.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 627
+  }
+}

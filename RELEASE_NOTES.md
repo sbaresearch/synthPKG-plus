@@ -6,7 +6,7 @@ SynthPKG+ provides ontology-guided generation and LLM refinement of synthetic pe
 
 - The generator (`privpkg/`) and the viewer.
 - The ontology and SHACL shapes (`ontology/`), published at https://w3id.org/synthpkg-plus/.
-- The study code and results (`experiments/make/`) and the claims file `docs/paper-claims.json` (755 claims: 717 reproduced, 22 out of scope, 14 timing, 2 unmapped).
+- The study code and results (`experiments/make/`) and the claims file `docs/paper-claims.json` (775 claims: 717 reproduced, 2 out of scope, 40 withheld, 14 timing, 2 unmapped).
 - Reproduce scripts (`scripts/reproduce/`). They run offline at $0 and use no API key.
 
 ## The two datasets (`datasets/`)
@@ -23,7 +23,7 @@ Check them against `data/SHA256SUMS`: `scripts/reproduce/download_data.sh` does 
 - Calendar comparison (Supplement S2), S1 to S3: the digests drift from the paper.
 - `controlled.sh` domain_check: the triple count drifts. This is noted in the README.
 - The frozen reproduction zip contains one `/Users/` path string. It is historical metadata. The zip is hash-pinned and was not edited.
-- The human assessment was not run (human ratings are pending). Its 20 claims are out of scope.
+- The human assessment was run with two researchers (30 items each). The paper reports the results. The answer key and the individual responses are not part of the repository because they contain the reference answers, so these numbers cannot be recomputed from public files. Its 40 claims are marked `withheld`.
 - SynthPKG+ terms keep the `synthpkg:` namespace (https://w3id.org/synthpkg/).
 - Web-size portraits of the six people (generated with gpt-image-2) are included in `assets/portraits/`. `scripts/make_portraits.sh` regenerates them (paid, about $0.30 to $1.20, asks first).
 

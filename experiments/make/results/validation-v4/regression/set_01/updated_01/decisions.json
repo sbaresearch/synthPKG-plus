@@ -1,0 +1,90 @@
+[
+  {
+    "accepted": [
+      "n2714",
+      "n7918"
+    ],
+    "approved": [
+      "n2714",
+      "n7918"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n2714",
+        "text": "For the video session you must report online with your slides."
+      },
+      {
+        "id": "n7918",
+        "text": "See you online at 10:00 on 2026-03-26. Please take the notes along."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n7029",
+        "id": "n2714",
+        "quote": "For the video session you must report physically to the lecture theatre with your slides.",
+        "reason": "The activity is marked as online, but the record requires physical attendance."
+      },
+      {
+        "activity": "n3609",
+        "id": "n7918",
+        "quote": "See you on campus at 10:00 on 2026-03-26. Please take the notes along.",
+        "reason": "The activity is marked as online, but the record mentions attending on campus."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n4754",
+      "n8840",
+      "n7462",
+      "n2856",
+      "n6453",
+      "n4325",
+      "n8947",
+      "n2714",
+      "n8028",
+      "n7918"
+    ],
+    "round": 0
+  },
+  {
+    "accepted": [
+      "n7918"
+    ],
+    "approved": [
+      "n7918"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n7918",
+        "text": "See you at the campus at 10:00 on 2026-03-26. Please take the notes along."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n3609",
+        "id": "n7918",
+        "quote": "See you online at 10:00 on 2026-03-26. Please take the notes along.",
+        "reason": "The activity specifies the place as 'campus', but the record states 'online'."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n4754",
+      "n8840",
+      "n7462",
+      "n2856",
+      "n6453",
+      "n4325",
+      "n8947",
+      "n2714",
+      "n8028",
+      "n7918"
+    ],
+    "round": 1
+  }
+]

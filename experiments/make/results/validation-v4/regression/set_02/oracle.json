@@ -1,0 +1,172 @@
+[
+  {
+    "category": "visit",
+    "children": [
+      "n8632"
+    ],
+    "date": "2026-05-11",
+    "error": false,
+    "event": "n7399",
+    "other": "c1",
+    "site": "campus",
+    "time": "14:00",
+    "topic": "Project update",
+    "who": "c3"
+  },
+  {
+    "category": "visit",
+    "children": [
+      "n8499"
+    ],
+    "date": "2026-05-07",
+    "error": true,
+    "event": "n2663",
+    "other": "c3",
+    "site": "campus",
+    "time": "13:00",
+    "topic": "Library briefing",
+    "who": "c4"
+  },
+  {
+    "category": "attendee",
+    "children": [
+      "n1629"
+    ],
+    "date": "2026-05-26",
+    "error": false,
+    "event": "n7080",
+    "other": "c1",
+    "site": "online",
+    "time": "10:30",
+    "topic": "Reading circle with Manon",
+    "who": "c3"
+  },
+  {
+    "category": "attendee",
+    "children": [
+      "n9989"
+    ],
+    "date": "2026-05-12",
+    "error": true,
+    "event": "n8561",
+    "other": "c4",
+    "site": "online",
+    "time": "10:30",
+    "topic": "Poster feedback with Ines",
+    "who": "c1"
+  },
+  {
+    "category": "attendance",
+    "children": [
+      "n7806"
+    ],
+    "date": "2026-05-05",
+    "error": false,
+    "event": "n4202",
+    "other": "c3",
+    "site": "online",
+    "time": "13:30",
+    "topic": "Reading circle",
+    "who": "c2"
+  },
+  {
+    "category": "reschedule",
+    "children": [
+      "n7998",
+      "n2407"
+    ],
+    "date": "2026-05-13",
+    "error": false,
+    "event": "n4646",
+    "other": "c3",
+    "site": "campus",
+    "time": "10:00",
+    "topic": "Poster feedback",
+    "who": "c2"
+  },
+  {
+    "category": "name",
+    "children": [
+      "n8346"
+    ],
+    "date": "2026-05-06",
+    "error": true,
+    "event": "n5323",
+    "other": "c2",
+    "site": "online",
+    "time": "14:30",
+    "topic": "Project update",
+    "who": "c4"
+  },
+  {
+    "category": "reschedule",
+    "children": [
+      "n7657",
+      "n4856"
+    ],
+    "date": "2026-05-27",
+    "error": true,
+    "event": "n3078",
+    "other": "c1",
+    "site": "campus",
+    "time": "10:00",
+    "topic": "Poster feedback",
+    "who": "c4"
+  },
+  {
+    "category": "date",
+    "children": [
+      "n1251"
+    ],
+    "date": "2026-05-22",
+    "error": true,
+    "event": "n8777",
+    "other": "c3",
+    "site": "online",
+    "time": "13:00",
+    "topic": "Poster feedback",
+    "who": "c4"
+  },
+  {
+    "category": "date",
+    "children": [
+      "n6380"
+    ],
+    "date": "2026-05-18",
+    "error": false,
+    "event": "n4087",
+    "other": "c1",
+    "site": "online",
+    "time": "11:00",
+    "topic": "Reading circle",
+    "who": "c2"
+  },
+  {
+    "category": "attendance",
+    "children": [
+      "n7057"
+    ],
+    "date": "2026-05-15",
+    "error": true,
+    "event": "n6151",
+    "other": "c3",
+    "site": "online",
+    "time": "11:30",
+    "topic": "Reading circle",
+    "who": "c2"
+  },
+  {
+    "category": "name",
+    "children": [
+      "n8279"
+    ],
+    "date": "2026-05-19",
+    "error": false,
+    "event": "n3561",
+    "other": "c1",
+    "site": "online",
+    "time": "11:00",
+    "topic": "Workshop outline",
+    "who": "c4"
+  }
+]

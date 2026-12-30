@@ -1,0 +1,5 @@
+contrast,outcome,personas,per_100,lower,upper
+B minus A,factual_net,12,1.0623,0.247,2.0896
+B minus A,preference_net,12,1.3379,-0.1652,2.9622
+C minus B,factual_net,12,0.2083,0.0,0.625
+C minus B,preference_net,12,0.2304,-0.9524,1.2423

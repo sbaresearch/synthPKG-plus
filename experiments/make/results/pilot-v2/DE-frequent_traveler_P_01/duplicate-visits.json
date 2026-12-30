@@ -1,0 +1,22 @@
+[
+  {
+    "activity": "meet10",
+    "id": "v3",
+    "same_as": "v1"
+  },
+  {
+    "activity": "meet12",
+    "id": "v4",
+    "same_as": "v2"
+  },
+  {
+    "activity": "meet10",
+    "id": "v5",
+    "same_as": "v1"
+  },
+  {
+    "activity": "meet12",
+    "id": "v6",
+    "same_as": "v2"
+  }
+]

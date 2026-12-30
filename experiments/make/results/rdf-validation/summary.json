@@ -1,0 +1,19 @@
+{
+  "P": {
+    "corrected_median": 681.0,
+    "corrected_violations": 0,
+    "histories": 12,
+    "old_datatype_errors": 54,
+    "original_median": 679.0,
+    "trips": 18
+  },
+  "S": {
+    "corrected_median": 1244.5,
+    "corrected_violations": 0,
+    "histories": 12,
+    "old_datatype_errors": 72,
+    "original_median": 1242.5,
+    "trips": 24
+  },
+  "versions_checked": 168
+}

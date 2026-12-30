@@ -1,0 +1,6 @@
+{
+  "content": "{\"records\": [{\"about\": \"journey\", \"id\": \"book1\", \"kind\": \"booking\", \"place\": \"Vienna\", \"start\": \"2026-01-23T09:00\", \"text\": \"Train to Vienna\"}]}",
+  "input_tokens": 4909,
+  "model": "qwen3:14b",
+  "output_tokens": 61
+}

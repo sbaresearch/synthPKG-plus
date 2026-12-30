@@ -1,0 +1,4 @@
+{
+  "model": "qwen3:14b",
+  "provider": "local"
+}

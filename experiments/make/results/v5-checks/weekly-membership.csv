@@ -1,0 +1,173 @@
+profile,id,scheduled_title,scheduled_start,title_result,source_series,contact_changed
+AT-frequent_traveler,e23,Weekly Sales Pipeline Review,2026-01-05T09:00,pass,series_001,False
+AT-frequent_traveler,e24,Weekly Sales Pipeline Review,2026-01-12T09:00,pass,series_001,False
+AT-frequent_traveler,e25,Weekly Sales Pipeline Review,2026-03-16T09:00,pass,series_001,False
+AT-frequent_traveler,e26,Weekly Sales Pipeline Review,2026-03-23T09:00,pass,series_001,False
+AT-frequent_traveler,e27,Weekly Sales Pipeline Review,2026-03-30T09:00,pass,series_001,False
+AT-frequent_traveler,e31,Weekly Sales Pipeline Review,2026-01-19T09:00,pass,series_001,False
+AT-frequent_traveler,e32,Weekly Sales Pipeline Review,2026-01-26T09:00,pass,series_001,False
+AT-frequent_traveler,e33,Weekly Sales Pipeline Review,2026-02-02T09:00,pass,series_001,False
+AT-frequent_traveler,e34,Weekly Sales Pipeline Review,2026-02-09T09:00,pass,series_001,False
+AT-frequent_traveler,e35,Weekly Sales Pipeline Review,2026-02-16T09:00,pass,series_001,False
+AT-frequent_traveler,e36,Weekly Sales Pipeline Review,2026-02-23T09:00,pass,series_001,False
+AT-frequent_traveler,e37,Weekly Sales Pipeline Review,2026-03-02T09:00,pass,series_001,False
+AT-frequent_traveler,e38,Weekly Sales Pipeline Review,2026-03-09T09:00,pass,series_001,False
+FR-frequent_traveler,e100,Weekly Sales Pipeline Review,2026-03-23T09:00,pass,series_001,False
+FR-frequent_traveler,e101,Weekly Sales Pipeline Review,2026-03-30T09:00,pass,series_001,False
+FR-frequent_traveler,e105,Weekly Sales Pipeline Review,2026-01-19T09:00,pass,series_001,False
+FR-frequent_traveler,e106,Weekly Sales Pipeline Review,2026-01-26T09:00,pass,series_001,False
+FR-frequent_traveler,e107,Weekly Sales Pipeline Review,2026-02-02T09:00,pass,series_001,False
+FR-frequent_traveler,e108,Weekly Sales Pipeline Review,2026-02-09T09:00,pass,series_001,False
+FR-frequent_traveler,e109,Weekly Sales Pipeline Review,2026-02-16T09:00,pass,series_001,False
+FR-frequent_traveler,e110,Weekly Sales Pipeline Review,2026-02-23T09:00,pass,series_001,False
+FR-frequent_traveler,e111,Weekly Sales Pipeline Review,2026-03-02T09:00,pass,series_001,False
+FR-frequent_traveler,e112,Weekly Sales Pipeline Review,2026-03-09T09:00,pass,series_001,False
+FR-frequent_traveler,e97,Weekly Sales Pipeline Review,2026-01-05T09:00,pass,series_001,False
+FR-frequent_traveler,e98,Weekly Sales Pipeline Review,2026-01-12T09:00,pass,series_001,False
+FR-frequent_traveler,e99,Weekly Sales Pipeline Review,2026-03-16T09:00,pass,series_001,False
+DE-student,e11,Lecture: Advanced Topics with Mika,2026-03-20T09:00,flag,,False
+DE-student,e14,Lecture: Advanced Topics,2026-03-26T10:00,flag,,False
+DE-student,e15,Lecture,2026-01-05T10:00,pass,series_001,False
+DE-student,e16,Lecture,2026-01-12T10:00,pass,series_001,False
+DE-student,e17,Lecture,2026-03-16T10:00,pass,series_001,False
+DE-student,e18,Lecture,2026-03-23T10:00,pass,series_001,False
+DE-student,e19,Lecture,2026-03-30T10:00,pass,series_001,False
+DE-student,e20,Lecture,2026-01-07T10:00,pass,series_002,False
+DE-student,e21,Lecture,2026-01-14T10:00,pass,series_002,False
+DE-student,e22,Lecture,2026-01-21T10:00,pass,series_002,False
+DE-student,e23,Lecture,2026-01-28T10:00,pass,series_002,False
+DE-student,e24,Lecture,2026-02-04T10:00,pass,series_002,False
+DE-student,e25,Lecture,2026-02-11T10:00,pass,series_002,False
+DE-student,e26,Lecture,2026-02-18T10:00,pass,series_002,False
+DE-student,e27,Lecture,2026-01-19T10:00,pass,series_001,False
+DE-student,e28,Lecture,2026-02-25T10:00,pass,series_002,False
+DE-student,e29,Lecture,2026-03-04T10:00,pass,series_002,False
+DE-student,e3,Lecture: Advanced Topics,2026-01-29T10:00,flag,,False
+DE-student,e30,Lecture,2026-03-11T10:00,pass,series_002,False
+DE-student,e31,Lecture,2026-03-18T10:00,pass,series_002,False
+DE-student,e32,Lecture,2026-03-25T10:00,pass,series_002,False
+DE-student,e33,Seminar,2026-01-09T14:00,pass,series_003,False
+DE-student,e34,Seminar,2026-01-16T14:00,pass,series_003,False
+DE-student,e35,Seminar,2026-01-30T14:00,pass,series_003,False
+DE-student,e36,Seminar,2026-02-13T14:00,pass,series_003,False
+DE-student,e37,Seminar,2026-02-20T14:00,pass,series_003,False
+DE-student,e38,Lecture,2026-01-26T10:00,pass,series_001,False
+DE-student,e39,Seminar,2026-02-27T14:00,pass,series_003,False
+DE-student,e40,Seminar,2026-03-06T14:00,pass,series_003,False
+DE-student,e41,Seminar,2026-03-13T14:00,pass,series_003,False
+DE-student,e42,Seminar,2026-03-20T14:00,pass,series_003,False
+DE-student,e43,Seminar,2026-03-27T14:00,pass,series_003,False
+DE-student,e49,Lecture,2026-02-02T10:00,pass,series_001,False
+DE-student,e52,Lecture,2026-02-09T10:00,pass,series_001,False
+DE-student,e53,Lecture,2026-02-16T10:00,pass,series_001,False
+DE-student,e54,Lecture,2026-02-23T10:00,pass,series_001,False
+DE-student,e55,Lecture,2026-03-02T10:00,pass,series_001,False
+DE-student,e56,Lecture,2026-03-09T10:00,pass,series_001,False
+DE-student,e7,Lecture: Advanced Topics,2026-02-10T10:45,flag,,False
+FR-student,e11,Lecture: Advanced Topics,2026-03-13T09:00,flag,,True
+FR-student,e14,Lecture,2026-01-05T10:00,pass,series_001,False
+FR-student,e15,Lecture,2026-01-12T10:00,pass,series_001,False
+FR-student,e16,Lecture,2026-03-16T10:00,pass,series_001,False
+FR-student,e17,Lecture,2026-03-23T10:00,pass,series_001,False
+FR-student,e18,Lecture,2026-03-30T10:00,pass,series_001,False
+FR-student,e19,Lecture,2026-01-14T10:00,pass,series_002,False
+FR-student,e20,Lecture,2026-01-21T10:00,pass,series_002,False
+FR-student,e21,Lecture,2026-01-28T10:00,pass,series_002,False
+FR-student,e22,Lecture,2026-02-04T10:00,pass,series_002,False
+FR-student,e23,Lecture,2026-02-11T10:00,pass,series_002,False
+FR-student,e24,Lecture,2026-02-18T10:00,pass,series_002,False
+FR-student,e25,Lecture,2026-02-25T10:00,pass,series_002,False
+FR-student,e26,Lecture,2026-01-19T10:00,pass,series_001,False
+FR-student,e27,Lecture,2026-03-04T10:00,pass,series_002,False
+FR-student,e28,Lecture,2026-03-11T10:00,pass,series_002,False
+FR-student,e29,Lecture,2026-03-18T10:00,pass,series_002,False
+FR-student,e3,Lecture: Advanced Topics,2026-01-14T13:30,flag,,True
+FR-student,e30,Lecture,2026-03-25T10:00,pass,series_002,False
+FR-student,e31,Seminar,2026-01-02T14:00,pass,series_003,False
+FR-student,e32,Seminar,2026-01-09T14:00,pass,series_003,False
+FR-student,e33,Seminar,2026-01-16T14:00,pass,series_003,False
+FR-student,e34,Seminar,2026-01-30T14:00,pass,series_003,False
+FR-student,e35,Seminar,2026-02-06T14:00,pass,series_003,False
+FR-student,e36,Seminar,2026-02-13T14:00,pass,series_003,False
+FR-student,e37,Lecture,2026-01-26T10:00,pass,series_001,False
+FR-student,e38,Seminar,2026-02-27T14:00,pass,series_003,False
+FR-student,e39,Seminar,2026-03-06T14:00,pass,series_003,False
+FR-student,e40,Seminar,2026-03-13T14:00,pass,series_003,False
+FR-student,e41,Seminar,2026-03-20T14:00,pass,series_003,False
+FR-student,e42,Seminar,2026-03-27T14:00,pass,series_003,False
+FR-student,e48,Lecture,2026-02-02T10:00,pass,series_001,False
+FR-student,e50,Lecture,2026-02-09T10:00,pass,series_001,False
+FR-student,e51,Lecture,2026-02-16T10:00,pass,series_001,False
+FR-student,e52,Lecture,2026-02-23T10:00,pass,series_001,False
+FR-student,e53,Lecture,2026-03-02T10:00,pass,series_001,False
+FR-student,e54,Lecture,2026-03-09T10:00,pass,series_001,False
+FR-student,e7,Lecture: Advanced Topics,2026-01-27T10:15,flag,,False
+DE-healthcare_worker,e12,Therapy Team Meeting,2026-01-07T08:00,pass,series_001,False
+DE-healthcare_worker,e13,Therapy Team Meeting,2026-01-14T08:00,pass,series_001,False
+DE-healthcare_worker,e14,Therapy Team Meeting,2026-03-18T08:00,pass,series_001,False
+DE-healthcare_worker,e15,Therapy Team Meeting,2026-03-25T08:00,pass,series_001,False
+DE-healthcare_worker,e18,Therapy Team Meeting,2026-01-21T08:00,pass,series_001,False
+DE-healthcare_worker,e19,Therapy Team Meeting,2026-01-28T08:00,pass,series_001,False
+DE-healthcare_worker,e20,Therapy Team Meeting,2026-02-04T08:00,pass,series_001,False
+DE-healthcare_worker,e21,Therapy Team Meeting,2026-02-11T08:00,pass,series_001,False
+DE-healthcare_worker,e22,Therapy Team Meeting,2026-02-18T08:00,pass,series_001,False
+DE-healthcare_worker,e23,Therapy Team Meeting,2026-02-25T08:00,pass,series_001,False
+DE-healthcare_worker,e24,Therapy Team Meeting,2026-03-04T08:00,pass,series_001,False
+DE-healthcare_worker,e25,Therapy Team Meeting,2026-03-11T08:00,pass,series_001,False
+AT-healthcare_worker,e19,Therapy Team Meeting,2026-01-07T08:00,pass,series_001,False
+AT-healthcare_worker,e20,Therapy Team Meeting,2026-01-14T08:00,pass,series_001,False
+AT-healthcare_worker,e21,Therapy Team Meeting,2026-03-25T08:00,pass,series_001,False
+AT-healthcare_worker,e25,Therapy Team Meeting,2026-01-21T08:00,pass,series_001,False
+AT-healthcare_worker,e26,Therapy Team Meeting,2026-01-28T08:00,pass,series_001,False
+AT-healthcare_worker,e27,Therapy Team Meeting,2026-02-04T08:00,pass,series_001,False
+AT-healthcare_worker,e28,Therapy Team Meeting,2026-02-11T08:00,pass,series_001,False
+AT-healthcare_worker,e29,Therapy Team Meeting,2026-02-25T08:00,pass,series_001,False
+AT-healthcare_worker,e30,Therapy Team Meeting,2026-03-04T08:00,pass,series_001,False
+AT-healthcare_worker,e31,Therapy Team Meeting,2026-03-11T08:00,pass,series_001,False
+AT-healthcare_worker,e32,Therapy Team Meeting,2026-03-18T08:00,pass,series_001,False
+AT-freelancer,e10,Weekly Client Check-in (Zoom),2026-01-27T10:00,pass,series_001,False
+AT-freelancer,e12,Weekly Client Check-in (Zoom),2026-02-10T10:00,pass,series_001,False
+AT-freelancer,e13,Weekly Client Check-in (Zoom),2026-02-17T10:00,pass,series_001,False
+AT-freelancer,e14,Weekly Client Check-in (Zoom),2026-02-24T10:00,pass,series_001,False
+AT-freelancer,e15,Weekly Client Check-in (Zoom),2026-03-10T10:00,pass,series_001,False
+AT-freelancer,e16,Weekly Client Check-in (Zoom),2026-03-17T10:00,pass,series_001,False
+AT-freelancer,e17,Weekly Client Check-in (Zoom),2026-03-24T10:00,pass,series_001,False
+AT-freelancer,e18,Weekly Client Check-in (Zoom),2026-03-31T10:00,pass,series_001,False
+AT-freelancer,e9,Weekly Client Check-in (Zoom),2026-01-20T10:00,pass,series_001,False
+FR-freelancer,e10,Weekly Client Check-in,2026-01-20T10:00,pass,series_001,False
+FR-freelancer,e11,Weekly Client Check-in,2026-03-24T10:00,pass,series_001,False
+FR-freelancer,e12,Weekly Client Check-in,2026-03-31T10:00,pass,series_001,False
+FR-freelancer,e15,Weekly Client Check-in,2026-01-27T10:00,pass,series_001,False
+FR-freelancer,e16,Weekly Client Check-in,2026-02-03T10:00,pass,series_001,False
+FR-freelancer,e17,Weekly Client Check-in,2026-02-10T10:00,pass,series_001,False
+FR-freelancer,e18,Weekly Client Check-in,2026-02-17T10:00,pass,series_001,False
+FR-freelancer,e19,Weekly Client Check-in,2026-02-24T10:00,pass,series_001,False
+FR-freelancer,e20,Weekly Client Check-in,2026-03-03T10:00,pass,series_001,False
+FR-freelancer,e21,Weekly Client Check-in,2026-03-10T10:00,pass,series_001,False
+FR-freelancer,e22,Weekly Client Check-in,2026-03-17T10:00,pass,series_001,False
+FR-freelancer,e9,Weekly Client Check-in,2026-01-06T10:00,pass,series_001,False
+DE-expat,e38,Weekly Team Standup (Google Meet),2026-01-05T09:00,pass,series_001,False
+DE-expat,e39,Weekly Team Standup (Google Meet),2026-01-12T09:00,pass,series_001,False
+DE-expat,e40,Weekly Team Standup (Google Meet),2026-03-16T09:00,pass,series_001,False
+DE-expat,e41,Weekly Team Standup (Google Meet),2026-03-23T09:00,pass,series_001,False
+DE-expat,e42,Weekly Team Standup (Google Meet),2026-03-30T09:00,pass,series_001,False
+DE-expat,e50,Weekly Team Standup (Google Meet),2026-01-19T09:00,pass,series_001,False
+DE-expat,e53,Weekly Team Standup (Google Meet),2026-01-26T09:00,pass,series_001,False
+DE-expat,e54,Weekly Team Standup (Google Meet),2026-02-02T09:00,pass,series_001,False
+DE-expat,e55,Weekly Team Standup (Google Meet),2026-02-09T09:00,pass,series_001,False
+DE-expat,e56,Weekly Team Standup (Google Meet),2026-02-16T09:00,pass,series_001,False
+DE-expat,e57,Weekly Team Standup (Google Meet),2026-02-23T09:00,pass,series_001,False
+DE-expat,e58,Weekly Team Standup (Google Meet),2026-03-02T09:00,pass,series_001,False
+DE-expat,e59,Weekly Team Standup (Google Meet),2026-03-09T09:00,pass,series_001,False
+AT-expat,e26,Weekly Team Standup,2026-01-05T09:00,pass,series_001,False
+AT-expat,e27,Weekly Team Standup,2026-01-12T09:00,pass,series_001,False
+AT-expat,e28,Weekly Team Standup,2026-03-23T09:00,pass,series_001,False
+AT-expat,e29,Weekly Team Standup,2026-03-30T09:00,pass,series_001,False
+AT-expat,e37,Weekly Team Standup,2026-01-19T09:00,pass,series_001,False
+AT-expat,e38,Weekly Team Standup,2026-01-26T09:00,pass,series_001,False
+AT-expat,e39,Weekly Team Standup,2026-02-02T09:00,pass,series_001,False
+AT-expat,e40,Weekly Team Standup,2026-02-09T09:00,pass,series_001,False
+AT-expat,e41,Weekly Team Standup,2026-02-23T09:00,pass,series_001,False
+AT-expat,e42,Weekly Team Standup,2026-03-02T09:00,pass,series_001,False
+AT-expat,e43,Weekly Team Standup,2026-03-09T09:00,pass,series_001,False
+AT-expat,e44,Weekly Team Standup,2026-03-16T09:00,pass,series_001,False

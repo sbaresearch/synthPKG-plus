@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"evidence\": \"b902\", \"id\": \"a897\", \"reason\": \"Meeting requires a linked visit for in-person event, but none exists.\",\"type\": \"attendance\"},{\"evidence\": \"b888\", \"id\": \"a199\", \"reason\": \"Message says Robin is joining, but meeting contact is c3 (Charlie).\",\"type\": \"participant\"},{\"evidence\": \"b244\", \"id\": \"a822\", \"reason\": \"Message says meeting is on 2026-01-05, but meeting is on 2026-01-06.\",\"type\": \"date\"},{\"evidence\": \"b360\", \"id\": \"a755\", \"reason\": \"Message says meeting is on 2026-01-14, but meeting is on 2026-01-15.\",\"type\": \"date\"}]}",
+  "input_tokens": 2103,
+  "model": "qwen3:14b",
+  "output_tokens": 214
+}

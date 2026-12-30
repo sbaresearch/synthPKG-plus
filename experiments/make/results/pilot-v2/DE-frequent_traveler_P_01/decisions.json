@@ -1,0 +1,69 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": false,
+        "critique": {
+          "issues": []
+        },
+        "decisions": [],
+        "focus": [
+          "meet1",
+          "meet2",
+          "meet3",
+          "msg1",
+          "msg2",
+          "pur2",
+          "review",
+          "meet4",
+          "meet10",
+          "msg5",
+          "msg6",
+          "pur3",
+          "v1",
+          "meet5",
+          "msg10",
+          "msg9",
+          "meet6",
+          "meet11",
+          "msg3",
+          "msg4",
+          "book1",
+          "journey",
+          "pur1",
+          "pur4",
+          "trip1",
+          "trip2",
+          "meet7",
+          "meet8",
+          "meet12",
+          "msg7",
+          "msg8",
+          "v2"
+        ],
+        "reason": "no supported issues",
+        "supported": []
+      },
+      {
+        "accepted": false,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "v2",
+              "id": "meet9",
+              "reason": "Meeting requires linked visit at same place and time, but none exists.",
+              "type": "date"
+            }
+          ]
+        },
+        "decisions": [],
+        "focus": [
+          "meet9"
+        ],
+        "reason": "no supported issues",
+        "supported": []
+      }
+    ],
+    "round": 1
+  }
+]

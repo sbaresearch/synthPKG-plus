@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 48,
+    "message": {
+      "content": "{\"issues\": [{\"evidence\": \"n7029\", \"id\": \"n2714\", \"reason\": \"Meeting is online but message requires physical presence.\"\n    , \"type\": \"description\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 3070
+  }
+}

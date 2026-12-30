@@ -1,0 +1,400 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": true,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "b152",
+              "id": "a495",
+              "reason": "Message says bring printed draft to office, but meeting is online.",
+              "type": "description"
+            },
+            {
+              "evidence": "b237",
+              "id": "a479",
+              "reason": "Message says bring draft up on screen, but meeting is online.",
+              "type": "description"
+            },
+            {
+              "evidence": "b522",
+              "id": "a428",
+              "reason": "Message says join draft review on 2026-01-15, but meeting is on same day.",
+              "type": "date"
+            },
+            {
+              "evidence": "b704",
+              "id": "a308",
+              "reason": "Visit is for budget review, but meeting is also for budget review.",
+              "type": "description"
+            },
+            {
+              "evidence": "b307",
+              "id": "a489",
+              "reason": "Visit is for budget review, but meeting is also for budget review.",
+              "type": "description"
+            },
+            {
+              "evidence": "b754",
+              "id": "a400",
+              "reason": "Message says only Charlie is joining, but meeting contact is c3 (Charlie).",
+              "type": "description"
+            },
+            {
+              "evidence": "b677",
+              "id": "a781",
+              "reason": "Message says only Alex is joining, but meeting contact is c4 (Robin).",
+              "type": "description"
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "accepted": true,
+            "after": "Our call is online. Bring the printed draft with you for the meeting.",
+            "before": "Our call is online. Bring the printed draft to my office for the meeting.",
+            "id": "b152",
+            "reason": "Replaces 'Bring the printed draft to my office for the meeting' with 'Bring the printed draft with you for the meeting', resolving the contradiction that the meeting is online."
+          },
+          {
+            "accepted": true,
+            "after": "Our call is online. Have the draft ready on screen for the call.",
+            "before": "Our call is online. Bring the draft up on screen during the call.",
+            "id": "b237",
+            "reason": "Replaces 'Bring the draft up on screen during the call' with 'Have the draft ready on screen for the call', resolving the contradiction that the meeting is online."
+          },
+          {
+            "accepted": false,
+            "id": "b522",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": false,
+            "id": "b754",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": true,
+            "after": "The only colleague joining the design discussion is Alex.",
+            "before": "The only colleague joining you for the design discussion is Alex.",
+            "id": "b677",
+            "reason": "Replaces 'The only colleague joining you for the design discussion is Alex' with 'The only colleague joining the design discussion is Alex', resolving the contradiction that the meeting contact is Robin (c4)."
+          }
+        ],
+        "focus": [
+          "a308",
+          "b704",
+          "a695",
+          "b436",
+          "a479",
+          "b237",
+          "a400",
+          "b754",
+          "a489",
+          "b307",
+          "review",
+          "a832",
+          "a221",
+          "a495",
+          "b152",
+          "a428",
+          "b522",
+          "a781",
+          "b677"
+        ],
+        "proposals": {
+          "edits": [
+            {
+              "id": "b152",
+              "text": "Our call is online. Bring the printed draft to my office for the meeting."
+            },
+            {
+              "id": "b237",
+              "text": "Our call is online. Bring the draft up on screen during the call."
+            },
+            {
+              "id": "b522",
+              "text": "Please join the draft review on 2026-01-15 at 15:00."
+            },
+            {
+              "id": "b677",
+              "text": "The only colleague joining you for the design discussion is Alex."
+            },
+            {
+              "id": "b754",
+              "text": "The only colleague joining you for the design discussion is Charlie."
+            }
+          ]
+        },
+        "review": {
+          "checks": [
+            {
+              "id": "b152",
+              "new_conflict": false,
+              "reason": "Replaces 'Bring the printed draft to my office for the meeting' with 'Bring the printed draft with you for the meeting', resolving the contradiction that the meeting is online.",
+              "resolved": true
+            },
+            {
+              "id": "b237",
+              "new_conflict": false,
+              "reason": "Replaces 'Bring the draft up on screen during the call' with 'Have the draft ready on screen for the call', resolving the contradiction that the meeting is online.",
+              "resolved": true
+            },
+            {
+              "id": "b677",
+              "new_conflict": false,
+              "reason": "Replaces 'The only colleague joining you for the design discussion is Alex' with 'The only colleague joining the design discussion is Alex', resolving the contradiction that the meeting contact is Robin (c4).",
+              "resolved": true
+            }
+          ]
+        },
+        "span_retry": {
+          "changes": [
+            {
+              "id": "b152",
+              "quote": "Bring the printed draft to my office for the meeting.",
+              "replacement": "Bring the printed draft with you for the meeting."
+            },
+            {
+              "id": "b237",
+              "quote": "Bring the draft up on screen during the call.",
+              "replacement": "Have the draft ready on screen for the call."
+            },
+            {
+              "id": "b677",
+              "quote": "The only colleague joining you for the design discussion is Alex.",
+              "replacement": "The only colleague joining the design discussion is Alex."
+            }
+          ]
+        },
+        "supported": [
+          "b152",
+          "b237",
+          "b522",
+          "b677",
+          "b754"
+        ]
+      }
+    ],
+    "round": 1
+  },
+  {
+    "batches": [
+      {
+        "accepted": true,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "b152",
+              "id": "a495",
+              "reason": "Message says to bring printed draft for online meeting.",
+              "type": "description"
+            },
+            {
+              "evidence": "b237",
+              "id": "a479",
+              "reason": "Message says to have draft ready on screen for online meeting.",
+              "type": "description"
+            },
+            {
+              "evidence": "b522",
+              "id": "a428",
+              "reason": "Message says to join draft review on 2026-01-15 at 15:00.",
+              "type": "description"
+            },
+            {
+              "evidence": "b754",
+              "id": "a400",
+              "reason": "Message says only Charlie is joining design discussion.",
+              "type": "description"
+            },
+            {
+              "evidence": "b677",
+              "id": "a781",
+              "reason": "Message says only Alex is joining design discussion.",
+              "type": "description"
+            },
+            {
+              "evidence": "b436",
+              "id": "a695",
+              "reason": "Message says draft review is on 2026-01-07 at 15:00.",
+              "type": "description"
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "accepted": false,
+            "id": "b152",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": false,
+            "id": "b237",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": false,
+            "id": "b522",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": false,
+            "id": "b754",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": false,
+            "id": "b677",
+            "reason": "missing, repeated or ineffective proposal"
+          },
+          {
+            "accepted": true,
+            "after": "Please join the draft review on 2026-01-06 at 15:00.",
+            "before": "Please join the draft review on 2026-01-07 at 15:00.",
+            "id": "b436",
+            "reason": "The replacement date (2026-01-06) aligns with the meeting record (a695) which is scheduled for 2026-01-06 at 15:00. This resolves the contradiction between the message and the meeting record."
+          }
+        ],
+        "focus": [
+          "a308",
+          "b704",
+          "a695",
+          "b436",
+          "a479",
+          "b237",
+          "a400",
+          "b754",
+          "a489",
+          "b307",
+          "review",
+          "a832",
+          "a221",
+          "a495",
+          "b152",
+          "a428",
+          "b522",
+          "a781",
+          "b677"
+        ],
+        "proposals": {
+          "edits": [
+            {
+              "id": "b436",
+              "text": "Please join the draft review on 2026-01-06 at 15:00."
+            },
+            {
+              "id": "b522",
+              "text": "Please join the draft review on 2026-01-15 at 15:00."
+            },
+            {
+              "id": "b677",
+              "text": "The only colleague joining the design discussion is Alex."
+            },
+            {
+              "id": "b754",
+              "text": "The only colleague joining you for the design discussion is Charlie."
+            },
+            {
+              "id": "b152",
+              "text": "Our call is online. Bring the printed draft with you for the meeting."
+            },
+            {
+              "id": "b237",
+              "text": "Our call is online. Have the draft ready on screen for the call."
+            }
+          ]
+        },
+        "review": {
+          "checks": [
+            {
+              "id": "b436",
+              "new_conflict": false,
+              "reason": "The replacement date (2026-01-06) aligns with the meeting record (a695) which is scheduled for 2026-01-06 at 15:00. This resolves the contradiction between the message and the meeting record.",
+              "resolved": true
+            }
+          ]
+        },
+        "supported": [
+          "b152",
+          "b237",
+          "b436",
+          "b522",
+          "b677",
+          "b754"
+        ]
+      }
+    ],
+    "round": 2
+  },
+  {
+    "batches": [
+      {
+        "accepted": true,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "b152",
+              "id": "a495",
+              "reason": "Message says to bring printed draft for online meeting.",
+              "type": "description"
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "accepted": true,
+            "after": "Our call is online. Bring the digital draft with you for the meeting.",
+            "before": "Our call is online. Bring the printed draft with you for the meeting.",
+            "id": "b152",
+            "reason": "The replacement 'digital draft' resolves the contradiction by aligning with the online meeting format, and preserves the original request, date, and correct facts. No new conflict is introduced."
+          }
+        ],
+        "focus": [
+          "a308",
+          "b704",
+          "a695",
+          "b436",
+          "a479",
+          "b237",
+          "a400",
+          "b754",
+          "a489",
+          "b307",
+          "review",
+          "a832",
+          "a221",
+          "a495",
+          "b152",
+          "a428",
+          "b522",
+          "a781",
+          "b677"
+        ],
+        "proposals": {
+          "edits": [
+            {
+              "id": "b152",
+              "text": "Our call is online. Bring the digital draft with you for the meeting."
+            }
+          ]
+        },
+        "review": {
+          "checks": [
+            {
+              "id": "b152",
+              "new_conflict": false,
+              "reason": "The replacement 'digital draft' resolves the contradiction by aligning with the online meeting format, and preserves the original request, date, and correct facts. No new conflict is introduced.",
+              "resolved": true
+            }
+          ]
+        },
+        "supported": [
+          "b152"
+        ]
+      }
+    ],
+    "round": 3
+  }
+]

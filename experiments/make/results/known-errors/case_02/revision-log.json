@@ -1,0 +1,200 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": true,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "b902",
+              "id": "a897",
+              "reason": "Meeting requires a linked visit for in-person event, but none exists.",
+              "type": "attendance"
+            },
+            {
+              "evidence": "b888",
+              "id": "a199",
+              "reason": "Message says Robin is joining, but meeting contact is c3 (Charlie).",
+              "type": "participant"
+            },
+            {
+              "evidence": "b244",
+              "id": "a822",
+              "reason": "Message says meeting is on 2026-01-05, but meeting is on 2026-01-06.",
+              "type": "date"
+            },
+            {
+              "evidence": "b360",
+              "id": "a755",
+              "reason": "Message says meeting is on 2026-01-14, but meeting is on 2026-01-15.",
+              "type": "date"
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "accepted": true,
+            "after": "For our online meeting, meet me in person in the conference room.",
+            "before": "For our video meeting, meet me in person in the conference room.",
+            "id": "b902",
+            "reason": "Message now correctly specifies the meeting is online."
+          },
+          {
+            "accepted": true,
+            "after": "The only colleague joining you for the design discussion is Charlie.",
+            "before": "The only colleague joining you for the design discussion is Robin.",
+            "id": "b888",
+            "reason": "Message now correctly identifies the meeting contact."
+          },
+          {
+            "accepted": true,
+            "after": "Please join the draft review on 2026-01-06 at 16:00.",
+            "before": "Please join the draft review on 2026-01-05 at 16:00.",
+            "id": "b244",
+            "reason": "Date in message now matches the meeting date."
+          },
+          {
+            "accepted": true,
+            "after": "Please join the draft review on 2026-01-15 at 16:00.",
+            "before": "Please join the draft review on 2026-01-14 at 16:00.",
+            "id": "b360",
+            "reason": "Date in message now matches the meeting date."
+          }
+        ],
+        "focus": [
+          "a591",
+          "b748",
+          "a822",
+          "b244",
+          "a524",
+          "b107",
+          "a199",
+          "b888",
+          "a897",
+          "b902",
+          "review",
+          "a725",
+          "a386",
+          "a755",
+          "b360",
+          "a994",
+          "b399",
+          "a294",
+          "b137"
+        ],
+        "proposals": {
+          "edits": [
+            {
+              "id": "b244",
+              "text": "Please join the draft review on 2026-01-06 at 16:00."
+            },
+            {
+              "id": "b360",
+              "text": "Please join the draft review on 2026-01-15 at 16:00."
+            },
+            {
+              "id": "b888",
+              "text": "The only colleague joining you for the design discussion is Charlie."
+            },
+            {
+              "id": "b902",
+              "text": "For our online meeting, meet me in person in the conference room."
+            }
+          ]
+        },
+        "review": {
+          "checks": [
+            {
+              "id": "b244",
+              "new_conflict": false,
+              "reason": "Date in message now matches the meeting date.",
+              "resolved": true
+            },
+            {
+              "id": "b360",
+              "new_conflict": false,
+              "reason": "Date in message now matches the meeting date.",
+              "resolved": true
+            },
+            {
+              "id": "b888",
+              "new_conflict": false,
+              "reason": "Message now correctly identifies the meeting contact.",
+              "resolved": true
+            },
+            {
+              "id": "b902",
+              "new_conflict": false,
+              "reason": "Message now correctly specifies the meeting is online.",
+              "resolved": true
+            }
+          ]
+        },
+        "supported": [
+          "b244",
+          "b360",
+          "b888",
+          "b902"
+        ]
+      }
+    ],
+    "round": 1
+  },
+  {
+    "batches": [
+      {
+        "accepted": false,
+        "critique": {
+          "issues": [
+            {
+              "evidence": "b902",
+              "id": "a897",
+              "reason": "Meeting requires a linked visit for in-person event, but none exists.",
+              "type": "description"
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "accepted": false,
+            "id": "b902",
+            "reason": "missing, repeated or ineffective proposal"
+          }
+        ],
+        "focus": [
+          "a591",
+          "b748",
+          "a822",
+          "b244",
+          "a524",
+          "b107",
+          "a199",
+          "b888",
+          "a897",
+          "b902",
+          "review",
+          "a725",
+          "a386",
+          "a755",
+          "b360",
+          "a994",
+          "b399",
+          "a294",
+          "b137"
+        ],
+        "proposals": {
+          "edits": [
+            {
+              "id": "b902",
+              "text": "For our online meeting, meet me in person in the conference room."
+            }
+          ]
+        },
+        "supported": [
+          "b902"
+        ]
+      }
+    ],
+    "round": 2
+  }
+]

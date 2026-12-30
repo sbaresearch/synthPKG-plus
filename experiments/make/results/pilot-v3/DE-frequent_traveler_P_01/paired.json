@@ -1,0 +1,19 @@
+{
+  "lost": [],
+  "lost_evidence": {
+    "advance": [],
+    "invitation": [],
+    "shared": []
+  },
+  "lost_flags": [],
+  "new_conflicts": [],
+  "new_denominator": 81,
+  "new_flags": [],
+  "repair_denominator": 19,
+  "repaired": [
+    "message_date|msg15",
+    "message_date|msg18",
+    "message_date|msg19",
+    "message_date|msg20"
+  ]
+}

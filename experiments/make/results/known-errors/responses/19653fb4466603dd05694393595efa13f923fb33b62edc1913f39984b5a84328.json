@@ -1,0 +1,6 @@
+{
+  "content": "{\"checks\":[{\"id\":\"b152\",\"new_conflict\":false,\"reason\":\"The replacement 'digital draft' resolves the contradiction by aligning with the online meeting format, and preserves the original request, date, and correct facts. No new conflict is introduced.\",\"resolved\":true}]}",
+  "input_tokens": 691,
+  "model": "qwen3:14b",
+  "output_tokens": 60
+}

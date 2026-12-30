@@ -1,0 +1,6 @@
+{
+  "content": "{\"goals\": [\"Secure a promotion by Q2\", \"Attend the Vienna exhibition\", \"Maintain a healthy work-life balance\"], \"preferences\": [\"Work from home on Fridays\", \"Coffee with friends on weekends\", \"Travel by train instead of plane\"]}",
+  "input_tokens": 1049,
+  "model": "qwen3:14b",
+  "output_tokens": 52
+}

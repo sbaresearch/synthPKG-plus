@@ -1,0 +1,60 @@
+[
+  {
+    "accepted": [
+      "n1251"
+    ],
+    "approved": [
+      "n1251"
+    ],
+    "batch": 0,
+    "edits": [
+      {
+        "id": "n1251",
+        "text": "Agenda attached for our discussion at 13:00 on 22 May 2026."
+      }
+    ],
+    "flags": [],
+    "issues": [
+      {
+        "activity": "n8777",
+        "id": "n1251",
+        "quote": "21 May 2026",
+        "reason": "The activity date is 22 May 2026, but the record mentions 21 May 2026."
+      }
+    ],
+    "rejected": [],
+    "reviewed": [
+      "n7806",
+      "n8346",
+      "n9989",
+      "n2407",
+      "n7057",
+      "n6380",
+      "n8279",
+      "n1251",
+      "n1629",
+      "n4856"
+    ],
+    "round": 0
+  },
+  {
+    "accepted": [],
+    "batch": 0,
+    "flags": [],
+    "issues": [],
+    "rejected": [],
+    "reviewed": [
+      "n7806",
+      "n8346",
+      "n9989",
+      "n2407",
+      "n7057",
+      "n6380",
+      "n8279",
+      "n1251",
+      "n1629",
+      "n4856"
+    ],
+    "round": 1
+  }
+]

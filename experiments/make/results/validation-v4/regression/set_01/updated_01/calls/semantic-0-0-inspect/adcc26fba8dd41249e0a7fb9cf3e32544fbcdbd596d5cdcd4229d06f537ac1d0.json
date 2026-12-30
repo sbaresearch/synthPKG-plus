@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 138,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"n7029\", \"id\": \"n2714\", \"quote\": \"For the video session you must report physically to the lecture theatre with your slides.\", \"reason\": \"The activity is marked as online, but the record requires physical attendance.\"}, {\"activity\": \"n3609\", \"id\": \"n7918\", \"quote\": \"See you on campus at 10:00 on 2026-03-26. Please take the notes along.\", \"reason\": \"The activity is marked as online, but the record mentions attending on campus.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1302
+  }
+}

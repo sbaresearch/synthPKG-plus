@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"evidence\": \"msg15\", \"id\": \"meet7\", \"reason\": \"Meeting date in message (2026-01-21) contradicts meeting date (2026-01-26)\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"msg18\", \"id\": \"meet8\", \"reason\": \"Meeting date in message (2026-01-30) contradicts meeting date (2026-01-28)\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"msg19\", \"id\": \"meet9\", \"reason\": \"Meeting date in message (2026-01-13) contradicts meeting date (2026-01-30)\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"msg20\", \"id\": \"meet9\", \"reason\": \"Meeting date in message (2026-01-05) contradicts meeting date (2026-01-30)\"\n  , \"type\": \"date\"\n  }]}",
+  "input_tokens": 1972,
+  "model": "qwen3:14b",
+  "output_tokens": 254
+}

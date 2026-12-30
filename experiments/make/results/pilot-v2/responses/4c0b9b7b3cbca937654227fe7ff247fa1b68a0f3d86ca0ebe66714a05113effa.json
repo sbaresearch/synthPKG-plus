@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"evidence\": \"v2\", \"id\": \"meet9\", \"reason\": \"Meeting requires linked visit at same place and time, but none exists.\"\n    , \"type\": \"date\"}]}",
+  "input_tokens": 1092,
+  "model": "qwen3:14b",
+  "output_tokens": 47
+}

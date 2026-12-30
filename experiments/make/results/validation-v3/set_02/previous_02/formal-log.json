@@ -1,0 +1,15 @@
+[
+  {
+    "accepted": false,
+    "candidates": [],
+    "event": "n2663",
+    "kind": "visit_link",
+    "reason": "no unique candidate"
+  },
+  {
+    "accepted": false,
+    "kind": "clash",
+    "reason": "physical relocation requires a route and venue check",
+    "subject": "n3078"
+  }
+]

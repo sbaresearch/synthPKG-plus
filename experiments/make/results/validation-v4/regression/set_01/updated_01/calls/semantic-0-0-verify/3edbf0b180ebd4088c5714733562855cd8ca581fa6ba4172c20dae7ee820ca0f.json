@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 16,
+    "message": {
+      "content": "{\"approved\":[\"n2714\",\"n7918\"]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 370
+  }
+}

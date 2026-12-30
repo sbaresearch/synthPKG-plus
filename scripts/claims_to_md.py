@@ -24,9 +24,9 @@ EXPERIMENTS = {
     "E9": "P-ContextBench comparison (supp S2)",
     "E10": "Scheduling experiment (supp S3)",
     "E11": "Travel duration and destination (supp S6)",
-    "E12": "Human assessment protocol (supp S5; not executed)",
+    "E12": "Human assessment (supp S5; results in the paper, inputs withheld)",
 }
-STATUSES = ["pass", "unmapped", "timing", "out_of_scope"]
+STATUSES = ["pass", "unmapped", "timing", "out_of_scope", "withheld"]
 
 
 def cell(text):
@@ -45,7 +45,7 @@ def main():
         "Each row is one distinct reported number (table cell or in-text number). Repeated mentions share one row "
         "and list several locations. Status values: **pass** (a committed result file or the reproduction scripts "
         "recompute the value and it equals the paper value at paper precision), **unmapped** (nothing committed "
-        "computes it), **timing** (hardware-dependent time), **out_of_scope** (E12 human assessment, not executed). "
+        "computes it), **timing** (hardware-dependent time), **out_of_scope** (not checked here), **withheld** (E12 human assessment: reported in the paper; inputs confidential). "
         "E1-E12 are internal claim IDs of this repository (the paper uses section names). "
         "`reproduce_class` of an unmapped claim: a = small new script from shipped data/code (method in note), b = rule-based offline regeneration, c = cannot reproduce (reason in note). "
         "`evidence_kind` is result (committed output file), config (input setting in a config/data file), code_literal (input literal in source code, see config_file) or narrative (README prose only). Result paths are relative to the repository root. "

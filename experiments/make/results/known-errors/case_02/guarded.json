@@ -1,0 +1,167 @@
+[
+  {
+    "contact": "c2",
+    "end": "2026-01-13T12:00",
+    "id": "a386",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-13T11:30",
+    "text": "Technical review"
+  },
+  {
+    "about": "a994",
+    "end": "2026-01-15T16:30",
+    "id": "b399",
+    "kind": "visit",
+    "place": "office",
+    "start": "2026-01-15T16:00",
+    "text": "Budget review"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-01-06T16:30",
+    "id": "a822",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-06T16:00",
+    "text": "Draft review"
+  },
+  {
+    "contact": "c2",
+    "end": "2026-01-15T16:30",
+    "id": "a994",
+    "kind": "meeting",
+    "place": "office",
+    "start": "2026-01-15T16:00",
+    "text": "Budget review"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-01-09T16:30",
+    "id": "a897",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-09T16:00",
+    "text": "Project briefing"
+  },
+  {
+    "about": "a294",
+    "end": "2026-01-16T16:30",
+    "id": "b137",
+    "kind": "visit",
+    "place": "office",
+    "start": "2026-01-16T16:00",
+    "text": "Budget review"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-01-07T16:30",
+    "id": "a524",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-07T16:00",
+    "text": "Project briefing"
+  },
+  {
+    "about": "a897",
+    "contact": "c4",
+    "id": "b902",
+    "kind": "message",
+    "start": "2026-01-01T15:00",
+    "text": "For our online meeting, meet me in person in the conference room."
+  },
+  {
+    "about": "a591",
+    "contact": "c3",
+    "id": "b748",
+    "kind": "message",
+    "start": "2026-01-01T15:00",
+    "text": "The only colleague joining you for the design discussion is Charlie."
+  },
+  {
+    "about": "a755",
+    "contact": "c1",
+    "id": "b360",
+    "kind": "message",
+    "start": "2026-01-02T15:00",
+    "text": "Please join the draft review on 2026-01-14 at 16:00."
+  },
+  {
+    "contact": "c2",
+    "end": "2026-01-13T11:30",
+    "id": "a725",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-13T11:00",
+    "text": "Technical review"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-01-08T16:30",
+    "id": "a199",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-08T16:00",
+    "text": "Design discussion"
+  },
+  {
+    "about": "a524",
+    "contact": "c1",
+    "id": "b107",
+    "kind": "message",
+    "start": "2026-01-01T15:00",
+    "text": "For our video meeting, join from your office using the video link."
+  },
+  {
+    "about": "a199",
+    "contact": "c3",
+    "id": "b888",
+    "kind": "message",
+    "start": "2026-01-01T15:00",
+    "text": "The only colleague joining you for the design discussion is Charlie."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-01-13T11:00",
+    "id": "review",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-13T10:00",
+    "text": "Project review"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-01-16T16:30",
+    "id": "a294",
+    "kind": "meeting",
+    "place": "office",
+    "start": "2026-01-16T16:00",
+    "text": "Budget review"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-01-14T16:30",
+    "id": "a755",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-14T16:00",
+    "text": "Draft review"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-01-05T16:30",
+    "id": "a591",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-01-05T16:00",
+    "text": "Design discussion"
+  },
+  {
+    "about": "a822",
+    "contact": "c4",
+    "id": "b244",
+    "kind": "message",
+    "start": "2026-01-01T15:00",
+    "text": "Please join the draft review on 2026-01-06 at 16:00."
+  }
+]

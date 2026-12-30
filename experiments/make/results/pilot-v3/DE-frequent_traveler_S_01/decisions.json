@@ -1,0 +1,62 @@
+[
+  {
+    "batches": [
+      {
+        "accepted": false,
+        "critique": {
+          "issues": []
+        },
+        "decisions": [],
+        "focus": [
+          "e7",
+          "me7",
+          "buy1_0",
+          "buy1_1",
+          "e0",
+          "me0",
+          "ve0",
+          "e4",
+          "me4",
+          "ve4",
+          "mreview",
+          "review",
+          "buy1_2",
+          "buy1_3",
+          "e5",
+          "me5",
+          "ve5",
+          "e1",
+          "me1",
+          "bjourney",
+          "journey",
+          "pjourney",
+          "e6",
+          "me6",
+          "ve6",
+          "e2",
+          "me2",
+          "ve2",
+          "e3",
+          "me3"
+        ],
+        "reason": "no supported issues",
+        "supported": []
+      },
+      {
+        "accepted": false,
+        "critique": {
+          "issues": []
+        },
+        "decisions": [],
+        "focus": [
+          "msocial1",
+          "social1",
+          "vsocial1"
+        ],
+        "reason": "no supported issues",
+        "supported": []
+      }
+    ],
+    "round": 1
+  }
+]

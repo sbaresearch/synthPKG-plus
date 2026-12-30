@@ -1,0 +1,11 @@
+planner,stage,messages,date,time,both,wrong_date,wrong_time
+S,schedule,526,0,0,0,0,0
+S,raw,526,71,15,15,6,0
+S,typed,526,71,15,15,6,0
+S,initial,526,36,36,36,0,0
+S,revised,526,39,36,36,0,0
+P,schedule,273,155,177,141,0,0
+P,raw,273,176,177,162,16,16
+P,typed,273,176,177,162,16,16
+P,initial,273,198,217,198,0,0
+P,revised,273,199,217,199,0,0

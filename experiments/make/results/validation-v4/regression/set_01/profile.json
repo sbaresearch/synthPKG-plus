@@ -1,0 +1,212 @@
+{
+  "age": 33,
+  "city": "Graz",
+  "commitments": [
+    {
+      "contact": "c3",
+      "end": "2026-03-26T09:00",
+      "id": "n2295",
+      "kind": "meeting",
+      "place": "online",
+      "start": "2026-03-26T08:30",
+      "text": "Departmental briefing"
+    },
+    {
+      "contact": "c1",
+      "end": "2026-03-16T11:10",
+      "id": "n3094",
+      "kind": "meeting",
+      "place": "online",
+      "start": "2026-03-16T10:40",
+      "text": "Departmental briefing"
+    }
+  ],
+  "contacts": {
+    "c1": [
+      "Nora",
+      "team member"
+    ],
+    "c2": [
+      "Emil",
+      "manager"
+    ],
+    "c3": [
+      "Deniz",
+      "friend"
+    ],
+    "c4": [
+      "Pia",
+      "client contact"
+    ]
+  },
+  "end": "2026-03-31",
+  "flexible": {
+    "n3609": [
+      "2026-03-26T10:00",
+      "2026-03-26T12:00"
+    ],
+    "n7678": [
+      "2026-03-16T11:00",
+      "2026-03-16T13:00"
+    ]
+  },
+  "holiday_dates": [
+    "2026-01-01",
+    "2026-01-06"
+  ],
+  "holiday_hours": {
+    "2026-01-01": {
+      "shop": []
+    },
+    "2026-01-06": {
+      "shop": []
+    }
+  },
+  "interests": [
+    "coffee with friends",
+    "photography"
+  ],
+  "job": "Postdoctoral Researcher",
+  "meetings_per_quarter": [
+    20,
+    40
+  ],
+  "min_transfer_minutes": {
+    "cafe-campus": 30,
+    "cafe-client": 30,
+    "cafe-office": 30,
+    "cafe-shop": 20,
+    "cafe-studio": 20,
+    "campus-client": 30,
+    "campus-office": 30,
+    "campus-shop": 30,
+    "campus-studio": 30,
+    "client-office": 30,
+    "client-shop": 30,
+    "client-studio": 30,
+    "office-shop": 30,
+    "office-studio": 30,
+    "shop-studio": 20
+  },
+  "opening_hours": {
+    "cafe": [
+      8,
+      19
+    ],
+    "campus": [
+      7,
+      22
+    ],
+    "client": [
+      7,
+      20
+    ],
+    "office": [
+      7,
+      21
+    ],
+    "shop": [
+      8,
+      20
+    ],
+    "studio": [
+      9,
+      22
+    ]
+  },
+  "profile": "AT-academic_researcher",
+  "protocol": 2,
+  "rules": "One ID per local site. Weekly hours Mon-Sun override daily hours, [] means closed. No simultaneous meetings, including online. Record a physical visit per in-person meeting only. Lecture, seminar and tutorial venues are campus, client visits at client. Invitations precede meetings. Use different realistic lead times. Do not copy the fixed commitments. An invitation, a visit and the calendar entry are distinct records of one event.",
+  "series": [
+    {
+      "day_of_week": 1,
+      "duration_min": 60,
+      "frequency": "weekly",
+      "hour": 10,
+      "title": "Weekly Research Group Meeting"
+    },
+    {
+      "day_of_month": 1,
+      "duration_min": 90,
+      "frequency": "monthly",
+      "hour": 14,
+      "title": "Monthly Department Seminar"
+    },
+    {
+      "day_of_week": 3,
+      "duration_min": 60,
+      "frequency": "biweekly",
+      "hour": 11,
+      "title": "Bi-weekly PhD Supervision"
+    }
+  ],
+  "shares": {
+    "grocery": 0.48,
+    "leisure": 0.24,
+    "transport": 0.28
+  },
+  "start": "2026-01-01",
+  "targets": "One calendar owner. Each meeting has one counterpart. A meeting notice is sent by that counterpart.",
+  "transfer_source": "configured estimates, not measured routes",
+  "weekly_hours": 38,
+  "weekly_hours_by_site": {
+    "cafe": [
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    "shop": [
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "20:00"
+      ],
+      [
+        "07:00",
+        "18:00"
+      ],
+      []
+    ]
+  },
+  "work_mode": "hybrid"
+}

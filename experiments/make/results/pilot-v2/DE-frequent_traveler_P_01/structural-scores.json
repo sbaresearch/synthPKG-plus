@@ -1,0 +1,403 @@
+{
+  "descriptives": {
+    "contact_meetings": 1,
+    "contacts": {
+      "c1": 1
+    },
+    "distinct_lead_times": 8,
+    "invitations": 10,
+    "lead_24h": 0,
+    "median_lead_minutes": 5160.0,
+    "meetings": 13,
+    "named_participants_without_links": 0,
+    "overlap_pairs": 0,
+    "physical_meetings": 2,
+    "places": {
+      "cafe": 2
+    },
+    "recurrent_share": 0.0,
+    "returning_contacts": 0,
+    "trip_pairs": 2,
+    "weekday_meetings": 13,
+    "weekend_meetings": 0
+  },
+  "detail": {
+    "attendance|msg1": [
+      "review"
+    ],
+    "attendance|msg10": [
+      "meet5"
+    ],
+    "attendance|msg2": [
+      "review"
+    ],
+    "attendance|msg3": [
+      "meet11"
+    ],
+    "attendance|msg4": [
+      "meet11"
+    ],
+    "attendance|msg9": [
+      "meet5"
+    ],
+    "booking|book1": [
+      "journey"
+    ],
+    "illness|meet10": [
+      "illness1"
+    ],
+    "invitation|msg1": [
+      "review"
+    ],
+    "invitation|msg10": [
+      "meet5"
+    ],
+    "invitation|msg2": [
+      "review"
+    ],
+    "invitation|msg3": [
+      "meet11"
+    ],
+    "invitation|msg4": [
+      "meet11"
+    ],
+    "invitation|msg5": [
+      "meet10"
+    ],
+    "invitation|msg6": [
+      "meet10"
+    ],
+    "invitation|msg7": [
+      "meet12"
+    ],
+    "invitation|msg8": [
+      "meet12"
+    ],
+    "invitation|msg9": [
+      "meet5"
+    ],
+    "message_date|msg1": [
+      "review"
+    ],
+    "message_date|msg10": [
+      "meet5"
+    ],
+    "message_date|msg2": [
+      "review"
+    ],
+    "message_date|msg3": [
+      "meet11"
+    ],
+    "message_date|msg4": [
+      "meet11"
+    ],
+    "message_date|msg5": [
+      "meet10"
+    ],
+    "message_date|msg6": [
+      "meet10"
+    ],
+    "message_date|msg7": [
+      "meet12"
+    ],
+    "message_date|msg8": [
+      "meet12"
+    ],
+    "message_date|msg9": [
+      "meet5"
+    ],
+    "message_person|msg1": [
+      "review"
+    ],
+    "message_person|msg10": [
+      "meet5"
+    ],
+    "message_person|msg2": [
+      "review"
+    ],
+    "message_person|msg3": [
+      "meet11"
+    ],
+    "message_person|msg4": [
+      "meet11"
+    ],
+    "message_person|msg5": [
+      "meet10"
+    ],
+    "message_person|msg6": [
+      "meet10"
+    ],
+    "message_person|msg7": [
+      "meet12"
+    ],
+    "message_person|msg8": [
+      "meet12"
+    ],
+    "message_person|msg9": [
+      "meet5"
+    ],
+    "message_time|msg1": [
+      "review"
+    ],
+    "message_time|msg10": [
+      "meet5"
+    ],
+    "message_time|msg2": [
+      "review"
+    ],
+    "message_time|msg3": [
+      "meet11"
+    ],
+    "message_time|msg4": [
+      "meet11"
+    ],
+    "message_time|msg5": [
+      "meet10"
+    ],
+    "message_time|msg6": [
+      "meet10"
+    ],
+    "message_time|msg7": [
+      "meet12"
+    ],
+    "message_time|msg8": [
+      "meet12"
+    ],
+    "message_time|msg9": [
+      "meet5"
+    ],
+    "participant|msg1": [
+      "review"
+    ],
+    "participant|msg10": [
+      "meet5"
+    ],
+    "participant|msg2": [
+      "review"
+    ],
+    "participant|msg3": [
+      "meet11"
+    ],
+    "participant|msg4": [
+      "meet11"
+    ],
+    "participant|msg5": [
+      "meet10"
+    ],
+    "participant|msg6": [
+      "meet10"
+    ],
+    "participant|msg7": [
+      "meet12"
+    ],
+    "participant|msg8": [
+      "meet12"
+    ],
+    "participant|msg9": [
+      "meet5"
+    ],
+    "trip_overlap|journey": [
+      "trip1",
+      "trip2"
+    ],
+    "trip_overlap|trip1": [
+      "journey"
+    ],
+    "trip_overlap|trip2": [
+      "journey"
+    ],
+    "visit_link|meet10": [
+      "v1"
+    ],
+    "visit_link|meet12": [
+      "v2"
+    ]
+  },
+  "evidence": {
+    "advance": [
+      [
+        "journey",
+        "Exhibition",
+        "book1",
+        "pur1"
+      ],
+      [
+        "journey",
+        "Exhibition",
+        "book1",
+        "pur4"
+      ]
+    ],
+    "invitation": [
+      [
+        "review",
+        "msg1"
+      ],
+      [
+        "review",
+        "msg2"
+      ]
+    ],
+    "meeting_ok": true,
+    "shared": [
+      [
+        "review"
+      ]
+    ],
+    "trip_ok": true
+  },
+  "ledger": {
+    "attendance|msg1": "pass",
+    "attendance|msg10": "pass",
+    "attendance|msg2": "pass",
+    "attendance|msg3": "pass",
+    "attendance|msg4": "pass",
+    "attendance|msg9": "pass",
+    "away|meet10": "pass",
+    "away|meet12": "pass",
+    "booking|book1": "flag",
+    "hours|v1": "pass",
+    "hours|v2": "pass",
+    "illness|meet10": "flag",
+    "illness|meet12": "pass",
+    "invitation|msg1": "pass",
+    "invitation|msg10": "pass",
+    "invitation|msg2": "pass",
+    "invitation|msg3": "pass",
+    "invitation|msg4": "pass",
+    "invitation|msg5": "pass",
+    "invitation|msg6": "pass",
+    "invitation|msg7": "pass",
+    "invitation|msg8": "pass",
+    "invitation|msg9": "pass",
+    "message_date|msg1": "pass",
+    "message_date|msg10": "pass",
+    "message_date|msg2": "pass",
+    "message_date|msg3": "pass",
+    "message_date|msg4": "pass",
+    "message_date|msg5": "pass",
+    "message_date|msg6": "pass",
+    "message_date|msg7": "pass",
+    "message_date|msg8": "pass",
+    "message_date|msg9": "pass",
+    "message_person|msg1": "pass",
+    "message_person|msg10": "missing",
+    "message_person|msg2": "pass",
+    "message_person|msg3": "missing",
+    "message_person|msg4": "missing",
+    "message_person|msg5": "missing",
+    "message_person|msg6": "missing",
+    "message_person|msg7": "missing",
+    "message_person|msg8": "missing",
+    "message_person|msg9": "missing",
+    "message_time|msg1": "pass",
+    "message_time|msg10": "pass",
+    "message_time|msg2": "pass",
+    "message_time|msg3": "pass",
+    "message_time|msg4": "pass",
+    "message_time|msg5": "pass",
+    "message_time|msg6": "pass",
+    "message_time|msg7": "pass",
+    "message_time|msg8": "pass",
+    "message_time|msg9": "pass",
+    "overlap|meet1": "pass",
+    "overlap|meet10": "pass",
+    "overlap|meet11": "pass",
+    "overlap|meet12": "pass",
+    "overlap|meet2": "pass",
+    "overlap|meet3": "pass",
+    "overlap|meet4": "pass",
+    "overlap|meet5": "pass",
+    "overlap|meet6": "pass",
+    "overlap|meet7": "pass",
+    "overlap|meet8": "pass",
+    "overlap|meet9": "pass",
+    "overlap|review": "pass",
+    "participant|msg1": "pass",
+    "participant|msg10": "missing",
+    "participant|msg2": "pass",
+    "participant|msg3": "missing",
+    "participant|msg4": "missing",
+    "participant|msg5": "missing",
+    "participant|msg6": "missing",
+    "participant|msg7": "missing",
+    "participant|msg8": "missing",
+    "participant|msg9": "missing",
+    "trip_overlap|journey": "flag",
+    "trip_overlap|trip1": "flag",
+    "trip_overlap|trip2": "flag",
+    "visit_link|meet10": "pass",
+    "visit_link|meet12": "pass",
+    "weekly_slot|meet1": "pass",
+    "weekly_slot|meet2": "flag",
+    "weekly_slot|meet3": "pass",
+    "weekly_slot|meet4": "flag",
+    "weekly_slot|meet5": "pass",
+    "weekly_slot|meet6": "flag",
+    "weekly_slot|meet7": "pass",
+    "weekly_slot|meet8": "flag",
+    "weekly_slot|meet9": "flag"
+  },
+  "records": {
+    "booking": 1,
+    "meeting": 13,
+    "message": 10,
+    "purchase": 4,
+    "trip": 3,
+    "visit": 2
+  },
+  "rules": {
+    "attendance": {
+      "pass": 6
+    },
+    "away": {
+      "pass": 2
+    },
+    "booking": {
+      "flag": 1
+    },
+    "contact_evidence": {},
+    "hours": {
+      "pass": 2
+    },
+    "illness": {
+      "flag": 1,
+      "pass": 1
+    },
+    "invitation": {
+      "pass": 10
+    },
+    "message_date": {
+      "pass": 10
+    },
+    "message_person": {
+      "missing": 8,
+      "pass": 2
+    },
+    "message_time": {
+      "pass": 10
+    },
+    "overlap": {
+      "pass": 13
+    },
+    "participant": {
+      "missing": 8,
+      "pass": 2
+    },
+    "role_place": {},
+    "travel": {},
+    "trip_overlap": {
+      "flag": 3
+    },
+    "visit_link": {
+      "pass": 2
+    },
+    "weekend": {},
+    "weekly_slot": {
+      "flag": 5,
+      "pass": 4
+    }
+  },
+  "shacl": [],
+  "triples": 327
+}

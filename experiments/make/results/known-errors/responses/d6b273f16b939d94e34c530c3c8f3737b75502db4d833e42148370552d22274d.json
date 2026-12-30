@@ -1,0 +1,6 @@
+{
+  "content": "{\"checks\":[{\"id\":\"b152\",\"new_conflict\":false,\"reason\":\"Replaces 'Bring the printed draft to my office for the meeting' with 'Bring the printed draft with you for the meeting', resolving the contradiction that the meeting is online.\",\"resolved\":true},{\"id\":\"b237\",\"new_conflict\":false,\"reason\":\"Replaces 'Bring the draft up on screen during the call' with 'Have the draft ready on screen for the call', resolving the contradiction that the meeting is online.\",\"resolved\":true},{\"id\":\"b677\",\"new_conflict\":false,\"reason\":\"Replaces 'The only colleague joining you for the design discussion is Alex' with 'The only colleague joining the design discussion is Alex', resolving the contradiction that the meeting contact is Robin (c4).\",\"resolved\":true}]}",
+  "input_tokens": 1299,
+  "model": "qwen3:14b",
+  "output_tokens": 172
+}

@@ -1,0 +1,13 @@
+history,refiner,group,event,title,before,after,first,reverse,preference,identical
+DE-frequent_traveler_S_01,mini,e4,e4,Client Onboarding Meeting,2026-01-27T10:30 / office / Mika / manager,2026-01-27T10:30 / office / Kai / client contact,after,after,after,equal
+DE-frequent_traveler_S_01,mini,e11,e11,Regional Team Sync,2026-03-09T15:45 / online / Kai / client contact,2026-03-09T15:45 / online / Dani / team member,after,after,after,equal
+DE-frequent_traveler_S_01,astra,e8,e8,Sales Pipeline Review,2026-02-27T15:30 / online / Kai / client contact,2026-02-27T15:30 / online / Mika / manager,after,after,after,equal
+DE-frequent_traveler_S_01,astra,e11,e11,Regional Team Sync,2026-03-09T15:45 / online / Kai / client contact,2026-03-09T15:45 / online / Dani / team member,after,after,after,equal
+AT-student_S_01,astra,e42 e43 e44 e45,e42,Supervisor Meeting,2026-01-20T11:00 / campus / Jonas / client contact,2026-01-20T11:00 / campus / Luca / manager,after,after,after,equal
+AT-student_S_01,astra,e42 e43 e44 e45,e43,Supervisor Meeting,2026-02-03T11:00 / campus / Jonas / client contact,2026-02-03T11:00 / campus / Luca / manager,after,after,after,equal
+AT-student_S_01,astra,e42 e43 e44 e45,e44,Supervisor Meeting,2026-03-17T11:00 / campus / Jonas / client contact,2026-03-17T11:00 / campus / Luca / manager,after,after,after,equal
+AT-student_S_01,astra,e42 e43 e44 e45,e45,Supervisor Meeting,2026-03-31T11:00 / campus / Jonas / client contact,2026-03-31T11:00 / campus / Luca / manager,after,after,after,equal
+AT-student_P_01,mini,m1f,m1f,Supervisor,2026-01-13T11:15 / campus / Pia / team member,2026-01-13T11:15 / campus / Luca / manager,after,after,after,equal
+FR-healthcare_worker_S_01,mini,e16 e17,e16,Monthly Lab Staff Meeting (Webex),2026-02-03T14:00 / online / Camille / client contact,2026-02-03T14:00 / online / Léa / team member,after,after,after,equal
+FR-healthcare_worker_S_01,mini,e16 e17,e17,Monthly Lab Staff Meeting (Webex),2026-03-03T14:00 / online / Camille / client contact,2026-03-03T14:00 / online / Léa / team member,after,after,after,equal
+FR-healthcare_worker_S_01,mini,e6,e6,Clinical Case Discussion,2026-02-23T07:00 / office / Louis / manager,2026-02-23T09:00 / office / Louis / manager,equal,after,order-sensitive,equal

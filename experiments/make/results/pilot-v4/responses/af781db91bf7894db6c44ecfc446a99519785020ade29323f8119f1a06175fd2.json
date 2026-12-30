@@ -1,0 +1,6 @@
+{
+  "content": "{\"issues\": [{\"activity\": \"meet1\", \"id\": \"pur2\", \"quote\": \"Grocery shopping\", \"reason\": \"Purchase record mentions 'Grocery shopping' but is linked to a meeting activity about 'Weekly Sales Pipeline Review'.\"}]}",
+  "input_tokens": 1505,
+  "model": "qwen3:14b",
+  "output_tokens": 55
+}

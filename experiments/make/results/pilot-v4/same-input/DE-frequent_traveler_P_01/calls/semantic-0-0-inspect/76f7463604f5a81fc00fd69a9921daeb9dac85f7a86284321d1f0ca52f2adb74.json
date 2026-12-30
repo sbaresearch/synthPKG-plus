@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 75,
+    "message": {
+      "content": "{\"issues\": [{\"activity\": \"meet4\", \"id\": \"msg10\", \"quote\": \"2026-01-05\", \"reason\": \"The record mentions the date 2026-01-05, but the activity is scheduled for 2026-01-14.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 1301
+  }
+}

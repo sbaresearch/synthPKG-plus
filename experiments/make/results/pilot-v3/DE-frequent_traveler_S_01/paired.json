@@ -1,0 +1,14 @@
+{
+  "lost": [],
+  "lost_evidence": {
+    "advance": [],
+    "invitation": [],
+    "shared": []
+  },
+  "lost_flags": [],
+  "new_conflicts": [],
+  "new_denominator": 82,
+  "new_flags": [],
+  "repair_denominator": 0,
+  "repaired": []
+}

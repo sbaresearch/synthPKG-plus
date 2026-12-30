@@ -1,0 +1,243 @@
+[
+  {
+    "contact": "c2",
+    "end": "2026-03-25T15:00",
+    "id": "n9892",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-25T14:30",
+    "text": "Workshop outline"
+  },
+  {
+    "contact": "c3",
+    "end": "2026-03-26T09:00",
+    "id": "n2295",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-26T08:30",
+    "text": "Departmental briefing"
+  },
+  {
+    "about": "n3609",
+    "end": "2026-03-26T10:30",
+    "id": "n1638",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-03-26T10:00",
+    "text": "On site"
+  },
+  {
+    "about": "n7678",
+    "contact": "c2",
+    "id": "n6453",
+    "kind": "message",
+    "start": "2026-03-14T10:40",
+    "text": "See you on campus at 11:00 on 2026-03-16. Please take the notes along."
+  },
+  {
+    "about": "n3609",
+    "contact": "c4",
+    "id": "n7918",
+    "kind": "message",
+    "start": "2026-03-23T09:40",
+    "text": "See you on campus at 10:00 on 2026-03-26. Please take the notes along."
+  },
+  {
+    "end": "2026-03-19T11:30",
+    "id": "n6932",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-19T11:00",
+    "text": "Course planning with Nora"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-03-09T13:30",
+    "id": "n4902",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-09T13:00",
+    "text": "Reading circle"
+  },
+  {
+    "about": "n9892",
+    "contact": "c2",
+    "id": "n8028",
+    "kind": "message",
+    "start": "2026-03-24T14:10",
+    "text": "Our discussion is booked for 2026-03-26 at 14:30. Keep a copy of the agenda."
+  },
+  {
+    "about": "n7029",
+    "contact": "c3",
+    "id": "n2714",
+    "kind": "message",
+    "start": "2026-03-22T13:10",
+    "text": "For the video session you must report physically to the lecture theatre with your slides."
+  },
+  {
+    "contact": "c3",
+    "end": "2026-03-23T14:00",
+    "id": "n7029",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-23T13:30",
+    "text": "Reading circle"
+  },
+  {
+    "about": "n2494",
+    "contact": "c4",
+    "id": "n4754",
+    "kind": "message",
+    "start": "2026-03-05T12:40",
+    "text": "You can show your slides over video from your desk on campus."
+  },
+  {
+    "contact": "c1",
+    "end": "2026-03-10T13:30",
+    "id": "n5818",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-10T13:00",
+    "text": "Library briefing"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-03-06T13:30",
+    "id": "n2494",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-06T13:00",
+    "text": "Project update"
+  },
+  {
+    "about": "n6932",
+    "contact": "c1",
+    "id": "n4325",
+    "kind": "message",
+    "start": "2026-03-18T10:40",
+    "text": "Nora here. I have set aside time for our session."
+  },
+  {
+    "about": "n7678",
+    "end": "2026-03-16T11:30",
+    "id": "n4216",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-03-16T11:00",
+    "text": "On site"
+  },
+  {
+    "contact": "c2",
+    "end": "2026-03-16T11:30",
+    "id": "n7678",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-03-16T11:00",
+    "text": "Library briefing"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-03-26T10:30",
+    "id": "n3609",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-03-26T10:00",
+    "text": "Reading circle"
+  },
+  {
+    "contact": "c1",
+    "end": "2026-03-16T11:10",
+    "id": "n3094",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-16T10:40",
+    "text": "Departmental briefing"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-03-27T11:30",
+    "id": "n3334",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-03-27T11:00",
+    "text": "Library briefing"
+  },
+  {
+    "contact": "c4",
+    "end": "2026-03-18T15:00",
+    "id": "n1272",
+    "kind": "meeting",
+    "place": "campus",
+    "start": "2026-03-18T14:30",
+    "text": "Workshop outline"
+  },
+  {
+    "about": "n5818",
+    "contact": "c1",
+    "id": "n7462",
+    "kind": "message",
+    "start": "2026-03-08T12:40",
+    "text": "Your one-to-one session is with Deniz. Please have the notes ready."
+  },
+  {
+    "about": "n3334",
+    "end": "2026-03-27T11:30",
+    "id": "n1805",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-03-27T11:00",
+    "text": "On site"
+  },
+  {
+    "about": "n3453",
+    "contact": "c2",
+    "id": "n2856",
+    "kind": "message",
+    "start": "2026-03-09T14:10",
+    "text": "Emil here. I have set aside time for our session."
+  },
+  {
+    "contact": "c2",
+    "end": "2026-03-12T15:00",
+    "id": "n3453",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-12T14:30",
+    "text": "Library briefing with Emil"
+  },
+  {
+    "about": "n4902",
+    "contact": "c1",
+    "id": "n8840",
+    "kind": "message",
+    "start": "2026-03-06T12:40",
+    "text": "Our discussion is booked for 2026-03-09 at 13:00. Keep a copy of the agenda."
+  },
+  {
+    "about": "n1272",
+    "end": "2026-03-18T15:00",
+    "id": "n9629",
+    "kind": "visit",
+    "place": "campus",
+    "start": "2026-03-18T14:30",
+    "text": "On site"
+  },
+  {
+    "about": "n4388",
+    "contact": "c3",
+    "id": "n8947",
+    "kind": "message",
+    "start": "2026-03-18T12:40",
+    "text": "Your one-to-one session is with Deniz. Please have the notes ready."
+  },
+  {
+    "contact": "c3",
+    "end": "2026-03-20T13:30",
+    "id": "n4388",
+    "kind": "meeting",
+    "place": "online",
+    "start": "2026-03-20T13:00",
+    "text": "Poster feedback"
+  }
+]

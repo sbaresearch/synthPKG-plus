@@ -1,0 +1,12 @@
+{
+  "response": {
+    "done_reason": "stop",
+    "eval_count": 41,
+    "message": {
+      "content": "{\"edits\":[{\"id\":\"n1251\",\"text\":\"Agenda attached for our discussion at 13:00 on 22 May 2026.\"}]}",
+      "role": "assistant"
+    },
+    "model": "qwen3:14b",
+    "prompt_eval_count": 292
+  }
+}

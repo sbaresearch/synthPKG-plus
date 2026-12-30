@@ -1,0 +1,31 @@
+arm,method,id,activity,scheduled,before,after
+P,v3_before_veto,msg15,Weekly Sales Pipeline Review,2026-01-26T09:00,Reminder: Weekly sales pipeline review on 2026-01-21,Reminder: Weekly sales pipeline review on 2026-01-26
+P,v3_before_veto,msg18,Weekly Sales Pipeline Review,2026-01-28T09:00,Reminder: Weekly sales pipeline review on 2026-01-30,Reminder: Weekly sales pipeline review on 2026-01-28
+P,v3_before_veto,msg19,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Project review meeting on 2026-01-13,Reminder: Project review meeting on 2026-01-30
+P,v3_before_veto,msg20,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-30
+P,v3,msg15,Weekly Sales Pipeline Review,2026-01-26T09:00,Reminder: Weekly sales pipeline review on 2026-01-21,Reminder: Weekly sales pipeline review on 2026-01-26
+P,v3,msg18,Weekly Sales Pipeline Review,2026-01-28T09:00,Reminder: Weekly sales pipeline review on 2026-01-30,Reminder: Weekly sales pipeline review on 2026-01-28
+P,v3,msg19,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Project review meeting on 2026-01-13,Reminder: Project review meeting on 2026-01-30
+P,v3,msg20,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-30
+P,v4_before_veto,msg10,Weekly Sales Pipeline Review,2026-01-14T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-14
+P,v4_before_veto,msg11,Weekly Sales Pipeline Review,2026-01-19T09:00,Reminder: Weekly sales pipeline review on 2026-01-07,Reminder: Weekly sales pipeline review on 19 January 2026
+P,v4_before_veto,msg12,Weekly Sales Pipeline Review,2026-01-19T09:00,Reminder: Weekly sales pipeline review on 2026-01-12,Reminder: Weekly sales pipeline review on 19 January 2026
+P,v4_before_veto,msg13,Weekly Sales Pipeline Review,2026-01-21T09:00,Reminder: Weekly sales pipeline review on 2026-01-14,Reminder: Weekly sales pipeline review on 21 January 2026
+P,v4_before_veto,msg14,Weekly Sales Pipeline Review,2026-01-21T09:00,Reminder: Weekly sales pipeline review on 2026-01-19,Reminder: Weekly sales pipeline review on 21 January 2026
+P,v4_before_veto,msg15,Weekly Sales Pipeline Review,2026-01-26T09:00,Reminder: Weekly sales pipeline review on 2026-01-21,Reminder: Weekly sales pipeline review on 26 January 2026
+P,v4_before_veto,msg18,Weekly Sales Pipeline Review,2026-01-28T09:00,Reminder: Weekly sales pipeline review on 2026-01-30,Reminder: Weekly sales pipeline review on 2026-01-28
+P,v4_before_veto,msg19,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Project review meeting on 2026-01-13,Reminder: Project review meeting on 2026-01-30
+P,v4_before_veto,msg20,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-30
+P,v4_original_guard,msg10,Weekly Sales Pipeline Review,2026-01-14T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-14
+P,v4_original_guard,msg18,Weekly Sales Pipeline Review,2026-01-28T09:00,Reminder: Weekly sales pipeline review on 2026-01-30,Reminder: Weekly sales pipeline review on 2026-01-28
+P,v4_original_guard,msg19,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Project review meeting on 2026-01-13,Reminder: Project review meeting on 2026-01-30
+P,v4_original_guard,msg20,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-30
+P,v4,msg10,Weekly Sales Pipeline Review,2026-01-14T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-14
+P,v4,msg11,Weekly Sales Pipeline Review,2026-01-19T09:00,Reminder: Weekly sales pipeline review on 2026-01-07,Reminder: Weekly sales pipeline review on 19 January 2026
+P,v4,msg12,Weekly Sales Pipeline Review,2026-01-19T09:00,Reminder: Weekly sales pipeline review on 2026-01-12,Reminder: Weekly sales pipeline review on 19 January 2026
+P,v4,msg13,Weekly Sales Pipeline Review,2026-01-21T09:00,Reminder: Weekly sales pipeline review on 2026-01-14,Reminder: Weekly sales pipeline review on 21 January 2026
+P,v4,msg14,Weekly Sales Pipeline Review,2026-01-21T09:00,Reminder: Weekly sales pipeline review on 2026-01-19,Reminder: Weekly sales pipeline review on 21 January 2026
+P,v4,msg15,Weekly Sales Pipeline Review,2026-01-26T09:00,Reminder: Weekly sales pipeline review on 2026-01-21,Reminder: Weekly sales pipeline review on 26 January 2026
+P,v4,msg18,Weekly Sales Pipeline Review,2026-01-28T09:00,Reminder: Weekly sales pipeline review on 2026-01-30,Reminder: Weekly sales pipeline review on 2026-01-28
+P,v4,msg19,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Project review meeting on 2026-01-13,Reminder: Project review meeting on 2026-01-30
+P,v4,msg20,Weekly Sales Pipeline Review,2026-01-30T09:00,Reminder: Weekly sales pipeline review on 2026-01-05,Reminder: Weekly sales pipeline review on 2026-01-30

@@ -1,0 +1,30 @@
+[
+  {
+    "candidate": "Reminder: Weekly sales pipeline review on 2026-01-26",
+    "id": "msg15",
+    "original": "Reminder: Weekly sales pipeline review on 2026-01-21",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Reminder: Weekly sales pipeline review on 2026-01-28",
+    "id": "msg18",
+    "original": "Reminder: Weekly sales pipeline review on 2026-01-30",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Reminder: Project review meeting on 2026-01-30",
+    "id": "msg19",
+    "original": "Reminder: Project review meeting on 2026-01-13",
+    "published": true,
+    "reasons": []
+  },
+  {
+    "candidate": "Reminder: Weekly sales pipeline review on 2026-01-30",
+    "id": "msg20",
+    "original": "Reminder: Weekly sales pipeline review on 2026-01-05",
+    "published": true,
+    "reasons": []
+  }
+]

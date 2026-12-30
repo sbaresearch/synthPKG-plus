@@ -1,0 +1,82 @@
+[
+  {
+    "category": "visit",
+    "contact": "Charlie",
+    "error": false,
+    "event": "a308",
+    "other": "Robin",
+    "subject": "b704"
+  },
+  {
+    "category": "clash",
+    "contact": "Robin",
+    "error": true,
+    "event": "a221",
+    "other": "Alex",
+    "subject": "a221"
+  },
+  {
+    "category": "date",
+    "contact": "Alex",
+    "error": true,
+    "event": "a695",
+    "other": "Sam",
+    "subject": "b436"
+  },
+  {
+    "category": "mode",
+    "contact": "Sam",
+    "error": false,
+    "event": "a479",
+    "other": "Charlie",
+    "subject": "b237"
+  },
+  {
+    "category": "person",
+    "contact": "Charlie",
+    "error": false,
+    "event": "a400",
+    "other": "Robin",
+    "subject": "b754"
+  },
+  {
+    "category": "visit",
+    "contact": "Robin",
+    "error": true,
+    "event": "a489",
+    "other": "Alex",
+    "subject": "b307"
+  },
+  {
+    "category": "clash",
+    "contact": "Alex",
+    "error": false,
+    "event": "a832",
+    "other": "Sam",
+    "subject": "a832"
+  },
+  {
+    "category": "mode",
+    "contact": "Sam",
+    "error": true,
+    "event": "a495",
+    "other": "Charlie",
+    "subject": "b152"
+  },
+  {
+    "category": "date",
+    "contact": "Charlie",
+    "error": false,
+    "event": "a428",
+    "other": "Robin",
+    "subject": "b522"
+  },
+  {
+    "category": "person",
+    "contact": "Robin",
+    "error": true,
+    "event": "a781",
+    "other": "Alex",
+    "subject": "b677"
+  }
+]
