@@ -801,7 +801,7 @@
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
-    "@value" : "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"
+    "@value" : "SynthPKG: Synthetic Personal Knowledge Graph Ontology"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
     "@value" : "synthpkg"
@@ -815,7 +815,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"
+    "@value" : "SynthPKG: Synthetic Personal Knowledge Graph Ontology"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
     "@id" : "https://github.com/sbaresearch/synthPKG-plus"

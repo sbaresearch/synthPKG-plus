@@ -372,3 +372,6 @@ pkgc:IdentifierOperator a pkgc:ViolationOperator ;
     rdfs:label "identifier-splitting operator"@en ;
     pkgc:severs "cross-domain identifiers" ;
     rdfs:comment "Splits each recurring entity's identifier per domain while keeping the names identical. Mention resolution over the text collapses; nothing else changes."@en .
+
+# Declared so the OWL 2 DL profile check accepts the dcterms:source annotation in the ontology header.
+dcterms:source a owl:AnnotationProperty .

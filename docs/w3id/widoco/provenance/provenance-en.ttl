@@ -3,7 +3,7 @@
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
 <https://w3id.org/synthpkg-plus/1.0> a prov:Entity;
-	 dc:title "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs";
+	 dc:title "SynthPKG: Synthetic Personal Knowledge Graph Ontology";
 	 prov:wasAttributedTo <https://orcid.org/0000-0003-3682-1364>;
 	 dc:creator <https://orcid.org/0000-0003-3682-1364>;
 	 prov:wasAttributedTo <https://orcid.org/0000-0003-4569-2496>;

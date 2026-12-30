@@ -493,3 +493,6 @@ cal:group-realism a pkgc:ParameterGroup ;
     pkgc:calibrationStatus "design-choice" ;
     rdfs:comment "Travel purposes per archetype, the spending band relative to income, purchase frequencies per category, merchant caps, email subject rules, gig platform and job title compatibility, the medication rules for conditions in remission, the carrier networks (which operator runs which route; coarse, by city) and the named merchants that stand in for generic spending labels. They keep the records of one persona consistent with each other; the frequencies are plausible orders of magnitude, not survey values."@en ;
     .
+
+# Declared so the OWL 2 DL profile check accepts the dcterms:source annotation in the ontology header.
+dcterms:source a owl:AnnotationProperty .

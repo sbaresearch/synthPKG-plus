@@ -21,11 +21,11 @@
                                    <http://purl.org/dc/terms/publisher> <https://www.sba-research.org/> ;
                                    <http://purl.org/dc/terms/rights> "This material may contain content from LOINC (http://loinc.org). The LOINC table, LOINC codes, and LOINC panels and forms file are copyright (c) 1995-2016, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee, and are available at no cost under the licence at http://loinc.org/license. SNOMED CT concept identifiers appear in ontology/background_kg.ttl and are copyright SNOMED International; see LICENSE-DATA."@en ;
                                    <http://purl.org/dc/terms/source> <https://github.com/sbaresearch/synthPKG-plus> ;
-                                   <http://purl.org/dc/terms/title> "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en ;
+                                   <http://purl.org/dc/terms/title> "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en ;
                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "synthpkg" ;
                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/synthpkg/" ;
                                    rdfs:comment "The canonical custom vocabulary namespace is https://w3id.org/synthpkg/. Generated persona instances use separate data and named-graph IRIs: each persona's instances are in its own namespace https://w3id.org/synthpkg/data/<CC>_<archetype>/, the shared background graph in https://w3id.org/synthpkg/data/background/, and the named graphs are https://w3id.org/synthpkg/graph/{observed_pkg,private_truth,background_kg,benchmark_annotations}. Terms in the fhir: namespace (http://hl7.org/fhir/, unversioned) follow the FHIR R5 RDF representation (rdfs:seeAlso); LOINC codes use the resolvable https://loinc.org/<code> form."@en ;
-                                   rdfs:label "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en ;
+                                   rdfs:label "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en ;
                                    rdfs:seeAlso <https://github.com/sbaresearch/synthPKG-plus> ,
                                                 <https://hl7.org/fhir/R5/rdf.html> ,
                                                 <https://sbaresearch.github.io/synthPKG-plus/> ;

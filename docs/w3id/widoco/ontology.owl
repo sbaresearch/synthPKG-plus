@@ -29,11 +29,11 @@
         <terms:publisher rdf:resource="https://www.sba-research.org/"/>
         <terms:rights xml:lang="en">This material may contain content from LOINC (http://loinc.org). The LOINC table, LOINC codes, and LOINC panels and forms file are copyright (c) 1995-2016, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee, and are available at no cost under the licence at http://loinc.org/license. SNOMED CT concept identifiers appear in ontology/background_kg.ttl and are copyright SNOMED International; see LICENSE-DATA.</terms:rights>
         <terms:source rdf:resource="https://github.com/sbaresearch/synthPKG-plus"/>
-        <terms:title xml:lang="en">SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs</terms:title>
+        <terms:title xml:lang="en">SynthPKG: Synthetic Personal Knowledge Graph Ontology</terms:title>
         <vann:preferredNamespacePrefix>synthpkg</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/synthpkg/</vann:preferredNamespaceUri>
         <rdfs:comment xml:lang="en">The canonical custom vocabulary namespace is https://w3id.org/synthpkg/. Generated persona instances use separate data and named-graph IRIs: each persona&apos;s instances are in its own namespace https://w3id.org/synthpkg/data/&lt;CC&gt;_&lt;archetype&gt;/, the shared background graph in https://w3id.org/synthpkg/data/background/, and the named graphs are https://w3id.org/synthpkg/graph/{observed_pkg,private_truth,background_kg,benchmark_annotations}. Terms in the fhir: namespace (http://hl7.org/fhir/, unversioned) follow the FHIR R5 RDF representation (rdfs:seeAlso); LOINC codes use the resolvable https://loinc.org/&lt;code&gt; form.</rdfs:comment>
-        <rdfs:label xml:lang="en">SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs</rdfs:label>
+        <rdfs:label xml:lang="en">SynthPKG: Synthetic Personal Knowledge Graph Ontology</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://github.com/sbaresearch/synthPKG-plus"/>
         <rdfs:seeAlso rdf:resource="https://hl7.org/fhir/R5/rdf.html"/>
         <rdfs:seeAlso rdf:resource="https://sbaresearch.github.io/synthPKG-plus/"/>

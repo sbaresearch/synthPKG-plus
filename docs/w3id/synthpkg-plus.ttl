@@ -1,4 +1,4 @@
-# SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs
+# SynthPKG: Synthetic Personal Knowledge Graph Ontology
 # Reuse-first personal knowledge graph privacy benchmark vocabulary
 #
 # Profile statement. Health: FHIR R5 RDF Coding pattern (CodeableConcept -> Coding with
@@ -35,7 +35,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 
 <https://w3id.org/synthpkg-plus/> a owl:Ontology ;
-    dcterms:title "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en ;
+    dcterms:title "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en ;
     dcterms:alternative "SynthPKG+ ontology"@en ;
     dcterms:publisher <https://www.sba-research.org/> ;
     dcterms:creator <https://orcid.org/0000-0003-3682-1364> ,
@@ -59,7 +59,7 @@
     rdfs:seeAlso <https://github.com/sbaresearch/synthPKG-plus> ,
         <https://sbaresearch.github.io/synthPKG-plus/> ,
         <https://hl7.org/fhir/R5/rdf.html> ;
-    rdfs:label "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en ;
+    rdfs:label "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en ;
     rdfs:comment "The canonical custom vocabulary namespace is https://w3id.org/synthpkg/. Generated persona instances use separate data and named-graph IRIs: each persona's instances are in its own namespace https://w3id.org/synthpkg/data/<CC>_<archetype>/, the shared background graph in https://w3id.org/synthpkg/data/background/, and the named graphs are https://w3id.org/synthpkg/graph/{observed_pkg,private_truth,background_kg,benchmark_annotations}. Terms in the fhir: namespace (http://hl7.org/fhir/, unversioned) follow the FHIR R5 RDF representation (rdfs:seeAlso); LOINC codes use the resolvable https://loinc.org/<code> form."@en ;
     .
 

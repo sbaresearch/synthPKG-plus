@@ -13,11 +13,11 @@
 <https://w3id.org/synthpkg-plus/> <http://purl.org/dc/terms/publisher> <https://www.sba-research.org/> .
 <https://w3id.org/synthpkg-plus/> <http://purl.org/dc/terms/rights> "This material may contain content from LOINC (http://loinc.org). The LOINC table, LOINC codes, and LOINC panels and forms file are copyright (c) 1995-2016, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee, and are available at no cost under the licence at http://loinc.org/license. SNOMED CT concept identifiers appear in ontology/background_kg.ttl and are copyright SNOMED International; see LICENSE-DATA."@en .
 <https://w3id.org/synthpkg-plus/> <http://purl.org/dc/terms/source> <https://github.com/sbaresearch/synthPKG-plus> .
-<https://w3id.org/synthpkg-plus/> <http://purl.org/dc/terms/title> "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en .
+<https://w3id.org/synthpkg-plus/> <http://purl.org/dc/terms/title> "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en .
 <https://w3id.org/synthpkg-plus/> <http://purl.org/vocab/vann/preferredNamespacePrefix> "synthpkg" .
 <https://w3id.org/synthpkg-plus/> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/synthpkg/" .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#comment> "The canonical custom vocabulary namespace is https://w3id.org/synthpkg/. Generated persona instances use separate data and named-graph IRIs: each persona's instances are in its own namespace https://w3id.org/synthpkg/data/<CC>_<archetype>/, the shared background graph in https://w3id.org/synthpkg/data/background/, and the named graphs are https://w3id.org/synthpkg/graph/{observed_pkg,private_truth,background_kg,benchmark_annotations}. Terms in the fhir: namespace (http://hl7.org/fhir/, unversioned) follow the FHIR R5 RDF representation (rdfs:seeAlso); LOINC codes use the resolvable https://loinc.org/<code> form."@en .
-<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#label> "SynthPKG+: Ontology for Synthetic Personal Knowledge Graphs"@en .
+<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#label> "SynthPKG: Synthetic Personal Knowledge Graph Ontology"@en .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://github.com/sbaresearch/synthPKG-plus> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://hl7.org/fhir/R5/rdf.html> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://sbaresearch.github.io/synthPKG-plus/> .
