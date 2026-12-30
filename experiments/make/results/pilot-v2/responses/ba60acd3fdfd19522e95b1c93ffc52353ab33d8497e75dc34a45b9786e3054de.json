@@ -1,6 +1,0 @@
-{
-  "content": "{\"records\": [{\"id\": \"step1\", \"kind\": \"sensor\", \"start\": \"2026-01-01T08:00\", \"text\": \"Walk to office for workday start.\"}]}",
-  "input_tokens": 3832,
-  "model": "qwen3:14b",
-  "output_tokens": 52
-}

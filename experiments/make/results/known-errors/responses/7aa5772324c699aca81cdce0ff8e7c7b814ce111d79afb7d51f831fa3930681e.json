@@ -1,6 +1,0 @@
-{
-  "content": "{\"edits\":[{\"id\":\"b244\",\"field\":\"text\",\"value\":\"Please join the draft review on 2026-01-06 at 16:00.\"},{\"id\":\"b902\",\"field\":\"text\",\"value\":\"For our video meeting, join online.\"},{\"id\":\"b399\",\"field\":\"id\",\"value\":\"b137\"},{\"id\":\"a591\",\"field\":\"text\",\"value\":\"Design discussion with Robin\"},{\"id\":\"a199\",\"field\":\"text\",\"value\":\"Design discussion with Robin\"},{\"id\":\"a897\",\"field\":\"place\",\"value\":\"office\"},{\"id\":\"b137\",\"field\":\"contact\",\"value\":\"c3\"}]}",
-  "input_tokens": 3618,
-  "model": "qwen3:14b",
-  "output_tokens": 152
-}

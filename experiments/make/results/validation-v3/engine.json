@@ -1,5 +1,0 @@
-{
-  "model": "qwen3:14b",
-  "provider": "local",
-  "seed_offset": 33600
-}

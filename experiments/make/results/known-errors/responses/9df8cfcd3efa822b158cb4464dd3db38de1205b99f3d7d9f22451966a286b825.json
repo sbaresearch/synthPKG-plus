@@ -1,6 +1,0 @@
-{
-  "content": "{\"issues\": [{\"evidence\": \"b152\", \"id\": \"a495\", \"reason\": \"Message says bring printed draft to office, but meeting is online.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"b237\", \"id\": \"a479\", \"reason\": \"Message says bring draft up on screen, but meeting is online.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"b522\", \"id\": \"a428\", \"reason\": \"Message says join draft review on 2026-01-15, but meeting is on same day.\"\n  , \"type\": \"date\"\n  }, {\"evidence\": \"b704\", \"id\": \"a308\", \"reason\": \"Visit is for budget review, but meeting is also for budget review.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"b307\", \"id\": \"a489\", \"reason\": \"Visit is for budget review, but meeting is also for budget review.\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"b754\", \"id\": \"a400\", \"reason\": \"Message says only Charlie is joining, but meeting contact is c3 (Charlie).\"\n  , \"type\": \"description\"\n  }, {\"evidence\": \"b677\", \"id\": \"a781\", \"reason\": \"Message says only Alex is joining, but meeting contact is c4 (Robin).\"\n  , \"type\": \"description\"\n  }]}",
-  "input_tokens": 2105,
-  "model": "qwen3:14b",
-  "output_tokens": 350
-}

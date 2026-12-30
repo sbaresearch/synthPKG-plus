@@ -1,6 +1,0 @@
-{
-  "content": "{\"checks\":[{\"id\":\"b436\",\"new_conflict\":false,\"reason\":\"The replacement date (2026-01-06) aligns with the meeting record (a695) which is scheduled for 2026-01-06 at 15:00. This resolves the contradiction between the message and the meeting record.\",\"resolved\":true}]}",
-  "input_tokens": 726,
-  "model": "qwen3:14b",
-  "output_tokens": 86
-}

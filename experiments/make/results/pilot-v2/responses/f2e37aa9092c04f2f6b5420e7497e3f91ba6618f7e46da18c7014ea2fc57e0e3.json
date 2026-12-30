@@ -1,6 +1,0 @@
-{
-  "content": "{\"records\": [{\"about\": \"meet10\", \"end\": \"2026-01-15T13:00\", \"id\": \"v1\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-15T11:00\", \"text\": \"Coffee with friends\"}, {\"about\": \"meet12\", \"end\": \"2026-01-29T13:00\", \"id\": \"v2\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-29T11:00\", \"text\": \"Coffee with friends\"}, {\"about\": \"meet10\", \"end\": \"2026-01-15T13:00\", \"id\": \"v3\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-15T11:00\", \"text\": \"Coffee with friends\"}, {\"about\": \"meet12\", \"end\": \"2026-01-29T13:00\", \"id\": \"v4\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-29T11:00\", \"text\": \"Coffee with friends\"}, {\"about\": \"meet10\", \"end\": \"2026-01-15T13:00\", \"id\": \"v5\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-15T11:00\", \"text\": \"Coffee with friends\"}, {\"about\": \"meet12\", \"end\": \"2026-01-29T13:00\", \"id\": \"v6\", \"kind\": \"visit\", \"place\": \"cafe\", \"start\": \"2026-01-29T11:00\", \"text\": \"Coffee with friends\"}]}",
-  "input_tokens": 3918,
-  "model": "qwen3:14b",
-  "output_tokens": 473
-}

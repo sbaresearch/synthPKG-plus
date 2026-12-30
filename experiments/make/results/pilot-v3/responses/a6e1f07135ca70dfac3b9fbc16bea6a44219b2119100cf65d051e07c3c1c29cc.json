@@ -1,6 +1,0 @@
-{
-  "content": "{\"edits\": [{\"id\": \"msg15\", \"text\": \"Reminder: Weekly sales pipeline review on 2026-01-26\"}, {\"id\": \"msg18\", \"text\": \"Reminder: Weekly sales pipeline review on 2026-01-28\"}, {\"id\": \"msg19\", \"text\": \"Reminder: Project review meeting on 2026-01-30\"}, {\"id\": \"msg20\", \"text\": \"Reminder: Weekly sales pipeline review on 2026-01-30\"}]}",
-  "input_tokens": 1285,
-  "model": "qwen3:14b",
-  "output_tokens": 129
-}

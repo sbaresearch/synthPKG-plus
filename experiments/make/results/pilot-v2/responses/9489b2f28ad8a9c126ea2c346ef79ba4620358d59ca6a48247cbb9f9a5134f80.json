@@ -1,6 +1,0 @@
-{
-  "content": "{\"records\": [{\"end\": \"2026-01-23T18:00\", \"id\": \"trip1\", \"kind\": \"trip\", \"place\": \"Vienna\", \"start\": \"2026-01-23T09:00\", \"text\": \"Travel to Vienna by train\"}, {\"end\": \"2026-01-25T18:00\", \"id\": \"trip2\", \"kind\": \"trip\", \"place\": \"Vienna\", \"start\": \"2026-01-25T09:00\", \"text\": \"Attend exhibition in Vienna\"}]}",
-  "input_tokens": 1711,
-  "model": "qwen3:14b",
-  "output_tokens": 148
-}

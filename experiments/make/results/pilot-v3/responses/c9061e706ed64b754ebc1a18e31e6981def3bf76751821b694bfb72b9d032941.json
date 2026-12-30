@@ -1,6 +1,0 @@
-{
-  "content": "{\"records\":[{\"id\":\"s1\",\"kind\":\"sensor\",\"start\":\"2026-01-01T00:00\",\"text\":\"Daily step summary: 4,500 steps, light activity.\"}]}",
-  "input_tokens": 4673,
-  "model": "qwen3:14b",
-  "output_tokens": 51
-}

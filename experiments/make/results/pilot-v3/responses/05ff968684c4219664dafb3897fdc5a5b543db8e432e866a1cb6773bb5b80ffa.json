@@ -1,6 +1,0 @@
-{
-  "content": "{\"participants\":{\"meet1\":\"c2\",\"meet10\":\"c3\",\"meet11\":\"solo\",\"meet12\":\"c3\"}}",
-  "input_tokens": 262,
-  "model": "qwen3:14b",
-  "output_tokens": 31
-}

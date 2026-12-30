@@ -1,7 +1,0 @@
-outcome,contrast,mean,low,high
-preference,B minus A,0.5786,-0.447,1.666
-repair,B minus A,0.973,0.1241,1.917
-preference,C minus B,0.9609,0.0536,2.004
-repair,C minus B,0.0852,-0.2359,0.4135
-preference,C minus A,1.5395,0.5676,2.5336
-repair,C minus A,1.0581,0.1889,1.9913

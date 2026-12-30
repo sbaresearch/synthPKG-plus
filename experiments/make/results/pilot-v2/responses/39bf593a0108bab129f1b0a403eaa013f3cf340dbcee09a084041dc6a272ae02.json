@@ -1,6 +1,0 @@
-{
-  "content": "{\"records\": [{\"amount\": 25.5, \"category\": \"transport\", \"id\": \"pur1\", \"kind\": \"purchase\", \"start\": \"2026-01-20T15:30\", \"text\": \"Train ticket to Vienna\", \"about\": \"journey\"}, {\"amount\": 12.0, \"category\": \"grocery\", \"id\": \"pur2\", \"kind\": \"purchase\", \"start\": \"2026-01-05T18:45\", \"text\": \"Weekly shopping\", \"about\": \"review\"}, {\"amount\": 18.5, \"category\": \"leisure\", \"id\": \"pur3\", \"kind\": \"purchase\", \"start\": \"2026-01-15T12:00\", \"text\": \"Cafe visit\", \"about\": \"meet10\"}, {\"amount\": 32.0, \"category\": \"transport\", \"id\": \"pur4\", \"kind\": \"purchase\", \"start\": \"2026-01-22T10:15\", \"text\": \"Train ticket to Vienna\", \"about\": \"journey\"}]}",
-  "input_tokens": 3595,
-  "model": "qwen3:14b",
-  "output_tokens": 264
-}

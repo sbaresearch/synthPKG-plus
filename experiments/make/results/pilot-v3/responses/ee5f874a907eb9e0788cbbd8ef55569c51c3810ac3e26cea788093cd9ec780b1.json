@@ -1,6 +1,0 @@
-{
-  "content": "{\"texts\":{\"msg21\":\"Invitation to coffee with friends on 2026-01-15\",\"msg22\":\"Reminder: Coffee with friends on 2026-01-15 at the cafe.\"}}",
-  "input_tokens": 1430,
-  "model": "qwen3:14b",
-  "output_tokens": 53
-}

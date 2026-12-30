@@ -1,6 +1,0 @@
-{
-  "content": "{\"routine\": {\"work\": [{\"day\": \"Monday\", \"task\": \"Attend weekly sales pipeline review\", \"time\": \"09:00-10:00\"}, {\"day\": \"Wednesday\", \"task\": \"Prepare presentation for promotion\", \"time\": \"14:00-15:00\"}], \"leisure\": [{\"day\": \"Friday\", \"task\": \"Work from home\", \"time\": \"08:00-17:00\"}, {\"day\": \"Saturday\", \"task\": \"Coffee with friends\", \"time\": \"11:00-13:00\"}]},\"travel\": [{\"date\": \"2026-01-23\", \"activity\": \"Travel to Vienna by train\", \"time\": \"09:00-18:00\"}, {\"date\": \"2026-01-25\", \"activity\": \"Attend exhibition in Vienna\", \"time\": \"09:00-18:00\"}],\"illness\": [{\"date\": \"2026-01-15\", \"activity\": \"Rest day due to illness\", \"time\": \"08:00-17:00\"}]}",
-  "input_tokens": 1105,
-  "model": "qwen3:14b",
-  "output_tokens": 266
-}

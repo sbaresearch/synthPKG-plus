@@ -1,6 +1,0 @@
-{
-  "content": "{\"changes\": [{\"id\": \"b152\", \"quote\": \"Bring the printed draft to my office for the meeting.\", \"replacement\": \"Bring the printed draft with you for the meeting.\"}, {\"id\": \"b237\", \"quote\": \"Bring the draft up on screen during the call.\", \"replacement\": \"Have the draft ready on screen for the call.\"}, {\"id\": \"b677\", \"quote\": \"The only colleague joining you for the design discussion is Alex.\", \"replacement\": \"The only colleague joining the design discussion is Alex.\"}]}",
-  "input_tokens": 578,
-  "model": "qwen3:14b",
-  "output_tokens": 128
-}
