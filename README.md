@@ -11,12 +11,12 @@
 
 A personal knowledge graph (PKG) is the linked data one person accumulates: calendar, health, money, travel, messages. Real PKGs are private, so research on them lacks shared test data. SynthPKG+ generates fictional people with years of such records, as RDF (the W3C graph data format), so you can test personal-data systems without real data.
 
-SynthPKG+ extends the SynthPKG ontology (`https://w3id.org/synthpkg/`). What it adds:
+The SynthPKG+ ontology is published at <https://w3id.org/synthpkg-plus/>. It builds on SynthPKG v1.0 and adds:
 
-- **17 life domains**: 10 from SynthPKG v1.0, plus education, housing, family care, hobbies, clubs, asset ownership and retirement.
+- **17 life domains**: 13 always generated and 4 optional (switch them off with `--without`). New domains can be added with `synthpkg domains new` or the [domain wizard](https://sbaresearch.github.io/synthPKG-plus/add-domain/).
 - **Three-year histories**: 2024-01-01 to 2026-12-31 for every person.
 - **Life changes**: moves, job changes and retirement. They are modelled as periods, transitions and life phases, so later records follow the change.
-- **Optional LLM help**: LLM-assisted planning (instead of rules; the LLM-assisted planning and refinement code is in the study code under `experiments/make/paired_long/`; `privpkg/` is rule-based) and LLM-guided refinement of the finished graph. Both are optional. The default is rule-based and needs no key.
+- **Optional LLM help**: LLM-assisted planning and LLM-guided refinement of the finished graph (code in `experiments/make/paired_long/`). The default generator is rule-based and needs no key.
 
 The accompanying paper: *SynthPKG+: Generating, Refining and Evaluating Synthetic Personal Knowledge Graphs* (Ekelhart, Veas, Ekaputra).
 
@@ -147,7 +147,7 @@ The [online viewer](https://sbaresearch.github.io/synthPKG-plus/viewer/) shows t
 
 ## Ontology namespace
 
-Ontology terms use the prefix `https://w3id.org/synthpkg/`. The SynthPKG+ ontology document is at <https://w3id.org/synthpkg-plus/> (live; it is the ontology document's IRI). The terms added by SynthPKG+ are written `plus:` for that namespace, as in the paper; the generated data keep `https://w3id.org/synthpkg/`. `ontology.sh` also runs eight SynthPKG v1.0 competency queries and the SynthPKG v1.0 ontology file, downloaded at a pinned commit and SHA-256 verified, against PKG-100 to check that SynthPKG v1.0 queries still work (the compatibility claims of the paper).
+The SynthPKG+ ontology is at <https://w3id.org/synthpkg-plus/>. The terms added by SynthPKG+ are written `plus:` for that namespace, as in the paper. Terms from SynthPKG v1.0 keep `https://w3id.org/synthpkg/`, and in this release the generated data still write all terms with that original namespace. `ontology.sh` also runs eight SynthPKG v1.0 competency queries and the SynthPKG v1.0 ontology file, downloaded at a pinned commit and SHA-256 verified, against PKG-100 to check that SynthPKG v1.0 queries still work (the compatibility claims of the paper).
 
 ## Cite
 
