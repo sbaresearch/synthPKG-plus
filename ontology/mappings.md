@@ -1,5 +1,9 @@
 # SynthPKG+ Vocabulary Mappings
 
+> **Scope.** The mappings below cover mainly the SynthPKG v1.0 vocabulary, including the privacy-benchmark
+> extension points. For the structure of the SynthPKG+ ontology and the terms it adds (periods, transitions, the seven
+> new domains) see [`README.md`](README.md#1-the-synthpkg-ontology).
+
 > Every `synthpkg:` and `pkgc:` term named in this document is checked against
 > the ontology by `scripts/vocab_closure.py` (test:
 > `tests/test_vocabulary_closure.py`). A term documented here that the

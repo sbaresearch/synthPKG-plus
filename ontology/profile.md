@@ -1,5 +1,9 @@
 # SynthPKG+ Ontology Profile
 
+> **Scope.** This document covers the SynthPKG v1.0 privacy-benchmark vocabulary, most of it extension points the
+> generator does not emit. For the structure of the SynthPKG+ ontology (person core, the 17 domain models, periods,
+> transitions and life phases) see [`README.md`](README.md#1-the-synthpkg-ontology).
+
 > **Read this with the output of `scripts/vocab_closure.py --out-dir DIR` (`vocabulary_closure.csv`) open.** This document
 > describes the vocabulary's design, including the parts intended for
 > downstream studies rather than produced by the reference generator. Terms are
@@ -500,6 +504,12 @@ graph/benchmark_annotations QA questions with reference SPARQL, entity-mention a
 
 ## Known limitations
 
+- **`synthpkg:Period` has no superclass**, whereas `synthpkg:LifePhase`, `synthpkg:HousingPhase` and
+  `synthpkg:EducationPhase` are subclasses of `bio:Event`. Residence and education records are therefore typed both
+  as their phase class and as `synthpkg:Period`, although the ontology does not make either phase a period.
+- **Some properties occur with two datatypes.** `schema:name` is an `xsd:string` on periods and a language-tagged
+  string elsewhere; `schema:startDate` is an `xsd:dateTime` on timed records such as calendar entries, appointments and
+  observations, and an `xsd:date` on periods, life phases and other dated records. Queries that filter or compare on these properties must handle both forms.
 - **Employer organisation IRIs use an older slug.** The employer node of a work phase is minted
   as `org_<slug[:28]>` with the regex `[^a-z0-9_]`; the contact-organisation and salary-payer formula
   (`org_iri`) is newer: Unicode letters kept, punctuation runs collapsed, no truncation. The two differ

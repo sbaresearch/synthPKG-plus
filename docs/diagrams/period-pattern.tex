@@ -1,0 +1,84 @@
+% The period pattern of SynthPKG+: how synthpkg:Period connects to the person, agents, assets,
+% activities and payments, life phases and transitions.
+% Source of docs/diagrams/period-pattern.svg. Trimmed from Fig. "Selected classes and object properties
+% of SynthPKG+" of the paper (the row of example domain records and shared entities is left out).
+% Rebuild from this folder:
+%   latex period-pattern.tex && dvisvgm --no-fonts --exact-bbox -o period-pattern.svg period-pattern.dvi
+\documentclass[border=6pt,dvisvgm]{standalone}\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\usepackage[T1]{fontenc}\usepackage{helvet}\usepackage{amssymb}\usepackage{xcolor}\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfdeclarelayer{bottom}\pgfsetlayers{bottom,main}
+\begin{document}
+\definecolor{ink}{HTML}{18374A}\definecolor{navy}{HTML}{173D56}\definecolor{slate}{HTML}{476478}
+\definecolor{jade}{HTML}{00716A}\definecolor{mist}{HTML}{ECF7F4}\definecolor{bluegray}{HTML}{F1F5F8}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\fontsize{9}{11}\selectfont,
+  text=ink,
+  cls/.style={draw=navy!65,fill=white,rounded corners=2pt,line width=.6pt,
+    minimum width=3.32cm,minimum height=1.05cm,inner sep=3pt,align=center},
+  corecls/.style={cls,draw=navy,line width=1.35pt},
+  group/.style={draw=navy!35,fill=bluegray,rounded corners=3pt,line width=.5pt},
+  arr/.style={draw=ink!85,line width=.7pt,-{Stealth[length=2mm,width=1.65mm]}},
+  periodarr/.style={arr,draw=jade,dash pattern=on 4pt off 1.65pt},
+  label/.style={inner sep=.8pt,font=\sffamily\fontsize{8.2}{10}\selectfont},
+  tag/.style={label,above=1.4pt},
+  periodtag/.style={tag,text=jade!85!black,font=\sffamily\bfseries\fontsize{8.2}{10}\selectfont},
+  head/.style={inner sep=0pt,font=\sffamily\bfseries\fontsize{10.95}{12}\selectfont,text=navy},
+  small/.style={font=\sffamily\fontsize{9}{10}\selectfont,inner sep=0pt}]
+\def\sub#1{{\fontsize{8.7}{10}\selectfont$\sqsubseteq$ #1}}
+\def\fV#1{{\color{slate}\mdseries:}#1}
+\def\fP#1{{\color{slate}\mdseries plus:}{\color{jade!85!black}\bfseries #1}}
+\def\fPt#1{{\color{slate}\mdseries plus:}#1}
+% Top row: the targets and sources of period links.
+\node[corecls,fill=bluegray] (person) at (1.67,-2.35) {llmp:LLMPersona\\[2pt]\sub{foaf:Person}};
+\path[group] (5.75,-1.25) rectangle (12.45,-2.88);
+\node[small,align=center] at (9.1,-2.06) {{\color{slate}\fontsize{8.3}{10}\selectfont Activities and payments of the domains}\\[4pt]\fP{Activity} \sub{schema:Event}\\[3pt]\fP{Payment} \sub{\fV{Transaction}}};
+\path[group] (14.86,-1.82) rectangle (18.2,-2.88);
+\node[small,align=center] at (16.53,-2.35) {foaf:Person\\[3pt]schema:Organization};
+% Dated circumstances and changes; heavy navy outlines mark classes of the person core.
+\node[corecls] (phase) at (1.67,-5.15) {\fV{LifePhase}\\[2pt]{\fontsize{8.4}{9}\selectfont Derived from periods}};
+\node[corecls,fill=mist] (transition) at (1.67,-6.76) {\fP{Transition}\\[2pt]\sub{\fV{LifeEvent}}};
+\draw[arr] (person.south) -- node[label,fill=white,pos=.54]{llmp:hasLifeEvent} (phase.north);
+\path[draw=navy,fill=mist,line width=1.35pt,rounded corners=3pt] (5.75,-4.62) rectangle (12.45,-7.29);
+\node[font=\sffamily\fontsize{12}{13}\selectfont] at (9.1,-5.2) {\fP{Period}};
+\node[small,font=\sffamily\fontsize{8.6}{10}\selectfont] at (9.1,-5.72) {schema:startDate \enspace schema:endDate (optional)};
+\node[small,font=\sffamily\fontsize{8.6}{10}\selectfont] at (9.1,-6.08) {\fPt{kind} (category)};
+\draw[jade!32] (6.02,-6.38) -- (12.18,-6.38);
+\node[small] at (9.1,-6.84) {One circumstance over time};
+\draw[periodarr] (phase.east) -- node[periodtag,font=\sffamily\bfseries\fontsize{7.5}{9}\selectfont]{\fPt{sourcePeriod}} (5.75,-5.15);
+\draw[periodarr] (transition.east) -- node[periodtag,font=\sffamily\bfseries\fontsize{7.5}{9}\selectfont]{\fPt{affectedPeriod}} (5.75,-6.76);
+\draw[periodarr] (9.1,-2.88) -- (9.1,-4.62);
+\node[label,fill=white,align=center] at (9.1,-3.75) {\fP{period}};
+\draw[periodarr,rounded corners=3pt] (6.35,-4.62) -- (6.35,-3.75) -- node[periodtag]{\fPt{owner}} (2.98,-3.75) -- (2.98,-2.875);
+\draw[periodarr,rounded corners=3pt] (11.85,-4.62) -- (11.85,-3.75) -- node[periodtag]{\fPt{agent}} (16.53,-3.75) -- (16.53,-2.88);
+\path[group] (14.86,-4.62) rectangle (18.2,-7.29);
+\node[head] at (16.53,-5.15) {Assets};
+\node at (16.53,-5.95) {schema:House};
+\node at (16.53,-6.76) {schema:Car};
+\draw[periodarr] (12.45,-5.95) -- node[periodtag]{\fPt{asset}} (14.86,-5.95);
+% Classes used alongside Period for the individual life domains.
+\path[fill=mist!75,rounded corners=2pt] (0,-7.95) rectangle (18.2,-10.65);
+\node[head] at (9.1,-8.39) {Domain classes used alongside \fP{Period}};
+\foreach \x/\title/\first/\second in {
+  1.82/{Work and education}/schema:EmployeeRole/{\fV{EducationPhase}},
+  5.46/{Family and care}/{\fP{CareArrangement}}/{\fP{Parenting}},
+  9.10/{Housing and assets}/{\fV{HousingPhase}}/{\fP{Ownership}},
+  12.74/{Leisure and clubs}/{\fP{HobbyPeriod}}/{\fP{ClubMembership}},
+  16.38/{Health and retirement}/{\fP{TreatmentPeriod}}/{\fP{RetirementPeriod}}} {
+  \node[small,font=\sffamily\bfseries\fontsize{8.9}{10}\selectfont] at (\x,-9.11) {\title};
+  \node[small] at (\x,-9.69) {\first};
+  \node[small] at (\x,-10.16) {\second};}
+\foreach \x in {3.64,7.28,10.92,14.56} \draw[jade!32] (\x,-8.88) -- (\x,-10.40);
+% Legend
+\draw[arr] (.05,-11.2) -- (.9,-11.2);
+\node[small,anchor=west] at (1.05,-11.2) {object property (v1.0 or reused)};
+\draw[periodarr] (5.6,-11.2) -- (6.55,-11.2);
+\node[small,anchor=west] at (6.7,-11.2) {object property in {\color{jade!85!black}\bfseries plus:}};
+\draw[draw=navy,line width=1.35pt,fill=white,rounded corners=1.5pt] (10.2,-11.33) rectangle (10.7,-11.07);
+\node[small,anchor=west] at (10.85,-11.2) {class of the person core};
+\node[small,anchor=west] at (14.9,-11.2) {$\sqsubseteq$\enspace subclass of};
+\node[small,anchor=west] at (.05,-11.75) {{\bfseries :}\enspace = \texttt{https://w3id.org/synthpkg/}};
+\node[small,anchor=west] at (5.6,-11.75) {{\color{jade!85!black}\bfseries plus:}\enspace = \texttt{https://w3id.org/synthpkg-plus/} (paper prefix; the data still use \texttt{https://w3id.org/synthpkg/})};
+\begin{pgfonlayer}{bottom}\fill[white] ([shift={(-.25,-.25)}]current bounding box.south west) rectangle ([shift={(.25,.25)}]current bounding box.north east);\end{pgfonlayer}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,53 @@
+% The SynthPKG+ configuration vocabulary (pkgc:): one instantiation and its parts.
+% Source of docs/diagrams/config-vocabulary.svg. Terms from ontology/privpkg-config.ttl.
+% Rebuild from this folder:
+%   latex config-vocabulary.tex && dvisvgm --no-fonts --exact-bbox -o config-vocabulary.svg config-vocabulary.dvi
+\documentclass[border=6pt,dvisvgm]{standalone}\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\usepackage[T1]{fontenc}\usepackage{helvet}\usepackage{xcolor}\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfdeclarelayer{bottom}\pgfsetlayers{bottom,main}
+\begin{document}
+\definecolor{ink}{HTML}{18374A}\definecolor{navy}{HTML}{173D56}\definecolor{slate}{HTML}{476478}
+\definecolor{jade}{HTML}{00716A}\definecolor{mist}{HTML}{ECF7F4}\definecolor{bluegray}{HTML}{F1F5F8}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\fontsize{9}{11}\selectfont,text=ink,
+  every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  hub/.style={draw=navy,line width=1.35pt,fill=mist,rounded corners=3pt,inner sep=5pt,align=center,minimum width=5.4cm},
+  box/.style={draw=navy!65,fill=white,rounded corners=2pt,line width=.6pt,inner sep=5pt,align=center},
+  card/.style={draw=navy!45,fill=bluegray,rounded corners=3pt,line width=.5pt,inner sep=5pt,text width=3.75cm,align=left,anchor=north},
+  arr/.style={draw=ink!85,line width=.7pt,-{Stealth[length=2mm,width=1.65mm]}},
+  lab/.style={inner sep=1pt,fill=white,font=\sffamily\fontsize{8}{9.5}\selectfont},
+  small/.style={font=\sffamily\fontsize{8.4}{10.2}\selectfont}]
+\def\c#1{{\color{slate}pkgc:}#1}
+\def\h#1#2{{\bfseries #1}\hfill{\color{slate}\fontsize{7.6}{9}\selectfont #2}\\[2pt]}
+\def\d#1{\\[2pt]{\color{slate}\fontsize{8}{9.6}\selectfont #1}}
+% Generation run (top)
+\node[box,minimum width=5.4cm] (act) at (10.3,0) {prov:Activity {\color{slate}(the generation run)}\\[2pt]{\small synthpkg:configHash, generator version, seed}};
+\node[small,align=left,text=slate,text width=5.6cm,anchor=west] at (0,0) {Written once per dataset into the annotation graph by \texttt{synthpkg generate}. Multi-year histories (PKG-100, PKG-6$\times$4) record the run, its hash and the operator conditions, but no description.};
+% Instantiation (hub)
+\node[hub] (inst) at (10.3,-2.35) {{\fontsize{11.5}{13}\selectfont \c{\bfseries Instantiation}}\\[2pt]{\small one configured instance of the generator}};
+\draw[arr] (act.south) -- node[lab]{\c{wasConfiguredBy} \enspace (CCQ6)} (inst.north);
+% Operator conditions (right of the hub)
+\node[box,text width=4.4cm,align=left,anchor=west] (op) at (15.0,-2.35) {\h{Operator conditions}{CCQ7}{\small \c{BackboneIntact}, \c{RegistryIntact}, \c{IdentifiersIntact}, or a \c{ViolationOperator} that severs one shared structure}};
+\draw[arr,rounded corners=3pt] (act.east) -- (17.2,0) -- node[lab,pos=.45]{\c{appliedOperator}} (17.2,0 |- op.north);
+% Bus to the five parts
+\draw[ink!85,line width=.7pt] (inst.south) -- (10.3,-3.95);
+\draw[ink!85,line width=.7pt] (2,-3.95) -- (18.6,-3.95);
+\foreach \x/\p in {2/declaresDomain,6.15/governedBy,10.3/declaresArchetype,14.45/declaresLocale,18.6/calibrationRegister}{
+  \draw[arr] (\x,-3.95) -- (\x,-4.85);
+  \node[lab] at (\x,-4.4) {\c{\p}};}
+% The five parts
+\node[card] (dom) at (2,-4.85) {\h{Domains}{CCQ1, 8}\c{Domain}\d{\c{projectionModule}: the module that writes it}\d{\c{consumesBackboneField}: the shared fields of the generator state it reads}};
+\node[card] (pol) at (6.15,-4.85) {\h{Disclosure policy}{CCQ2, 3}\c{DisclosurePolicy}\d{\c{withholdsPredicate}: kept out of the observed graph}\d{\c{protects} $\rightarrow$ a sensitive-target category}\d{\c{generalises} $\rightarrow$ \c{GeneralisationRule} (\c{generalisedPredicate}, \c{exposedAs}, \c{sensitivityLevel})}};
+\node[card] (arc) at (10.3,-4.85) {\h{Archetypes}{CCQ4}\c{Archetype}\d{\c{variesAlong} $\rightarrow$ \c{BehaviouralDimension}}\d{\c{dimensionValue}, for example work mode or travel frequency}};
+\node[card] (loc) at (14.45,-4.85) {\h{Locales}{CCQ5}\c{Locale}\d{\c{countryCode}}\d{\c{suppliesFacts} $\rightarrow$ locale facts: \c{PublicHoliday}, cities, employers, utilities}};
+\node[card] (cal) at (18.6,-4.85) {\h{Calibration}{CCQ9}\c{ParameterGroup}\d{in calibration.ttl}\d{\c{parameterPath}, \c{calibrationStatus}}\d{\c{calibratedBy} $\rightarrow$ \c{CalibrationSource}}};
+% Legend, below the tallest part
+\coordinate (leg) at ([yshift=-.55cm]pol.south -| 0,0);
+\draw[arr] ([xshift=.05cm]leg) -- ([xshift=.9cm]leg);
+\node[small,anchor=west] at ([xshift=1.05cm]leg) {object property};
+\node[small,anchor=west] at ([xshift=3.7cm]leg) {{\color{slate}grey lines}: the properties of a part};
+\node[small,anchor=west] at ([xshift=9.2cm]leg) {{\bfseries pkgc:}\enspace = \texttt{https://w3id.org/synthpkg/config/}};
+\begin{pgfonlayer}{bottom}\fill[white] ([shift={(-.25,-.25)}]current bounding box.south west) rectangle ([shift={(.25,.25)}]current bounding box.north east);\end{pgfonlayer}
+\end{tikzpicture}
+\end{document}

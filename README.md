@@ -106,15 +106,18 @@ The form at [`docs/add-domain/`](docs/add-domain/index.html) prepares the answer
 
 ## Ontology
 
-The ontology document is at <https://w3id.org/synthpkg-plus/> (landing page with the vocabulary and shapes). The files are in [`ontology/`](ontology/) and [`docs/w3id/`](docs/w3id/).
+The SynthPKG+ ontology has three layers. The **person core** describes the person. Seventeen **domain models** attach the records of one life domain each to the core, in three groups: life-course, routine and optional. The **additional information** describes the dataset: benchmark questions, provenance and the configuration of the run. SynthPKG+ keeps the SynthPKG v1.0 vocabulary and adds seven domains, plus periods, transitions and life phases for changing circumstances (78 classes, 96 object and 132 datatype properties in all).
+
+![Overview of the SynthPKG+ ontology: the person core, the 17 life domains in three groups, and the additional information](docs/diagrams/ontology-overview.svg)
+
+The terms added by SynthPKG+ are written `plus:` (<https://w3id.org/synthpkg-plus/>), as in the paper and the figure. Terms from SynthPKG v1.0 keep <https://w3id.org/synthpkg/>, and the generated data still write all terms with that original namespace.
+
+- Structure of the ontology, the configuration vocabulary (`pkgc:`), files, validation and known limitations: [`ontology/README.md`](ontology/README.md)
+- Ontology documentation: <https://w3id.org/synthpkg-plus/> (files in [`docs/w3id/`](docs/w3id/))
 
 ## Viewer
 
 The [online viewer](https://sbaresearch.github.io/synthPKG-plus/viewer/) shows the six PKG-6×4 people. They were made with LLM-assisted planning, and you see them after refinement. Portraits of the six people are in `assets/portraits/`. More: [`viewer/README.md`](viewer/README.md).
-
-## Ontology namespace
-
-The terms added by SynthPKG+ are written `plus:` (<https://w3id.org/synthpkg-plus/>), as in the paper. Terms from SynthPKG v1.0 keep <https://w3id.org/synthpkg/>, and the generated data still write all terms with that original namespace.
 
 ## Cite
 

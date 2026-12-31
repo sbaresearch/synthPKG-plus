@@ -1,0 +1,40 @@
+% Periods, transitions and life phases: an example history (SynthPKG+).
+% Source of docs/diagrams/life-phases.svg. Adapted from Fig. "phases" of the paper.
+% Rebuild from this folder:
+%   latex life-phases.tex && dvisvgm --no-fonts --exact-bbox -o life-phases.svg life-phases.dvi
+\documentclass[border=6pt,dvisvgm]{standalone}\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\usepackage[T1]{fontenc}\usepackage{helvet}\usepackage{xcolor}\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{pkgink}{HTML}{18374A}\definecolor{pkgteal}{HTML}{00716A}
+\definecolor{pkgpale}{HTML}{ECF7F4}\definecolor{pkgblue}{HTML}{F1F5F8}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfdeclarelayer{bottom}\pgfsetlayers{bottom,main}
+\begin{document}
+\begin{tikzpicture}[x=.257cm,y=1cm,font=\footnotesize,text=pkgink,
+row/.style={anchor=east,font=\footnotesize\bfseries,inner sep=0pt},
+span/.style={rounded corners=1.4pt,line width=.45pt},
+guide/.style={pkgteal,densely dashed,thin}]
+\node[row] at (-.9,3.54) {Transitions};
+\node[row] at (-.9,2.38) {Employment periods};
+\node[row] at (-.9,1.52) {Residence periods};
+\node[row] at (-.9,.45) {Derived life phases};
+\draw[pkgink!65] (0,3.08)--(36,3.08);
+\foreach \x in {0,36} {\draw[pkgink!65] (\x,3.01)--(\x,3.15);}
+\node[anchor=south west,inner sep=0pt] at (0,3.25) {Jan 2023};
+\node[anchor=south east,inner sep=0pt] at (36,3.25) {Dec 2025};
+\foreach \x/\change/\when in {18/Job change/1 Jul 2024,26/Move/1 Mar 2025}{
+  \draw[guide] (\x,3.08)--(\x,.02);
+  \fill[pkgteal] (\x,3.08) circle[radius=2.1pt];
+  \node[align=center,anchor=south,inner sep=0pt] at (\x,3.25) {\textcolor{pkgteal}{\textbf{\change}}\\[1pt]\when};}
+\foreach \a/\b/\name in {0/18/Nordlicht,18/36/Feldweg}{
+  \draw[span,draw=pkgink!60,fill=pkgblue] (\a+.12,2.05) rectangle (\b-.12,2.71);
+  \node at ({(\a+\b)/2},2.38) {\name};}
+\foreach \a/\b/\city in {0/26/Linz,26/36/Wels}{
+  \draw[span,draw=pkgteal!75,fill=pkgpale] (\a+.12,1.19) rectangle (\b-.12,1.85);
+  \node at ({(\a+\b)/2},1.52) {\city};}
+\foreach \a/\b/\n/\months in {0/18/1/18,18/26/2/8,26/36/3/10}{
+  \draw[span,draw=pkgink!65,fill=white] (\a+.12,.02) rectangle (\b-.12,.88);
+  \node[align=center] at ({(\a+\b)/2},.45) {\textbf{Phase \n}\\[1pt]\months\ months};}
+\begin{pgfonlayer}{bottom}\fill[white] ([shift={(-.3,-.25)}]current bounding box.south west) rectangle ([shift={(.3,.25)}]current bounding box.north east);\end{pgfonlayer}
+\end{tikzpicture}
+\end{document}

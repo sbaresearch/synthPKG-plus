@@ -1,0 +1,63 @@
+% Overview of the SynthPKG+ ontology (three layers, 17 life domains).
+% Source of docs/diagrams/ontology-overview.svg. Adapted from Fig. "Layers of the SynthPKG+ ontology"
+% of the paper. Class lists follow the synthpkg:lifeDomain annotations in ontology/synthpkg.ttl.
+% Rebuild from this folder:
+%   latex ontology-overview.tex && dvisvgm --no-fonts --exact-bbox -o ontology-overview.svg ontology-overview.dvi
+\documentclass[border=6pt,dvisvgm]{standalone}\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\usepackage[T1]{fontenc}\usepackage{helvet}\usepackage{amssymb}\usepackage{xcolor}\usepackage{tikz}
+\usetikzlibrary{arrows.meta,fit,backgrounds,calc}
+\definecolor{pkgink}{HTML}{18374A}\definecolor{pkgteal}{HTML}{00716A}
+\definecolor{pkgpale}{HTML}{ECF7F4}\definecolor{pkgblue}{HTML}{F1F5F8}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfdeclarelayer{bottom}\pgfdeclarelayer{background}\pgfsetlayers{bottom,background,main}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\fontsize{8.6}{10.4}\selectfont,text=pkgink,every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  card/.style={draw=pkgink,fill=white,rounded corners=1.6pt,line width=.5pt,text width=#1,inner sep=2.6pt,align=left,anchor=north west},
+  pcard/.style={card=#1,draw=pkgteal,fill=pkgpale,line width=.65pt},
+  ocard/.style={pcard=#1,dash pattern=on 2.6pt off 1.4pt},
+  ghead/.style={anchor=north west,inner sep=0pt,text width=#1,align=left},
+  link/.style={draw=pkgink,line width=1pt},dot/.style={fill=pkgink,circle,inner sep=0pt,minimum size=3.2pt}]
+\def\fV#1{\textcolor{pkgink!60}{:}#1}\def\fP#1{\textcolor{pkgink!60}{plus:}\textcolor{pkgteal}{\bfseries #1}}\def\fX#1#2{\textcolor{pkgink!60}{#1}#2}
+\def\cls#1{\hfill{\color{pkgink!60}\fontsize{8}{9.6}\selectfont #1}}
+\node[anchor=north west,fill=pkgink,text=white,minimum width=18.45cm,text width=18.24cm,inner sep=3pt,rounded corners=2pt] (ch) at (0,0) {{\fontsize{9.6}{11.4}\selectfont\bfseries Person core}\hfill{\fontsize{8}{9.6}\selectfont 21 classes}};
+\node[anchor=north west,draw=pkgink,line width=.9pt,fill=white,text width=18.17cm,inner sep=4pt,align=left] (cb) at ([yshift=.05cm]ch.south west) {\begin{minipage}[t]{5.69cm}\raggedright {\bfseries Owner}\\ \fX{foaf:}{Person}, \fX{llmp:}{LLMPersona}\\[3pt]{\bfseries Identity}\\ \fX{bio:}{Birth}, \fX{schema:}{Country}, \fX{schema:}{Occupation}, \fX{schema:}{QuantitativeValue}\end{minipage}\hspace{0.41cm}\begin{minipage}[t]{5.69cm}\raggedright {\bfseries Work and life phases}\\ \fX{schema:}{EmployeeRole}, \fX{bio:}{Position}, \fX{schema:}{Organization}, \fX{foaf:}{Organization}, \fV{LifePhase}\\[3pt]{\bfseries Dated circumstances and changes}\\ \fP{Period}, \fP{Transition}, \fV{LifeEvent}\end{minipage}\hspace{0.41cm}\begin{minipage}[t]{5.29cm}\raggedright {\bfseries Motivation model}\\ \fX{llmp:}{Goal}, \fX{llmp:}{Need}, \fX{llmp:}{TraitAssessment}, \fX{llmp:}{PreferenceStatement}\\[3pt]{\bfseries Relationships and preference topics}\\ \fV{RelationshipStatus}, \fX{skos:}{Concept}, \fX{skos:}{ConceptScheme}\end{minipage}};
+\node[anchor=north west,fill=pkgink,text=white,minimum width=18.45cm,text width=18.24cm,inner sep=3pt,rounded corners=2pt] at (0,0) {{\fontsize{9.6}{11.4}\selectfont\bfseries Person core}\hfill{\fontsize{8}{9.6}\selectfont 21 classes}};
+\coordinate (g) at ([yshift=-1.25cm]cb.south west);
+\node[ghead=5.81cm] (h0) at ([xshift=0.12cm,yshift=-.12cm]g) {{\fontsize{9.6}{11.4}\selectfont\bfseries Life-course\,$\cdot$\,8 life domains}\\[1pt]{\color{pkgink!60}\fontsize{8}{9.6}\selectfont Read the core life plan: the person's relationships, money, home, family and education over the years.}};
+\node[card=5.68cm] (c00) at ([yshift=-0.16cm]h0.south west) {{\bfseries Contacts}\cls{3 classes}\\ \raggedright \fV{PersonalRelationship}, \fX{foaf:}{Person}, \fX{schema:}{Physician}};
+\node[card=5.68cm] (c01) at ([yshift=-0.10cm]c00.south west) {{\bfseries Finance}\cls{5 classes}\\ \raggedright \fV{LoanFact}, \fV{Merchant}, \fP{Payment}, \fV{SalaryFact}, \fV{Transaction}};
+\node[card=5.68cm] (c02) at ([yshift=-0.10cm]c01.south west) {{\bfseries Calendar}\cls{1 class}\\ \raggedright \fX{schema:}{Event}};
+\node[card=5.68cm] (c03) at ([yshift=-0.10cm]c02.south west) {{\bfseries Communication}\cls{3 classes}\\ \raggedright \fV{CallEvent}, \fP{Invitation}, \fX{sioc:}{Thread}};
+\node[card=5.68cm] (c04) at ([yshift=-0.10cm]c03.south west) {{\bfseries Lifestyle}\cls{6 classes}\\ \raggedright \fV{DietaryPreference}, \fV{EntertainmentPreference}, \fV{UtilityBill}, \fV{Visa}, \fX{schema:}{Event}, \fX{schema:}{Order}};
+\node[pcard=5.68cm] (c05) at ([yshift=-0.10cm]c04.south west) {{\bfseries \textcolor{pkgteal}{Family care}}\cls{4 classes}\\ \raggedright \fP{CareArrangement}, \fV{ParentalStatus}, \fP{Parenting}, \fX{foaf:}{Person}};
+\node[pcard=5.68cm] (c06) at ([yshift=-0.10cm]c05.south west) {{\bfseries \textcolor{pkgteal}{Housing}}\cls{2 classes}\\ \raggedright \fV{HousingPhase}, \fX{schema:}{House}};
+\node[pcard=5.68cm] (c07) at ([yshift=-0.10cm]c06.south west) {{\bfseries \textcolor{pkgteal}{Education}}\cls{4 classes}\\ \raggedright \fP{Activity}, \fV{EducationPhase}, \fP{RequiredTutorial}, \fX{schema:}{Event}};
+\begin{scope}[on background layer]\node[fill=pkgblue,rounded corners=3pt,inner sep=.11cm,fit=(h0)(c07)] (p0) {};\end{scope}
+\draw[link] ([xshift=0.45cm]cb.south west) -- ([xshift=0.45cm]g); \node[dot] at ([xshift=0.45cm]cb.south west) {}; \node[dot] at ([xshift=0.45cm]g) {};
+\node[anchor=north west,align=left,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont] at ([xshift=0.60cm,yshift=-.12cm]cb.south west) {{\bfseries\color{pkgink}Example object properties:}\\ \fP{agent}, \fV{hasEvent}, \fP{underRole},\\ \fV{involvesEntity}, \fV{hasOnlineOrder}};
+\node[ghead=5.81cm] (h1) at ([xshift=6.52cm,yshift=-.12cm]g) {{\fontsize{9.6}{11.4}\selectfont\bfseries Routine\,$\cdot$\,5 life domains}\\[1pt]{\color{pkgink!60}\fontsize{8}{9.6}\selectfont Read the event plan: everyday records of health, work, devices, trips and commuting.}};
+\node[card=5.68cm] (c10) at ([yshift=-0.16cm]h1.south west) {{\bfseries Health}\cls{13 classes}\\ \raggedright \fP{Activity}, \fV{ConditionPhase}, \fV{SickLeave}, \fP{TreatmentPeriod}, \fX{fhir:}{CodeableConcept}, \fX{fhir:}{Coding}, \fX{fhir:}{Condition}, \fX{fhir:}{Medication}, \fX{schema:}{DigitalDocument}, \fX{schema:}{Event}, \fX{sosa:}{Observation}, \fX{sosa:}{Platform}, \fX{sosa:}{Sensor}};
+\node[card=5.68cm] (c11) at ([yshift=-0.10cm]c10.south west) {{\bfseries Work}\cls{8 classes}\\ \raggedright \fV{LocationVisit}, \fV{PoliticalAffiliation}, \fV{ReligiousAffiliation}, \fV{Transaction}, \fV{UnionMembership}, \fX{schema:}{DigitalDocument}, \fX{schema:}{Event}, \fX{schema:}{Project}};
+\node[card=5.68cm] (c12) at ([yshift=-0.10cm]c11.south west) {{\bfseries Sensors}\cls{3 classes}\\ \raggedright \fX{sosa:}{Observation}, \fX{sosa:}{Platform}, \fX{sosa:}{Sensor}};
+\node[card=5.68cm] (c13) at ([yshift=-0.10cm]c12.south west) {{\bfseries Travel}\cls{6 classes}\\ \raggedright \fV{Trip}, \fX{schema:}{Event}, \fX{schema:}{LodgingReservation}, \fX{schema:}{ReservationPackage}, \fX{time:}{Instant}, \fX{time:}{Interval}};
+\node[card=5.68cm] (c14) at ([yshift=-0.10cm]c13.south west) {{\bfseries Commute}\cls{5 classes}\\ \raggedright \fP{Activity}, \fV{LocationVisit}, \fX{schema:}{Event}, \fX{schema:}{MedicalClinic}, \fX{schema:}{Place}};
+\begin{scope}[on background layer]\node[fill=pkgblue,rounded corners=3pt,inner sep=.11cm,fit=(h1)(c14)] (p1) {};\end{scope}
+\draw[link] ([xshift=6.85cm]cb.south west) -- ([xshift=6.85cm]g); \node[dot] at ([xshift=6.85cm]cb.south west) {}; \node[dot] at ([xshift=6.85cm]g) {};
+\node[anchor=north west,align=left,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont] at ([xshift=7.00cm,yshift=-.12cm]cb.south west) {{\bfseries\color{pkgink}Example object properties:}\\ \fV{hasEvent}, \fV{coAuthor}, \fP{underRole},\\ \fV{hasDocument}, \fV{involvesEntity}};
+\node[ghead=5.41cm] (h2) at ([xshift=12.92cm,yshift=-.12cm]g) {{\fontsize{9.6}{11.4}\selectfont\bfseries Optional\,$\cdot$\,4 life domains}\\[1pt]{\color{pkgink!60}\fontsize{8}{9.6}\selectfont Can be switched off per run (\texttt{-{}-without}); the other domains stay unchanged.}};
+\node[ocard=5.28cm] (c20) at ([yshift=-0.16cm]h2.south west) {{\bfseries \textcolor{pkgteal}{Asset ownership}}\cls{3 classes}\\ \raggedright \fP{Ownership}, \fX{schema:}{Car}, \fX{schema:}{House}};
+\node[ocard=5.28cm] (c21) at ([yshift=-0.10cm]c20.south west) {{\bfseries \textcolor{pkgteal}{Retirement}}\cls{1 class}\\ \raggedright \fP{RetirementPeriod}};
+\node[ocard=5.28cm] (c22) at ([yshift=-0.10cm]c21.south west) {{\bfseries \textcolor{pkgteal}{Hobbies}}\cls{1 class}\\ \raggedright \fP{HobbyPeriod}};
+\node[ocard=5.28cm] (c23) at ([yshift=-0.10cm]c22.south west) {{\bfseries \textcolor{pkgteal}{Clubs}}\cls{1 class}\\ \raggedright \fP{ClubMembership}};
+\begin{scope}[on background layer]\node[fill=pkgblue,rounded corners=3pt,inner sep=.11cm,fit=(h2)(c23)] (p2) {};\end{scope}
+\draw[link] ([xshift=13.25cm]cb.south west) -- ([xshift=13.25cm]g); \node[dot] at ([xshift=13.25cm]cb.south west) {}; \node[dot] at ([xshift=13.25cm]g) {};
+\node[anchor=north west,align=left,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont] at ([xshift=13.40cm,yshift=-.12cm]cb.south west) {{\bfseries\color{pkgink}Example object properties:}\\ \fP{agent}, \fP{owner}, \fP{participant},\\ \fP{sourcePeriod}, \fP{affectedPeriod}};
+\node[anchor=south west,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont\bfseries,text=pkgink!60] (ft) at (0,.12) {Personal knowledge graph: person core and domain records (observed and private graphs)};
+\begin{scope}[on background layer]\node[draw=pkgink!30,rounded corners=5pt,inner sep=.18cm,fit=(ft)(ch)(p0)(p1)(p2)] (frame) {};\end{scope}
+\node[anchor=north west,draw=pkgink,dash pattern=on 2.6pt off 1.4pt,fill=pkgblue,rounded corners=2pt,text width=8.79cm,inner sep=4pt,align=left] (a0) at ([xshift=0.18cm,yshift=-.3cm]frame.south west) {{\color{pkgink}\bfseries Additional information: About the person and records}\\[2pt] \fV{BenchmarkQuestion}, \fV{Mention}\\ \fV{BehaviourConstraint} (explanation ground truth)\\ privacy markings (DPV) on records; explanations (\fV{motivatedBy})};
+\node[anchor=north west,draw=pkgink,dash pattern=on 2.6pt off 1.4pt,fill=pkgblue,rounded corners=2pt,text width=8.79cm,inner sep=4pt,align=left] (a1) at ([xshift=9.55cm,yshift=-.3cm]frame.south west) {{\color{pkgink}\bfseries Additional information: About the dataset}\\[2pt] \fV{BenchmarkInstance} and its four named graphs\\ \fX{prov:}{Activity} (the generation run), \fX{prov:}{Entity}\\ configuration description (\fX{pkgc:}{})};
+\node[anchor=north west,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont] (l0) at ([yshift=-.3cm]a0.south west) {\tikz\draw[draw=pkgink,fill=white,line width=.5pt,rounded corners=1pt] (0,0) rectangle (.42,.24);\enspace{\bfseries SynthPKG v1.0}\enspace prefix {\bfseries :}\enspace = \texttt{https://w3id.org/synthpkg/}};
+\node[anchor=north west,inner sep=0pt,font=\sffamily\fontsize{8.6}{10.4}\selectfont\fontsize{8}{9.6}\selectfont] (l1) at ([yshift=-.12cm]l0.south west) {\tikz\draw[draw=pkgteal,fill=pkgpale,line width=.65pt,rounded corners=1pt] (0,0) rectangle (.42,.24);\enspace{\bfseries\color{pkgteal}Added in SynthPKG+}\enspace prefix {\bfseries\color{pkgteal}plus:}\enspace = \texttt{https://w3id.org/synthpkg-plus/} (paper prefix; the data still use \texttt{https://w3id.org/synthpkg/})};
+\begin{pgfonlayer}{bottom}\fill[white] ([shift={(-.25,-.25)}]current bounding box.south west) rectangle ([shift={(.25,.25)}]current bounding box.north east);\end{pgfonlayer}
+\end{tikzpicture}%
+\end{document}
