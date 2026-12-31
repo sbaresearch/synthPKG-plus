@@ -17,7 +17,8 @@ def _parse(argv: list[str] | None) -> argparse.Namespace:
     ap = argparse.ArgumentParser(
         prog="python -m viewer",
         description="Browse generated personas at http://127.0.0.1:8000 (VIEWER_HOST / VIEWER_PORT override).",
-        epilog="Example: python -m viewer data/PKG-6x4 (the PKG-6×4 release) or a generated folder such as out/demo.\n"
+        epilog="Example: python -m viewer out/demo (a generated folder). For the PKG-6×4 release, first run\n"
+               "python -m viewer.pkg6x4 data/PKG-6x4 out/pkg6x4 assets/portraits, then python -m viewer out/pkg6x4.\n"
                "The folder is prefilled in the path box: press Load, then pick a persona chip. "
                "Also accepted: a run folder (<run>/out/persona_NNN) and an exported release folder.",
         formatter_class=argparse.RawDescriptionHelpFormatter)

@@ -64,7 +64,8 @@ git clone https://github.com/sbaresearch/synthPKG-plus && cd synthPKG-plus
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev,viewer]"
 bash scripts/reproduce/download_data.sh
-python -m viewer data/PKG-6x4
+python -m viewer.pkg6x4 data/PKG-6x4 out/pkg6x4 assets/portraits   # cut the release into a viewer folder (~2 min)
+python -m viewer out/pkg6x4
 ```
 
 Open http://127.0.0.1:8000, press **Load** and pick a person. To view your own data, type a run folder path and click **Load**.

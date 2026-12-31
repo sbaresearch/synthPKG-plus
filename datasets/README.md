@@ -15,7 +15,7 @@ From the repository root:
 
 The script copies the archives into `data/`, stops on a checksum mismatch, unpacks them and links the large frozen files into `experiments/make/results/`. The inner archives are listed in [`data/SHA256SUMS-inner`](../data/SHA256SUMS-inner). To check by hand:
 
-    sha256sum -c data/SHA256SUMS
+    (cd datasets && sha256sum -c ../data/SHA256SUMS)
 
 ## PKG-100.zip
 

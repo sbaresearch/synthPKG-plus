@@ -27,13 +27,14 @@ A read-only static copy of the six PKG-6×4 people (no Load or Run controls) is 
 
     pip install -e ".[viewer]"   # includes pyshacl
     python -m viewer             # starts empty
-    python -m viewer data/PKG-6x4    # the PKG-6×4 release; press Load
+    python -m viewer.pkg6x4 data/PKG-6x4 out/pkg6x4 assets/portraits   # first cut the PKG-6×4 release into a viewer folder
+    python -m viewer out/pkg6x4      # then press Load
     # open http://localhost:8000
 
 ## Start-up flow
 
 The viewer starts empty. The first time you open the viewer, click **Load** and enter/choose the folder (a generated
-persona folder such as `out/demo`, a run, or the PKG-6×4 folder `data/PKG-6x4`). To explore it:
+persona folder such as `out/demo`, a run, or the PKG-6×4 viewer folder `out/pkg6x4`, built as shown above; the raw `data/PKG-6x4` release is not loadable directly). To explore it:
 
 1. Type the folder into the path box, or press Browse to choose it in the operating system's folder
    dialog (macOS: `osascript`; Linux: zenity, with a tkinter fallback; Windows: tkinter; the server runs on your

@@ -12,10 +12,16 @@ Docker runs as root by default, so the generation commands below pass `--user "$
 
 Download the data first (`bash scripts/reproduce/download_data.sh`).
 
+The viewer loads a collection folder, not the raw release, so first cut the release into `./out/pkg6x4` (about 2 minutes; create `out` yourself so it is not root-owned):
+
 ```bash
-docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/data:/data/out:ro" -e SYNTHPKG_OUT_DIR=/data/out/PKG-6x4 synthpkg-plus
-# open http://127.0.0.1:8000
+mkdir -p out
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/data:/data/in:ro" -v "$PWD/out:/data/out" --entrypoint python synthpkg-plus -m viewer.pkg6x4 /data/in/PKG-6x4 /data/out/pkg6x4
+docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/out:/data/out:ro" -e SYNTHPKG_OUT_DIR=/data/out/pkg6x4 synthpkg-plus
+# open http://127.0.0.1:8000 and press Load
 ```
+
+The image does not include `assets/portraits`, so this build has no portraits.
 
 ## Generate without an LLM
 

@@ -14,6 +14,7 @@ MODEL="gpt-image-2"; SIZE="1024x1024"; COUNT=6
 DRY=0; YES=0; ENVF=""; PASS=()
 while [ $# -gt 0 ]; do
   case "$1" in
+    -h|--help) sed -n "2,5p" "$0"; exit 0 ;;
     --dry-run) DRY=1; PASS+=("$1"); shift ;;
     --yes) YES=1; shift ;;
     --env-file) ENVF="${2:?--env-file needs a path}"; shift 2 ;;
