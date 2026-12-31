@@ -41,7 +41,7 @@ Six people with four histories each (rule-based or LLM-assisted planning, before
 The archives were rebuilt once to correct documentation and licence metadata. Data, graphs, result tables, stored responses and every hash-pinned source or ontology file are unchanged. A few hash-pinned files inside the archives keep strings from the frozen snapshot, and are not edited:
 
 - `synthpkg/ontology/synthpkg.ttl` carries a Zenodo DOI link and a version IRI from the frozen release.
-- `synthpkg/privpkg/config/generation.yaml` has comments naming old experiment paths (containing "eswc").
+- `synthpkg/privpkg/config/generation.yaml` has comments naming old experiment paths.
 - Some frozen Python sources (`privpkg/*.py`) use the identifier `SynthPKG-60`; the package name of the frozen study code is unchanged.
 - One historical `/Users/` path string is in `make-study/paired_long/pipeline/package.py`.
 - The frozen ontology snapshot (`synthpkg.ttl` inside the archives) has 78 classes, 96 object properties, 132 datatype properties, 2 annotation properties and 2,321 triples. The current repository ontology adds `synthpkg:lifeDomain` (3 annotation properties, 2,417 triples).

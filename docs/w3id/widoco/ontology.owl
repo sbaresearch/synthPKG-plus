@@ -37,7 +37,7 @@
         <rdfs:seeAlso rdf:resource="https://github.com/sbaresearch/synthPKG-plus"/>
         <rdfs:seeAlso rdf:resource="https://hl7.org/fhir/R5/rdf.html"/>
         <rdfs:seeAlso rdf:resource="https://sbaresearch.github.io/synthPKG-plus/"/>
-        <owl:versionInfo>1.0+make.dev</owl:versionInfo>
+        <owl:versionInfo>1.0</owl:versionInfo>
         <skos:note xml:lang="en">SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document.</skos:note>
     </owl:Ontology>
     

@@ -974,7 +974,7 @@
     "@id" : "https://w3id.org/synthpkg-plus/1.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.0+make.dev"
+    "@value" : "1.0"
   } ],
   "http://www.w3.org/2004/02/skos/core#note" : [ {
     "@language" : "en",

@@ -21,7 +21,7 @@
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://github.com/sbaresearch/synthPKG-plus> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://hl7.org/fhir/R5/rdf.html> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://sbaresearch.github.io/synthPKG-plus/> .
-<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0+make.dev" .
+<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2004/02/skos/core#note> "SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document."@en .
 # 
 # 

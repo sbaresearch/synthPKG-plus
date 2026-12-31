@@ -1,18 +1,25 @@
-# w3id.org/synthpkg-plus  (new folder: synthpkg-plus/.htaccess)
-# SynthPKG+ ontology document. The v1.0 terms are in https://w3id.org/synthpkg/; the terms added in
-# SynthPKG+ (plus:) are written plus: for the namespace https://w3id.org/synthpkg-plus/ (this document's IRI).
-Options +FollowSymLinks
+# # /synthpkg-plus/
+#
+# https://w3id.org/synthpkg-plus/ is the IRI of the SynthPKG+ ontology
+# documentation. RDF requests get the Turtle file, everything else the HTML
+# documentation, both served from GitHub Pages of
+# https://github.com/sbaresearch/synthPKG-plus
+#
+# ## Contact
+# This space is administered by:
+#
+# Cristóbal Veas
+# GitHub username: cristobalvch
+
 RewriteEngine on
 
-# Version IRI -> versioned Turtle
+# version IRI -> versioned Turtle
 RewriteRule ^1\.0$ https://sbaresearch.github.io/synthPKG-plus/w3id/synthpkg-plus.ttl [R=303,L]
 
-# Term IRIs (https://w3id.org/synthpkg-plus/<Term>) -> anchor in the HTML documentation
-RewriteRule ^kind$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#scenariocategory [R=303,NE,L]
-RewriteRule ^lifeDomain$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#lifedomain [R=303,NE,L]
+# term IRIs -> anchor in the HTML documentation
 RewriteRule ^([A-Za-z][A-Za-z0-9_]*)$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#$1 [R=303,NE,L]
 
-# Root: Turtle / RDF for machines, HTML for everything else
+# root: Turtle for RDF clients, HTML for everything else
 RewriteCond %{HTTP_ACCEPT} text/turtle [OR]
 RewriteCond %{HTTP_ACCEPT} application/rdf\+xml
 RewriteRule ^$ https://sbaresearch.github.io/synthPKG-plus/w3id/synthpkg-plus.ttl [R=303,L]

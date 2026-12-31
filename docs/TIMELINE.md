@@ -44,7 +44,7 @@ python -m privpkg.timeline --scenario my-case.json --output another-run
 - A care arrangement identifies a dependent and optionally a co-carer. Set `parenthood` only for a parenting period. A club or hobby period can explicitly declare an interest. Membership alone does not establish a preference.
 - A monthly amount creates a payment on the 25th while the period is active. The example uses sparse monthly activities and illustrative 09:00 workplace arrivals. It does not estimate population frequencies, borrowing, leasing, complete travel patterns or medical trajectories.
 
-The [SynthPKG+ ontology](../ontology/synthpkg.ttl) and [longitudinal SHACL constraints](../ontology/shapes-timeline.ttl) use the existing SynthPKG namespace. This local development build is labelled `1.0+make.dev`. The command validates the longitudinal constraints on the observed graph. The scenario is deterministic and intended for controlled tests. It does not implement a statistical life-course model or measure realism.
+The [SynthPKG+ ontology](../ontology/synthpkg.ttl) and [longitudinal SHACL constraints](../ontology/shapes-timeline.ttl) use the existing SynthPKG namespace. The command validates the longitudinal constraints on the observed graph. The scenario is deterministic and intended for controlled tests. It does not implement a statistical life-course model or measure realism.
 
 ## Optional observation plan
 

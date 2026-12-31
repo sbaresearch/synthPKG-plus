@@ -6,10 +6,7 @@ Options +FollowSymLinks
 RewriteEngine on
 
 # NEW: extension terms (used in SynthPKG+ data IRIs) -> anchor in the SynthPKG+ docs
-RewriteRule ^(Activity|CareArrangement|ClubMembership|CompetencyQuestion|History|HobbyPeriod|InternalReview|Invitation|Ownership|Parenting|Payment|Period|RequiredTutorial|RetirementPeriod|Transition|TreatmentPeriod|affectedPeriod|agent|arrivalVisit|asset|atHome|coCarer|dependent|duringStudy|meetingPlatform|mode|owner|participant|period|roleWorkMode|sourcePeriod|underRole|usesVehicle|workplace)$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#$1 [R=303,NE,L]
-RewriteRule ^kind$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#scenariocategory [R=303,NE,L]
-RewriteRule ^lifeDomain$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#lifedomain [R=303,NE,L]
-
+RewriteRule ^(Activity|CareArrangement|ClubMembership|CompetencyQuestion|History|HobbyPeriod|InternalReview|Invitation|Ownership|Parenting|Payment|Period|RequiredTutorial|RetirementPeriod|Transition|TreatmentPeriod|affectedPeriod|agent|arrivalVisit|asset|atHome|coCarer|dependent|duringStudy|kind|lifeDomain|meetingPlatform|mode|owner|participant|period|roleWorkMode|sourcePeriod|underRole|usesVehicle|workplace)$ https://sbaresearch.github.io/synthPKG-plus/w3id/index.html#$1 [R=303,NE,L]
 # CHANGED: root shows the same landing page as https://w3id.org/synthpkg-plus/
 RewriteCond %{HTTP_ACCEPT} text/turtle [OR]
 RewriteCond %{HTTP_ACCEPT} application/rdf\+xml

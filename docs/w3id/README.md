@@ -32,7 +32,9 @@ sha256 `6cb1efc20c213206bb2bcf0591a8c73c16c64765acb8ad411225e619b5d77b66`).
    root shows the same landing page and the 36 added terms resolve under `/synthpkg/<Term>` to their anchors. Until then the
    IRIs the data use for the added terms (for example `https://w3id.org/synthpkg/underRole`) land on the v1.0 page, which does not define them.
    Every rule in the proposal points to the SynthPKG+ Pages only; the existing per-term rules were not readable here, so merge by hand and keep them.
-3. **Follow-up:** the deployed synthpkg-plus rules map `/kind` to `#kind` and `/lifeDomain` to `#lifeDomain`; the generated pages use other ids
-   (see the anchor check in the release report). `htaccess-synthpkg-plus.txt` has the corrected two rules; they need a small follow-up w3id PR.
+3. **Anchors:** `htaccess-synthpkg-plus.txt` mirrors the live file verbatim; its term rule sends `/<Term>` to `index.html#<Term>`.
+   pyLODE derives ids from labels and numbers duplicates (synthpkg:kind would be `scenariocategory`, lifeDomain `lifedomain`,
+   Activity `Activity1` while prov:Activity owns `Activity`), so `scripts/sync_w3id.py` renames them after generation: every synthpkg
+   term gets `id="<Term>"` and a homonym from another vocabulary becomes `prov_Activity`, `schema.org_Trip`. No further w3id PR is needed for the term anchors.
 
 Regenerate the rule files with `python scripts/gen_w3id_htaccess.py --v1 <SynthPKG v1.0 synthpkg.ttl>`.

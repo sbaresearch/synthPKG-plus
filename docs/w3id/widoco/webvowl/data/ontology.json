@@ -36,7 +36,7 @@
       "en" : "SynthPKG: Synthetic Personal Knowledge Graph Ontology"
     },
     "iri" : "https://w3id.org/synthpkg-plus/",
-    "version" : "1.0+make.dev",
+    "version" : "1.0",
     "author" : [ "https://orcid.org/0000-0003-4569-2496", "https://orcid.org/0000-0003-3682-1364", "https://orcid.org/0009-0009-1109-5459" ],
     "description" : {
       "en" : "Ontology for generating, refining and evaluating synthetic personal knowledge graphs across 17 life domains and three-year personal histories. It connects people to their activities, relationships and personal records, reuses established vocabularies, represents changing circumstances (periods, transitions and the roles in effect at the time), and organises each graph into four named graphs (observed, private, background and annotation) with benchmark annotations. Privacy-evaluation terms from SynthPKG v1.0 are kept as extension points."
@@ -85,7 +85,7 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.0+make.dev",
+        "value" : "1.0",
         "type" : "label"
       } ],
       "source" : [ {
@@ -195,7 +195,7 @@
     "id" : "48",
     "type" : "owl:unionOf"
   }, {
-    "id" : "36",
+    "id" : "34",
     "type" : "owl:Class"
   }, {
     "id" : "39",
@@ -591,7 +591,7 @@
     "id" : "622",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "623",
+    "id" : "624",
     "type" : "owl:Class"
   }, {
     "id" : "625",
@@ -627,7 +627,7 @@
     "id" : "546",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "105",
+    "id" : "109",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "642",
@@ -657,7 +657,7 @@
     "id" : "673",
     "type" : "owl:Class"
   }, {
-    "id" : "108",
+    "id" : "105",
     "type" : "owl:Class"
   }, {
     "id" : "268",
@@ -675,10 +675,10 @@
     "id" : "666",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "686",
+    "id" : "687",
     "type" : "owl:unionOf"
   }, {
-    "id" : "687",
+    "id" : "688",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "695",
@@ -783,7 +783,7 @@
     "id" : "364",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "599",
+    "id" : "600",
     "type" : "owl:Class"
   }, {
     "id" : "405",
@@ -927,7 +927,7 @@
     "id" : "538",
     "type" : "owl:unionOf"
   }, {
-    "id" : "33",
+    "id" : "36",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "681",
@@ -969,7 +969,7 @@
     "id" : "483",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "104",
+    "id" : "108",
     "type" : "owl:Class"
   }, {
     "id" : "324",
@@ -1083,10 +1083,10 @@
     "id" : "240",
     "type" : "owl:Class"
   }, {
-    "id" : "107",
+    "id" : "104",
     "type" : "owl:Class"
   }, {
-    "id" : "35",
+    "id" : "33",
     "type" : "owl:Class"
   }, {
     "id" : "220",
@@ -1095,7 +1095,7 @@
     "id" : "255",
     "type" : "owl:Class"
   }, {
-    "id" : "939",
+    "id" : "940",
     "type" : "owl:Class"
   }, {
     "id" : "190",
@@ -1218,7 +1218,7 @@
     "id" : "966",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "973",
+    "id" : "972",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "334",
@@ -1248,10 +1248,10 @@
     "id" : "144",
     "type" : "owl:Class"
   }, {
-    "id" : "593",
+    "id" : "142",
     "type" : "owl:Class"
   }, {
-    "id" : "142",
+    "id" : "593",
     "type" : "owl:Class"
   }, {
     "id" : "998",
@@ -1370,7 +1370,7 @@
       "en" : "A specific function or query an app needs to perform (e.g., find available time slots)."
     },
     "attributes" : [ "external" ],
-    "id" : "36",
+    "id" : "34",
     "superClasses" : [ "50" ]
   }, {
     "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
@@ -1740,7 +1740,7 @@
     "id" : "192"
   }, {
     "instances" : 0,
-    "union" : [ "196", "107", "197", "79", "49", "25" ],
+    "union" : [ "196", "104", "197", "79", "49", "25" ],
     "attributes" : [ "union", "anonymous" ],
     "id" : "195"
   }, {
@@ -1789,7 +1789,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://arxiv.org/abs/2403.04212",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -1800,16 +1810,6 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/AINIT59027.2023.10212566",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -1846,6 +1846,16 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
         "type" : "iri"
       }, {
@@ -1856,22 +1866,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
         "type" : "iri"
       } ]
     },
@@ -1971,6 +1971,16 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
+        "value" : "lifestyle",
+        "type" : "label"
+      }, {
+        "identifier" : "lifeDomain",
+        "language" : "undefined",
+        "value" : "health",
+        "type" : "label"
+      }, {
+        "identifier" : "lifeDomain",
+        "language" : "undefined",
         "value" : "calendar",
         "type" : "label"
       }, {
@@ -1986,29 +1996,19 @@
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "lifestyle",
+        "value" : "commute",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
         "value" : "work",
         "type" : "label"
-      }, {
-        "identifier" : "lifeDomain",
-        "language" : "undefined",
-        "value" : "commute",
-        "type" : "label"
-      }, {
-        "identifier" : "lifeDomain",
-        "language" : "undefined",
-        "value" : "health",
-        "type" : "label"
       } ]
     },
     "label" : {
       "IRI-based" : "Event"
     },
-    "subClasses" : [ "107", "196", "220", "140", "71" ],
+    "subClasses" : [ "104", "196", "220", "140", "71" ],
     "attributes" : [ "external" ],
     "id" : "49"
   }, {
@@ -2220,16 +2220,6 @@
         "en" : "Sensitive Affiliation"
       }
     }, {
-      "iri" : "https://w3id.org/synthpkg/PrivateRelationship",
-      "baseIri" : "https://w3id.org/synthpkg",
-      "comment" : {
-        "en" : "Intimate relationships, family connections, undisclosed associations."
-      },
-      "labels" : {
-        "IRI-based" : "PrivateRelationship",
-        "en" : "Private Relationship"
-      }
-    }, {
       "iri" : "https://w3id.org/synthpkg/ConfidentialWorkProject",
       "baseIri" : "https://w3id.org/synthpkg",
       "comment" : {
@@ -2238,6 +2228,16 @@
       "labels" : {
         "IRI-based" : "ConfidentialWorkProject",
         "en" : "Confidential Work Project"
+      }
+    }, {
+      "iri" : "https://w3id.org/synthpkg/PrivateRelationship",
+      "baseIri" : "https://w3id.org/synthpkg",
+      "comment" : {
+        "en" : "Intimate relationships, family connections, undisclosed associations."
+      },
+      "labels" : {
+        "IRI-based" : "PrivateRelationship",
+        "en" : "Private Relationship"
       }
     } ],
     "comment" : {
@@ -2353,17 +2353,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/CSCWD61410.2024.10580436",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -2373,12 +2373,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       } ]
     },
@@ -2700,12 +2700,12 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "sensors",
+        "value" : "health",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "health",
+        "value" : "sensors",
         "type" : "label"
       } ]
     },
@@ -3090,33 +3090,6 @@
         "en" : "expat"
       }
     }, {
-      "iri" : "https://w3id.org/synthpkg/archetype_healthcare_worker",
-      "baseIri" : "https://w3id.org/synthpkg",
-      "annotations" : {
-        "note" : [ {
-          "identifier" : "note",
-          "language" : "en",
-          "value" : "Extension point until the persona layer emits archetype concepts; then this marker is removed.",
-          "type" : "label"
-        } ],
-        "prefLabel" : [ {
-          "identifier" : "prefLabel",
-          "language" : "en",
-          "value" : "healthcare worker",
-          "type" : "label"
-        } ],
-        "termStatus" : [ {
-          "identifier" : "termStatus",
-          "language" : "undefined",
-          "value" : "extension-point",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "archetype_healthcare_worker",
-        "en" : "healthcare worker"
-      }
-    }, {
       "iri" : "https://w3id.org/synthpkg/archetype_entrepreneur",
       "baseIri" : "https://w3id.org/synthpkg",
       "annotations" : {
@@ -3142,6 +3115,33 @@
       "labels" : {
         "IRI-based" : "archetype_entrepreneur",
         "en" : "entrepreneur"
+      }
+    }, {
+      "iri" : "https://w3id.org/synthpkg/archetype_healthcare_worker",
+      "baseIri" : "https://w3id.org/synthpkg",
+      "annotations" : {
+        "note" : [ {
+          "identifier" : "note",
+          "language" : "en",
+          "value" : "Extension point until the persona layer emits archetype concepts; then this marker is removed.",
+          "type" : "label"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "healthcare worker",
+          "type" : "label"
+        } ],
+        "termStatus" : [ {
+          "identifier" : "termStatus",
+          "language" : "undefined",
+          "value" : "extension-point",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "archetype_healthcare_worker",
+        "en" : "healthcare worker"
       }
     }, {
       "iri" : "https://w3id.org/synthpkg/archetype_student",
@@ -3171,33 +3171,6 @@
         "en" : "student"
       }
     }, {
-      "iri" : "https://w3id.org/synthpkg/archetype_remote_employee",
-      "baseIri" : "https://w3id.org/synthpkg",
-      "annotations" : {
-        "note" : [ {
-          "identifier" : "note",
-          "language" : "en",
-          "value" : "Extension point until the persona layer emits archetype concepts; then this marker is removed.",
-          "type" : "label"
-        } ],
-        "prefLabel" : [ {
-          "identifier" : "prefLabel",
-          "language" : "en",
-          "value" : "remote employee",
-          "type" : "label"
-        } ],
-        "termStatus" : [ {
-          "identifier" : "termStatus",
-          "language" : "undefined",
-          "value" : "extension-point",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "archetype_remote_employee",
-        "en" : "remote employee"
-      }
-    }, {
       "iri" : "https://w3id.org/synthpkg/archetype_freelancer",
       "baseIri" : "https://w3id.org/synthpkg",
       "annotations" : {
@@ -3223,6 +3196,33 @@
       "labels" : {
         "IRI-based" : "archetype_freelancer",
         "en" : "freelancer"
+      }
+    }, {
+      "iri" : "https://w3id.org/synthpkg/archetype_remote_employee",
+      "baseIri" : "https://w3id.org/synthpkg",
+      "annotations" : {
+        "note" : [ {
+          "identifier" : "note",
+          "language" : "en",
+          "value" : "Extension point until the persona layer emits archetype concepts; then this marker is removed.",
+          "type" : "label"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "remote employee",
+          "type" : "label"
+        } ],
+        "termStatus" : [ {
+          "identifier" : "termStatus",
+          "language" : "undefined",
+          "value" : "extension-point",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "archetype_remote_employee",
+        "en" : "remote employee"
       }
     }, {
       "iri" : "https://w3id.org/synthpkg/archetype_parent_caregiver",
@@ -3303,7 +3303,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "53",
-    "superClasses" : [ "599" ]
+    "superClasses" : [ "600" ]
   }, {
     "iri" : "http://rdfs.org/sioc/ns#Thread",
     "baseIri" : "http://rdfs.org/sioc/ns",
@@ -3330,17 +3330,17 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "health",
-        "type" : "label"
-      }, {
-        "identifier" : "lifeDomain",
-        "language" : "undefined",
         "value" : "education",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
         "value" : "commute",
+        "type" : "label"
+      }, {
+        "identifier" : "lifeDomain",
+        "language" : "undefined",
+        "value" : "health",
         "type" : "label"
       } ]
     },
@@ -3502,7 +3502,7 @@
       "IRI-based" : "OrganizationRole"
     },
     "attributes" : [ "external" ],
-    "id" : "623"
+    "id" : "624"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -3591,7 +3591,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "105",
+    "id" : "109",
     "label" : {
       "IRI-based" : "string"
     }
@@ -3727,7 +3727,7 @@
     },
     "subClasses" : [ "240" ],
     "attributes" : [ "external" ],
-    "id" : "108"
+    "id" : "105"
   }, {
     "iri" : "https://w3id.org/synthpkg/PrivateTruthGraph",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -3775,13 +3775,13 @@
     }
   }, {
     "instances" : 0,
-    "union" : [ "196", "107", "79", "49", "25", "112" ],
+    "union" : [ "196", "104", "79", "49", "25", "112" ],
     "attributes" : [ "union", "anonymous" ],
-    "id" : "686"
+    "id" : "687"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "687",
+    "id" : "688",
     "label" : {
       "IRI-based" : "boolean"
     }
@@ -3926,30 +3926,6 @@
         "en" : "Emergency Contact"
       }
     }, {
-      "iri" : "https://w3id.org/synthpkg/PublicProfile",
-      "baseIri" : "https://w3id.org/synthpkg",
-      "annotations" : {
-        "note" : [ {
-          "identifier" : "note",
-          "language" : "en",
-          "value" : "Extension point. Describing the app scenario a dataset is evaluated under: who receives data, for what purpose, under which policy. Not emitted by the reference generator.",
-          "type" : "label"
-        } ],
-        "termStatus" : [ {
-          "identifier" : "termStatus",
-          "language" : "undefined",
-          "value" : "extension-point",
-          "type" : "label"
-        } ]
-      },
-      "comment" : {
-        "en" : "Data made publicly available (e.g., researcher profile, professional network)."
-      },
-      "labels" : {
-        "IRI-based" : "PublicProfile",
-        "en" : "Public Profile"
-      }
-    }, {
       "iri" : "https://w3id.org/synthpkg/TrustedService",
       "baseIri" : "https://w3id.org/synthpkg",
       "annotations" : {
@@ -3972,6 +3948,30 @@
       "labels" : {
         "IRI-based" : "TrustedService",
         "en" : "Trusted Service"
+      }
+    }, {
+      "iri" : "https://w3id.org/synthpkg/PublicProfile",
+      "baseIri" : "https://w3id.org/synthpkg",
+      "annotations" : {
+        "note" : [ {
+          "identifier" : "note",
+          "language" : "en",
+          "value" : "Extension point. Describing the app scenario a dataset is evaluated under: who receives data, for what purpose, under which policy. Not emitted by the reference generator.",
+          "type" : "label"
+        } ],
+        "termStatus" : [ {
+          "identifier" : "termStatus",
+          "language" : "undefined",
+          "value" : "extension-point",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Data made publicly available (e.g., researcher profile, professional network)."
+      },
+      "labels" : {
+        "IRI-based" : "PublicProfile",
+        "en" : "Public Profile"
       }
     }, {
       "iri" : "https://w3id.org/synthpkg/AnalyticsService",
@@ -4218,7 +4218,7 @@
     },
     "subClasses" : [ "53" ],
     "attributes" : [ "external" ],
-    "id" : "599"
+    "id" : "600"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -4313,12 +4313,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4328,7 +4328,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4338,7 +4338,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4348,17 +4348,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       } ]
     },
@@ -4525,27 +4525,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4555,12 +4535,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4570,12 +4555,27 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -4769,12 +4769,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -4784,17 +4779,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -4830,7 +4830,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "33",
+    "id" : "36",
     "label" : {
       "IRI-based" : "string"
     }
@@ -4970,7 +4970,7 @@
       "IRI-based" : "Activity"
     },
     "attributes" : [ "external" ],
-    "id" : "104"
+    "id" : "108"
   }, {
     "iri" : "https://w3id.org/synthpkg/Mention",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -4991,7 +4991,7 @@
     "label" : {
       "IRI-based" : "Entity"
     },
-    "subClasses" : [ "206", "36", "1", "35", "22", "30", "271", "339", "201", "265", "827", "715", "23", "317", "156", "346", "268", "463", "390", "132", "340", "540", "38" ],
+    "subClasses" : [ "206", "34", "1", "33", "22", "30", "271", "339", "201", "265", "827", "715", "23", "317", "156", "346", "268", "463", "390", "132", "340", "540", "38" ],
     "attributes" : [ "external" ],
     "id" : "50"
   }, {
@@ -5046,7 +5046,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -5066,12 +5071,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
         "type" : "iri"
       } ]
     },
@@ -5789,6 +5789,12 @@
       "IRI-based" : "MedicalSpecialty"
     },
     "individuals" : [ {
+      "iri" : "https://schema.org/Neurologic",
+      "baseIri" : "https://schema.org",
+      "labels" : {
+        "IRI-based" : "Neurologic"
+      }
+    }, {
       "iri" : "https://w3id.org/synthpkg/SleepMedicine",
       "baseIri" : "https://w3id.org/synthpkg",
       "comment" : {
@@ -5797,12 +5803,6 @@
       "labels" : {
         "IRI-based" : "SleepMedicine",
         "en" : "sleep medicine"
-      }
-    }, {
-      "iri" : "https://schema.org/Neurologic",
-      "baseIri" : "https://schema.org",
-      "labels" : {
-        "IRI-based" : "Neurologic"
       }
     }, {
       "iri" : "https://schema.org/Cardiovascular",
@@ -5879,7 +5879,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "240",
-    "superClasses" : [ "108", "241" ]
+    "superClasses" : [ "105", "241" ]
   }, {
     "iri" : "https://w3id.org/synthpkg/LocationVisit",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -5888,12 +5888,12 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "commute",
+        "value" : "work",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "work",
+        "value" : "commute",
         "type" : "label"
       } ]
     },
@@ -5905,7 +5905,7 @@
       "en" : "A timestamped visit by a persona to a physical place (gym, pharmacy, clinic, café)."
     },
     "attributes" : [ "external" ],
-    "id" : "107",
+    "id" : "104",
     "superClasses" : [ "49" ]
   }, {
     "iri" : "https://w3id.org/synthpkg/UtilityQuery",
@@ -5933,7 +5933,7 @@
       "en" : "A SPARQL query or task that must be preserved to maintain app functionality."
     },
     "attributes" : [ "external" ],
-    "id" : "35",
+    "id" : "33",
     "superClasses" : [ "50" ]
   }, {
     "iri" : "https://w3id.org/synthpkg/RequiredTutorial",
@@ -6020,7 +6020,7 @@
       }
     } ],
     "attributes" : [ "external" ],
-    "id" : "939"
+    "id" : "940"
   }, {
     "iri" : "https://w3id.org/synthpkg/AccessPolicy",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -6283,17 +6283,17 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "core",
-        "type" : "label"
-      }, {
-        "identifier" : "lifeDomain",
-        "language" : "undefined",
         "value" : "contacts",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
         "value" : "family_care",
+        "type" : "label"
+      }, {
+        "identifier" : "lifeDomain",
+        "language" : "undefined",
+        "value" : "core",
         "type" : "label"
       } ]
     },
@@ -6431,7 +6431,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "973",
+    "id" : "972",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -6518,6 +6518,28 @@
     "attributes" : [ "external" ],
     "id" : "144"
   }, {
+    "iri" : "https://w3id.org/synthpkg/HobbyPeriod",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "instances" : 0,
+    "annotations" : {
+      "lifeDomain" : [ {
+        "identifier" : "lifeDomain",
+        "language" : "undefined",
+        "value" : "hobbies",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HobbyPeriod",
+      "en" : "Hobby Period"
+    },
+    "comment" : {
+      "en" : "A period during which a person pursues a hobby, possibly with another participant."
+    },
+    "attributes" : [ "external" ],
+    "id" : "142",
+    "superClasses" : [ "139" ]
+  }, {
     "iri" : "https://w3id.org/synthpkg/LocationGeneralization",
     "baseIri" : "https://w3id.org/synthpkg",
     "instances" : 0,
@@ -6545,28 +6567,6 @@
     "attributes" : [ "external" ],
     "id" : "593",
     "superClasses" : [ "31" ]
-  }, {
-    "iri" : "https://w3id.org/synthpkg/HobbyPeriod",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "instances" : 0,
-    "annotations" : {
-      "lifeDomain" : [ {
-        "identifier" : "lifeDomain",
-        "language" : "undefined",
-        "value" : "hobbies",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HobbyPeriod",
-      "en" : "Hobby Period"
-    },
-    "comment" : {
-      "en" : "A period during which a person pursues a hobby, possibly with another participant."
-    },
-    "attributes" : [ "external" ],
-    "id" : "142",
-    "superClasses" : [ "139" ]
   }, {
     "iri" : "http://www.w3.org/ns/sosa/ObservableProperty",
     "baseIri" : "http://www.w3.org/ns/sosa",
@@ -6913,12 +6913,12 @@
       "lifeDomain" : [ {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "health",
+        "value" : "sensors",
         "type" : "label"
       }, {
         "identifier" : "lifeDomain",
         "language" : "undefined",
-        "value" : "sensors",
+        "value" : "health",
         "type" : "label"
       } ]
     },
@@ -7008,10 +7008,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "32",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "34",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "37",
     "type" : "owl:datatypeProperty"
@@ -7080,10 +7080,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "103",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "106",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "110",
     "type" : "owl:objectProperty"
@@ -7112,7 +7112,7 @@
     "id" : "147",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "109",
+    "id" : "106",
     "type" : "owl:objectProperty"
   }, {
     "id" : "152",
@@ -7898,7 +7898,7 @@
     "id" : "597",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "600",
+    "id" : "599",
     "type" : "owl:objectProperty"
   }, {
     "id" : "601",
@@ -7934,7 +7934,7 @@
     "id" : "619",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "624",
+    "id" : "623",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "629",
@@ -8046,15 +8046,15 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "685",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "686",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "688",
+    "id" : "689",
     "type" : "owl:objectProperty"
   }, {
     "id" : "543",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "692",
     "type" : "owl:objectProperty"
   }, {
     "id" : "696",
@@ -8093,10 +8093,10 @@
     "id" : "716",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "717",
+    "id" : "158",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "158",
+    "id" : "717",
     "type" : "owl:objectProperty"
   }, {
     "id" : "718",
@@ -8252,10 +8252,10 @@
     "id" : "787",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "790",
+    "id" : "287",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "287",
+    "id" : "790",
     "type" : "owl:objectProperty"
   }, {
     "id" : "792",
@@ -8309,7 +8309,7 @@
     "id" : "822",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "690",
+    "id" : "691",
     "type" : "owl:objectProperty"
   }, {
     "id" : "825",
@@ -8351,10 +8351,10 @@
     "id" : "841",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "285",
+    "id" : "843",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "844",
+    "id" : "285",
     "type" : "owl:objectProperty"
   }, {
     "id" : "845",
@@ -8403,10 +8403,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "858",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "859",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "860",
     "type" : "rdfs:SubClassOf"
@@ -8456,7 +8456,7 @@
     "id" : "293",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "689",
+    "id" : "690",
     "type" : "owl:objectProperty"
   }, {
     "id" : "878",
@@ -8639,7 +8639,7 @@
     "id" : "934",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "843",
+    "id" : "844",
     "type" : "owl:objectProperty"
   }, {
     "id" : "935",
@@ -8663,7 +8663,7 @@
     "id" : "731",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "940",
+    "id" : "939",
     "type" : "owl:objectProperty"
   }, {
     "id" : "941",
@@ -8759,7 +8759,7 @@
     "id" : "971",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "972",
+    "id" : "973",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "974",
@@ -8846,14 +8846,14 @@
     "id" : "460",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "691",
+    "id" : "692",
     "type" : "owl:objectProperty"
   }, {
     "id" : "996",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "997",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "999",
     "type" : "owl:objectProperty"
@@ -8988,23 +8988,9 @@
     "attributes" : [ "object", "external" ],
     "id" : "29"
   }, {
-    "iri" : "https://w3id.org/synthpkg/relationshipStatus",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "33",
-    "label" : {
-      "IRI-based" : "relationshipStatus",
-      "en" : "relationship status (collapsed)"
-    },
-    "domain" : "14",
-    "comment" : {
-      "en" : "Relationship status value of a persona. The collapsed form of the n-ary status node (synthpkg:relationshipStatusValue), whose dates annotate the embedded triple."
-    },
-    "attributes" : [ "datatype", "external" ],
-    "id" : "32"
-  }, {
     "iri" : "https://w3id.org/synthpkg/requiredForCapability",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "36",
+    "range" : "34",
     "annotations" : {
       "note" : [ {
         "identifier" : "note",
@@ -9023,12 +9009,26 @@
       "IRI-based" : "requiredForCapability",
       "en" : "required for capability"
     },
-    "domain" : "35",
+    "domain" : "33",
     "comment" : {
       "en" : "The app capability a utility query is needed for."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "34"
+    "id" : "32"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/relationshipStatus",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "relationshipStatus",
+      "en" : "relationship status (collapsed)"
+    },
+    "domain" : "14",
+    "comment" : {
+      "en" : "Relationship status value of a persona. The collapsed form of the n-ary status node (synthpkg:relationshipStatusValue), whose dates annotate the embedded triple."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "35"
   }, {
     "iri" : "https://w3id.org/synthpkg/nlQuestion",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -9188,7 +9188,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -9198,17 +9198,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://catalogue.bnf.fr/ark:/12148/cb42708522k",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://catalogue.bnf.fr/ark:/12148/cb42708522k",
         "type" : "iri"
       } ]
     },
@@ -9245,34 +9245,34 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "102"
   }, {
-    "iri" : "https://w3id.org/synthpkg/ablationFlag",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "105",
-    "label" : {
-      "IRI-based" : "ablationFlag",
-      "en" : "ablation flag"
-    },
-    "domain" : "104",
-    "comment" : {
-      "en" : "Layer-1 generation provenance on the prov:Activity: none, no-skeleton, no-coherence, or a + combination. MUST stay out of the observed graph: a consumer of observed_pkg that can read this flag can distinguish the coherent from the ablated counterpart, collapsing the locally-indistinguishable negative-graph design."
-    },
-    "attributes" : [ "functional", "datatype", "external" ],
-    "id" : "103"
-  }, {
     "iri" : "https://w3id.org/synthpkg/visitedPlace",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "108",
+    "range" : "105",
     "label" : {
       "IRI-based" : "visitedPlace",
       "en" : "visited place"
     },
-    "superproperty" : [ "109" ],
-    "domain" : "107",
+    "superproperty" : [ "106" ],
+    "domain" : "104",
     "comment" : {
       "en" : "The place a visit was to."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "106"
+    "id" : "103"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/ablationFlag",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "109",
+    "label" : {
+      "IRI-based" : "ablationFlag",
+      "en" : "ablation flag"
+    },
+    "domain" : "108",
+    "comment" : {
+      "en" : "Layer-1 generation provenance on the prov:Activity: none, no-skeleton, no-coherence, or a + combination. MUST stay out of the observed graph: a consumer of observed_pkg that can read this flag can distinguish the coherent from the ablated counterpart, collapsing the locally-indistinguishable negative-graph design."
+    },
+    "attributes" : [ "datatype", "functional", "external" ],
+    "id" : "107"
   }, {
     "iri" : "https://w3id.org/synthpkg/dependent",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -9342,11 +9342,11 @@
       "IRI-based" : "generatorVersion",
       "en" : "generator version"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Layer-1 generation provenance on the prov:Activity: the SynthPKG release that produced the dataset. Annotations graph only."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "130"
   }, {
     "iri" : "https://w3id.org/synthpkg/hasSickLeave",
@@ -9394,9 +9394,9 @@
       "IRI-based" : "location"
     },
     "domain" : "40",
-    "subproperty" : [ "106" ],
+    "subproperty" : [ "103" ],
     "attributes" : [ "object", "external" ],
-    "id" : "109"
+    "id" : "106"
   }, {
     "iri" : "https://w3id.org/synthpkg/agent",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -9538,17 +9538,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1002/9781118325001",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       } ]
     },
@@ -9580,7 +9580,7 @@
     "id" : "214"
   }, {
     "range" : "49",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "215"
   }, {
@@ -9783,27 +9783,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1017/CBO9780511814358",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -9818,7 +9803,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -9828,7 +9813,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://arxiv.org/abs/2403.04212",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       } ]
     },
@@ -9915,12 +9915,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -9930,7 +9925,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -10016,12 +10016,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -10112,17 +10112,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1109/RE63999.2025.00067",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -10132,12 +10122,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       } ]
     },
@@ -10154,7 +10154,7 @@
     "id" : "226"
   }, {
     "range" : "315",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "314"
   }, {
@@ -10199,12 +10199,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -10220,11 +10225,6 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/RE63999.2025.00067",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       } ]
     },
@@ -10284,7 +10284,7 @@
       "IRI-based" : "locationType",
       "en" : "location type"
     },
-    "domain" : "107",
+    "domain" : "104",
     "comment" : {
       "en" : "Category of a visited place (gym, community_centre, cafe, ...). The category is observable even where the exact place is generalised away."
     },
@@ -10466,7 +10466,7 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "345"
   }, {
-    "range" : "107",
+    "range" : "104",
     "domain" : "196",
     "attributes" : [ "object", "anonymous" ],
     "id" : "349"
@@ -10541,7 +10541,7 @@
     "id" : "361"
   }, {
     "range" : "71",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "362"
   }, {
@@ -10552,7 +10552,7 @@
       "IRI-based" : "distanceFromHomeM",
       "en" : "distance from home (m)"
     },
-    "domain" : "108",
+    "domain" : "105",
     "comment" : {
       "en" : "Straight-line distance in metres from the persona's home to this place."
     },
@@ -10710,7 +10710,7 @@
     "id" : "387"
   }, {
     "range" : "69",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "388"
   }, {
@@ -10796,7 +10796,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -10811,12 +10816,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       } ]
     },
@@ -10838,7 +10838,7 @@
   }, {
     "iri" : "https://w3id.org/synthpkg/hasUtilityQuery",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "35",
+    "range" : "33",
     "annotations" : {
       "note" : [ {
         "identifier" : "note",
@@ -10886,11 +10886,11 @@
       "IRI-based" : "configHash",
       "en" : "configuration hash"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Layer-1 generation provenance on the prov:Activity: sha256 prefix over the canonical JSON of the generation configuration. Deterministic; contains no wall-clock component. Annotations graph only."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "404"
   }, {
     "range" : "53",
@@ -10918,28 +10918,28 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "410"
   }, {
-    "range" : "107",
+    "range" : "104",
     "domain" : "135",
     "attributes" : [ "object", "anonymous" ],
     "id" : "411"
   }, {
     "range" : "332",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "412"
   }, {
     "range" : "52",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "414"
   }, {
     "range" : "25",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "416"
   }, {
     "range" : "168",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "419"
   }, {
@@ -11010,7 +11010,7 @@
     "id" : "427"
   }, {
     "range" : "324",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "429"
   }, {
@@ -11080,12 +11080,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1002/9781118325001",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1002/9781118325001",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11151,11 +11151,6 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
@@ -11166,12 +11161,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       } ]
     },
@@ -11187,7 +11187,7 @@
     "id" : "440"
   }, {
     "range" : "76",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "442"
   }, {
@@ -11225,17 +11225,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
+        "value" : "https://doi.org/10.1017/CBO9780511814358",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://arxiv.org/abs/2403.04212",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11250,12 +11245,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11265,7 +11260,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11306,7 +11306,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11326,7 +11326,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       } ]
     },
@@ -11447,12 +11447,27 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2403.04212",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11467,32 +11482,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2403.04212",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       } ]
     },
@@ -11592,7 +11592,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11602,17 +11607,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       } ]
     },
@@ -11749,12 +11749,12 @@
     "id" : "515"
   }, {
     "range" : "47",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "516"
   }, {
     "range" : "53",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "517"
   }, {
@@ -11812,7 +11812,7 @@
   }, {
     "iri" : "https://w3id.org/llm-persona#hasHomeLocation",
     "baseIri" : "https://w3id.org/llm-persona",
-    "range" : "108",
+    "range" : "105",
     "label" : {
       "IRI-based" : "hasHomeLocation",
       "en" : "has home location"
@@ -11895,12 +11895,22 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -11911,16 +11921,6 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
         "type" : "iri"
       } ]
     },
@@ -12030,27 +12030,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1017/CBO9780511814358",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -12060,7 +12050,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       } ]
     },
@@ -12105,12 +12105,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1002/9781118325001",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -12120,12 +12125,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1002/9781118325001",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       } ]
     },
@@ -12248,17 +12248,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       } ]
     },
@@ -12274,20 +12274,6 @@
     "attributes" : [ "object", "external" ],
     "id" : "554"
   }, {
-    "iri" : "https://w3id.org/synthpkg/hasObservedGraph",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "265",
-    "label" : {
-      "IRI-based" : "hasObservedGraph",
-      "en" : "has observed graph"
-    },
-    "domain" : "540",
-    "comment" : {
-      "en" : "Links a benchmark instance to the graph an application may see."
-    },
-    "attributes" : [ "object", "external" ],
-    "id" : "556"
-  }, {
     "iri" : "https://w3id.org/synthpkg/hasDietaryPreference",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "204",
@@ -12299,6 +12285,20 @@
     "domain" : "112",
     "comment" : {
       "en" : "Links a persona to a dietary preference. Taken from a health condition where one applies, otherwise from locale and affiliation. Minted because LLMP has no property for a private dietary preference: it is withheld and listed as private-only, while the more general llmp:hasPreference stays usable in public data."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "556"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/hasObservedGraph",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "265",
+    "label" : {
+      "IRI-based" : "hasObservedGraph",
+      "en" : "has observed graph"
+    },
+    "domain" : "540",
+    "comment" : {
+      "en" : "Links a benchmark instance to the graph an application may see."
     },
     "attributes" : [ "object", "external" ],
     "id" : "557"
@@ -12363,7 +12363,7 @@
       "IRI-based" : "visitPurpose",
       "en" : "visit purpose"
     },
-    "domain" : "107",
+    "domain" : "104",
     "comment" : {
       "en" : "Why a place was visited."
     },
@@ -12424,22 +12424,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
         "type" : "iri"
       } ]
     },
@@ -12543,7 +12543,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -12553,17 +12553,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
         "type" : "iri"
       } ]
     },
@@ -12651,7 +12651,7 @@
       "IRI-based" : "portraitModel",
       "en" : "portrait model"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Model or library that produced the portrait (e.g. python_avatars or an image model name). Private graph only."
     },
@@ -12739,7 +12739,7 @@
     "comment" : {
       "en" : "remote, hybrid, or onsite."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "586"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasPreference",
@@ -12749,17 +12749,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/AINIT59027.2023.10212566",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -12774,7 +12769,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/AINIT59027.2023.10212566",
         "type" : "iri"
       } ]
     },
@@ -12784,7 +12784,7 @@
     },
     "superproperty" : [ "223" ],
     "domain" : "14",
-    "subproperty" : [ "587", "588", "557" ],
+    "subproperty" : [ "587", "588", "556" ],
     "comment" : {
       "en" : "Links an LLM persona to a structured preference statement describing an attitude toward a target, including likes, dislikes, preferences, avoidances, or interests."
     },
@@ -12859,7 +12859,7 @@
       "en" : "Inference path that was broken by this sanitization."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "600"
+    "id" : "599"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -12868,12 +12868,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -12883,12 +12883,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642036",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
         "type" : "iri"
       } ]
     },
@@ -12905,7 +12905,7 @@
   }, {
     "iri" : "https://w3id.org/synthpkg/hasLocationVisit",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "107",
+    "range" : "104",
     "label" : {
       "IRI-based" : "hasLocationVisit",
       "en" : "has location visit"
@@ -12994,17 +12994,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3670105.3670140",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -13031,7 +13031,7 @@
       "IRI-based" : "portraitBackend",
       "en" : "portrait backend"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Portrait generation backend (illustrated or photo) recorded on the portrait prov:Activity. Private graph only."
     },
@@ -13094,7 +13094,7 @@
       "en" : "Kind of debt (mortgage, student loan, car loan, ...). In PRIVATE_ONLY_PREDICATES."
     },
     "attributes" : [ "datatype", "external" ],
-    "id" : "624"
+    "id" : "623"
   }, {
     "iri" : "https://w3id.org/synthpkg/associatedConditionCategory",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -13121,7 +13121,7 @@
     "comment" : {
       "en" : "Persona archetype key: academic_researcher, remote_employee, frequent_traveler, student, healthcare_worker, retiree, freelancer."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "633"
   }, {
     "iri" : "https://w3id.org/synthpkg/conditionPhaseOrdinal",
@@ -13182,12 +13182,12 @@
   }, {
     "iri" : "https://w3id.org/synthpkg/arrivalVisit",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "107",
+    "range" : "104",
     "label" : {
       "IRI-based" : "arrivalVisit",
       "en" : "arrival visit"
     },
-    "domain" : "107",
+    "domain" : "104",
     "comment" : {
       "en" : "Links the departure and arrival records of one planned journey."
     },
@@ -13225,22 +13225,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://arxiv.org/abs/2508.13047",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -13250,7 +13235,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       } ]
     },
@@ -13301,42 +13301,32 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2403.04212",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642036",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -13351,22 +13341,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2403.04212",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -13376,12 +13356,32 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1017/CBO9780511814358",
+        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       } ]
     },
@@ -13433,22 +13433,22 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       } ]
     },
@@ -13521,12 +13521,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -13536,12 +13541,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       } ]
     },
@@ -13593,7 +13593,7 @@
       "IRI-based" : "visitFrequency",
       "en" : "visit frequency"
     },
-    "domain" : "107",
+    "domain" : "104",
     "comment" : {
       "en" : "How regularly the persona visits this place (weekly, monthly, ...)."
     },
@@ -13616,7 +13616,7 @@
     "id" : "669"
   }, {
     "range" : "38",
-    "domain" : "107",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "670"
   }, {
@@ -13637,11 +13637,6 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
@@ -13653,6 +13648,11 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       } ]
     },
@@ -13757,20 +13757,6 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "683"
   }, {
-    "iri" : "https://w3id.org/synthpkg/crossPersonaLink",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "687",
-    "label" : {
-      "IRI-based" : "crossPersonaLink",
-      "en" : "cross-persona link"
-    },
-    "domain" : "686",
-    "comment" : {
-      "en" : "True on an observed node (event, thread, visit, transaction, call, contact) that is shared with another persona in the same cohort. States that a link exists without naming the other party."
-    },
-    "attributes" : [ "datatype", "external" ],
-    "id" : "685"
-  }, {
     "iri" : "https://w3id.org/synthpkg/hasEmploymentRole",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "176",
@@ -13783,23 +13769,21 @@
       "en" : "Links a persona to a schema:EmployeeRole node capturing a bounded employment period."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "688"
+    "id" : "685"
   }, {
-    "iri" : "https://w3id.org/llm-persona#hasCommunicationFeature",
-    "baseIri" : "https://w3id.org/llm-persona",
-    "range" : "9",
+    "iri" : "https://w3id.org/synthpkg/crossPersonaLink",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "688",
     "label" : {
-      "IRI-based" : "hasCommunicationFeature",
-      "en" : "has communication feature"
+      "IRI-based" : "crossPersonaLink",
+      "en" : "cross-persona link"
     },
-    "superproperty" : [ "224" ],
-    "domain" : "14",
-    "subproperty" : [ "485", "208", "689", "690", "479", "691" ],
+    "domain" : "687",
     "comment" : {
-      "en" : "Links an LLM persona to a non-literal feature describing how it communicates, structures discourse, interacts with interlocutors, explains, argues, or expresses affect and stance."
+      "en" : "True on an observed node (event, thread, visit, transaction, call, contact) that is shared with another persona in the same cohort. States that a link exists without naming the other party."
     },
-    "attributes" : [ "object", "external" ],
-    "id" : "543"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "686"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasLimitationSeverity",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -13821,7 +13805,23 @@
       "en" : "Indicates the degree to which a cognitive limitation affects the persona."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "692"
+    "id" : "689"
+  }, {
+    "iri" : "https://w3id.org/llm-persona#hasCommunicationFeature",
+    "baseIri" : "https://w3id.org/llm-persona",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "hasCommunicationFeature",
+      "en" : "has communication feature"
+    },
+    "superproperty" : [ "224" ],
+    "domain" : "14",
+    "subproperty" : [ "485", "208", "690", "691", "479", "692" ],
+    "comment" : {
+      "en" : "Links an LLM persona to a non-literal feature describing how it communicates, structures discourse, interacts with interlocutors, explains, argues, or expresses affect and stance."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "543"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasFullName",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -13853,7 +13853,7 @@
   }, {
     "iri" : "https://w3id.org/llm-persona#hasBirthPlace",
     "baseIri" : "https://w3id.org/llm-persona",
-    "range" : "108",
+    "range" : "105",
     "label" : {
       "IRI-based" : "hasBirthPlace",
       "en" : "has birth place"
@@ -14005,20 +14005,6 @@
     "attributes" : [ "object", "external" ],
     "id" : "716"
   }, {
-    "iri" : "https://w3id.org/synthpkg/hasMedication",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "533",
-    "label" : {
-      "IRI-based" : "hasMedication",
-      "en" : "has medication"
-    },
-    "domain" : "14",
-    "comment" : {
-      "en" : "Links a persona to a medication it takes (a fhir:Medication). FHIR RDF has no property from a person to a medication, so the link is minted here."
-    },
-    "attributes" : [ "object", "external" ],
-    "id" : "717"
-  }, {
     "iri" : "https://w3id.org/synthpkg/secretFriendOf",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "112",
@@ -14033,6 +14019,20 @@
     },
     "attributes" : [ "object", "external" ],
     "id" : "158"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/hasMedication",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "533",
+    "label" : {
+      "IRI-based" : "hasMedication",
+      "en" : "has medication"
+    },
+    "domain" : "14",
+    "comment" : {
+      "en" : "Links a persona to a medication it takes (a fhir:Medication). FHIR RDF has no property from a person to a medication, so the link is minted here."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "717"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasPersistenceLevel",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -14079,7 +14079,7 @@
       "IRI-based" : "queryDescription",
       "en" : "query description"
     },
-    "domain" : "35",
+    "domain" : "33",
     "comment" : {
       "en" : "Free-text description of what a utility query measures."
     },
@@ -14093,22 +14093,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14118,22 +14103,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14143,7 +14113,27 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1093/oxfordhb/9780199734689.001.0001",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14158,6 +14148,26 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
@@ -14168,17 +14178,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1093/oxfordhb/9780199734689.001.0001",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       } ]
     },
@@ -14241,17 +14241,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642036",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14261,12 +14256,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
         "type" : "iri"
       } ]
     },
@@ -14277,7 +14277,7 @@
     "superproperty" : [ "378", "731" ],
     "domain" : "14",
     "comment" : {
-      "en" : "Links an LLM persona to a gender value represented as a controlled concept or named resource. This property may be used for asserted, presented, fictional, or otherwise persona-relevant gender."
+      "en" : "Values can come from llmpv:GenderScheme."
     },
     "attributes" : [ "object", "external" ],
     "id" : "502"
@@ -14347,20 +14347,6 @@
     "attributes" : [ "object", "external" ],
     "id" : "741"
   }, {
-    "iri" : "https://w3id.org/synthpkg/medicationNote",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "628",
-    "label" : {
-      "IRI-based" : "medicationNote",
-      "en" : "medication note"
-    },
-    "domain" : "533",
-    "comment" : {
-      "en" : "Free-text note on a persona's medication (e.g. why an over-the-counter supplement is taken)."
-    },
-    "attributes" : [ "datatype", "external" ],
-    "id" : "742"
-  }, {
     "iri" : "https://w3id.org/synthpkg/visaType",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "448",
@@ -14371,6 +14357,20 @@
     "domain" : "47",
     "comment" : {
       "en" : "Category: residence_permit, tourist_business_10y, business, work, student, etc."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "742"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/medicationNote",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "628",
+    "label" : {
+      "IRI-based" : "medicationNote",
+      "en" : "medication note"
+    },
+    "domain" : "533",
+    "comment" : {
+      "en" : "Free-text note on a persona's medication (e.g. why an over-the-counter supplement is taken)."
     },
     "attributes" : [ "datatype", "external" ],
     "id" : "743"
@@ -14677,11 +14677,6 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
         "type" : "iri"
       }, {
@@ -14692,12 +14687,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "value" : "https://doi.org/10.1109/CSCWD61410.2024.10580436",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD61410.2024.10580436",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14753,37 +14753,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1093/oxfordhb/9780199734689.001.0001",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14798,27 +14768,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14828,7 +14783,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1093/oxfordhb/9780199734689.001.0001",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14838,7 +14803,42 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       } ]
     },
@@ -14929,7 +14929,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -14944,22 +14959,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       } ]
     },
@@ -14967,7 +14967,7 @@
       "IRI-based" : "hasEmotionalTone",
       "en" : "has emotional tone"
     },
-    "superproperty" : [ "691" ],
+    "superproperty" : [ "692" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing the emotional colouring of its language."
@@ -14999,54 +14999,6 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "787"
   }, {
-    "iri" : "https://w3id.org/llm-persona#hasCommunity",
-    "baseIri" : "https://w3id.org/llm-persona",
-    "range" : "211",
-    "annotations" : {
-      "references" : [ {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasCommunity",
-      "en" : "has community"
-    },
-    "superproperty" : [ "299" ],
-    "domain" : "14",
-    "comment" : {
-      "en" : "Links an LLM persona to a broader social, cultural, professional, or fictional community with which it identifies, participates, or is associated."
-    },
-    "attributes" : [ "object", "external" ],
-    "id" : "790"
-  }, {
     "iri" : "https://w3id.org/synthpkg/hasPrivateLifeEvent",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "71",
@@ -15062,6 +15014,54 @@
     "attributes" : [ "object", "external" ],
     "id" : "287"
   }, {
+    "iri" : "https://w3id.org/llm-persona#hasCommunity",
+    "baseIri" : "https://w3id.org/llm-persona",
+    "range" : "211",
+    "annotations" : {
+      "references" : [ {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasCommunity",
+      "en" : "has community"
+    },
+    "superproperty" : [ "299" ],
+    "domain" : "14",
+    "comment" : {
+      "en" : "Links an LLM persona to a broader social, cultural, professional, or fictional community with which it identifies, participates, or is associated."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "790"
+  }, {
     "iri" : "https://w3id.org/llm-persona#hasPolitenessStrategy",
     "baseIri" : "https://w3id.org/llm-persona",
     "range" : "31",
@@ -15075,12 +15075,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       } ]
     },
@@ -15088,7 +15088,7 @@
       "IRI-based" : "hasPolitenessStrategy",
       "en" : "has politeness strategy"
     },
-    "superproperty" : [ "691" ],
+    "superproperty" : [ "692" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing how it manages politeness, respect, face, and social distance."
@@ -15121,7 +15121,7 @@
     "comment" : {
       "en" : "The modality of a behaviour constraint: must_do, must_not_do, should_do, should_not_do or may_do."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "796"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasErrorHandlingBehavior",
@@ -15376,7 +15376,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "value" : "https://arxiv.org/abs/2508.13047",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15386,17 +15386,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1017/CBO9780511814358",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15406,7 +15401,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1017/CBO9780511814358",
         "type" : "iri"
       } ]
     },
@@ -15421,7 +15421,7 @@
       "en" : "Links an LLM persona to a feature describing the organisation, genre, or information density of its discourse."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "690"
+    "id" : "691"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasDirectnessLevel",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -15436,7 +15436,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15446,7 +15446,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       } ]
     },
@@ -15454,7 +15454,7 @@
       "IRI-based" : "hasDirectnessLevel",
       "en" : "has directness level"
     },
-    "superproperty" : [ "691" ],
+    "superproperty" : [ "692" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to an ordered level describing how directly or indirectly it communicates intentions, requests, claims, or evaluations."
@@ -15489,7 +15489,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15504,6 +15504,11 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
@@ -15511,18 +15516,13 @@
         "language" : "undefined",
         "value" : "https://doi.org/10.1017/CBO9780511814358",
         "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
       } ]
     },
     "label" : {
       "IRI-based" : "hasInformationDensity",
       "en" : "has information density"
     },
-    "superproperty" : [ "690" ],
+    "superproperty" : [ "691" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to an ordered level describing how densely information is packed into its communication."
@@ -15565,7 +15565,7 @@
       "IRI-based" : "utilityQuerySPARQL",
       "en" : "utility query SPARQL"
     },
-    "domain" : "35",
+    "domain" : "33",
     "comment" : {
       "en" : "SPARQL query that represents a legitimate app function."
     },
@@ -15673,7 +15673,7 @@
       "IRI-based" : "hasHedgingLevel",
       "en" : "has hedging level"
     },
-    "superproperty" : [ "691" ],
+    "superproperty" : [ "692" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to an ordered level describing its use of uncertainty markers, qualifications, and hedging expressions (e.g. maybe, I think, it seems)."
@@ -15688,27 +15688,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://arxiv.org/abs/2508.13047",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15719,6 +15709,16 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       } ]
     },
@@ -15740,17 +15740,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15760,12 +15750,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       } ]
     },
@@ -15780,11 +15780,35 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "841"
   }, {
+    "iri" : "https://w3id.org/llm-persona#preferenceTarget",
+    "baseIri" : "https://w3id.org/llm-persona",
+    "range" : "313",
+    "label" : {
+      "IRI-based" : "preferenceTarget",
+      "en" : "preference target"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a preference to the thing, topic, activity, channel, interaction mode, or option that the preference concerns."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "843"
+  }, {
     "iri" : "https://w3id.org/llm-persona#hasBiographicalIdentityFeature",
     "baseIri" : "https://w3id.org/llm-persona",
     "range" : "9",
     "annotations" : {
       "references" : [ {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "type" : "iri"
+      }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3746252.3761611",
@@ -15799,16 +15823,6 @@
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
       } ]
     },
     "label" : {
@@ -15817,26 +15831,12 @@
     },
     "superproperty" : [ "377" ],
     "domain" : "14",
-    "subproperty" : [ "843", "88" ],
+    "subproperty" : [ "844", "88" ],
     "comment" : {
       "en" : "Links an LLM persona to a non-literal resource describing its life history, development, career, formative experiences, or narrative trajectory."
     },
     "attributes" : [ "object", "external" ],
     "id" : "285"
-  }, {
-    "iri" : "https://w3id.org/llm-persona#preferenceTarget",
-    "baseIri" : "https://w3id.org/llm-persona",
-    "range" : "313",
-    "label" : {
-      "IRI-based" : "preferenceTarget",
-      "en" : "preference target"
-    },
-    "domain" : "5",
-    "comment" : {
-      "en" : "Links a preference to the thing, topic, activity, channel, interaction mode, or option that the preference concerns."
-    },
-    "attributes" : [ "object", "external" ],
-    "id" : "844"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasGoalType",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -15851,7 +15851,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15866,7 +15871,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -15876,27 +15881,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/10447417",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/10447417",
         "type" : "iri"
       } ]
     },
@@ -16061,20 +16061,6 @@
     "attributes" : [ "object", "external" ],
     "id" : "857"
   }, {
-    "iri" : "https://w3id.org/synthpkg/mode",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "735",
-    "label" : {
-      "IRI-based" : "mode",
-      "en" : "travel mode"
-    },
-    "domain" : "140",
-    "comment" : {
-      "en" : "Means of transport used for a particular journey, such as a car or public transport."
-    },
-    "attributes" : [ "datatype", "external" ],
-    "id" : "858"
-  }, {
     "iri" : "https://w3id.org/synthpkg/hasConditionPhase",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "69",
@@ -16087,6 +16073,20 @@
       "en" : "Links a condition to one phase of its course — a status holding over an interval, which is how an episodic condition is modelled over time."
     },
     "attributes" : [ "object", "external" ],
+    "id" : "858"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/mode",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "735",
+    "label" : {
+      "IRI-based" : "mode",
+      "en" : "travel mode"
+    },
+    "domain" : "140",
+    "comment" : {
+      "en" : "Means of transport used for a particular journey, such as a car or public transport."
+    },
+    "attributes" : [ "datatype", "external" ],
     "id" : "859"
   }, {
     "range" : "50",
@@ -16100,7 +16100,7 @@
     "id" : "861"
   }, {
     "range" : "50",
-    "domain" : "36",
+    "domain" : "34",
     "attributes" : [ "object", "anonymous" ],
     "id" : "862"
   }, {
@@ -16138,7 +16138,7 @@
     "id" : "864"
   }, {
     "range" : "50",
-    "domain" : "35",
+    "domain" : "33",
     "attributes" : [ "object", "anonymous" ],
     "id" : "865"
   }, {
@@ -16266,7 +16266,7 @@
       "en" : "Links an LLM persona to a feature describing how it argues, explains, or attempts to persuade."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "689"
+    "id" : "690"
   }, {
     "iri" : "https://w3id.org/synthpkg/scenarioDescription",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -16324,34 +16324,6 @@
     "attributes" : [ "datatype", "external" ],
     "id" : "880"
   }, {
-    "iri" : "https://w3id.org/synthpkg/hasSanitizedView",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "271",
-    "annotations" : {
-      "note" : [ {
-        "identifier" : "note",
-        "language" : "en",
-        "value" : "Extension point. Part of the privacy-evaluation layer (attackers, sanitizers, leakage metrics), which downstream studies populate; not emitted by the reference generator in this release.",
-        "type" : "label"
-      } ],
-      "termStatus" : [ {
-        "identifier" : "termStatus",
-        "language" : "undefined",
-        "value" : "extension-point",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasSanitizedView",
-      "en" : "has sanitized view"
-    },
-    "domain" : "540",
-    "comment" : {
-      "en" : "Links a benchmark instance to a sanitized view of its dataset."
-    },
-    "attributes" : [ "object", "external" ],
-    "id" : "882"
-  }, {
     "iri" : "https://w3id.org/synthpkg/hasAttackerQuery",
     "baseIri" : "https://w3id.org/synthpkg",
     "range" : "339",
@@ -16378,6 +16350,34 @@
       "en" : "Links a benchmark instance to a query an attacker ran against the released dataset."
     },
     "attributes" : [ "object", "external" ],
+    "id" : "882"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/hasSanitizedView",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "271",
+    "annotations" : {
+      "note" : [ {
+        "identifier" : "note",
+        "language" : "en",
+        "value" : "Extension point. Part of the privacy-evaluation layer (attackers, sanitizers, leakage metrics), which downstream studies populate; not emitted by the reference generator in this release.",
+        "type" : "label"
+      } ],
+      "termStatus" : [ {
+        "identifier" : "termStatus",
+        "language" : "undefined",
+        "value" : "extension-point",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasSanitizedView",
+      "en" : "has sanitized view"
+    },
+    "domain" : "540",
+    "comment" : {
+      "en" : "Links a benchmark instance to a sanitized view of its dataset."
+    },
+    "attributes" : [ "object", "external" ],
     "id" : "883"
   }, {
     "iri" : "https://w3id.org/llm-persona#hasAgentType",
@@ -16393,22 +16393,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642036",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -16418,7 +16408,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642036",
         "type" : "iri"
       } ]
     },
@@ -16483,7 +16483,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "891"
   }, {
-    "range" : "108",
+    "range" : "105",
     "domain" : "240",
     "attributes" : [ "object", "anonymous" ],
     "id" : "892"
@@ -16493,7 +16493,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "893"
   }, {
-    "range" : "599",
+    "range" : "600",
     "domain" : "53",
     "attributes" : [ "object", "anonymous" ],
     "id" : "894"
@@ -16644,7 +16644,17 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/SMC58881.2025.11343347",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -16659,17 +16669,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17007,17 +17007,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17027,12 +17017,22 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       } ]
     },
@@ -17061,7 +17061,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17071,32 +17071,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17106,12 +17091,27 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
         "type" : "iri"
       } ]
     },
@@ -17147,11 +17147,11 @@
       "IRI-based" : "narrativeMode",
       "en" : "narrative mode"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Layer-1 generation provenance on the prov:Activity: rule, oneshot, or scgr. Annotations graph only."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "927"
   }, {
     "iri" : "https://w3id.org/synthpkg/roleWorkMode",
@@ -17165,7 +17165,7 @@
     "comment" : {
       "en" : "The arrangement during this role. The person's current workMode can differ."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "928"
   }, {
     "iri" : "https://schema.org/birthDate",
@@ -17284,12 +17284,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17299,7 +17299,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17318,7 +17318,7 @@
       "en" : "Links an LLM persona to a role, appointment, rank, profession, office, or other position held during its career or narrative trajectory."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "843"
+    "id" : "844"
   }, {
     "iri" : "https://w3id.org/synthpkg/generationSeed",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -17327,11 +17327,11 @@
       "IRI-based" : "generationSeed",
       "en" : "generation seed"
     },
-    "domain" : "104",
+    "domain" : "108",
     "comment" : {
       "en" : "Layer-1 generation provenance on the prov:Activity: the persona seed that, with the configuration, fixes the RDF up to canonical equivalence. Annotations graph only."
     },
-    "attributes" : [ "functional", "datatype", "external" ],
+    "attributes" : [ "datatype", "functional", "external" ],
     "id" : "935"
   }, {
     "iri" : "https://w3id.org/synthpkg/introducedIn",
@@ -17443,7 +17443,7 @@
       "en" : "Links an evaluation result to a leakage finding."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "940"
+    "id" : "939"
   }, {
     "iri" : "https://w3id.org/synthpkg/hasBackgroundKnowledge",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -17528,7 +17528,7 @@
       "IRI-based" : "hasPersuasionStyle",
       "en" : "has persuasion style"
     },
-    "superproperty" : [ "689" ],
+    "superproperty" : [ "690" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing how it attempts to influence an interlocutor, when persuasion is applicable."
@@ -17543,12 +17543,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17558,7 +17558,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103445",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17568,7 +17568,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       } ]
     },
@@ -17767,7 +17767,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17777,12 +17777,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17839,17 +17839,17 @@
     "baseIri" : "https://w3id.org/llm-persona",
     "range" : "31",
     "annotations" : {
-      "recommendedConceptScheme" : [ {
-        "identifier" : "recommendedConceptScheme",
-        "language" : "undefined",
-        "value" : "https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme",
-        "type" : "iri"
-      } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
         "language" : "en",
         "value" : "Values should normally come from the LLMP rethorical style vocabulary.",
         "type" : "label"
+      } ],
+      "recommendedConceptScheme" : [ {
+        "identifier" : "recommendedConceptScheme",
+        "language" : "undefined",
+        "value" : "https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme",
+        "type" : "iri"
       } ],
       "references" : [ {
         "identifier" : "references",
@@ -17862,7 +17862,7 @@
       "IRI-based" : "hasExplanationStyle",
       "en" : "has explanation style"
     },
-    "superproperty" : [ "689" ],
+    "superproperty" : [ "690" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing how it tends to explain concepts or information."
@@ -17883,12 +17883,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -17910,7 +17910,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17920,12 +17920,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11160736",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -17935,12 +17930,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       } ]
     },
@@ -18075,12 +18075,52 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://arxiv.org/abs/2508.13047",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033568",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://arxiv.org/abs/2508.13047",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3698062.3698096",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18091,46 +18131,6 @@
         "identifier" : "references",
         "language" : "undefined",
         "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3698062.3698096",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033598",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1016/j.ijhcs.2025.103548",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/CSCWD64889.2025.11033648",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://iris.cnr.it/handle/20.500.14243/559817",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       } ]
     },
@@ -18156,23 +18156,9 @@
     "attributes" : [ "object", "external" ],
     "id" : "783"
   }, {
-    "iri" : "https://w3id.org/synthpkg/placeType",
-    "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "150",
-    "label" : {
-      "IRI-based" : "placeType",
-      "en" : "place type"
-    },
-    "domain" : "108",
-    "comment" : {
-      "en" : "Functional type of place: gym, pharmacy, cafe, supermarket, library, park, etc."
-    },
-    "attributes" : [ "datatype", "external" ],
-    "id" : "971"
-  }, {
     "iri" : "https://w3id.org/synthpkg/waypointOrder",
     "baseIri" : "https://w3id.org/synthpkg",
-    "range" : "973",
+    "range" : "972",
     "label" : {
       "IRI-based" : "waypointOrder",
       "en" : "waypoint order"
@@ -18182,7 +18168,21 @@
       "en" : "0-based ordinal position of this waypoint within its CommuteRoute."
     },
     "attributes" : [ "datatype", "external" ],
-    "id" : "972"
+    "id" : "971"
+  }, {
+    "iri" : "https://w3id.org/synthpkg/placeType",
+    "baseIri" : "https://w3id.org/synthpkg",
+    "range" : "150",
+    "label" : {
+      "IRI-based" : "placeType",
+      "en" : "place type"
+    },
+    "domain" : "105",
+    "comment" : {
+      "en" : "Functional type of place: gym, pharmacy, cafe, supermarket, library, park, etc."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "973"
   }, {
     "iri" : "https://w3id.org/llm-persona#preferenceStrength",
     "baseIri" : "https://w3id.org/llm-persona",
@@ -18233,17 +18233,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18258,7 +18253,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -18369,7 +18369,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18379,7 +18379,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
         "type" : "iri"
       } ]
     },
@@ -18387,7 +18387,7 @@
       "IRI-based" : "hasDiscourseMode",
       "en" : "has discourse mode"
     },
-    "superproperty" : [ "690" ],
+    "superproperty" : [ "691" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing the general organisation of its discourse, such as narrative, explanatory, argumentative, or procedural."
@@ -18534,7 +18534,7 @@
       "IRI-based" : "hasArgumentationStyle",
       "en" : "has argumentation style"
     },
-    "superproperty" : [ "689" ],
+    "superproperty" : [ "690" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a controlled value describing how it tends to support claims, conclusions, or positions."
@@ -18601,12 +18601,7 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18616,12 +18611,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18631,7 +18621,17 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -18697,12 +18697,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://search.worldcat.org/title/43607370",
+        "value" : "https://catalogue.bnf.fr/ark:/12148/cb42708522k",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://catalogue.bnf.fr/ark:/12148/cb42708522k",
+        "value" : "https://search.worldcat.org/title/43607370",
         "type" : "iri"
       } ]
     },
@@ -18739,12 +18739,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://hcistudio.org/publication/lazik2025good/",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://hcistudio.org/publication/lazik2025good/",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -18792,12 +18792,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       } ]
     },
@@ -18820,32 +18820,22 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1177/1461445605050365",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://arxiv.org/abs/2403.04212",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3643834.3660729",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3613904.3642406",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -18860,17 +18850,27 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3643834.3660729",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
         "value" : "https://ieeexplore.ieee.org/document/11160736",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3613904.3642406",
+        "value" : "https://doi.org/10.1177/1461445605050365",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3670105.3670140",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       } ]
     },
@@ -18885,7 +18885,17 @@
       "en" : "Links an LLM persona to a feature describing emotional tone, politeness, hedging, directness, or communicative stance."
     },
     "attributes" : [ "object", "external" ],
-    "id" : "691"
+    "id" : "692"
+  }, {
+    "iri" : "https://schema.org/knows",
+    "baseIri" : "https://schema.org",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "knows"
+    },
+    "domain" : "40",
+    "attributes" : [ "object", "external" ],
+    "id" : "996"
   }, {
     "iri" : "https://w3id.org/synthpkg/contactRole",
     "baseIri" : "https://w3id.org/synthpkg",
@@ -18899,16 +18909,6 @@
       "en" : "Relationship role of a contact — colleague, family, doctor, and so on."
     },
     "attributes" : [ "datatype", "external" ],
-    "id" : "996"
-  }, {
-    "iri" : "https://schema.org/knows",
-    "baseIri" : "https://schema.org",
-    "range" : "40",
-    "label" : {
-      "IRI-based" : "knows"
-    },
-    "domain" : "40",
-    "attributes" : [ "object", "external" ],
     "id" : "997"
   }, {
     "iri" : "https://w3id.org/synthpkg/hasCondition",
@@ -19066,12 +19066,27 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
+        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
         "value" : "https://arxiv.org/abs/2508.13047",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
+        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://doi.org/10.1145/3746252.3761611",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://ieeexplore.ieee.org/document/11131969",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -19086,27 +19101,7 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://ieeexplore.ieee.org/document/11131969",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3715336.3735789",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1145/3746252.3761611",
-        "type" : "iri"
-      }, {
-        "identifier" : "references",
-        "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAE64891.2025.10980546",
+        "value" : "https://doi.org/10.1109/SEAI65851.2025.11108775",
         "type" : "iri"
       }, {
         "identifier" : "references",
@@ -19116,7 +19111,12 @@
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/RE63999.2025.00067",
+        "value" : "https://doi.org/10.1145/3715336.3735789",
+        "type" : "iri"
+      }, {
+        "identifier" : "references",
+        "language" : "undefined",
+        "value" : "https://cgl.ethz.ch/publications/papers/paperKov24a.php",
         "type" : "iri"
       } ]
     },
@@ -19175,12 +19175,12 @@
       "references" : [ {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
+        "value" : "https://doi.org/10.1177/1461445605050365",
         "type" : "iri"
       }, {
         "identifier" : "references",
         "language" : "undefined",
-        "value" : "https://doi.org/10.1177/1461445605050365",
+        "value" : "https://doi.org/10.1109/ICCAI66501.2025.00078",
         "type" : "iri"
       } ]
     },
@@ -19188,7 +19188,7 @@
       "IRI-based" : "hasStance",
       "en" : "has stance"
     },
-    "superproperty" : [ "691" ],
+    "superproperty" : [ "692" ],
     "domain" : "14",
     "comment" : {
       "en" : "Links an LLM persona to a structured stance toward a particular subject, claim, topic, entity, or issue."

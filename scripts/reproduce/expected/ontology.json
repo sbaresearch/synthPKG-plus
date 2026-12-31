@@ -80,9 +80,9 @@
   "text": "SynthPKG+ 21 anonymous union expressions: 21"
  },
  "E6-017": {
-  "value": "1.0+make.dev",
+  "value": "1.0",
   "precision": "version",
-  "text": "Ontology version string 1.0+make.dev"
+  "text": "Ontology version string 1.0"
  },
  "E6-018": {
   "value": "7.6.0",

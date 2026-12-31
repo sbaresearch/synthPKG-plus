@@ -49,7 +49,7 @@
     dcterms:description "Ontology for generating, refining and evaluating synthetic personal knowledge graphs across 17 life domains and three-year personal histories. It connects people to their activities, relationships and personal records, reuses established vocabularies, represents changing circumstances (periods, transitions and the roles in effect at the time), and organises each graph into four named graphs (observed, private, background and annotation) with benchmark annotations. Privacy-evaluation terms from SynthPKG v1.0 are kept as extension points."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:rights """This material may contain content from LOINC (http://loinc.org). The LOINC table, LOINC codes, and LOINC panels and forms file are copyright (c) 1995-2016, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee, and are available at no cost under the licence at http://loinc.org/license. SNOMED CT concept identifiers appear in ontology/background_kg.ttl and are copyright SNOMED International; see LICENSE-DATA."""@en ;
-    owl:versionInfo "1.0+make.dev" ;
+    owl:versionInfo "1.0" ;
     owl:versionIRI <https://w3id.org/synthpkg-plus/1.0> ;
     skos:note "SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document."@en ;
     # The import is the LLMP versionIRI. Offline tools (ROBOT, HermiT) resolve it

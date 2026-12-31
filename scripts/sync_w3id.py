@@ -83,6 +83,61 @@ def _add_external_note(html_path: Path) -> None:
     html_path.write_text(html, encoding="utf-8")
 
 
+#: WIDOCO derives "Latest version" from vann:preferredNamespaceUri, which must stay the
+#: data namespace (https://w3id.org/synthpkg/); the ontology document itself lives here.
+LATEST_VERSION = "https://w3id.org/synthpkg-plus/"
+
+
+def _fix_widoco_header(html_path: Path) -> None:
+    """Point "Latest version" at the ontology IRI and drop the dead OOPS! entry."""
+    html = html_path.read_text(encoding="utf-8")
+    html, n = re.subn(
+        r'(<dt>Latest version:</dt>\s*<dd>)<a href="[^"]*">[^<]*</a>(</dd>)',
+        rf'\1<a href="{LATEST_VERSION}">{LATEST_VERSION}</a>\2', html, count=1)
+    if n != 1:
+        raise SystemExit("WIDOCO 'Latest version' entry not found")
+    # OOPS! evaluation is not generated (no -oops), so OOPSevaluation/oopsEval.html would 404.
+    html = re.sub(r"<!--\s*<dt>Evaluation:</dt>.*?-->", "", html, count=1, flags=re.S)
+    if "OOPSevaluation" in html:
+        raise SystemExit("WIDOCO page still links to OOPSevaluation")
+    html_path.write_text(html, encoding="utf-8")
+
+
+SYNTHPKG_NS = "https://w3id.org/synthpkg/"
+_ENTITY = re.compile(r'class="[^"]*entity" id="([^"]+)">.*?<th>IRI</th>\s*<td>\s*<code>([^<]+)</code>', re.S)
+
+
+def _stable_anchors(html_path: Path) -> list[str]:
+    """Make every synthpkg term's pyLODE id equal its local name.
+
+    The live rule `^<Term>$ -> index.html#<Term>` (ids/synthpkg-plus/.htaccess) needs id="<Term>".
+    pyLODE derives ids from labels (synthpkg:kind -> `scenariocategory`, lifeDomain -> `lifedomain`)
+    and numbers duplicates (synthpkg:Activity -> `Activity1`; prov:Activity owns `Activity`).
+    A homonym that holds the wanted id is renamed `<namespace>_<name>` (prov_Activity); ids and
+    `href="#..."` links are remapped in one pass.
+    """
+    html = html_path.read_text(encoding="utf-8")
+    ents = [(m.group(1), m.group(2)) for m in _ENTITY.finditer(html)]
+    iri_of = dict(ents)
+    remap = {}
+    for eid, iri in ents:
+        if iri.startswith(SYNTHPKG_NS) and "/" not in iri[len(SYNTHPKG_NS):]:
+            want = iri[len(SYNTHPKG_NS):]
+            if eid != want:
+                remap[eid] = want
+    for eid, want in list(remap.items()):
+        other = iri_of.get(want)
+        if other is not None and want not in remap:  # homonym from another vocabulary
+            prefix = other[:len(other) - len(want)].rstrip("#/").rsplit("/", 1)[-1]
+            remap[want] = f"{prefix}_{want}"
+    if len(set(remap.values())) != len(remap):
+        raise SystemExit("anchor remap is not injective")
+    html = re.sub(r'(\bid="|href="#)([^"]+)"',
+                  lambda m: f'{m.group(1)}{remap.get(m.group(2), m.group(2))}"', html)
+    html_path.write_text(html, encoding="utf-8")
+    return [f"{a} -> {b}" for a, b in sorted(remap.items())]
+
+
 def _link_widoco(html_path: Path) -> None:
     """Insert a relative link to the WIDOCO docs right after the pyLODE <h1>."""
     html = html_path.read_text(encoding="utf-8")
@@ -107,6 +162,7 @@ def build_docs() -> list[str]:
                 continue
             if dst == "index.html":
                 _link_widoco(target)
+                out.append("  anchors: " + "; ".join(_stable_anchors(target)))
             out.append(f"  {src} -> docs/w3id/{dst}")
     return out
 
@@ -129,6 +185,7 @@ def build_widoco(jar: Path) -> list[str]:
     shutil.copytree(work / "doc", outdir)
     shutil.rmtree(work)
     _add_external_note(outdir / "index-en.html")
+    _fix_widoco_header(outdir / "index-en.html")
     return ["  ontology/synthpkg.ttl -> docs/w3id/widoco/index-en.html"]
 
 

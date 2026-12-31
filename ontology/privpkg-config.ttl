@@ -20,7 +20,7 @@ sampling distributions --- those parameterise a process rather than asserting
 anything about a world, and belong in configuration. Derived
 competency-question-first; see config_competency_questions.md."""@en ;
     dcterms:created "2026-09-17"^^xsd:date ;
-    owl:versionInfo "1.0+make.dev" ;
+    owl:versionInfo "1.0" ;
     owl:versionIRI <https://w3id.org/synthpkg/config/1.0+make.dev> ;
     owl:priorVersion <https://w3id.org/synthpkg/config/1.0> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;

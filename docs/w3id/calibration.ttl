@@ -39,7 +39,7 @@
     rdfs:label "SynthPKG calibration register"@en ;
     dcterms:title "SynthPKG calibration register"@en ;
     dcterms:description "Register of the sources and calibration status behind the generator's sampling parameters, as instance data over the pkgc: vocabulary."@en ;
-    owl:versionInfo "1.0+make.dev" ;
+    owl:versionInfo "1.0" ;
     owl:versionIRI <https://w3id.org/synthpkg/calibration/1.0+make.dev> ;
     owl:priorVersion <https://w3id.org/synthpkg/calibration/1.0> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
