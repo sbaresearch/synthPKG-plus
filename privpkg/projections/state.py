@@ -64,6 +64,8 @@ def config_hash(generation_config) -> str:
         payload = dataclasses.asdict(generation_config)
     except TypeError:
         payload = dict(getattr(generation_config, "__dict__", {}))
+    if not payload.get("domains_off"):
+        payload.pop("domains_off", None)      # every domain on: the hash it always had
     canonical = json.dumps(payload, sort_keys=True, default=str,
                            ensure_ascii=False)
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:16]
@@ -158,51 +160,10 @@ def _swap_names(registry: list, nar) -> list:
 
 def _decoy_skeleton(persona, holidays, travel_blocks, sick_leave, flare_dates,
                     immobile_flare_dates=frozenset()):
-    """Independent same-size skeleton draws for the backbone-severing operator.
-
-    The skeleton ablation "withholds shared event parameters from
-    the participating observed domains and lets each draw locally valid dates
-    independently", so residual satisfaction falls to chance co-occurrence -
-    not to zero - while record volume is preserved. Passing empty sets (the
-    old implementation) silently changed record volume: calendar/commute skip
-    blocked days, so ablated graphs gained occurrences. The decoys keep every
-    volume knob intact and sever only the *shared* dates.
-    """
-    rng = random.Random(persona.seed + 70_010)
-    gc = persona.generation_config
-    window = gc.timeline_window
-    anchor = gc.timeline_anchor
-    anchor = anchor.date() if hasattr(anchor, "date") else anchor
-
-    def _rand_date():
-        return anchor + _dt.timedelta(days=rng.randrange(max(1, window)))
-
-    d_holidays = set()
-    while len(d_holidays) < len(holidays):
-        d_holidays.add(_rand_date())
-
-    def _shift_ranges(ranges):
-        out = []
-        for s, e in ranges:
-            dur = (e - s).days
-            ns = anchor + _dt.timedelta(
-                days=rng.randrange(max(1, window - max(dur, 1))))
-            out.append((ns, ns + _dt.timedelta(days=dur)))
-        return out
-
-    d_travel = _shift_ranges(travel_blocks or [])
-    d_sick = _shift_ranges(sick_leave or [])
-
-    d_flares = set()
-    while len(d_flares) < len(flare_dates or ()):
-        d_flares.add(_rand_date())
-
-    # Immobilising decoys are a same-size subset of the decoy flares (drawn
-    # last, so the earlier rng draws are unchanged).
-    d_immobile = rng.sample(sorted(d_flares), len(immobile_flare_dates or ()))
-
-    return (frozenset(d_holidays), d_travel, d_sick, frozenset(d_flares),
-            frozenset(d_immobile))
+    """Moved to generator/event_plan.py (decoy_skeleton); kept for existing callers."""
+    from privpkg.generator.event_plan import decoy_skeleton
+    return decoy_skeleton(persona, holidays, travel_blocks, sick_leave, flare_dates,
+                          immobile_flare_dates)
 
 
 def _match_private_relationship_count(nar, base_nar, seed: int):
@@ -236,7 +197,7 @@ IDENTITY_ALIAS_SUFFIX = {"calendar": "__cal", "communication": "__comm",
 
 def apply_identity_split(obs: Graph, ann: Graph, domain: str,
                          contact_iris: frozenset) -> None:
-    """The identifier-splitting the identity ablation: emission-time rewrite.
+    """Identifier splitting for the identity ablation: an emission-time rewrite.
 
     Aliases the CONTACT-valued objects of the frozen per-domain edge list
     inside the emitting projection's own
@@ -374,6 +335,19 @@ class Backbone:
     email_records: object = None
     routines: tuple = ()
     scheduled_stops: tuple = ()
+    # places optional domains add through their contribute_places hook, kept apart
+    # from the registry: ((domain, (PlaceRef, ...)), ...); see privpkg/contributions.py
+    contributed_places: tuple = ()
+    # plans optional domains build for themselves through their build_plan hook:
+    # ((domain, (item, ...)), ...); see privpkg/contributions.py
+    domain_plans: tuple = ()
+
+    @property
+    def events(self):
+        """The core event plan these fields hold (generator/event_plan.py)."""
+        from privpkg.generator.event_plan import CoreEventPlan
+        return CoreEventPlan(**{f.name: getattr(self, f.name)
+                                for f in dataclasses.fields(CoreEventPlan)})
 
 
 @dataclasses.dataclass(frozen=True)
@@ -420,11 +394,11 @@ def build_generator_state(persona, narrative, *,
         _extract_in_person_intervals, _extract_placed_events)
     from privpkg.generator.contacts import add_contacts
     from privpkg.generator.finance import add_medication_refills
-    from privpkg.generator.health import add_observed_signals, add_private_truth
+    from privpkg.contributions import collect_places, collect_plans
+    from privpkg.domains import active_domains
+    from privpkg.generator.event_plan import build_event_plan, window_holidays
+    from privpkg.generator.health import add_observed_signals
     from privpkg.generator.phases import build_life_plan, build_multi_phase_timeline
-    from privpkg.generator.sensors import (
-        compute_flare_dates, compute_immobilising_flare_dates,
-        compute_rest_days)
     from privpkg.generator.travel import get_travel_date_ranges, trip_slots
 
     pin_ambient_rng(persona.seed)
@@ -447,14 +421,8 @@ def build_generator_state(persona, narrative, *,
                 nars[d], narrative, persona.seed)
 
     # ── Backbone: computed once, shared across projections ───────────────────
-    try:
-        gc = persona.generation_config
-        w_start = gc.timeline_anchor
-        w_end = (w_start + _dt.timedelta(days=persona.appt_offset_days
-                                         + gc.timeline_window + 1))
-        holidays = holidays_for(persona.country_code, w_start, w_end)
-    except Exception:
-        holidays = frozenset()
+    gc = persona.generation_config
+    holidays = window_holidays(persona)
 
     # Select the same destinations before blocking dates and when emitting trips.
     from privpkg.generator.venues import extend_places, make_stops
@@ -467,43 +435,25 @@ def build_generator_state(persona, narrative, *,
     travel_blocks = (list(shared_travel.travel_blocks_raw) if shared_travel is not None
                      else get_travel_date_ranges(persona, narrative,
                                                  travel_purpose_weights(persona, policy)))
-    flare_dates = compute_flare_dates(persona)
-    immobile_dates = compute_immobilising_flare_dates(persona)
     _rest_window = (sensor_days if sensor_days is not None
                     else persona.generation_config.timeline.get("sensor_days", 7))
-    timeline = build_multi_phase_timeline(persona, narrative)
 
-    # Sick-leave periods: previously read back out of the private-truth graph
-    # mid-build; materialized here from a scratch run of the same emitter.
-    _scratch_pt = Graph()
-    add_private_truth(_scratch_pt, persona)
-    sick_leave = extract_sick_leave_periods(_scratch_pt, persona.id)
-    all_blocked = list(travel_blocks or []) + sick_leave
-
-    # Structural-skeleton gating (see generate_persona docstring). Under the
-    # backbone-severing operator the observed domains receive independently
-    # drawn decoys of the SAME size instead of empty sets, so record volume is
-    # preserved and only the shared dates are severed (volume invariance).
-    if skeleton:
-        _holidays = holidays
-        _blocked = tuple(all_blocked)
-        _travel = tuple(travel_blocks)
-        _flare = flare_dates
-        _immobile = immobile_dates
-        sensor_rest = compute_rest_days(persona, narrative, _rest_window)
-        visit_rest = sensor_rest
-    else:
-        _holidays, d_travel, d_sick, _flare, _immobile = _decoy_skeleton(
-            persona, holidays, travel_blocks, sick_leave, flare_dates,
-            immobile_dates)
-        _travel = tuple(d_travel)
-        _blocked = tuple(d_travel + d_sick)
-        # Severed: decoy flares excluded, and the shared rest-day parameter is
-        # split into two independent streams.
-        sensor_rest = compute_rest_days(persona, narrative, _rest_window,
-                                        flares=_flare, seed_offset=950)
-        visit_rest = compute_rest_days(persona, narrative, _rest_window,
-                                       flares=_flare, seed_offset=955)
+    # The core event plan (generator/event_plan.py), already gated by the
+    # structural-skeleton knob: under the backbone-severing operator the observed
+    # domains receive independently drawn decoys of the same size instead of empty
+    # sets, so record volume is preserved and only the shared dates are severed
+    # (volume invariance). The multi-phase timeline is built where it always was,
+    # between the flare dates and the sick leave, so no draw moves.
+    _timeline = []
+    events = build_event_plan(
+        persona, narrative, holidays=holidays, travel_blocks=travel_blocks,
+        rest_window=_rest_window, skeleton=skeleton,
+        timeline_hook=lambda: _timeline.append(build_multi_phase_timeline(persona, narrative)))
+    timeline = _timeline[0]
+    sick_leave = list(events.sick_leave_blocks)
+    _holidays, _travel, _blocked = events.holidays, events.travel_blocks, events.blocked_ranges
+    _flare, _immobile = events.flare_dates, events.immobile_flare_dates
+    sensor_rest, visit_rest = events.sensor_rest_days, events.visit_rest_days
 
     # ── Observed (non-confidential) project entity ────────────────────────────
     # The work projection keeps its project under the registry-splitting
@@ -532,7 +482,7 @@ def build_generator_state(persona, narrative, *,
     # ── Shared entity registry (previously the return value of add_contacts) ──
     contacts_graph = Graph()
     registry = ([dict(c) for c in active_contacts] if active_contacts is not None else
-                add_contacts(contacts_graph, persona, nars["contacts"], timeline=timeline))
+                add_contacts(contacts_graph, persona, nars["contacts"], timeline=timeline, plan=life_plan))
     if active_contacts is None and gc.communication.get("persistent_contacts"):
         for contact in registry:
             contact["tie_weight"] = float(contacts_graph.value(
@@ -588,16 +538,18 @@ def build_generator_state(persona, narrative, *,
     # the plan without changing any record count.
     _budget = plan_budget(persona, nars["finance"], places=_places, policy=None,
                           trips=_trips + ((_med,) if _med else ()),
-                          refill_blocks=list(travel_blocks or ()))
+                          refill_blocks=list(travel_blocks or ()), plan=life_plan)
     # Records the financial and shopping emails refer to (card payments, monthly charges, online
     # orders, utility bills, salary payments), from scratch runs with the finance and lifestyle
     # projections' own inputs.
     from privpkg.generator.communication import email_records
     _records = email_records(persona, nars["finance"], narrative, places=_places, policy=policy,
-                             budget=_budget, travel_blocks=_travel)
+                             budget=_budget, travel_blocks=_travel, plan=life_plan)
     from privpkg.generator.social_routines import plan_routines
     routines = plan_routines(persona, narrative, _g, reg_cal, policy, _places,
                              _blocked, _immobile or frozenset(), visit_rest)
+    _active = active_domains(persona.generation_config)
+    _domain_plans = collect_plans(persona, life_plan, _active)
     backbone = Backbone(
         routines=routines,
         scheduled_stops=make_stops(persona, _places, _g, routines),
@@ -623,6 +575,10 @@ def build_generator_state(persona, narrative, *,
         places=_places,
         policy=policy,
         email_records=_records,
+        # Built last, from streams of their own: nothing above can depend on them.
+        domain_plans=_domain_plans,
+        contributed_places=collect_places(persona, life_plan, _places, _active,
+                                          plans=_domain_plans),
     )
 
     return GeneratorState(

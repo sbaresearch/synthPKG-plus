@@ -12,6 +12,11 @@ from .state import (BackgroundKnowledge, GeneratorState, ProjectionResult,
                     emit_derivation, pin_ambient_rng)
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('flare_dates', 'immobile_flare_dates', 'policy', 'sensor_rest_days')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     p = state.persona

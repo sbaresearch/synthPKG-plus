@@ -1,7 +1,19 @@
 [
  {
-  "id": "E3-205",
+  "id": "E1-026",
   "reason": "class c"
+ },
+ {
+  "id": "E1-037",
+  "reason": "class c"
+ },
+ {
+  "id": "E2-101",
+  "reason": "class c"
+ },
+ {
+  "id": "E3-205",
+  "reason": "out_of_scope"
  },
  {
   "id": "E4-001",
@@ -25,7 +37,7 @@
  },
  {
   "id": "E4-010",
-  "reason": "timing (reported only)"
+  "reason": "out_of_scope"
  },
  {
   "id": "E4-022",
@@ -49,6 +61,14 @@
  },
  {
   "id": "E6-019",
+  "reason": "class c"
+ },
+ {
+  "id": "E6-046",
+  "reason": "class c"
+ },
+ {
+  "id": "E6-056",
   "reason": "class c"
  },
  {
@@ -81,10 +101,6 @@
  },
  {
   "id": "E12-008",
-  "reason": "withheld"
- },
- {
-  "id": "E12-009",
   "reason": "withheld"
  },
  {
@@ -196,10 +212,6 @@
   "reason": "withheld"
  },
  {
-  "id": "E12-032",
-  "reason": "withheld"
- },
- {
   "id": "E12-033",
   "reason": "withheld"
  },
@@ -229,6 +241,38 @@
  },
  {
   "id": "E12-040",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-041",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-042",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-043",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-044",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-045",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-046",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-047",
+  "reason": "withheld"
+ },
+ {
+  "id": "E12-048",
   "reason": "withheld"
  }
 ]

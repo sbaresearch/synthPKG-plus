@@ -13,6 +13,11 @@ from privpkg.generator.locations import add_locations
 from .state import BackgroundKnowledge, GeneratorState, ProjectionResult, pin_ambient_rng
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('appointments', 'blocked_ranges', 'holidays', 'immobile_flare_dates', 'in_person_meetings', 'places', 'policy', 'routines', 'scheduled_stops', 'visit_rest_days')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     p = state.persona

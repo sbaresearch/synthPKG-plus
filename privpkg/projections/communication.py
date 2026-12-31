@@ -15,6 +15,11 @@ from .state import (BackgroundKnowledge, GeneratorState, ProjectionResult,
                     apply_identity_split, pin_ambient_rng)
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('appointments', 'blocked_ranges', 'email_records', 'holidays', 'life_plan', 'places', 'policy', 'refills', 'routines', 'work_meetings')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     p = state.persona
@@ -36,7 +41,7 @@ def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
                                      [dict(m) for m in state.backbone.work_meetings],
                                      [dict(r) for r in state.backbone.refills]),
                       n_total_delta=-k, policy=policy, priv=priv, routines=state.backbone.routines,
-                      records=state.backbone.email_records, places=state.backbone.places)
+                      records=state.backbone.email_records, places=state.backbone.places, plan=state.backbone.life_plan)
     add_call_log(obs, p, nar_com, contact_registry=registry,
                  n_calls_delta=k, policy=policy, priv=priv)
     if not state.params.get("identity", True):

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce the ontology counts (Supplement S1): ontology counts (78/96/132/2, 2,321 triples, 21 unions), the SynthPKG v1.0 comparison,
+# Reproduce the ontology counts (Supplement S1): ontology counts (78/96/132/3, 2,417 triples, 21 unions), the SynthPKG v1.0 comparison,
 # HermiT consistency (ROBOT 1.9.10), and the compatibility table: the eight unmodified
 # SynthPKG v1.0 queries run per persona over the shipped PKG-100.nq.gz (identical to the
 # frozen-generator regeneration, see competency_questions.sh), compared with references

@@ -1,4 +1,6 @@
-# PKG-6×4 matched rerun
+# Development matched rerun
+
+> Development run, not the PKG-6×4 run reported in the paper. Kept for transparency.
 
 The six synthetic personas cover 2024–2026. Each has a rule-based and an LLM-assisted history. For each history, before.nq and after.nq are the two versions of the expanded method. The comparison with the archived method is a separate comparison. The tenures, residences, seeds, original meeting decisions and control histories are held fixed. The 430 saved planning responses were replayed by request hash. The 36 unmodified graphs (two methods, three transition settings and six people) matched the archived files byte for byte.
 

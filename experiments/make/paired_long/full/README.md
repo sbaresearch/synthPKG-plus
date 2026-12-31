@@ -1,4 +1,6 @@
-# PKG-6×4 | Longitudinal generation and cross-domain refinement
+# Development run | Longitudinal generation and cross-domain refinement
+
+> Development run, not the PKG-6×4 run reported in the paper (the paper's run: 89 of 99 decisions, 1,117 requests). Kept for transparency.
 
 These study files describe six fictional individuals in Austria, France and Germany from January 2024 through December 2026. Each person has two histories, one planned by rules and one with LLM assistance. Each history has two RDF exports, before and after refinement. This gives 24 N-Quads files. Each file contains four named graphs. Controls and intermediate graphs in the reproduction archive are separate from the 24 study files.
 

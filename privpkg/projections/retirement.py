@@ -5,6 +5,11 @@ from privpkg.namespaces import DATA, PRIVPKG as SP, SCHEMA as S
 from .periods import graphs, period
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('life_plan',)
+
+
 def project(state, kb):
     out = graphs()
     p, g = state.persona, out.observed
@@ -14,7 +19,7 @@ def project(state, kb):
     first = kb.generation_config.timeline_anchor
     node = period(g, p, "retirement", SP.RetirementPeriod, "retirement", first)
     fund = DATA[f"{p.id}_pension_provider"]
-    for i, item in enumerate(income_schedule(p, state.narrative)):
+    for i, item in enumerate(income_schedule(p, state.narrative, plan=state.backbone.life_plan)):
         if item["category"] != "pension" or item["date"] < first:
             continue
         # Both projections use the same deterministic, ordered income schedule.

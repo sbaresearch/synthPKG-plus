@@ -20,6 +20,11 @@ from .state import (BackgroundKnowledge, GeneratorState, ProjectionResult,
 _SALARY_CATS = ("salary", "pension", "scholarship", "invoice_income")
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('budget', 'life_plan', 'places', 'policy', 'travel_blocks', 'trips')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     p = state.persona
@@ -36,11 +41,11 @@ def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
                   for t in state.backbone.trips)
     budget = state.backbone.budget
     add_transactions(obs, p, nar_fin, places=state.backbone.places,
-                     policy=state.backbone.policy, priv=priv, budget=budget or NEUTRAL)
+                     policy=state.backbone.policy, priv=priv, budget=budget or NEUTRAL, plan=state.backbone.life_plan)
     add_salary_income(obs, p, state.narrative, private_truth_graph=priv,
-                      places=state.backbone.places, budget=budget or NEUTRAL)
+                      places=state.backbone.places, budget=budget or NEUTRAL, plan=state.backbone.life_plan)
     add_financial_liabilities(obs, priv, p, state.narrative,
-                              rng=random.Random(p.seed + 480))
+                              rng=random.Random(p.seed + 480), plan=state.backbone.life_plan)
     add_medication_refills(obs, p, state.narrative,
                            blocked_ranges=list(state.backbone.travel_blocks),
                            places=state.backbone.places,
@@ -49,9 +54,9 @@ def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
         obs, p, state.narrative, trips=trips,
         lead_days_factor=state.backbone.policy.decision.lead_days_factor)
     add_weekend_transactions(obs, p, nar_fin, places=state.backbone.places,
-                             policy=state.backbone.policy, priv=priv, budget=budget or NEUTRAL)
+                             policy=state.backbone.policy, priv=priv, budget=budget or NEUTRAL, plan=state.backbone.life_plan)
     add_place_purchases(obs, p, nar_fin, places=state.backbone.places, budget=budget or NEUTRAL,
-                        policy=state.backbone.policy)
+                        policy=state.backbone.policy, plan=state.backbone.life_plan)
     # no merchant above its yearly cap, whichever sources its purchases came from
     cap_merchant_purchases(obs, p, priv)
     # every in-person card payment is a visit to the shop that day

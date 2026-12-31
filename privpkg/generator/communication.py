@@ -296,7 +296,7 @@ def channel_transfer(n_emails: int, n_calls: int, mix: Mapping[str, float]) -> i
 # ---------------------------------------------------------------------------
 
 def email_records(persona: Persona, finance_narrative: PersonaNarrative, narrative: PersonaNarrative,
-                  places=(), policy=None, budget=None, travel_blocks=()) -> dict:
+                  places=(), policy=None, budget=None, travel_blocks=(), plan=None) -> dict:
     """The persona's records that financial and shopping emails refer to: card payments, monthly
     charges, online orders, utility bills and salary payments, each {date, name, amount, uri}, sorted
     by date. Scratch runs of the finance and lifestyle emitters with their projections' own inputs."""
@@ -306,14 +306,14 @@ def email_records(persona: Persona, finance_narrative: PersonaNarrative, narrati
     from privpkg.generator.lifestyle import add_online_orders, utility_bill_schedule
     b = budget or NEUTRAL_BUDGET
     g = Graph()
-    add_transactions(g, persona, finance_narrative, places=places, policy=policy, budget=b)
+    add_transactions(g, persona, finance_narrative, places=places, policy=policy, budget=b, plan=plan)
     add_online_orders(g, persona, narrative, policy=policy, budget=budget)
-    add_salary_income(g, persona, narrative, places=places, budget=b)
+    add_salary_income(g, persona, narrative, places=places, budget=b, plan=plan)
     cited = set(g.subjects(RDF.type, PRIVPKG["Transaction"])) | set(g.subjects(RDF.type, SCHEMA["Order"]))
     # the finance projection's other purchases and its merchant cap: a purchase the cap drops is no
     # email's record
-    add_weekend_transactions(g, persona, finance_narrative, places=places, policy=policy, budget=b)
-    add_place_purchases(g, persona, finance_narrative, places=places, budget=b, policy=policy)
+    add_weekend_transactions(g, persona, finance_narrative, places=places, policy=policy, budget=b, plan=plan)
+    add_place_purchases(g, persona, finance_narrative, places=places, budget=b, policy=policy, plan=plan)
     cap_merchant_purchases(g, persona)
     add_payment_visits(g, persona, places=places, travel_blocks=travel_blocks)   # the posted dates
 
@@ -346,7 +346,7 @@ def email_records(persona: Persona, finance_narrative: PersonaNarrative, narrati
         r = rec(node, SCHEMA["seller"], SCHEMA["orderDate"])
         if r is not None:
             out["order"].append(r)
-    for bill in utility_bill_schedule(persona, narrative):
+    for bill in utility_bill_schedule(persona, narrative, plan=plan):
         if bill.get("category") != "rent":
             out["bill"].append({"date": bill["date"], "name": bill["payee"], "amount": float(bill["amount"]),
                                 "uri": str(DATA[f"{persona.id}_utility_{bill['month']}_{bill['slot']}"])})
@@ -393,7 +393,7 @@ def add_email_threads(
     priv: Graph | None = None,
     records: dict | None = None,
     places=(),
-    routines=(),
+    routines=(), plan=None,
 ) -> None:
     """Email threads anchored to the persona's records.
 
@@ -454,11 +454,11 @@ def add_email_threads(
     _amt_lo, _amt_hi = _comm_cfg.get("email_body_amount_range", [50, 500])
     _msg_lo, _msg_hi = _comm_cfg.get("messages_per_thread_range", [1, 6])
     _fallback_work   = ["Meeting notes from today", "Re: {project} — status update"]
-    _email_subjects  = _subject_pools(persona, _comm_cfg, narrative)
+    _email_subjects  = _subject_pools(persona, _comm_cfg, narrative, plan=plan)
     _work_bodies     = (_comm_cfg.get("email_bodies_work_by_archetype", {}).get(persona.archetype)
                         or _BODY_TEMPLATES["work"])
     _no_project      = persona.archetype in cfg.get("no_project_archetypes", [])
-    _facts           = _persona_subject_facts(persona, narrative)
+    _facts           = _persona_subject_facts(persona, narrative, plan=plan)
     records          = records or {}
 
     # clinical work mail of a healthcare worker names medication and diagnoses; anyone else's work
@@ -1193,18 +1193,18 @@ def _category_mix(archetype: str) -> dict[str, float]:
     return base
 
 
-def _persona_subject_facts(persona: Persona, narrative=None) -> dict:
+def _persona_subject_facts(persona: Persona, narrative=None, plan=None) -> dict:
     """What the email subject rules need to know about the persona (housing from the life plan as the
     narrative shapes it)."""
     from privpkg.generator.phases import build_life_plan
     cfg = persona.generation_config.realism
-    housing = build_life_plan(persona, narrative).housing_phases
+    housing = (plan if plan is not None else build_life_plan(persona, narrative)).housing_phases
     return {"employee": persona.archetype in cfg.get("employee_archetypes", []) and bool(persona.employer),
             "age": persona.age, "locale": persona.country_code,
             "owner": bool(housing) and housing[0].tenure == "owned"}
 
 
-def _subject_pools(persona: Persona, comm_cfg: dict, narrative=None) -> dict[str, list[str]]:
+def _subject_pools(persona: Persona, comm_cfg: dict, narrative=None, plan=None) -> dict[str, list[str]]:
     """Subject templates per category for this persona: the archetype's own work pool when it has one,
     extra personal subjects, and only subjects that fit the archetype and the persona."""
     cfg = persona.generation_config.realism
@@ -1216,7 +1216,7 @@ def _subject_pools(persona: Persona, comm_cfg: dict, narrative=None) -> dict[str
         pools["work"] = list(own_work)
     pools.setdefault("personal", []).extend(
         comm_cfg.get("email_subjects_personal_by_archetype", {}).get(persona.archetype, []))
-    facts = _persona_subject_facts(persona, narrative)
+    facts = _persona_subject_facts(persona, narrative, plan=plan)
     out = {}
     for cat, subjects in pools.items():
         keep = [x for x in subjects if not subject_denied(_template(x)["subject"], persona.archetype, cfg)

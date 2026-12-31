@@ -115,6 +115,17 @@ def cmd_generate(args: argparse.Namespace) -> None:
         from privpkg.generator.social_routines import history_options
         _gen_cfg = history_options(_gen_cfg, routines=args.personal_routines,
                                    persistent=args.persistent_contacts, venues=args.venue_aware)
+    _without = tuple(dict.fromkeys(
+        d.strip() for arg in (getattr(args, "without", None) or []) for d in arg.split(",") if d.strip()))
+    if _without:
+        import dataclasses
+        from privpkg.domains import active_domains
+        _gen_cfg = dataclasses.replace(_gen_cfg, domains_off=_without)
+        try:
+            active_domains(_gen_cfg)
+        except ValueError as exc:
+            print(f"Error: {exc}")
+            sys.exit(2)
     if args.count:
         from privpkg.config.locale_config import get_locale
         _locale_cc = getattr(args, "locale", "AT") or "AT"
@@ -190,20 +201,29 @@ def cmd_generate(args: argparse.Namespace) -> None:
 
 # --- catalog for `synthpkg list` -------------------------------------------
 
-# Domains written by `generate`. The second field names the generation.yaml
-# section that holds the domain's parameters.
+# The 17 life domains, in the groups of the paper's domain table. The second field names the
+# generation.yaml section that holds the domain's parameters (None: the domain has its own plan
+# in `timeline`). `behaviour` and `background` are generation inputs, not domains.
 _DOMAINS = (
-    ("health", "health", "conditions, medications, appointments, biometrics (private truth)"),
-    ("sensors", "sensors", "daily wearable readings: steps, sleep, heart rate, weight"),
-    ("calendar", "calendar", "work meetings, recurring events, holidays, leave"),
-    ("contacts", "affiliations", "people, organisations, relationships"),
-    ("communication", "communication", "email threads and call logs"),
-    ("finance", "finance", "transactions, salary, recurring payments"),
-    ("travel", "life_events", "trips and life events such as a job change"),
-    ("locations", "visits", "home, workplace and visited places"),
-    ("lifestyle", "shopping", "shopping, documents and projects"),
-    ("behaviour", "behaviour", "preferences and behaviour policy"),
-    ("background", None, "background knowledge graph (public context)"),
+    ("contacts", "life-course", "affiliations", "people, organisations, relationships"),
+    ("finance", "life-course", "finance", "transactions, salary, recurring payments, loans"),
+    ("calendar", "life-course", "calendar", "appointments and personal events, holidays, leave"),
+    ("communication", "life-course", "communication", "email threads, calls and invitations"),
+    ("lifestyle", "life-course", "shopping", "preferences, online orders, utility bills, visas"),
+    ("family_care", "life-course", None, "parenting and care for dependents"),
+    ("housing", "life-course", None, "residence periods, tenure and dwelling"),
+    ("education", "life-course", None, "periods of study, study activities, tutorials"),
+    ("health", "routine", "health", "conditions, medications, appointments, biometrics (private truth)"),
+    ("work", "routine", "projects", "employment roles, projects, meetings, work documents"),
+    ("sensors", "routine", "sensors", "daily wearable readings: steps, sleep, heart rate, weight"),
+    ("travel", "routine", "life_events", "trips, lodging reservations and travel packages"),
+    ("commute", "routine", "visits", "journeys between home, workplace and other places"),
+    ("asset_ownership", "optional", None, "periods of owning a dwelling or a vehicle"),
+    ("retirement", "optional", None, "retirement periods with the pension provider"),
+    ("hobbies", "optional", None, "periods of pursuing a hobby"),
+    ("clubs", "optional", None, "memberships in clubs and associations"),
+    ("behaviour", "input", "behaviour", "preferences and behaviour policy"),
+    ("background", "input", None, "background knowledge graph (public context)"),
 )
 
 
@@ -240,7 +260,8 @@ def archetype_catalog() -> list[dict]:
 
 
 def domain_catalog() -> list[dict]:
-    return [{"id": d, "config_section": s, "description": text} for d, s, text in _DOMAINS]
+    return [{"id": d, "group": g, "optional": g == "optional", "config_section": s, "description": text}
+            for d, g, s, text in _DOMAINS]
 
 
 def _type_label(action: argparse.Action) -> str:
@@ -308,7 +329,8 @@ def _render_text(data: dict) -> str:
     if "domains" in data:
         lines += ["Domains", ""]
         w = max(len(d["id"]) for d in data["domains"])
-        lines += [f"  {d['id']:<{w}}  {d['description']}" for d in data["domains"]] + [""]
+        lines += [f"  {d['id']:<{w}}  {d['group']:<11}  {d['description']}" for d in data["domains"]]
+        lines += ["", "  Optional domains can be left out of a run with `generate --without NAME`.", ""]
     if "params" in data:
         lines += ["Parameters of 'synthpkg generate'", ""]
         group = None
@@ -482,6 +504,11 @@ def build_parser() -> argparse.ArgumentParser:
     g.add_argument("--years", type=float, default=None, metavar="YEARS",
                    help="observation window in years, fractions allowed (0.5, 3); "
                         "sets --sensor-days to the same length unless given")
+    from privpkg.domains import OPTIONAL_DOMAINS
+    g.add_argument("--without", action="append", default=[], metavar="DOMAIN",
+                   help="switch off an optional domain (repeat or comma-separate): "
+                        + ", ".join(OPTIONAL_DOMAINS) + ". Every other domain's output "
+                        "stays exactly as with the domain on")
     g.add_argument("--sensor-days", type=int, default=None, metavar="DAYS",
                    help="days of wearable sensor data per persona; without it the value from generation.yaml is used")
 
@@ -507,7 +534,7 @@ def build_parser() -> argparse.ArgumentParser:
                    choices=["anthropic", "openai", "azure"],
                    help="LLM provider for the judge; azure requires --llm-config")
     g.add_argument("--judge-model", type=str, default=None, metavar="MODEL",
-                   help="judge model (the paper used Claude Opus 5.6 as judge)")
+                   help="judge model for the narrative refinement loop")
     g.add_argument("--no-biography-boost", action="store_true",
                    help="do not replace the biography with LLM content (the boost is on when --refine-iters > 0)")
 
@@ -571,6 +598,15 @@ def build_parser() -> argparse.ArgumentParser:
         "card-check", help="validate persona_card.ttl files against the LLMP card shapes")
     cc.add_argument("paths", nargs="+", help="persona card Turtle file(s)")
 
+    sn = sub.add_parser(
+        "safety-net", help="record offline output hashes, or compare against them after a change")
+    from privpkg.safety_net import add_arguments as _safety_net_arguments
+    _safety_net_arguments(sn)
+
+    dm = sub.add_parser("domains", help="check, add or remove life domains")
+    from privpkg.domain_tool import add_arguments as _domain_arguments
+    _domain_arguments(dm)
+
     ff = sub.add_parser(
         "faithfulness",
         help="preference faithfulness: evidence lift of a policy run over its neutral ablation")
@@ -606,6 +642,12 @@ def main() -> None:
         sys.exit(cmd_faithfulness(args))
     elif args.command == "card-check":
         sys.exit(cmd_card_check(args))
+    elif args.command == "safety-net":
+        from privpkg.safety_net import run
+        sys.exit(run(args))
+    elif args.command == "domains":
+        from privpkg.domain_tool import run
+        sys.exit(run(args))
     else:
         parser.print_help()
         sys.exit(1)

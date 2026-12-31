@@ -51,7 +51,7 @@
     dcterms:rights """This material may contain content from LOINC (http://loinc.org). The LOINC table, LOINC codes, and LOINC panels and forms file are copyright (c) 1995-2016, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee, and are available at no cost under the licence at http://loinc.org/license. SNOMED CT concept identifiers appear in ontology/background_kg.ttl and are copyright SNOMED International; see LICENSE-DATA."""@en ;
     owl:versionInfo "1.0+make.dev" ;
     owl:versionIRI <https://w3id.org/synthpkg-plus/1.0> ;
-    skos:note "SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace (prefix synthpkg:); this document has its own identity https://w3id.org/synthpkg-plus/."@en ;
+    skos:note "SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document."@en ;
     # The import is the LLMP versionIRI. Offline tools (ROBOT, HermiT) resolve it
     # through a catalog: pass `--catalog` mapping it to ontology/external/llmp/llmp-ontology.ttl.
     owl:imports <https://w3id.org/llm-persona> ;
@@ -1380,6 +1380,12 @@ synthpkg:conditionPhaseOrdinal a owl:DatatypeProperty ;
     rdfs:domain fhir:Condition ;
     rdfs:range xsd:integer ;
     rdfs:comment "Ordinal of a condition phase. The collapsed form of synthpkg:ConditionPhase: the ordinal makes each embedded triple unique, and status and dates annotate it."@en ;
+    .
+
+synthpkg:lifeDomain a owl:AnnotationProperty ;
+    rdfs:label "life domain"@en ;
+    rdfs:range xsd:string ;
+    rdfs:comment """The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example "finance" or "family_care"); the value "core" marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated."""@en ;
     .
 
 synthpkg:termStatus a owl:AnnotationProperty ;
@@ -3029,3 +3035,85 @@ synthpkg:roleWorkMode a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain schema:EmployeeRole ;
     rdfs:range xsd:string ;
     rdfs:comment "The arrangement during this role. The person's current workMode can differ."@en .
+
+# ============================================================================
+# Life domains: which generator module creates instances of each class
+# (synthpkg:lifeDomain). Only classes instantiated in the observed or private graph.
+# ============================================================================
+
+bio:Birth a owl:Class .
+bio:Position a owl:Class .
+schema:Country a owl:Class .
+schema:Occupation a owl:Class .
+schema:QuantitativeValue a owl:Class .
+time:Instant a owl:Class .
+
+synthpkg:Activity synthpkg:lifeDomain "education", "health", "commute" .
+synthpkg:CallEvent synthpkg:lifeDomain "communication" .
+synthpkg:CareArrangement synthpkg:lifeDomain "family_care" .
+synthpkg:ClubMembership synthpkg:lifeDomain "clubs" .
+synthpkg:ConditionPhase synthpkg:lifeDomain "health" .
+synthpkg:DietaryPreference synthpkg:lifeDomain "lifestyle" .
+synthpkg:EducationPhase synthpkg:lifeDomain "education" .
+synthpkg:EntertainmentPreference synthpkg:lifeDomain "lifestyle" .
+synthpkg:HobbyPeriod synthpkg:lifeDomain "hobbies" .
+synthpkg:HousingPhase synthpkg:lifeDomain "housing" .
+synthpkg:Invitation synthpkg:lifeDomain "communication" .
+synthpkg:LifeEvent synthpkg:lifeDomain "core" .
+synthpkg:LifePhase synthpkg:lifeDomain "core" .
+synthpkg:LoanFact synthpkg:lifeDomain "finance" .
+synthpkg:LocationVisit synthpkg:lifeDomain "work", "commute" .
+synthpkg:Merchant synthpkg:lifeDomain "finance" .
+synthpkg:Ownership synthpkg:lifeDomain "asset_ownership" .
+synthpkg:ParentalStatus synthpkg:lifeDomain "family_care" .
+synthpkg:Parenting synthpkg:lifeDomain "family_care" .
+synthpkg:Payment synthpkg:lifeDomain "finance" .
+synthpkg:Period synthpkg:lifeDomain "core" .
+synthpkg:PersonalRelationship synthpkg:lifeDomain "contacts" .
+synthpkg:PoliticalAffiliation synthpkg:lifeDomain "work" .
+synthpkg:RelationshipStatus synthpkg:lifeDomain "core" .
+synthpkg:ReligiousAffiliation synthpkg:lifeDomain "work" .
+synthpkg:RequiredTutorial synthpkg:lifeDomain "education" .
+synthpkg:RetirementPeriod synthpkg:lifeDomain "retirement" .
+synthpkg:SalaryFact synthpkg:lifeDomain "finance" .
+synthpkg:SickLeave synthpkg:lifeDomain "health" .
+synthpkg:Transaction synthpkg:lifeDomain "finance", "work" .
+synthpkg:Transition synthpkg:lifeDomain "core" .
+synthpkg:TreatmentPeriod synthpkg:lifeDomain "health" .
+synthpkg:Trip synthpkg:lifeDomain "travel" .
+synthpkg:UnionMembership synthpkg:lifeDomain "work" .
+synthpkg:UtilityBill synthpkg:lifeDomain "lifestyle" .
+synthpkg:Visa synthpkg:lifeDomain "lifestyle" .
+bio:Birth synthpkg:lifeDomain "core" .
+bio:Position synthpkg:lifeDomain "core" .
+foaf:Organization synthpkg:lifeDomain "core" .
+foaf:Person synthpkg:lifeDomain "core", "contacts", "family_care" .
+llmp:Goal synthpkg:lifeDomain "core" .
+llmp:LLMPersona synthpkg:lifeDomain "core" .
+llmp:Need synthpkg:lifeDomain "core" .
+llmp:PreferenceStatement synthpkg:lifeDomain "core" .
+llmp:TraitAssessment synthpkg:lifeDomain "core" .
+schema:Car synthpkg:lifeDomain "asset_ownership" .
+schema:Country synthpkg:lifeDomain "core" .
+schema:DigitalDocument synthpkg:lifeDomain "health", "work" .
+schema:EmployeeRole synthpkg:lifeDomain "core" .
+schema:Event synthpkg:lifeDomain "calendar", "lifestyle", "education", "health", "work", "travel", "commute" .
+schema:House synthpkg:lifeDomain "housing", "asset_ownership" .
+schema:LodgingReservation synthpkg:lifeDomain "travel" .
+schema:MedicalClinic synthpkg:lifeDomain "commute" .
+schema:Occupation synthpkg:lifeDomain "core" .
+schema:Order synthpkg:lifeDomain "lifestyle" .
+schema:Organization synthpkg:lifeDomain "core" .
+schema:Physician synthpkg:lifeDomain "contacts" .
+schema:Place synthpkg:lifeDomain "commute" .
+schema:Project synthpkg:lifeDomain "work" .
+schema:QuantitativeValue synthpkg:lifeDomain "core" .
+schema:ReservationPackage synthpkg:lifeDomain "travel" .
+sioc:Thread synthpkg:lifeDomain "communication" .
+skos:Concept synthpkg:lifeDomain "core" .
+skos:ConceptScheme synthpkg:lifeDomain "core" .
+sosa:Observation synthpkg:lifeDomain "health", "sensors" .
+sosa:Platform synthpkg:lifeDomain "health", "sensors" .
+sosa:Sensor synthpkg:lifeDomain "health", "sensors" .
+time:Instant synthpkg:lifeDomain "travel" .
+time:Interval synthpkg:lifeDomain "travel" .

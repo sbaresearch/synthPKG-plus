@@ -1,9 +1,4 @@
 {
- "E1-037": {
-  "value": "8",
-  "precision": "integer",
-  "text": "Eight original SynthPKG queries returned expected answers on regenerated PKG-100"
- },
  "E6-001": {
   "value": "17",
   "precision": "integer",
@@ -17,7 +12,7 @@
  "E6-003": {
   "value": "78",
   "precision": "integer",
-  "text": "SynthPKG+ ontology: 78 named classes (table ontologyStats)"
+  "text": "SynthPKG+ ontology: 78 named classes"
  },
  "E6-004": {
   "value": "96",
@@ -30,14 +25,14 @@
   "text": "SynthPKG+ ontology: 132 datatype properties"
  },
  "E6-006": {
-  "value": "2",
+  "value": "3",
   "precision": "integer",
-  "text": "SynthPKG+ ontology: 2 annotation properties"
+  "text": "SynthPKG+ ontology: 3 annotation properties"
  },
  "E6-007": {
-  "value": "2,321",
+  "value": "2,417",
   "precision": "integer",
-  "text": "SynthPKG+ ontology: 2,321 RDF triples"
+  "text": "SynthPKG+ ontology: 2,417 RDF triples"
  },
  "E6-008": {
   "value": "62",
@@ -97,12 +92,12 @@
  "E6-020": {
   "value": "five",
   "precision": "integer",
-  "text": "SynthPKG provides configurations for five countries (AT, FR, DE, UK, US)"
+  "text": "SynthPKG+ supports configurations for five countries (AT, FR, DE, UK, US)"
  },
  "E6-021": {
   "value": "twelve",
   "precision": "integer",
-  "text": "SynthPKG provides twelve profile templates"
+  "text": "SynthPKG+ provides twelve profile templates"
  },
  "E6-022": {
   "value": "356",
@@ -224,15 +219,10 @@
   "precision": "integer",
   "text": "Documents: the other 1064 fail the v1.0 requirement"
  },
- "E6-046": {
-  "value": "8",
-  "precision": "integer",
-  "text": "Regeneration with original settings returned expected answers on all eight unmodified queries (8)"
- },
  "E6-047": {
   "value": "consistent",
   "precision": "qualitative",
-  "text": "HermiT: ontology logically consistent, all named classes satisfiable"
+  "text": "HermiT: ontology logically consistent"
  },
  "E6-048": {
   "value": "7",
@@ -248,5 +238,30 @@
   "value": "100 of 100",
   "precision": "qualitative",
   "text": "Each v1.0 query returned at least one row for every person"
+ },
+ "E6-051": {
+  "value": "1",
+  "precision": "integer",
+  "text": "SynthPKG+ adds one annotation property (lifeDomain)"
+ },
+ "E6-052": {
+  "value": "13",
+  "precision": "integer",
+  "text": "13 domains are always generated"
+ },
+ "E6-053": {
+  "value": "4",
+  "precision": "integer",
+  "text": "4 domains are optional (asset ownership, retirement, hobbies, clubs)"
+ },
+ "E6-054": {
+  "value": "12",
+  "precision": "integer",
+  "text": "The instantiation vocabulary (pkgc:) has 12 classes"
+ },
+ "E6-055": {
+  "value": "28",
+  "precision": "integer",
+  "text": "The instantiation vocabulary (pkgc:) has 28 properties (16 object, 12 datatype)"
  }
 }

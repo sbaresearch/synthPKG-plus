@@ -377,8 +377,20 @@
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/vocab/bio/0.1/Birth",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
+}, {
   "@id" : "http://purl.org/vocab/bio/0.1/Event",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://purl.org/vocab/bio/0.1/Position",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "http://purl.org/vocab/relationship/friendOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
@@ -393,7 +405,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://rdfs.org/sioc/ns#Thread",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "communication"
+  } ]
 }, {
   "@id" : "http://rdfs.org/sioc/ns#content",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
@@ -405,10 +420,16 @@
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
 }, {
   "@id" : "http://www.w3.org/2004/02/skos/core#Concept",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "http://www.w3.org/2004/02/skos/core#ConceptScheme",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "http://www.w3.org/2004/02/skos/core#editorialNote",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
@@ -425,8 +446,17 @@
   "@id" : "http://www.w3.org/2004/02/skos/core#prefLabel",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://www.w3.org/2006/time#Instant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "travel"
+  } ]
+}, {
   "@id" : "http://www.w3.org/2006/time#Interval",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "travel"
+  } ]
 }, {
   "@id" : "http://www.w3.org/2006/time#ProperInterval",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
@@ -450,19 +480,44 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "http://www.w3.org/ns/sosa/Observation",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
+  }, {
+    "@value" : "sensors"
+  } ]
 }, {
   "@id" : "http://www.w3.org/ns/sosa/Platform",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
+  }, {
+    "@value" : "sensors"
+  } ]
 }, {
   "@id" : "http://www.w3.org/ns/sosa/Sensor",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
+  }, {
+    "@value" : "sensors"
+  } ]
 }, {
   "@id" : "http://xmlns.com/foaf/0.1/Organization",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "http://xmlns.com/foaf/0.1/Person",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "contacts"
+  }, {
+    "@value" : "core"
+  }, {
+    "@value" : "family_care"
+  } ]
 }, {
   "@id" : "https://loinc.org/14682-9",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -561,7 +616,10 @@
   } ]
 }, {
   "@id" : "https://schema.org/Car",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "asset_ownership"
+  } ]
 }, {
   "@id" : "https://schema.org/Cardiovascular",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -572,17 +630,31 @@
   "@id" : "https://schema.org/City",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
+  "@id" : "https://schema.org/Country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
+}, {
   "@id" : "https://schema.org/CreativeWork",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://schema.org/DigitalDocument",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
+  }, {
+    "@value" : "work"
+  } ]
 }, {
   "@id" : "https://schema.org/EmailMessage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://schema.org/EmployeeRole",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://schema.org/Endocrine",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -591,7 +663,22 @@
   } ]
 }, {
   "@id" : "https://schema.org/Event",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "calendar"
+  }, {
+    "@value" : "commute"
+  }, {
+    "@value" : "education"
+  }, {
+    "@value" : "health"
+  }, {
+    "@value" : "lifestyle"
+  }, {
+    "@value" : "travel"
+  }, {
+    "@value" : "work"
+  } ]
 }, {
   "@id" : "https://schema.org/GeoCoordinates",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
@@ -600,13 +687,21 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://schema.org/House",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "asset_ownership"
+  }, {
+    "@value" : "housing"
+  } ]
 }, {
   "@id" : "https://schema.org/Invoice",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://schema.org/LodgingReservation",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "travel"
+  } ]
 }, {
   "@id" : "https://schema.org/MedicalBusiness",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
@@ -617,6 +712,9 @@
     "@id" : "https://schema.org/MedicalBusiness"
   }, {
     "@id" : "https://schema.org/Place"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "commute"
   } ]
 }, {
   "@id" : "https://schema.org/MedicalSpecialty",
@@ -628,11 +726,23 @@
     "@id" : "https://schema.org/MedicalSpecialty"
   } ]
 }, {
+  "@id" : "https://schema.org/Occupation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
+}, {
   "@id" : "https://schema.org/Order",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "lifestyle"
+  } ]
 }, {
   "@id" : "https://schema.org/Organization",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://schema.org/OrganizationRole",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
@@ -641,13 +751,22 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://schema.org/Physician",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "contacts"
+  } ]
 }, {
   "@id" : "https://schema.org/Place",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "commute"
+  } ]
 }, {
   "@id" : "https://schema.org/Project",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "work"
+  } ]
 }, {
   "@id" : "https://schema.org/Psychiatric",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -655,8 +774,17 @@
     "@id" : "https://schema.org/MedicalSpecialty"
   } ]
 }, {
+  "@id" : "https://schema.org/QuantitativeValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
+}, {
   "@id" : "https://schema.org/ReservationPackage",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "travel"
+  } ]
 }, {
   "@id" : "https://schema.org/Trip",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
@@ -707,22 +835,37 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://w3id.org/llm-persona#Goal",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://w3id.org/llm-persona#LLMPersona",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/llm-persona#Need",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://w3id.org/llm-persona#PreferenceStatement",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://w3id.org/llm-persona#TraitAssessment",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
+  } ]
 }, {
   "@id" : "https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ]
@@ -835,7 +978,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#note" : [ {
     "@language" : "en",
-    "@value" : "SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace (prefix synthpkg:); this document has its own identity https://w3id.org/synthpkg-plus/."
+    "@value" : "SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document."
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/AHI_Score",
@@ -930,6 +1073,13 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "commute"
+  }, {
+    "@value" : "education"
+  }, {
+    "@value" : "health"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/AdversarialReconstruction",
@@ -1175,6 +1325,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "communication"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/CareArrangement",
@@ -1189,6 +1342,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "family_care"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/ClubMembership",
@@ -1203,6 +1359,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "clubs"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/CommuteRoute",
@@ -1242,6 +1401,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2006/time#ProperInterval"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/ConfidentialWorkProject",
@@ -1332,6 +1494,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/llm-persona#PreferenceStatement"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "lifestyle"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/DirectQueryAttacker",
@@ -1367,6 +1532,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "education"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/EmergencyContact",
@@ -1402,6 +1570,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/llm-persona#PreferenceStatement"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "lifestyle"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/EvaluationResult",
@@ -1612,6 +1783,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "hobbies"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/HousingPhase",
@@ -1626,6 +1800,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "housing"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/InferencePath",
@@ -1717,6 +1894,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rdfs.org/sioc/ns#Thread"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "communication"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/LLMAttacker",
@@ -1775,6 +1955,9 @@
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
   }, {
     "@id" : "https://schema.org/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/LifePhase",
@@ -1789,6 +1972,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/LinkPredictionAttacker",
@@ -1844,6 +2030,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/SensitiveTarget"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "finance"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/LocationGeneralization",
@@ -1879,6 +2068,11 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "commute"
+  }, {
+    "@value" : "work"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/Mention",
@@ -1904,6 +2098,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Organization"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "finance"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/ObservedGraph",
@@ -1932,6 +2129,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "asset_ownership"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/PHQ-9_Score",
@@ -1966,6 +2166,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "family_care"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/Parenting",
@@ -1980,6 +2183,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/CareArrangement"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "family_care"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/PathBasedAttacker",
@@ -2015,6 +2221,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Transaction"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "finance"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/Period",
@@ -2026,6 +2235,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/PersonalRelationship",
@@ -2037,6 +2249,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Personal Relationship"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "contacts"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/PoliticalAffiliation",
@@ -2051,6 +2266,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/llm-persona#Community"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "work"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/PrivacyMetric",
@@ -2205,6 +2423,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.org/vocab/bio/0.1/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/RelationshipWithOrganization",
@@ -2240,6 +2461,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/llm-persona#Community"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "work"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/RepeatedQueryAttacker",
@@ -2275,6 +2499,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Event"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "education"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/RetirementPeriod",
@@ -2289,6 +2516,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "retirement"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/SalaryFact",
@@ -2303,6 +2533,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/SensitiveTarget"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "finance"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/SanitizationMethod",
@@ -2412,6 +2645,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2006/time#ProperInterval"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/SleepMedicine",
@@ -2501,6 +2737,11 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Order"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "finance"
+  }, {
+    "@value" : "work"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/Transition",
@@ -2515,6 +2756,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/LifeEvent"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "core"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/TreatmentPeriod",
@@ -2529,6 +2773,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/synthpkg/Period"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "health"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/Trip",
@@ -2543,6 +2790,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Trip"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "travel"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/TrustedService",
@@ -2578,6 +2828,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/llm-persona#Community"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "work"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/UtilityBill",
@@ -2592,6 +2845,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/Invoice"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "lifestyle"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/UtilityMetric",
@@ -2648,6 +2904,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://schema.org/GovernmentPermit"
+  } ],
+  "https://w3id.org/synthpkg/lifeDomain" : [ {
+    "@value" : "lifestyle"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/ablationFlag",
@@ -5540,6 +5799,20 @@
   } ],
   "https://w3id.org/synthpkg/termStatus" : [ {
     "@value" : "extension-point"
+  } ]
+}, {
+  "@id" : "https://w3id.org/synthpkg/lifeDomain",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example \"finance\" or \"family_care\"); the value \"core\" marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "life domain"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/synthpkg/lifeEventDate",

@@ -1,5 +1,7 @@
 # PKG-6×4 call timing comparison
 
+> Development material, not reported in the paper. Its models and S/P comparison differ from the PKG-6×4 study of the paper.
+
 This comparison tests one part of cross-domain refinement. For each of six fictional people we used the saved three-year rule-planned and LLM-planned histories. The planning method is distinct from the method used to reschedule calls. No people, schedules or model edits were regenerated.
 
 ## Reference point and alternatives

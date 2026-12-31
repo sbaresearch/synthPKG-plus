@@ -87,3 +87,5 @@ label to the ontology title.
 ## Static viewer
 
 `docs/viewer/` is the GitHub Pages copy of the viewer for PKG-6×4; see [`viewer/README.md`](../viewer/README.md) for how it is rebuilt.
+
+`docs/add-domain/index.html` is the GitHub Pages copy of the "Add a domain" page: a form that writes the answers file for `synthpkg domains new`. It has no build step. When the wizard's questions or effects change (`privpkg/domain_wizard.py`: `EFFECTS`, `ANSWER_KEYS`, the prompts in `ask`), update the form and its `EFFECTS` list to match, and check that a saved answers file still loads with `synthpkg domains new --answers FILE --dry-run`.

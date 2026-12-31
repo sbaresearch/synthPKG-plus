@@ -79,6 +79,9 @@ class GenerationConfig:
     sampling:            dict[str, Any]   # log-normal sigma, Weibull shape, etc.
     llm_generation:      dict[str, Any]   # biography and refinement LLM targets
     realism:             dict[str, Any] = field(default_factory=dict)  # realism rules (travel, budget, templates)
+    # optional domains switched off for this run (synthpkg generate --without); see
+    # privpkg.domains.active_domains. Left out of the config hash while empty.
+    domains_off:         tuple[str, ...] = ()
 
     @classmethod
     def from_yaml(cls, path: pathlib.Path | str = _YAML_PATH) -> "GenerationConfig":

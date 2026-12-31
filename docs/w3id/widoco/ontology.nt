@@ -22,7 +22,7 @@
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://hl7.org/fhir/R5/rdf.html> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://sbaresearch.github.io/synthPKG-plus/> .
 <https://w3id.org/synthpkg-plus/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0+make.dev" .
-<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2004/02/skos/core#note> "SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace (prefix synthpkg:); this document has its own identity https://w3id.org/synthpkg-plus/."@en .
+<https://w3id.org/synthpkg-plus/> <http://www.w3.org/2004/02/skos/core#note> "SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document."@en .
 # 
 # 
 # #################################################################
@@ -82,6 +82,12 @@
 # 
 # http://www.w3.org/2004/02/skos/core#prefLabel
 <http://www.w3.org/2004/02/skos/core#prefLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/synthpkg/lifeDomain
+<https://w3id.org/synthpkg/lifeDomain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/synthpkg/lifeDomain> <http://www.w3.org/2000/01/rdf-schema#comment> "The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example \"finance\" or \"family_care\"); the value \"core\" marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated."@en .
+<https://w3id.org/synthpkg/lifeDomain> <http://www.w3.org/2000/01/rdf-schema#label> "life domain"@en .
+<https://w3id.org/synthpkg/lifeDomain> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 # 
 # https://w3id.org/synthpkg/reportedUnit
 <https://w3id.org/synthpkg/reportedUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -2206,20 +2212,36 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # http://hl7.org/fhir/MedicationKnowledge
 <http://hl7.org/fhir/MedicationKnowledge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
+# http://purl.org/vocab/bio/0.1/Birth
+<http://purl.org/vocab/bio/0.1/Birth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.org/vocab/bio/0.1/Birth> <https://w3id.org/synthpkg/lifeDomain> "core" .
+# 
 # http://purl.org/vocab/bio/0.1/Event
 <http://purl.org/vocab/bio/0.1/Event> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
+# http://purl.org/vocab/bio/0.1/Position
+<http://purl.org/vocab/bio/0.1/Position> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.org/vocab/bio/0.1/Position> <https://w3id.org/synthpkg/lifeDomain> "core" .
+# 
 # http://rdfs.org/sioc/ns#Thread
 <http://rdfs.org/sioc/ns#Thread> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rdfs.org/sioc/ns#Thread> <https://w3id.org/synthpkg/lifeDomain> "communication" .
 # 
 # http://www.w3.org/2004/02/skos/core#Concept
 <http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/2004/02/skos/core#Concept> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # http://www.w3.org/2004/02/skos/core#ConceptScheme
 <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> <https://w3id.org/synthpkg/lifeDomain> "core" .
+# 
+# http://www.w3.org/2006/time#Instant
+<http://www.w3.org/2006/time#Instant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/2006/time#Instant> <https://w3id.org/synthpkg/lifeDomain> "travel" .
 # 
 # http://www.w3.org/2006/time#Interval
 <http://www.w3.org/2006/time#Interval> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/2006/time#Interval> <https://w3id.org/synthpkg/lifeDomain> "travel" .
 # 
 # http://www.w3.org/2006/time#ProperInterval
 <http://www.w3.org/2006/time#ProperInterval> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2241,39 +2263,64 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://www.w3.org/ns/sosa/Observation
 <http://www.w3.org/ns/sosa/Observation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/sosa/Observation> <https://w3id.org/synthpkg/lifeDomain> "health" .
+<http://www.w3.org/ns/sosa/Observation> <https://w3id.org/synthpkg/lifeDomain> "sensors" .
 # 
 # http://www.w3.org/ns/sosa/Platform
 <http://www.w3.org/ns/sosa/Platform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/sosa/Platform> <https://w3id.org/synthpkg/lifeDomain> "health" .
+<http://www.w3.org/ns/sosa/Platform> <https://w3id.org/synthpkg/lifeDomain> "sensors" .
 # 
 # http://www.w3.org/ns/sosa/Sensor
 <http://www.w3.org/ns/sosa/Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/sosa/Sensor> <https://w3id.org/synthpkg/lifeDomain> "health" .
+<http://www.w3.org/ns/sosa/Sensor> <https://w3id.org/synthpkg/lifeDomain> "sensors" .
 # 
 # http://xmlns.com/foaf/0.1/Organization
 <http://xmlns.com/foaf/0.1/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://xmlns.com/foaf/0.1/Organization> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # http://xmlns.com/foaf/0.1/Person
 <http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://xmlns.com/foaf/0.1/Person> <https://w3id.org/synthpkg/lifeDomain> "contacts" .
+<http://xmlns.com/foaf/0.1/Person> <https://w3id.org/synthpkg/lifeDomain> "core" .
+<http://xmlns.com/foaf/0.1/Person> <https://w3id.org/synthpkg/lifeDomain> "family_care" .
 # 
 # https://schema.org/Car
 <https://schema.org/Car> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Car> <https://w3id.org/synthpkg/lifeDomain> "asset_ownership" .
 # 
 # https://schema.org/City
 <https://schema.org/City> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://schema.org/Country
+<https://schema.org/Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Country> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://schema.org/CreativeWork
 <https://schema.org/CreativeWork> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # https://schema.org/DigitalDocument
 <https://schema.org/DigitalDocument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/DigitalDocument> <https://w3id.org/synthpkg/lifeDomain> "health" .
+<https://schema.org/DigitalDocument> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://schema.org/EmailMessage
 <https://schema.org/EmailMessage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # https://schema.org/EmployeeRole
 <https://schema.org/EmployeeRole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/EmployeeRole> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://schema.org/Event
 <https://schema.org/Event> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "calendar" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "commute" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "education" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "health" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "travel" .
+<https://schema.org/Event> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://schema.org/GeoCoordinates
 <https://schema.org/GeoCoordinates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2283,12 +2330,15 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://schema.org/House
 <https://schema.org/House> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/House> <https://w3id.org/synthpkg/lifeDomain> "asset_ownership" .
+<https://schema.org/House> <https://w3id.org/synthpkg/lifeDomain> "housing" .
 # 
 # https://schema.org/Invoice
 <https://schema.org/Invoice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # https://schema.org/LodgingReservation
 <https://schema.org/LodgingReservation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/LodgingReservation> <https://w3id.org/synthpkg/lifeDomain> "travel" .
 # 
 # https://schema.org/MedicalBusiness
 <https://schema.org/MedicalBusiness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2297,15 +2347,22 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/MedicalClinic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://schema.org/MedicalClinic> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/MedicalBusiness> .
 <https://schema.org/MedicalClinic> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Place> .
+<https://schema.org/MedicalClinic> <https://w3id.org/synthpkg/lifeDomain> "commute" .
 # 
 # https://schema.org/MedicalSpecialty
 <https://schema.org/MedicalSpecialty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
+# https://schema.org/Occupation
+<https://schema.org/Occupation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Occupation> <https://w3id.org/synthpkg/lifeDomain> "core" .
+# 
 # https://schema.org/Order
 <https://schema.org/Order> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Order> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
 # 
 # https://schema.org/Organization
 <https://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Organization> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://schema.org/OrganizationRole
 <https://schema.org/OrganizationRole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2315,15 +2372,23 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://schema.org/Physician
 <https://schema.org/Physician> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Physician> <https://w3id.org/synthpkg/lifeDomain> "contacts" .
 # 
 # https://schema.org/Place
 <https://schema.org/Place> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Place> <https://w3id.org/synthpkg/lifeDomain> "commute" .
 # 
 # https://schema.org/Project
 <https://schema.org/Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Project> <https://w3id.org/synthpkg/lifeDomain> "work" .
+# 
+# https://schema.org/QuantitativeValue
+<https://schema.org/QuantitativeValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/QuantitativeValue> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://schema.org/ReservationPackage
 <https://schema.org/ReservationPackage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/ReservationPackage> <https://w3id.org/synthpkg/lifeDomain> "travel" .
 # 
 # https://schema.org/Trip
 <https://schema.org/Trip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2336,19 +2401,24 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://w3id.org/llm-persona#Goal
 <https://w3id.org/llm-persona#Goal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/llm-persona#Goal> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/llm-persona#LLMPersona
 <https://w3id.org/llm-persona#LLMPersona> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/llm-persona#LLMPersona> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Person> .
+<https://w3id.org/llm-persona#LLMPersona> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/llm-persona#Need
 <https://w3id.org/llm-persona#Need> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/llm-persona#Need> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/llm-persona#PreferenceStatement
 <https://w3id.org/llm-persona#PreferenceStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/llm-persona#PreferenceStatement> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/llm-persona#TraitAssessment
 <https://w3id.org/llm-persona#TraitAssessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/llm-persona#TraitAssessment> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/AbsencePattern
 <https://w3id.org/synthpkg/AbsencePattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2379,6 +2449,9 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/Activity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Event> .
 <https://w3id.org/synthpkg/Activity> <http://www.w3.org/2000/01/rdf-schema#comment> "An observed event associated with a dated personal circumstance, such as a commute during employment."@en .
 <https://w3id.org/synthpkg/Activity> <http://www.w3.org/2000/01/rdf-schema#label> "Personal Activity"@en .
+<https://w3id.org/synthpkg/Activity> <https://w3id.org/synthpkg/lifeDomain> "commute" .
+<https://w3id.org/synthpkg/Activity> <https://w3id.org/synthpkg/lifeDomain> "education" .
+<https://w3id.org/synthpkg/Activity> <https://w3id.org/synthpkg/lifeDomain> "health" .
 # 
 # https://w3id.org/synthpkg/Aggregation
 <https://w3id.org/synthpkg/Aggregation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2453,18 +2526,21 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/CallEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Event> .
 <https://w3id.org/synthpkg/CallEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "A phone call log entry linking two contacts, with direction and duration."@en .
 <https://w3id.org/synthpkg/CallEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Call Event"@en .
+<https://w3id.org/synthpkg/CallEvent> <https://w3id.org/synthpkg/lifeDomain> "communication" .
 # 
 # https://w3id.org/synthpkg/CareArrangement
 <https://w3id.org/synthpkg/CareArrangement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/CareArrangement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/CareArrangement> <http://www.w3.org/2000/01/rdf-schema#comment> "A period in which a person provides care to a dependent, alone or with another carer."@en .
 <https://w3id.org/synthpkg/CareArrangement> <http://www.w3.org/2000/01/rdf-schema#label> "Care Arrangement"@en .
+<https://w3id.org/synthpkg/CareArrangement> <https://w3id.org/synthpkg/lifeDomain> "family_care" .
 # 
 # https://w3id.org/synthpkg/ClubMembership
 <https://w3id.org/synthpkg/ClubMembership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/ClubMembership> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/ClubMembership> <http://www.w3.org/2000/01/rdf-schema#comment> "A person's membership in a club over time. Membership alone does not establish a preference for a particular activity."@en .
 <https://w3id.org/synthpkg/ClubMembership> <http://www.w3.org/2000/01/rdf-schema#label> "Club Membership"@en .
+<https://w3id.org/synthpkg/ClubMembership> <https://w3id.org/synthpkg/lifeDomain> "clubs" .
 # 
 # https://w3id.org/synthpkg/CommuteRoute
 <https://w3id.org/synthpkg/CommuteRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2482,6 +2558,7 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/ConditionPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2006/time#ProperInterval> .
 <https://w3id.org/synthpkg/ConditionPhase> <http://www.w3.org/2000/01/rdf-schema#comment> "A bounded active or remission episode of a health condition. Subclass of OWL-Time ProperInterval. One FHIR Condition may have multiple ConditionPhase windows (episodic disorders)."@en .
 <https://w3id.org/synthpkg/ConditionPhase> <http://www.w3.org/2000/01/rdf-schema#label> "Condition Phase"@en .
+<https://w3id.org/synthpkg/ConditionPhase> <https://w3id.org/synthpkg/lifeDomain> "health" .
 # 
 # https://w3id.org/synthpkg/ConfidentialityLevel
 <https://w3id.org/synthpkg/ConfidentialityLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2504,18 +2581,21 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/DietaryPreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/llm-persona#PreferenceStatement> .
 <https://w3id.org/synthpkg/DietaryPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "A persona's dietary pattern (omnivore, vegetarian, vegan, diabetic, halal, kosher, gluten-free)."@en .
 <https://w3id.org/synthpkg/DietaryPreference> <http://www.w3.org/2000/01/rdf-schema#label> "Dietary Preference"@en .
+<https://w3id.org/synthpkg/DietaryPreference> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
 # 
 # https://w3id.org/synthpkg/EducationPhase
 <https://w3id.org/synthpkg/EducationPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/EducationPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/vocab/bio/0.1/Event> .
 <https://w3id.org/synthpkg/EducationPhase> <http://www.w3.org/2000/01/rdf-schema#comment> "A period of enrolment in a programme of study, such as a degree or professional qualification. Enrolments may overlap."@en .
 <https://w3id.org/synthpkg/EducationPhase> <http://www.w3.org/2000/01/rdf-schema#label> "Education period"@en .
+<https://w3id.org/synthpkg/EducationPhase> <https://w3id.org/synthpkg/lifeDomain> "education" .
 # 
 # https://w3id.org/synthpkg/EntertainmentPreference
 <https://w3id.org/synthpkg/EntertainmentPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/EntertainmentPreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/llm-persona#PreferenceStatement> .
 <https://w3id.org/synthpkg/EntertainmentPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "A persona's declared preference for a type of content (streaming, music, podcasts)."@en .
 <https://w3id.org/synthpkg/EntertainmentPreference> <http://www.w3.org/2000/01/rdf-schema#label> "Entertainment Preference"@en .
+<https://w3id.org/synthpkg/EntertainmentPreference> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
 # 
 # https://w3id.org/synthpkg/EvaluationResult
 <https://w3id.org/synthpkg/EvaluationResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2551,12 +2631,14 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/HobbyPeriod> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/HobbyPeriod> <http://www.w3.org/2000/01/rdf-schema#comment> "A period during which a person pursues a hobby, possibly with another participant."@en .
 <https://w3id.org/synthpkg/HobbyPeriod> <http://www.w3.org/2000/01/rdf-schema#label> "Hobby Period"@en .
+<https://w3id.org/synthpkg/HobbyPeriod> <https://w3id.org/synthpkg/lifeDomain> "hobbies" .
 # 
 # https://w3id.org/synthpkg/HousingPhase
 <https://w3id.org/synthpkg/HousingPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/HousingPhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/vocab/bio/0.1/Event> .
 <https://w3id.org/synthpkg/HousingPhase> <http://www.w3.org/2000/01/rdf-schema#comment> "A period during which a person lives at a particular residence under a given form of tenure. Residence and ownership can begin and end on different dates."@en .
 <https://w3id.org/synthpkg/HousingPhase> <http://www.w3.org/2000/01/rdf-schema#label> "Residence period"@en .
+<https://w3id.org/synthpkg/HousingPhase> <https://w3id.org/synthpkg/lifeDomain> "housing" .
 # 
 # https://w3id.org/synthpkg/InferencePath
 <https://w3id.org/synthpkg/InferencePath> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2593,6 +2675,7 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/Invitation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rdfs.org/sioc/ns#Thread> .
 <https://w3id.org/synthpkg/Invitation> <http://www.w3.org/2000/01/rdf-schema#comment> "A message thread inviting a person to the event identified by schema:about."@en .
 <https://w3id.org/synthpkg/Invitation> <http://www.w3.org/2000/01/rdf-schema#label> "Event Invitation"@en .
+<https://w3id.org/synthpkg/Invitation> <https://w3id.org/synthpkg/lifeDomain> "communication" .
 # 
 # https://w3id.org/synthpkg/LeakageFinding
 <https://w3id.org/synthpkg/LeakageFinding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2608,18 +2691,21 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/LifeEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Event> .
 <https://w3id.org/synthpkg/LifeEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "A significant event in a person's life, such as a change of employer, a move or the onset of a health condition."@en .
 <https://w3id.org/synthpkg/LifeEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Life Event"@en .
+<https://w3id.org/synthpkg/LifeEvent> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/LifePhase
 <https://w3id.org/synthpkg/LifePhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/LifePhase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/vocab/bio/0.1/Event> .
 <https://w3id.org/synthpkg/LifePhase> <http://www.w3.org/2000/01/rdf-schema#comment> "An interval during which the same combination of employment, residence and retirement periods is in effect. In a multi-year scenario the generator derives life phases automatically from these periods and links each phase to them through synthpkg:sourcePeriod."@en .
 <https://w3id.org/synthpkg/LifePhase> <http://www.w3.org/2000/01/rdf-schema#label> "Life phase"@en .
+<https://w3id.org/synthpkg/LifePhase> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/LoanFact
 <https://w3id.org/synthpkg/LoanFact> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/LoanFact> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/SensitiveTarget> .
 <https://w3id.org/synthpkg/LoanFact> <http://www.w3.org/2000/01/rdf-schema#comment> "Ground-truth loan held by a persona (type and principal). Private truth only: the repayment transactions are observable, the loan itself is not."@en .
 <https://w3id.org/synthpkg/LoanFact> <http://www.w3.org/2000/01/rdf-schema#label> "Loan Fact"@en .
+<https://w3id.org/synthpkg/LoanFact> <https://w3id.org/synthpkg/lifeDomain> "finance" .
 # 
 # https://w3id.org/synthpkg/LocationGeneralization
 <https://w3id.org/synthpkg/LocationGeneralization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2634,6 +2720,8 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/LocationVisit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Event> .
 <https://w3id.org/synthpkg/LocationVisit> <http://www.w3.org/2000/01/rdf-schema#comment> "A timestamped visit by a persona to a physical place (gym, pharmacy, clinic, café)."@en .
 <https://w3id.org/synthpkg/LocationVisit> <http://www.w3.org/2000/01/rdf-schema#label> "Location Visit"@en .
+<https://w3id.org/synthpkg/LocationVisit> <https://w3id.org/synthpkg/lifeDomain> "commute" .
+<https://w3id.org/synthpkg/LocationVisit> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://w3id.org/synthpkg/Mention
 <https://w3id.org/synthpkg/Mention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2645,6 +2733,7 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/Merchant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Organization> .
 <https://w3id.org/synthpkg/Merchant> <http://www.w3.org/2000/01/rdf-schema#comment> "Entity receiving payment (location, type reveal routines and interests)."@en .
 <https://w3id.org/synthpkg/Merchant> <http://www.w3.org/2000/01/rdf-schema#label> "Merchant"@en .
+<https://w3id.org/synthpkg/Merchant> <https://w3id.org/synthpkg/lifeDomain> "finance" .
 # 
 # https://w3id.org/synthpkg/ObservedGraph
 <https://w3id.org/synthpkg/ObservedGraph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2657,40 +2746,47 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/Ownership> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/Ownership> <http://www.w3.org/2000/01/rdf-schema#comment> "A person's ownership of one asset. The dates of property ownership and residence can differ."@en .
 <https://w3id.org/synthpkg/Ownership> <http://www.w3.org/2000/01/rdf-schema#label> "Asset Ownership"@en .
+<https://w3id.org/synthpkg/Ownership> <https://w3id.org/synthpkg/lifeDomain> "asset_ownership" .
 # 
 # https://w3id.org/synthpkg/ParentalStatus
 <https://w3id.org/synthpkg/ParentalStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/ParentalStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/vocab/bio/0.1/Event> .
 <https://w3id.org/synthpkg/ParentalStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "A bounded period during which a person has a dependent child in the household."@en .
 <https://w3id.org/synthpkg/ParentalStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Parental Status"@en .
+<https://w3id.org/synthpkg/ParentalStatus> <https://w3id.org/synthpkg/lifeDomain> "family_care" .
 # 
 # https://w3id.org/synthpkg/Parenting
 <https://w3id.org/synthpkg/Parenting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Parenting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/CareArrangement> .
 <https://w3id.org/synthpkg/Parenting> <http://www.w3.org/2000/01/rdf-schema#comment> "A care arrangement explicitly identified as parenting. Other care arrangements imply no parental relationship."@en .
 <https://w3id.org/synthpkg/Parenting> <http://www.w3.org/2000/01/rdf-schema#label> "Parenting"@en .
+<https://w3id.org/synthpkg/Parenting> <https://w3id.org/synthpkg/lifeDomain> "family_care" .
 # 
 # https://w3id.org/synthpkg/Payment
 <https://w3id.org/synthpkg/Payment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Payment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Transaction> .
 <https://w3id.org/synthpkg/Payment> <http://www.w3.org/2000/01/rdf-schema#comment> "A dated transfer between a sender and a recipient, linked to the circumstance that gives rise to it."@en .
 <https://w3id.org/synthpkg/Payment> <http://www.w3.org/2000/01/rdf-schema#label> "Payment"@en .
+<https://w3id.org/synthpkg/Payment> <https://w3id.org/synthpkg/lifeDomain> "finance" .
 # 
 # https://w3id.org/synthpkg/Period
 <https://w3id.org/synthpkg/Period> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Period> <http://www.w3.org/2000/01/rdf-schema#comment> "A period describes when one circumstance holds for one person, such as a job, an enrolment or a residence. The scenario specifies a start date and an optional end date, both inclusive. Periods may overlap."@en .
 <https://w3id.org/synthpkg/Period> <http://www.w3.org/2000/01/rdf-schema#label> "Period"@en .
+<https://w3id.org/synthpkg/Period> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/PersonalRelationship
 <https://w3id.org/synthpkg/PersonalRelationship> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/PersonalRelationship> <http://www.w3.org/2000/01/rdf-schema#comment> "N-ary node representing a time-bounded relationship window between a persona and a contact. Carries temporal bounds (schema:startDate/endDate), interaction intensity, relationship type, and the life phase in which it originated. Multiple windows for the same pair model intensity changes or reconnection after a gap."@en .
 <https://w3id.org/synthpkg/PersonalRelationship> <http://www.w3.org/2000/01/rdf-schema#label> "Personal Relationship"@en .
+<https://w3id.org/synthpkg/PersonalRelationship> <https://w3id.org/synthpkg/lifeDomain> "contacts" .
 # 
 # https://w3id.org/synthpkg/PoliticalAffiliation
 <https://w3id.org/synthpkg/PoliticalAffiliation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/PoliticalAffiliation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/llm-persona#Community> .
 <https://w3id.org/synthpkg/PoliticalAffiliation> <http://www.w3.org/2000/01/rdf-schema#comment> "A persona's political party membership or support. GDPR Art. 9 special category."@en .
 <https://w3id.org/synthpkg/PoliticalAffiliation> <http://www.w3.org/2000/01/rdf-schema#label> "Political Affiliation"@en .
+<https://w3id.org/synthpkg/PoliticalAffiliation> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://w3id.org/synthpkg/PrivacyMetric
 <https://w3id.org/synthpkg/PrivacyMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2739,30 +2835,35 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/RelationshipStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/vocab/bio/0.1/Event> .
 <https://w3id.org/synthpkg/RelationshipStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "A time-bounded period representing a person's romantic / domestic relationship status. A period-like event node dated by schema:startDate / schema:endDate (no OWL-Time interval)."@en .
 <https://w3id.org/synthpkg/RelationshipStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Relationship Status"@en .
+<https://w3id.org/synthpkg/RelationshipStatus> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/ReligiousAffiliation
 <https://w3id.org/synthpkg/ReligiousAffiliation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/ReligiousAffiliation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/llm-persona#Community> .
 <https://w3id.org/synthpkg/ReligiousAffiliation> <http://www.w3.org/2000/01/rdf-schema#comment> "A persona's religious denomination. GDPR Art. 9 special category."@en .
 <https://w3id.org/synthpkg/ReligiousAffiliation> <http://www.w3.org/2000/01/rdf-schema#label> "Religious Affiliation"@en .
+<https://w3id.org/synthpkg/ReligiousAffiliation> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://w3id.org/synthpkg/RequiredTutorial
 <https://w3id.org/synthpkg/RequiredTutorial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/RequiredTutorial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Event> .
 <https://w3id.org/synthpkg/RequiredTutorial> <http://www.w3.org/2000/01/rdf-schema#comment> "A tutorial required by a programme of study and held during the corresponding education period."@en .
 <https://w3id.org/synthpkg/RequiredTutorial> <http://www.w3.org/2000/01/rdf-schema#label> "Required Tutorial"@en .
+<https://w3id.org/synthpkg/RequiredTutorial> <https://w3id.org/synthpkg/lifeDomain> "education" .
 # 
 # https://w3id.org/synthpkg/RetirementPeriod
 <https://w3id.org/synthpkg/RetirementPeriod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/RetirementPeriod> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/RetirementPeriod> <http://www.w3.org/2000/01/rdf-schema#comment> "A period of retirement that may give rise to pension payments."@en .
 <https://w3id.org/synthpkg/RetirementPeriod> <http://www.w3.org/2000/01/rdf-schema#label> "Retirement Period"@en .
+<https://w3id.org/synthpkg/RetirementPeriod> <https://w3id.org/synthpkg/lifeDomain> "retirement" .
 # 
 # https://w3id.org/synthpkg/SalaryFact
 <https://w3id.org/synthpkg/SalaryFact> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/SalaryFact> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/SensitiveTarget> .
 <https://w3id.org/synthpkg/SalaryFact> <http://www.w3.org/2000/01/rdf-schema#comment> "Ground-truth annual gross salary of a persona. Private truth only: monthly income transactions are observable, the annual figure is the inference target."@en .
 <https://w3id.org/synthpkg/SalaryFact> <http://www.w3.org/2000/01/rdf-schema#label> "Salary Fact"@en .
+<https://w3id.org/synthpkg/SalaryFact> <https://w3id.org/synthpkg/lifeDomain> "finance" .
 # 
 # https://w3id.org/synthpkg/SanitizationMethod
 <https://w3id.org/synthpkg/SanitizationMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2802,42 +2903,50 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/SickLeave> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2006/time#ProperInterval> .
 <https://w3id.org/synthpkg/SickLeave> <http://www.w3.org/2000/01/rdf-schema#comment> "A work-absence period caused by illness or medical treatment, with start/end date and reason."@en .
 <https://w3id.org/synthpkg/SickLeave> <http://www.w3.org/2000/01/rdf-schema#label> "Sick Leave"@en .
+<https://w3id.org/synthpkg/SickLeave> <https://w3id.org/synthpkg/lifeDomain> "health" .
 # 
 # https://w3id.org/synthpkg/Transaction
 <https://w3id.org/synthpkg/Transaction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Transaction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Order> .
 <https://w3id.org/synthpkg/Transaction> <http://www.w3.org/2000/01/rdf-schema#comment> "Purchase, payment, or financial transfer, including income and refills (merchant/item reveals interests/health/habits). Pharmacy transactions are marked DPV:SensitivePersonalData."@en .
 <https://w3id.org/synthpkg/Transaction> <http://www.w3.org/2000/01/rdf-schema#label> "Transaction"@en .
+<https://w3id.org/synthpkg/Transaction> <https://w3id.org/synthpkg/lifeDomain> "finance" .
+<https://w3id.org/synthpkg/Transaction> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://w3id.org/synthpkg/Transition
 <https://w3id.org/synthpkg/Transition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Transition> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/LifeEvent> .
 <https://w3id.org/synthpkg/Transition> <http://www.w3.org/2000/01/rdf-schema#comment> "A dated life event that changes a person's circumstances, such as a change of employer or a move. The private graph links the transition to the affected period. Only changes in employment, residence or retirement determine life phase boundaries in the scenario generator."@en .
 <https://w3id.org/synthpkg/Transition> <http://www.w3.org/2000/01/rdf-schema#label> "Transition"@en .
+<https://w3id.org/synthpkg/Transition> <https://w3id.org/synthpkg/lifeDomain> "core" .
 # 
 # https://w3id.org/synthpkg/TreatmentPeriod
 <https://w3id.org/synthpkg/TreatmentPeriod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/TreatmentPeriod> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/synthpkg/Period> .
 <https://w3id.org/synthpkg/TreatmentPeriod> <http://www.w3.org/2000/01/rdf-schema#comment> "A course of treatment to which individual appointments and payments can refer."@en .
 <https://w3id.org/synthpkg/TreatmentPeriod> <http://www.w3.org/2000/01/rdf-schema#label> "Treatment Period"@en .
+<https://w3id.org/synthpkg/TreatmentPeriod> <https://w3id.org/synthpkg/lifeDomain> "health" .
 # 
 # https://w3id.org/synthpkg/Trip
 <https://w3id.org/synthpkg/Trip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/Trip> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Trip> .
 <https://w3id.org/synthpkg/Trip> <http://www.w3.org/2000/01/rdf-schema#comment> "A travel episode (leisure, conference, or private medical) with origin, destination, and purpose."@en .
 <https://w3id.org/synthpkg/Trip> <http://www.w3.org/2000/01/rdf-schema#label> "Trip"@en .
+<https://w3id.org/synthpkg/Trip> <https://w3id.org/synthpkg/lifeDomain> "travel" .
 # 
 # https://w3id.org/synthpkg/UnionMembership
 <https://w3id.org/synthpkg/UnionMembership> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/UnionMembership> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/llm-persona#Community> .
 <https://w3id.org/synthpkg/UnionMembership> <http://www.w3.org/2000/01/rdf-schema#comment> "A persona's trade-union membership. GDPR Art. 9 special category; private truth only."@en .
 <https://w3id.org/synthpkg/UnionMembership> <http://www.w3.org/2000/01/rdf-schema#label> "Union Membership"@en .
+<https://w3id.org/synthpkg/UnionMembership> <https://w3id.org/synthpkg/lifeDomain> "work" .
 # 
 # https://w3id.org/synthpkg/UtilityBill
 <https://w3id.org/synthpkg/UtilityBill> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/synthpkg/UtilityBill> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/Invoice> .
 <https://w3id.org/synthpkg/UtilityBill> <http://www.w3.org/2000/01/rdf-schema#comment> "A recurring utility payment (electricity, internet, water, rent)."@en .
 <https://w3id.org/synthpkg/UtilityBill> <http://www.w3.org/2000/01/rdf-schema#label> "Utility Bill"@en .
+<https://w3id.org/synthpkg/UtilityBill> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
 # 
 # https://w3id.org/synthpkg/UtilityMetric
 <https://w3id.org/synthpkg/UtilityMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -2860,6 +2969,7 @@ _:genid81 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/synthpkg/Visa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/GovernmentPermit> .
 <https://w3id.org/synthpkg/Visa> <http://www.w3.org/2000/01/rdf-schema#comment> "An immigration document granting a persona entry, residence, or work rights in a country other than their citizenship."@en .
 <https://w3id.org/synthpkg/Visa> <http://www.w3.org/2000/01/rdf-schema#label> "Visa or Residence Permit"@en .
+<https://w3id.org/synthpkg/Visa> <https://w3id.org/synthpkg/lifeDomain> "lifestyle" .
 # 
 # 
 # 

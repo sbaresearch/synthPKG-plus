@@ -63,7 +63,7 @@ def config_facts(run, src):
     out = {
         "E1-002": f"{cohort['observation']['start'].year}-{cohort['observation']['end'].year}",
         "E1-003": len({s["profile"] for s in strata}),
-        "E1-004": policy["relationship_probability"],
+        "E1-004": f'{policy["relationship_probability"]:.0%}',
         "E5-016": cohort["seed"],
         "E5-013": sum(s["count"] for s in strata
                       if s["profile"] == "healthcare_worker" and s.get("age_range") == [62, 64]),
@@ -198,7 +198,7 @@ def coverage(run):
         "E1-019": f"{conf_food}/{n_diet}", "E1-020": f"{conf_ent}/{n_ent}",
         "E1-021": ind["1"]["eligible"], "E1-023": ind["3"]["eligible"],
         "E1-026": fail(4), "E1-027": fail(10), "E1-028": fail(11),
-        "E1-029": conf_food, "E1-030": vis_ent, "E1-031": n_ent, "E1-032": conf_ent,
+        "E1-029": conf_food, "E1-030": vis_ent - conf_ent, "E1-041": n_ent - vis_ent, "E1-042": n_ent - conf_ent, "E1-031": n_ent, "E1-032": conf_ent,
         "E1-036": shortfall + (1 if conf_ent < n_ent else 0),
         "E1-039": ("all matched" if ind["1"]["criterion_met"] == ind["1"]["eligible"]
                    and ind["3"]["criterion_met"] == ind["3"]["eligible"]

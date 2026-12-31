@@ -73,7 +73,8 @@ periods:
     name: Passenger car
     use_for_commute: true
 # The dated cohort linker samples existing virtual work meetings between colleagues
-# during overlapping employment. No pair or event is specified in this file.
+# during overlapping employment. The released PKG-100 was built with
+# `--policy privpkg/config/social_temporal.yaml`, which this file does not show. No pair or event is specified in this file.
 linking:
   modes: [virtual]
   settings_from: social_graph.yaml

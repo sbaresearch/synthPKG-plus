@@ -1,5 +1,5 @@
 .PHONY: reproduce
-reproduce:  ## re-compute every paper number offline ($0, about 50 min); needs `make data` first
+reproduce:  ## re-compute every paper number offline after the pinned downloads ($0, about 50 min); needs `make data` first
 	bash scripts/reproduce/all.sh
 
 .PHONY: data

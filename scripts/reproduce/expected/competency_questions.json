@@ -15,8 +15,8 @@
   "text": "All twelve profile templates included"
  },
  "E1-004": {
-  "value": "0.5",
-  "precision": "1 d.p.",
+  "value": "50%",
+  "precision": "share",
   "text": "Colleague probability 0.5 per period of shared employment"
  },
  "E1-005": {
@@ -124,11 +124,6 @@
   "precision": "integer",
   "text": "All 41 in-person meetings had both participants at the workplace"
  },
- "E1-026": {
-  "value": "16",
-  "precision": "integer",
-  "text": "16 individuals with income from invoices/withdrawals/gig work (CQ4 shortfall)"
- },
  "E1-027": {
   "value": "4",
   "precision": "integer",
@@ -145,9 +140,9 @@
   "text": "CQ12a: all 62 individuals with a dietary preference had a confirmed activity and purchase"
  },
  "E1-030": {
-  "value": "69",
+  "value": "3",
   "precision": "integer",
-  "text": "CQ12b: 69 of the individuals had activity and purchase on the same topic"
+  "text": "CQ12b: three of the 22 individuals without a confirmed shared preference matched by coincidence (same-topic activity and purchase, not confirmed by the private graph)"
  },
  "E1-031": {
   "value": "88",
@@ -157,7 +152,7 @@
  "E1-032": {
   "value": "66",
   "precision": "integer",
-  "text": "Private graph confirmed same interest influenced both choices for 66 individuals"
+  "text": "Private graph confirmed the same interest influenced both choices for 66 of the 88 individuals (CQ12b)"
  },
  "E1-033": {
   "value": "100",
@@ -193,6 +188,16 @@
   "value": "Austria, rule-based",
   "precision": "qualitative",
   "text": "PKG-100 is a single-locale (Austria), rule-based cohort"
+ },
+ "E1-041": {
+  "value": "19",
+  "precision": "integer",
+  "text": "CQ12b: in 19 of the 22 remaining individuals no entertainment activity shared a topic with a purchase"
+ },
+ "E1-042": {
+  "value": "22",
+  "precision": "integer",
+  "text": "CQ12b: 22 of the 88 individuals with an entertainment interest had no confirmed shared preference"
  },
  "E5-001": {
   "value": "16",

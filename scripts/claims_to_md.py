@@ -50,7 +50,7 @@ def main():
         "`reproduce_class` of an unmapped claim: a = small new script from shipped data/code (method in note), b = rule-based offline regeneration, c = cannot reproduce (reason in note). "
         "`evidence_kind` is result (committed output file), config (input setting in a config/data file), code_literal (input literal in source code, see config_file) or narrative (README prose only). Result paths are relative to the repository root. "
         "The cohort drivers write to `runs/...`; the files under `results/pkg-100-social/` are renamed copies of their outputs (hashes equal the zip `reference/`). "
-        "`--verify`/`--assess` must be run from the unpacked `PKG-6x4-reproduction.zip` root; `runs/cq-final` is not committed (committed copy: `results/cq/`). "
+        "`--assess` runs from the repository root (`bash run-study.sh --assess --out runs/recheck`); `--verify` runs from the unpacked `PKG-6x4-reproduction.zip` root; `runs/cq-final` is not committed (committed copy: `results/cq/`). "
         "",
         "## Summary",
         "",

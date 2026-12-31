@@ -17,8 +17,9 @@ from rdflib import Graph, RDF, OWL, RDFS, URIRef
 REPO = Path(__file__).resolve().parent.parent
 NS = "https://w3id.org/synthpkg/"
 PAGES = "https://sbaresearch.github.io/synthPKG-plus/w3id/"
-# pyLODE emits a different anchor id for some terms.
-ANCHOR = {"kind": "constraintKind"}
+# pyLODE derives the anchor id from the label for some terms (synthpkg:kind is labelled
+# "scenario category"; synthpkg:lifeDomain, an annotation property, gets a lower-case id).
+ANCHOR = {"kind": "scenariocategory", "lifeDomain": "lifedomain"}
 KINDS = {OWL.Class, RDFS.Class, OWL.ObjectProperty, OWL.DatatypeProperty,
          OWL.AnnotationProperty, RDF.Property, OWL.NamedIndividual}
 
@@ -31,8 +32,11 @@ def terms(path: Path) -> set[str]:
 
 
 def plus_rules() -> str:
+    special = "".join(
+        f"RewriteRule ^{k}$ {PAGES}index.html#{v} [R=303,NE,L]\n" for k, v in ANCHOR.items())
     return f"""# w3id.org/synthpkg-plus  (new folder: synthpkg-plus/.htaccess)
-# SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace.
+# SynthPKG+ ontology document. The v1.0 terms are in https://w3id.org/synthpkg/; the terms added in
+# SynthPKG+ (plus:) are in the proposed namespace https://w3id.org/synthpkg-plus/.
 Options +FollowSymLinks
 RewriteEngine on
 
@@ -40,7 +44,7 @@ RewriteEngine on
 RewriteRule ^1\\.0$ {PAGES}synthpkg-plus.ttl [R=303,L]
 
 # Term IRIs (https://w3id.org/synthpkg-plus/<Term>) -> anchor in the HTML documentation
-RewriteRule ^([A-Za-z][A-Za-z0-9_]*)$ {PAGES}index.html#$1 [R=303,NE,L]
+{special}RewriteRule ^([A-Za-z][A-Za-z0-9_]*)$ {PAGES}index.html#$1 [R=303,NE,L]
 
 # Root: Turtle / RDF for machines, HTML for everything else
 RewriteCond %{{HTTP_ACCEPT}} text/turtle [OR]
@@ -59,7 +63,7 @@ def proposed_rules(ext: list[str]) -> str:
     return f"""# w3id.org/synthpkg  (PROPOSED change to the existing synthpkg/.htaccess)
 # Keep every existing rule as it is (the terms that already resolve keep resolving). Change only
 # the root, and add the extension terms. This proposal contains no rule that points to another repository.
-# Extension terms = {len(ext)} classes/properties new in SynthPKG+ (absent from v1.0).
+# Extension terms = {len(ext)} terms added in SynthPKG+ (plus:), absent from v1.0.
 Options +FollowSymLinks
 RewriteEngine on
 

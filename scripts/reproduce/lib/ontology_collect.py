@@ -25,6 +25,7 @@ import rdflib
 from rdflib import OWL, RDF, RDFS, SH, URIRef, Namespace
 
 SYN = "https://w3id.org/synthpkg/"
+CFG = SYN + "config/"
 LL = "https://w3id.org/llm-persona#"
 G = SYN + "graph/"
 PFX = (f"PREFIX synthpkg: <{SYN}> PREFIX graph: <{G}> PREFIX foaf: <http://xmlns.com/foaf/0.1/> "
@@ -33,11 +34,11 @@ PFX = (f"PREFIX synthpkg: <{SYN}> PREFIX graph: <{G}> PREFIX foaf: <http://xmlns
        "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX fhir: <http://hl7.org/fhir/> ")
 
 
-def ontology_counts(path):
+def ontology_counts(path, ns=None):
     g = rdflib.Graph().parse(path, format="turtle")
     kinds = {"classes": OWL.Class, "object": OWL.ObjectProperty, "datatype": OWL.DatatypeProperty,
              "annotation": OWL.AnnotationProperty}
-    iris = {k: {s for s in g.subjects(RDF.type, t) if isinstance(s, URIRef) and str(s).startswith(SYN)}
+    iris = {k: {s for s in g.subjects(RDF.type, t) if isinstance(s, URIRef) and str(s).startswith(ns or SYN)}
             for k, t in kinds.items()}
     return g, iris
 
@@ -110,13 +111,17 @@ def main():
     R["E6-008"], R["E6-009"], R["E6-010"], R["E6-011"] = (len(n1[k] & n2[k]) for k in ("classes", "object", "datatype", "annotation"))
     R["E6-012"], R["E6-013"], R["E6-014"] = (len(n2[k] - n1[k]) for k in ("classes", "object", "datatype"))
     R["E6-015"] = len(g1)
+    R["E6-051"] = len(n2["annotation"] - n1["annotation"])
+    gc, nc = ontology_counts(repo / "ontology/privpkg-config.ttl", CFG)
+    R["E6-054"], R["E6-055"] = len(nc["classes"]), len(nc["object"]) + len(nc["datatype"])
     R["E6-016"] = len({s for s in g2.subjects(OWL.unionOf, None)})
     R["E6-017"] = str(next(g2.objects(None, OWL.versionInfo)))
     R["E6-018"] = rdflib.__version__
 
     # ---- domains, locales, templates ---------------------------------------------------
     sys.path.insert(0, str(repo))
-    from privpkg.domains import DOMAIN_NAMES
+    from privpkg.domains import CORE_DOMAINS, DOMAIN_NAMES, OPTIONAL_DOMAINS
+    R["E6-052"], R["E6-053"] = len(CORE_DOMAINS), len(OPTIONAL_DOMAINS)
     import yaml
     R["E6-001"] = len(set(DOMAIN_NAMES))
     R["E6-002"] = len(v1_domains(v1 / "privpkg/projections/__init__.py"))
@@ -134,7 +139,8 @@ def main():
     queries = {i: (v1 / f"queries/competency-v2/cq{i}.rq").read_text() for i in range(1, 9)}
     R["E6-041"] = len(queries)
     body = {i: re.sub(r"(?m)^#.*$", "", q) for i, q in queries.items()}
-    R["E6-049"] = f"{sum(1 for q in body.values() if re.search(r'(?<![A-Za-z])(schema|s):about\b|schema.org/about', q))} queries"
+    about_re = r'(?<![A-Za-z])(schema|s):about\b|schema.org/about'
+    R["E6-049"] = f"{sum(1 for q in body.values() if re.search(about_re, q))} queries"
     personas = sorted(r[0] for r in st.rows(
         f"SELECT DISTINCT ?p WHERE {{ GRAPH graph:observed_pkg {{ ?p a llmp:LLMPersona }} }}"))
     R["E6-042"] = len(personas)

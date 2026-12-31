@@ -157,6 +157,8 @@ def declared_terms(repo: Path = REPO) -> tuple[dict[str, set[str]], Graph]:
     """
     g = Graph()
     for rel in ONTOLOGIES:
+        if rel.endswith("extension-points.ttl") and not (repo / rel).exists():
+            continue                      # optional: a repository without markers has none
         g.parse(str(repo / rel), format="turtle")
     for shapes in sorted((repo / "ontology").glob("shapes*.ttl")):
         sg = Graph()

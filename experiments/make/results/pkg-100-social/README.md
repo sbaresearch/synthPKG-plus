@@ -6,9 +6,9 @@ The 102 eligible pairs had 104 periods of overlapping employment. The generator 
 
 CQ2 checks a shared identifier and the relationship returned from the two calendars against the linking decisions. All 154 checks passed. The other eleven coverage rates were unchanged. CQ5 retrieved 41 further visits for 19 people. All 100 updated observed views passed SHACL after linking. These checks do not establish behavioural realism.
 
-## Reproducing CQ12 in Table 8
+## Reproducing CQ12 (coverage table, CQ12a and CQ12b)
 
-Use the repository checkout with the study dependencies installed. From the repository root run
+Use the repository checkout with the study dependencies installed and run `bash scripts/reproduce/download_data.sh` once. From the repository root run
 
     PYTHONPATH=.:experiments/make python experiments/make/cq12_coverage.py --out cq12-replay.json
     cmp cq12-replay.json experiments/make/results/pkg-100-social/cq12-by-domain.json
@@ -17,28 +17,28 @@ This read-only analysis verifies both input hashes, reads profile preferences an
 
 ## Reproducing the original release
 
-Unpack PKG-100-reproduction.zip and work from its root. Use Python 3.14 and allow about 10 GB of free space. No model or external service is required. The initial copy provides identical inputs for both policies.
+Run `bash scripts/reproduce/download_data.sh` from the repository root first. It verifies `datasets/PKG-100.zip` and unpacks `data/PKG-100/PKG-100-reproduction.zip`. Unpack that archive into its own folder and work from its root (the same commands are in the README inside the archive). The archive uses its own layout (`make-study/` and `synthpkg/`). Use Python 3.14 and allow about 10 GB of free space. No model or external service is required. The initial copy provides identical inputs for both policies.
 
     python3.14 -m venv .venv
     source .venv/bin/activate
     python -m pip install -r requirements-lock.txt
-    export PYTHONPATH="$PWD:$PWD/experiments/make"
+    export PYTHONPATH="$PWD/synthpkg:$PWD/make-study"
     export PYTHONHASHSEED=0 SYNTHPKG_NO_DOTENV=1 SYNTHPKG_ALLOW_NO_OSM=1
-    python -m pytest -q experiments/make/test_cohort*.py
-    python experiments/make/cohort_generate.py runs/base --config experiments/make/config/pkg-100.yaml --workers 5
+    python -m pytest -q make-study/test_cohort*.py
+    python make-study/cohort_generate.py runs/base --config make-study/config/pkg-100.yaml --workers 5
     cp -R runs/base runs/social
-    python experiments/make/cohort_link.py runs/base
-    python experiments/make/cohort_link.py runs/social --policy privpkg/config/social_temporal.yaml
-    python experiments/make/cohort_views.py runs/social
+    python make-study/cohort_link.py runs/base
+    python make-study/cohort_link.py runs/social --policy synthpkg/privpkg/config/social_temporal.yaml
+    python make-study/cohort_views.py runs/social
     for dataset in base social
     do
-        python experiments/make/cohort_check.py runs/$dataset --workers 4
-        python experiments/make/cohort_cq.py runs/$dataset --workers 4
-        python experiments/make/cohort_merge.py runs/$dataset $dataset.nq.gz
+        python make-study/cohort_check.py runs/$dataset --workers 4
+        python make-study/cohort_cq.py runs/$dataset --workers 4
+        python make-study/cohort_merge.py runs/$dataset $dataset.nq.gz
     done
-    python experiments/make/cohort_verify.py runs/social reference
-    python experiments/make/cohort_social_audit.py runs/base runs/social
-    python experiments/make/cohort_pair_counts.py runs/social
+    python make-study/cohort_verify.py runs/social reference
+    python make-study/cohort_social_audit.py runs/base runs/social
+    python make-study/cohort_pair_counts.py runs/social
 
 The base policy reproduces the previous protocol, which ran individual SHACL checks before adding social links. The updated protocol includes the social additions in each observed view. Both policies receive the same separate shared-event and overlap audit. Compare the summary entries in social-audit.json with the corresponding files in comparison/base and reference. The reference directory retains the source manifest from the individual generation run and a separate replay manifest for the packaged source. Timings and checksums from the repeat linking run are in comparison/repeat. Generation, linking, validation and evaluation times were measured separately. Some stages ran concurrently.
 

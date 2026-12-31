@@ -1,5 +1,7 @@
 # Behavioural refinement on six development histories
 
+> Development material, not reported in the paper. Its models and S/P comparison differ from the PKG-6×4 study of the paper.
+
 The pilot uses the first three templates in the matched development study, paired in order with Germany, Austria and France. Each persona has one rule-planned (S) and one prompted (P) history from January to March 2026. All six start from the retained records after structural correction and message refinement. We kept the original histories and the independent confirmation set unchanged. The two versions of the behavioural pass below share the same inputs. This is exploratory development on previously inspected data.
 
 ## Method and results
@@ -14,12 +16,6 @@ The pilot uses the first three templates in the matched development study, paire
 
 ## Reproduce locally
 
-Install the dependencies from `experiments/make/requirements.txt` and run the following command at the repository root with a new output directory.
-
-```sh
-python experiments/make/replay_behavioural.py runs/behavioural-reproduction
-```
-
-The archive contains the exact six sets of input records, configurations and cached model responses. Replay is offline. It verifies input fingerprints, request keys and 94 output files and reconstructs the RDF for each stage. The subdirectories `open` and `choices` contain the initial and revised pilot procedures. The baseline within each is `before`. Each history includes the decisions, record differences and independent comparisons. Advice from the evaluation model never enters the refinement procedure.
+This is development material. Its replay script is not part of this release, so the pilot cannot be replayed from the repository. The archive contains the exact six sets of input records, configurations and cached model responses. Replay is offline. It verifies input fingerprints, request keys and 94 output files and reconstructs the RDF for each stage. The subdirectories `open` and `choices` contain the initial and revised pilot procedures. The baseline within each is `before`. Each history includes the decisions, record differences and independent comparisons. Advice from the evaluation model never enters the refinement procedure.
 
 For another run, use `experiments/make/behavioural_pilot.py` with the directory of the existing matched histories and a separate output directory. The explicit `--choices` flag selects the constrained interface. API access requires `--live`. The diagnostic is separate in `experiments/make/behavioural_focus.py`.

@@ -4,11 +4,11 @@
 
 The main evaluation uses [PKG-100](results/pkg-100-social/). [Coverage by question](results/pkg-100-social/RESULTS.md) reports exact agreement with plans for the scoped checks of CQ1–CQ3, retrieval of relevant evidence for CQ4–CQ11 and preference attribution for CQ12. The cohort has no complete independent answer key for all twelve questions. For queries and scoring see [cohort_cq.py](cohort_cq.py), [cohort_link.py](cohort_link.py), [cohort_preference.py](cohort_preference.py) and [cq12_coverage.py](cq12_coverage.py).
 
-The two human reviewers independently assess the same twelve selected examples from the observed PKG-100 graph. The [review protocol](human_review/README.md) describes the scope of the exercise.
+The two human evaluators independently assess the same twelve selected examples from the observed PKG-100 graph. The [assessment protocol](human_review/README.md) describes the scope of the exercise.
 
 ## Separate ontology tests
 
-The paper’s twelve questions use their own identifiers. The general SynthPKG catalogue contains eighteen queries. The paper's runner uses the questions, independent answer tuples and SPARQL definitions in [competency.py](journal/competency.py). It exports cq1.rq through cq12.rq, unlabelled evidence, rating forms, and results for each stage. The exported scenario forms are for diagnostics only. Use the PKG-100 forms for the journal review.
+The paper’s twelve questions use their own identifiers. The general SynthPKG catalogue contains eighteen queries. The paper's runner uses the questions, independent answer tuples and SPARQL definitions in [competency.py](journal/competency.py). It exports cq1.rq through cq12.rq, unlabelled evidence, rating forms, and results for each stage. The exported scenario forms are for diagnostics only. Use the PKG-100 forms for the human assessment.
 
 | CQ | Test | Data needed |
 |---|---|---|

@@ -12,9 +12,11 @@ The two ZIPs above are frozen at 242e2a1 of the private upstream repository (see
 
 Use Python 3.14 with experiments/make/requirements.txt installed. From the repository root, choose a new output directory and run
 
-    bash experiments/make/run-study.sh --assess --out runs/assessment-replay
+    bash run-study.sh --assess --out runs/assessment-replay
 
-This command checks both input archive digests and all 24 graph hashes, rebuilds the comparison prompts from the frozen histories and looks up the exact saved responses from [assessment/responses.zip](assessment/responses.zip). It needs no credentials or network. It regenerates the current history, edits, controls, comparisons, summary and cost tables. A missing response stops replay. To test the code, use `bash experiments/make/run-study.sh --tests`.
+(`run-study.sh` at the repository root runs `scripts/reproduce/download_data.sh` first if the data is missing, then calls `experiments/make/run-study.sh`.)
+
+This command checks both input archive digests and all 24 graph hashes, rebuilds the comparison prompts from the frozen histories and looks up the exact saved responses from `assessment/responses.zip` (created by `scripts/reproduce/download_data.sh`; the file is shipped in `datasets/PKG-6x4.zip`). It needs no credentials or network. It regenerates the current history, edits, controls, comparisons, summary and cost tables. A missing response stops replay. To test the code, use `bash experiments/make/run-study.sh --tests`.
 
 ### What changed
 
@@ -40,7 +42,7 @@ The restricted comparison adds 47 distinct requests (USD 0.74), bringing both an
 
 ## Replay the original generation from the reproduction folder
 
-Use a POSIX shell and Python 3.14. Run these commands from the repository root. The first two prepare an environment if needed.
+These commands run from the repository root of this repository, which holds the same study code as the reproduction archive. They need the data from `bash scripts/reproduce/download_data.sh`. Use a POSIX shell and Python 3.14. The first two commands prepare an environment if needed.
 
     python3 -m venv .venv
     .venv/bin/python3 -m pip install -r experiments/make/requirements.txt
@@ -49,9 +51,9 @@ Use a POSIX shell and Python 3.14. Run these commands from the repository root. 
     bash experiments/make/run-study.sh --cases 3
     bash experiments/make/run-study.sh
 
-Verification checks the serialized graphs against their saved checksums and audit results and rebuilds the summary tables. The last two commands regenerate one person and all people respectively in runs/replay. A replay uses only recorded responses matching the exact request and fails on a cache miss. The source run stays separate. Use --out with a new directory for another run. --workers 2 controls parallelism. --start and --stop allow resuming a run by stage. Use --help for the list. An offline rule-only run can stop after native. For example, from the reproduction archive run
+Verification checks the serialized graphs against their saved checksums and audit results and rebuilds the summary tables. The last two commands regenerate one person and all people respectively in runs/replay. A replay uses only recorded responses matching the exact request and fails on a cache miss. The source run stays separate. Use --out with a new directory for another run. --workers 2 controls parallelism. --start and --stop allow resuming a run by stage. Use --help for the list. An offline rule-only run can stop after native. For example, from the root of the unpacked `PKG-6x4-reproduction.zip` (the file `example.yaml` is only in that archive) run
 
-    bash experiments/make/run-study.sh --config example.yaml --out runs/one-year --stop native
+    bash run-study.sh --config example.yaml --out runs/one-year --stop native
 
 Copy experiments/make/config/longitudinal.yaml for another cohort. Set observation dates, profiles, locales, seeds, initial conditions, dated transitions and generation settings. Remove or update the optional illustration when changing the cohort. The dated generator validates these inputs. Default call-placement settings are in privpkg/config/generation.yaml under communication. For genuinely different model inputs, new provider responses are necessary. Enable them explicitly with --live and --limit in USD using the required provider credentials in your environment. Offline is the default. Do not store credentials in the configuration. The recorded model snapshots and allowed actions are those of this study. Model access and pricing may change.
 

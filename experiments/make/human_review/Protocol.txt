@@ -1,0 +1,92 @@
+HUMAN ASSESSMENT   /   v14   /   30 items per reviewer
+
+Both evaluators assess the same material independently. We conceal the
+planning method, revision status and model judgments. B sees the opposite
+order of alternatives on each paired item. Each evaluator sees each
+decision once.
+
+Sources
+The frozen source revision is df6caed99a995dd6b618125fd8df6829d9f92645.
+Under make-study/results, use pkg-100-social/PKG-100.nq.gz and
+pkg6x4/PKG-6x4-coordinated.zip. frozen-manifest.json records the 24 graph
+hashes, the PKG-100 archive hash and the result file hashes.
+
+1   Plausibility of routines   /   6 paired summaries
+
+Each card presents the same change for the same person in two histories
+before refinement, one per planning method. Both are rated independently
+on a scale from 1 to 5 with an option for insufficient evidence.
+
+Country   Person   Change
+Austria   long01   Move
+Austria   long04   Entry into employment
+France    long03   Move
+France    long06   Change of employer
+Germany   long05   Move
+Germany   long02   Retirement
+
+Each summary covers 28 days before the change and 28 days starting on the
+date of the change. It shows the stated circumstances, days with recorded
+arrivals at work or campus, counts of in-person and online work or study
+events, personal activities and the two most frequent activity titles.
+The underlying activity identifiers and method order appear in key.json.
+Each method is first for three people per reviewer. B sees the people in
+reverse order as well. History numbers are local to each card.
+
+Compare paired ratings within the same person. A pair with insufficient
+evidence for either method is unpaired. The summaries assess plausibility
+around a change. They cannot establish the causal effect of the change or
+the feasibility of individual days. The automated checks remain separate.
+
+2   Competency questions   /   12 examples
+
+One example per question comes from PKG-100. All 55 underlying source
+identifiers are linked to the displayed records in key.json. Score the
+answer for all twelve questions. CQ1, CQ6 and CQ9 each compare two records
+and require only an answer. For the other nine, also score the exact set
+of supporting records and whether both the answer and the set are correct.
+Calculate agreement on answers and evidence separately, using the number
+of completed items shared by both reviewers for each measure.
+CQ10 and CQ11 test what a reader can infer when evidence is incomplete.
+In CQ12, the reader identifies a declared preference reflected in an
+activity and a purchase. The automated analysis separately checks private
+evidence of influence for food and entertainment. This reader task cannot
+establish motives or estimate dataset-wide coverage.
+
+3   Revisions   /   12 decisions
+
+We take one genuine decision per person and planning method from the 16
+decisions in the previous one-hour sample. The following counts preserve
+all seven categories. Only one subset meets both the history and category
+criteria. Selection uses neither model preferences nor human outcomes.
+Each decision counts once even when it affects several occurrences.
+
+  3 follow-up messages          P18 P19 P26
+  3 meeting participant roles   P04 P10 P14
+  2 additions to routines       P13 P23
+  1 personal companion          P28
+  1 retailer                    P07
+  1 activity time               P22
+  1 leisure activity            P20
+
+For P14, the calendar title is “Thesis Supervisor Meeting”. Each entry
+lists the student and one contact. Neither contact label establishes
+who supervised the thesis. This item asks which role seems more plausible.
+Treat a tie and insufficient evidence as distinct responses.
+
+The timing question includes earlier activity times. For the retailer
+decision, reviewers assess the book order of 27 November 2024 with a brief
+summary of prior purchases from the two shops. The model assessed the same
+retailer choice across nine orders with a longer purchase history. Describe
+any agreement on this item as agreement on the shop, since the context differs.
+The original appears first for three of six decisions
+under each planning method for each reviewer. key.json records the exact
+presentation order, source keys and which option was first for reviewer A.
+B sees the reverse order within each pair.
+
+Score original, revised, equal and insufficient evidence separately.
+Use exact agreement on jointly assessable items after restoring each
+alternative's identity. For comparisons
+with the existing model judgments, exclude unresolved model judgments and
+human responses of insufficient evidence. Record the denominator for each
+comparison. Descriptive counts apply only to the selected decisions.

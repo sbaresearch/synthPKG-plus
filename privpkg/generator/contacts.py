@@ -179,23 +179,23 @@ def _writer_texts(narrative) -> str:
     return " ".join(v for v in (desc or {}).values() if isinstance(v, str))
 
 
-def household_roles(persona: Persona, narrative=None) -> tuple[str | None, str | None, int]:
+def household_roles(persona: Persona, narrative=None, plan=None) -> tuple[str | None, str | None, int]:
     """(partner role or None, partner name or None, number of children) from the life plan,
     the same plan that emits RelationshipStatus and ParentalStatus."""
-    plan = build_life_plan(persona, narrative)
+    plan = (plan if plan is not None else build_life_plan(persona, narrative))
     status = plan.relationship_windows[0].status if plan.relationship_windows else "single"
     role = _PARTNER_ROLE.get(status)
     name = plan.relationship_windows[0].partner_name if role else None
     return role, name, len(plan.parental_periods)
 
 
-def without_public_private_relations(persona: Persona, narrative):
+def without_public_private_relations(persona: Persona, narrative, plan=None):
     """``narrative`` minus private relationships whose person is also public (the card's partner, a named
     contact, the inner circle or the family contact): one person cannot be both public and withheld."""
     private = getattr(narrative, "private_relationships", None) or []
     if not private:
         return narrative
-    _, partner_name, _ = household_roles(persona, narrative)
+    _, partner_name, _ = household_roles(persona, narrative, plan=plan)
     public = {contact_name(n, "") for n in
               [persona.family_contact_name, partner_name,
                *(c.get("name") for c in getattr(narrative, "contacts", None) or []),
@@ -266,7 +266,7 @@ def add_contacts(
     persona: Persona,
     narrative: PersonaNarrative,
     timeline: LifeTimeline | None = None,
-    contact_attention: Mapping[str, float] | None = None,
+    contact_attention: Mapping[str, float] | None = None, plan=None,
 ) -> list[dict]:
     contact_registry: list[dict] = []
 
@@ -354,7 +354,7 @@ def add_contacts(
     # --- Dunbar layer generation ---
     # Family roles follow the household: a partner only when the relationship status has one,
     # children only as many as the parental record, no parent contact for the very old.
-    partner_role, partner_name, n_children = household_roles(persona, narrative)
+    partner_role, partner_name, n_children = household_roles(persona, narrative, plan=plan)
     partner_named = bool(partner_name and partner_name == persona.family_contact_name)
     stated = _writer_relations(narrative)
     # the writer's partner wins over a rule-made one: the family contact is then a relative, not a second spouse
@@ -389,7 +389,7 @@ def add_contacts(
     family_quota = _family_quota(persona, partner_role, partner_named, n_children)
     prof_roles = _CONTACT_ROLES.get(persona.archetype, ["colleague"])
     if persona.archetype == "student":
-        _plan = build_life_plan(persona, narrative)
+        _plan = (plan if plan is not None else build_life_plan(persona, narrative))
         field = next((e.field for e in _plan.education_phases if e.end_date is None), "")
         if field not in persona.generation_config.realism.get("lab_fields", []):
             prof_roles = [r for r in prof_roles if r != "lab partner"]

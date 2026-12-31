@@ -57,3 +57,9 @@ experiments/make/human_review/**/runs/
 
 # Raw 1024 px portraits (web-size copies live in assets/portraits)
 /portraits-raw/
+
+# Local safety-net baseline (synthpkg safety-net record)
+/safety-net.json
+
+# Internal process reports
+/.superpowers/

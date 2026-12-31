@@ -34,19 +34,17 @@ DIMENSIONS = ("work_mode", "travel_frequency", "employer_type",
               "privacy_profile", "has_confidential_project",
               "commute_attendance")
 
-#: Backbone fields each projection reads, verified against the projection
-#: modules. A domain absent here consumes no shared dates.
-BACKBONE_CONSUMERS = {
-    "calendar":      ("holidays", "blocked_ranges"),
-    "commute":       ("holidays", "blocked_ranges", "immobile_flare_dates"),
-    "communication": ("holidays", "blocked_ranges", "appointments",
-                      "work_meetings", "refills"),
-    "finance":       ("travel_blocks", "trips"),
-    "sensors":       ("flare_dates", "immobile_flare_dates"),
-    "travel":        ("travel_blocks_raw", "trips"),
-    "contacts":      ("timeline",),
-    **{name: ("life_plan",) for name in ADDITIONAL_DOMAINS},
-}
+#: Backbone fields each projection reads: the READS tuple each projection module
+#: declares (tests/test_declared_reads.py holds them to what the code reads).
+#: The person core is left out; it is not a domain. A domain absent here reads
+#: nothing from the backbone.
+def _backbone_consumers():
+    from privpkg.domains import declared_reads
+    return {name: fields for name, fields in declared_reads().items()
+            if name != "core" and fields}
+
+
+BACKBONE_CONSUMERS = _backbone_consumers()
 
 #: Which sensitive-target category each withheld family protects. Keys are
 #: local names of the predicates in PRIVATE_ONLY_PREDICATES.
@@ -114,8 +112,10 @@ def add_instantiation_description(g: Graph, config_hash: str,
     # vocabulary one: which domains exist is a choice this instantiation
     # made, so pkgc: would be the vocabulary asserting one configuration's data
     # about itself.
+    from privpkg.domains import active_domains
+    active = set(active_domains(gc))
     for name in PROJECTIONS:
-        if name == "core":
+        if name == "core" or name not in active:
             continue                      # core is infrastructure, not a domain
         d = INST[f"domain-{name}"]
         g.add((d, RDF.type, PKGC.Domain))
@@ -127,6 +127,8 @@ def add_instantiation_description(g: Graph, config_hash: str,
     # CCQ8 — the cross-domain dependency structure, from the backbone fields
     # each projection actually reads (privpkg/projections/*.py).
     for _domain, _fields in BACKBONE_CONSUMERS.items():
+        if _domain not in active:
+            continue
         for _f in _fields:
             g.add((INST[f"domain-{_domain}"], PKGC.consumesBackboneField,
                    Literal(_f, datatype=XSD.string)))

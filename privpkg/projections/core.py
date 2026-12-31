@@ -123,6 +123,11 @@ def _add_generation_provenance(ann: Graph, state: GeneratorState) -> None:
         ann.add((giri, PROV["wasGeneratedBy"], act))
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('life_plan', 'timeline')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     p, nar = state.persona, state.narrative

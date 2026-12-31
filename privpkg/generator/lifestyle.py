@@ -474,7 +474,7 @@ def religious_donation_label(persona: Persona) -> str:
     return template.format(place=worship_place_name(persona), city=persona.home_city or persona.city)
 
 
-def utility_bill_schedule(persona: Persona, narrative: PersonaNarrative) -> list[dict]:
+def utility_bill_schedule(persona: Persona, narrative: PersonaNarrative, plan=None) -> list[dict]:
     """Monthly bills {date, category, payee, amount}: electricity, internet and water from the home
     city's suppliers, and the rent of the housing tenure (none for an owned or family home).
 
@@ -496,7 +496,7 @@ def utility_bill_schedule(persona: Persona, narrative: PersonaNarrative) -> list
     if home_income is None:
         home_income = monthly_income(persona)
     profile = lc.apartment_profiles.get(home_tier, lc.apartment_profiles["medium"])
-    phases  = build_life_plan(persona, narrative).housing_phases
+    phases  = (plan if plan is not None else build_life_plan(persona, narrative)).housing_phases
     n_months = max(1, gc.timeline_window // 30)
     out = []
     for month_offset in range(n_months):
@@ -533,7 +533,7 @@ def utility_bill_schedule(persona: Persona, narrative: PersonaNarrative) -> list
 
 
 def add_utility_bills(g: Graph, persona: Persona,
-                      narrative: PersonaNarrative) -> None:
+                      narrative: PersonaNarrative, plan=None) -> None:
     """Monthly utility bills (``utility_bill_schedule``).
 
     Inference path: rent amount → income bracket → job type → employer.
@@ -541,7 +541,7 @@ def add_utility_bills(g: Graph, persona: Persona,
     """
     person = DATA[persona.id]
     currency = persona.locale_config.currency
-    for b in utility_bill_schedule(persona, narrative):
+    for b in utility_bill_schedule(persona, narrative, plan=plan):
         bill = DATA[f"{persona.id}_utility_{b['month']}_{b['slot']}"]
         g.add((person, PRIVPKG["hasUtilityBill"], bill))
         g.add((bill, RDF.type, PRIVPKG["UtilityBill"]))

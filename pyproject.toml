@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "synthpkg-plus"
 version = "1.0"
-description = "SynthPKG+: ontology-guided generation and LLM-guided refinement of synthetic personal knowledge graphs"
+description = "SynthPKG+ generates, refines and evaluates synthetic personal knowledge graphs."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.14"
@@ -51,7 +51,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/sbaresearch/synthPKG-plus"
-Documentation = "https://w3id.org/synthpkg-plus/"
+Documentation = "https://github.com/sbaresearch/synthPKG-plus#readme"
 
 [project.scripts]
 synthpkg = "privpkg.cli:main"

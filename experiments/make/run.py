@@ -1,4 +1,4 @@
-"""Offline MAKE pilot runner. Use Python with assertions enabled. No paid calls."""
+"""Offline pilot runner. Use Python with assertions enabled. No paid calls."""
 from pathlib import Path
 import argparse, csv, hashlib, json, os, shutil, subprocess, sys, tempfile
 from collections import Counter

@@ -13,12 +13,12 @@ A personal knowledge graph (PKG) is the linked data one person accumulates: cale
 
 SynthPKG+ extends the SynthPKG ontology (`https://w3id.org/synthpkg/`). What it adds:
 
-- **17 life domains**: 10 core domains, plus education, housing, family care, hobbies, clubs, asset ownership and retirement.
+- **17 life domains**: 10 from SynthPKG v1.0, plus education, housing, family care, hobbies, clubs, asset ownership and retirement.
 - **Three-year histories**: 2024-01-01 to 2026-12-31 for every person.
 - **Life changes**: moves, job changes and retirement. They are modelled as periods, transitions and life phases, so later records follow the change.
-- **Optional LLM help**: LLM-assisted planning (instead of rules) and LLM-guided refinement of the finished graph. Both are optional. The default is rule-based and needs no key.
+- **Optional LLM help**: LLM-assisted planning (instead of rules; the LLM-assisted planning and refinement code is in the study code under `experiments/make/paired_long/`; `privpkg/` is rule-based) and LLM-guided refinement of the finished graph. Both are optional. The default is rule-based and needs no key.
 
-The paper: *Ontology-Guided Generation and LLM Refinement of Synthetic Personal Knowledge Graphs* (Ekelhart, Veas, Ekaputra).
+The accompanying paper: *SynthPKG+: Generating, Refining and Evaluating Synthetic Personal Knowledge Graphs* (Ekelhart, Veas, Ekaputra).
 
 ## See it now
 
@@ -26,7 +26,7 @@ The paper: *Ontology-Guided Generation and LLM Refinement of Synthetic Personal 
 
 ## What's included
 - **Generator**: [`privpkg/`](privpkg/) · how to use it: [docs/GENERATING.md](docs/GENERATING.md) · how to extend it: [docs/EXTENDING.md](docs/EXTENDING.md)
-- **Ontology**: vocabulary and validation shapes in [`ontology/`](ontology/), published at <https://w3id.org/synthpkg-plus/> (files in [`docs/w3id/`](docs/w3id/))
+- **Ontology**: vocabulary and validation shapes in [`ontology/`](ontology/), ontology document at <https://w3id.org/synthpkg-plus/> (live; files in [`docs/w3id/`](docs/w3id/))
 - **Competency questions**: the paper's twelve CQs (CQ1-CQ12) and their checks are in [`experiments/make/journal/competency.py`](experiments/make/journal/competency.py), mapped in [`experiments/make/CQ-MAPPING.md`](experiments/make/CQ-MAPPING.md) and run by `scripts/reproduce/competency_questions.sh`. [`queries/competency-v2/`](queries/competency-v2/) is an 18-query ontology test catalogue (not the paper's CQs); [`queries/competency/`](queries/competency/) holds the SynthPKG v1.0 queries (compatibility)
 - **Datasets**: PKG-100 and PKG-6×4 (see [Get the data](#get-the-data))
 - **Experiments and reproduction code**: [`experiments/make/`](experiments/make/) and [`scripts/reproduce/`](scripts/reproduce/)
@@ -80,14 +80,14 @@ View it with `python -m viewer out/demo`. LLM planning and refinement need an AP
 
 ## Reproduce the paper
 
-Each script re-computes a group of paper numbers and prints `PASS` or `FAIL` for each one, then a final line. All scripts run offline, need no API key and cost $0. The LLM parts replay the stored model responses. Run `bash scripts/reproduce/download_data.sh` first.
+Each script re-computes a group of paper numbers and prints `PASS` or `FAIL` for each one, then a final line. All scripts run offline once the pinned downloads are cached (`ontology.sh` fetches the ROBOT jar and the SynthPKG v1.0 files once), need no API key and cost $0. The LLM parts replay the stored model responses. Run `bash scripts/reproduce/download_data.sh` first.
 
 | Script | Paper section | Expected | Needs data/ | Time |
 |---|---|---|---|---|
-| `competency_questions.sh` | Competency question coverage and semantic consistency; Supplement S1 (PKG-100 and the four-person test scenario) | 149 claims PASS | yes | ~16 min |
+| `competency_questions.sh` | Competency question coverage and semantic consistency; Supplement S1 (PKG-100 and the four-person test scenario) | 150 claims PASS | yes | ~16 min |
 | `daily_life_changes.sh` | Changes in daily life across three years | 105 claims PASS | yes | ~7 min |
 | `refinement.sh` | Effects of LLM-guided refinement | 208 claims PASS | yes | ~7 min |
-| `ontology.sh` | Supplement S1: ontology counts and SynthPKG v1.0 compatibility checks (needs Java) | 50 claims PASS | yes | ~6 min |
+| `ontology.sh` | Supplement S1: ontology counts and SynthPKG v1.0 compatibility checks (needs Java) | 53 claims PASS | yes | ~6 min |
 | `controlled.sh` | Supplement S2: controlled experiments | 32 claims PASS | yes | ~20 s |
 | `calendar_comparison.sh` | Supplement S2: calendar comparison | 29 claims PASS | yes | ~225 s |
 | `scheduling.sh` | Supplement S3: scheduling experiment | 45 claims PASS | yes | ~71 s |
@@ -97,22 +97,49 @@ Each script re-computes a group of paper numbers and prints `PASS` or `FAIL` for
 
 All scripts are in [`scripts/reproduce/`](scripts/reproduce/). Each takes `--help`. `make reproduce` runs `all.sh`: it runs every script in turn, keeps going after a failure and prints one table. It ends with `ALL PASS` (exit 0), `PASS WITH SKIPS` (exit 2, for example no Java) or `SOME FAILED` (exit 1). Claim identifiers such as `E3-205` in [`docs/paper-claims.json`](docs/paper-claims.json) are internal IDs of this repository; the paper does not use them. Set `REPRO_REUSE=1` to reuse the intermediate runs of an earlier call (scripts that build them). The expected numbers are in [`scripts/reproduce/expected/`](scripts/reproduce/expected/). They come from [`docs/paper-claims.json`](docs/paper-claims.json) (readable version: [`docs/paper-claims.md`](docs/paper-claims.md), made by `python scripts/claims_to_md.py`).
 
+### Re-run the assessment from the repository root
+
+    bash run-study.sh --assess --out runs/recheck
+
+`run-study.sh` at the repository root unpacks and verifies the datasets first if they are missing (offline, from `datasets/`), then replays the independent assessment of the PKG-6x4 histories from the stored model responses. It needs no key and no network and ends with `All six tables match the release.` The reproduction ZIP keeps the original run; the assessment directory has the corrected comparisons.
+
+### Replay CQ12 (PKG-100)
+
+CQ12 checks, with the private graph, that the same preference influenced both an activity and a purchase. After `bash scripts/reproduce/download_data.sh`, from the repository root:
+
+    PYTHONPATH=.:experiments/make python experiments/make/cq12_coverage.py --out cq12-replay.json
+    cmp cq12-replay.json experiments/make/results/pkg-100-social/cq12-by-domain.json
+
+The two files must be identical (CQ12a: 62 of 62; CQ12b: 66 of 88 individuals with an entertainment interest; of the other 22, 19 have no entertainment activity sharing a topic with a purchase and 3 match by coincidence). The analysis verifies the input hashes and uses the stored query rows in the reproduction archive. Use a new output filename for each replay. `competency_questions.sh` runs the same check. The datasets are described in [`datasets/README.md`](datasets/README.md).
+
 ## What is and is not reproduced
 
 - **PKG-100 comes from a frozen generator.** The PKG-100 numbers are recomputed with the generator snapshot shipped in `PKG-100-reproduction.zip` (checked by hash). The current code in `privpkg/` differs slightly and gives other histories. For example, it gives 45 in-person meetings where the paper has 41.
 - **Travel graphs (Supplement S6) are not regenerated.** The frozen sources changed after the freeze. The statistics are recomputed from hash-pinned extracts of the trips.
 - **Calendar-comparison histories (Supplement S2) differ in bytes.** The regenerated S1-S3 calendar histories do not have the same bytes as the shipped digests, because the generator version changed. The derived tables are equal to the references, and that is what the claims check.
 - **controlled.sh domain counts.** A fresh `domain_check` run gives slightly different triple counts than the stored `domains.json`. The paper prints only the coverage, and the coverage is equal.
-- **The human assessment was run** with two researchers (30 items each), and the paper reports the results. The answer key and the individual responses are not part of the repository because they contain the reference answers, so these numbers cannot be recomputed from public files. Its 40 claims are marked `withheld`. The protocol and the materials are shipped.
-- **Two statements are not scripted**: the development case (the French parent used as development case) and the ROBOT version in the text. The eight SynthPKG v1.0 queries are run by `ontology.sh`.
-- **Timings are reported, not checked.** 14 timing claims (computational requirements) are printed, not compared. 2 further claims are out of scope (computational-requirements section), and 40 claims about the human assessment are withheld (reported in the paper, inputs confidential).
+- **The human assessment was run** with two evaluators (30 items each), and the paper reports the results. The answer key and the individual responses are not part of the repository because they contain the reference answers, so these numbers cannot be recomputed from public files. Its 46 claims are marked `withheld`. The evaluator-facing protocol and the coordinator guide are in [`experiments/make/human_review/`](experiments/make/human_review/); the key, the responses and the forms are withheld.
+- **Some claims cannot be reproduced or compared offline from the shipped material** (6 claims, marked `unmapped`, class c): the ROBOT version in the text is pinned in `ontology.sh` but not machine-checked; the compatibility test on a regenerated export with corrected place links (E6-046, E1-037) is not shipped, because the shipped PKG-100 does not give the expected answers for queries 2, 4 and 5; the rent check for employment changes (E2-101) covers job changes only; and the income types behind the CQ4 shortfall (E1-026) are not recorded. The eight SynthPKG v1.0 queries are run on PKG-100 by `ontology.sh`.
+- **Timings are reported, not checked.** 13 timing claims (computational requirements) are printed, not compared. 4 further claims are out of scope (hardware description, the development case, repository links), and 46 claims about the human assessment are withheld (reported in the paper, inputs confidential).
 - **LLM output** is not regenerated. The stored model responses are replayed. A fresh LLM run would give different text.
 
 The full list of unchecked claims is in [`scripts/reproduce/expected/_not_checked.json`](scripts/reproduce/expected/_not_checked.json).
 
+## Add or remove a domain
+
+Thirteen of the 17 domains are always generated. Asset ownership, retirement, hobbies and clubs are optional: leave one out with `synthpkg generate --without hobbies`, and the other domains' records stay the same. A new optional domain is added, checked and removed with one command each:
+
+```sh
+synthpkg domains new                 # asked step by step, or --answers FILE
+synthpkg domains check [NAME] --run  # how each domain is registered
+synthpkg domains remove NAME
+```
+
+The form at [`docs/add-domain/`](docs/add-domain/index.html) prepares the answers file. See [`docs/EXTENDING.md`](docs/EXTENDING.md#5-adding-or-removing-a-domain) and [`ontology/DOMAINS.md`](ontology/DOMAINS.md).
+
 ## Ontology
 
-The ontology is published at <https://w3id.org/synthpkg-plus/> (landing page with the vocabulary and shapes). The files are in [`ontology/`](ontology/) and [`docs/w3id/`](docs/w3id/). The pull request that registers the w3id address is described in [`docs/w3id/README.md`](docs/w3id/README.md).
+The ontology document is at <https://w3id.org/synthpkg-plus/> (landing page with the vocabulary and shapes). It is the IRI of the ontology document (live). The files are in [`ontology/`](ontology/) and [`docs/w3id/`](docs/w3id/). The w3id address is registered (perma-id pull request merged); details in [`docs/w3id/README.md`](docs/w3id/README.md).
 
 ## Viewer
 
@@ -120,14 +147,14 @@ The [online viewer](https://sbaresearch.github.io/synthPKG-plus/viewer/) shows t
 
 ## Ontology namespace
 
-Ontology terms use the prefix `https://w3id.org/synthpkg/`. The SynthPKG+ ontology document is at <https://w3id.org/synthpkg-plus/>. In this release the IRIs of the new terms also stay in the `synthpkg` namespace. `ontology.sh` also runs eight SynthPKG v1.0 competency queries and the SynthPKG v1.0 ontology file, downloaded at a pinned commit and SHA-256 verified, against PKG-100 to check that SynthPKG v1.0 queries still work (the compatibility claims of the paper).
+Ontology terms use the prefix `https://w3id.org/synthpkg/`. The SynthPKG+ ontology document is at <https://w3id.org/synthpkg-plus/> (live; it is the ontology document's IRI). The terms added by SynthPKG+ are written `plus:` for that namespace, as in the paper; the generated data keep `https://w3id.org/synthpkg/`. `ontology.sh` also runs eight SynthPKG v1.0 competency queries and the SynthPKG v1.0 ontology file, downloaded at a pinned commit and SHA-256 verified, against PKG-100 to check that SynthPKG v1.0 queries still work (the compatibility claims of the paper).
 
 ## Cite
 
 ```bibtex
 @software{synthpkgplus2026,
   author  = {Ekelhart, Andreas and Veas, Crist{\'o}bal and Ekaputra, Fajar J.},
-  title   = {{SynthPKG+}: Ontology-Guided Generation and {LLM} Refinement of Synthetic Personal Knowledge Graphs},
+  title   = {{SynthPKG+}: Generating, Refining and Evaluating Synthetic Personal Knowledge Graphs},
   year    = {2026},
   version = {1.0},
   url     = {https://github.com/sbaresearch/synthPKG-plus}
@@ -138,4 +165,4 @@ Ontology terms use the prefix `https://w3id.org/synthpkg/`. The SynthPKG+ ontolo
 
 Code: MIT ([`LICENSE`](LICENSE)). Ontology and data: CC BY 4.0 ([`LICENSE-DATA`](LICENSE-DATA)), except some third-party parts with their own terms; see [`NOTICE`](NOTICE). Copyright SBA Research gGmbH. All data is synthetic; not for diagnosis, and frequencies are not real-population estimates.
 
-Maintained by the authors ([`docs/MAINTENANCE.md`](docs/MAINTENANCE.md)). SBA Research (Vienna), University of Vienna, Vienna University of Economics and Business.
+Maintained by the authors ([`docs/MAINTENANCE.md`](docs/MAINTENANCE.md)). SBA Research (Vienna), University of Vienna, Vienna University of Economics and Business, TU Wien.

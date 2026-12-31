@@ -1,170 +1,118 @@
-"""Score only two complete independent returns. Python 3.10+ standard library."""
-from collections import Counter, defaultdict
+"""Score a pair of blinded v14 files offline. Standard Python 3.9+."""
 from pathlib import Path
-import json
-import argparse
-
-HOME = Path(__file__).resolve().parent
-
-
-def read(path):
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def require(condition, message):
-    if not condition:
-        raise ValueError(message)
-
-
-def ordinal(pairs):
-    """Two coders. Pool category frequencies only from jointly rated items."""
-    pp=[(int(u),int(v)) for u,v in pairs if "NA" not in (u,v)]
-    counts=Counter(x for pair in pp for x in pair)
-    total=2*len(pp)
-    if len(counts)<2:
-        return None
-    rank={i:sum(n for v,n in counts.items() if v<i)+counts[i]/2 for i in counts}
-    d=lambda i,j:(rank[i]-rank[j])**2
-    observed=sum(d(i,j) for i,j in pp)/len(pp)
-    expected=sum(n*m*d(i,j) for i,n in counts.items() for j,m in counts.items())/(total*(total-1))
-    return round(1-observed/expected,5)
-
-
-def measures(code,key):
-    if code.startswith(('V','H')):
-        return ['feasibility','plausibility']
-    if code.startswith('L'):
-        out=['overall']
-        for w in key['longitudinal'][code]:
-            fields=['feasibility','plausibility','continuity']
-            if not w['what'].startswith('Stable'):
-                fields.append('adaptation')
-            out.extend(w['id']+'_'+field for field in fields)
-        return out
-    return []
-
-
-def check(key,doc,who):
-    pkg=f'{who}-review-v7'
-    require(doc.get('package')==pkg and doc.get('final') is True, f'Expected a final return for {pkg}.')
-    a=doc['answers']
-    require(set(a)==set(key['packages'][pkg]['order']),f'{pkg} case IDs differ.')
-    for code,v in a.items():
-        def valid(condition):require(condition, f'Incomplete or invalid response in {pkg}, {code}')
-        note=bool(v.get('note','').strip())
-        if code[0]!="Q":valid(note)
-        for k in measures(code,key):
-            valid(v.get(k) in ['1','2','3','4','5','NA'])
-        if code[0]=='B':
-            valid(v.get('fit') in ['A','B','Equal','NA'])
-        if code[0]=='M':
-            for k in ['accurate','useful']:valid(v.get(k) in ['A','B','Equal','NA'])
-            for k in ['omit','error']:valid(v.get(k) in ['A','B','Both','Neither','NA'])
-        if code[0]=='Q':
-            ref=key['cq'][code]
-            valid(v.get('answer') in ref['options'])
-            ids=v.get('evidence')
-            valid(isinstance(ids,list) and ids and all(isinstance(s,str) and s in ref['sources'] for s in ids))
-            valid(len(ids)==len(set(ids)))
-    return a
-
-
-def score(key,docs):
-    answers={who:check(key,docs[who],who) for who in 'AB'}
-    ordered=sorted(set(answers['A'])|set(answers['B']))
-    ratings=defaultdict(dict)
-    by_history=defaultdict(dict)
-    comparisons=defaultdict(dict)
-    msg=defaultdict(lambda:defaultdict(Counter))
-    review,questions={},{}
-    activities={}
-    activity_counts=defaultdict(Counter)
-    for code in ordered:
-        if code[0]=='H':
-            history=key['days'][code]['history']
-            group='Routines'
-        elif code[0]=='V':
-            history=key['calendar'][code]['history']
-            group='Calendar'
-        elif code[0]=='L':
-            history=code
-        for field in measures(code,key):
-            vals=[answers[w][code][field] for w in 'AB']
-            unit,measure=code,field
-            if code[0]=='L':
-                group='Full history'
-                if field!='overall':
-                    unit,measure=field.split('_')
-                    window=next(w for w in key['longitudinal'][code] if w['id']==unit)
-                    group='Stable' if window['what'].startswith('Stable') else 'Changes'
-            ratings[group+' '+measure][unit]=vals
-            by_history[history][unit+' '+measure]=vals
-            if group=='Routines':
-                comparisons[history[:-5]+' '+measure][history[-4]]=vals
-        for who in 'AB':
-            if code not in answers[who]:
-                require(code.startswith('Q'), 'Missing shared assessment')
-                continue
-            v=answers[who][code]
-            if code[0]=='Q':
-                ref=key['cq'][code]
-                answer=v['answer']==ref['answer']
-                evidence=set(v['evidence'])==set(ref['evidence'])
-                questions.setdefault(code,{})[who]=dict(answer=v['answer'],evidence=sorted(v['evidence']),
-                     note=v.get('note',''),answer_match=answer,evidence_match=evidence,exact=answer and evidence)
-            if code[0]=='B':
-                item=key['activities'][code]
-                original='A' if who==item['left_is_original_for'] else 'B'
-                choice=v['fit']
-                if choice in ('A','B') and not item['control']:
-                    choice='Original' if choice==original else 'Revision'
-                activities.setdefault(code,dict(history=item['history'],models=item['models'],events=item['events'],field=item['field'],control=item['control']))[who]=choice
-                activity_counts[('Identical ' if item['control'] else 'Edited ')+who][choice]+=1
-            if code[0]=='M':
-                m=key['messages'][code]
-                side='A' if who==m['left_is_original_for'] else 'B'
-                def decode(x):
-                    if x not in ('A','B') or m['control']:return x
-                    return 'Original' if x==side else 'Revision'
-                result={k:decode(v[k]) for k in ['accurate','useful','error','omit']}
-                review.setdefault(code,{'history':m['history'],'control':m['control']})[who]=result
-                kind='Identical' if m['control'] else 'Edited'
-                for k,r in result.items():
-                    msg[kind+' '+who][k][r]+=1
-                    if not m['control']:
-                        msg[m['history']+' '+who][k][r]+=1
-    shared={q for q,d in questions.items() if 'A' in d and 'B' in d}
-    require(shared=={f'Q{i}' for i in range(1,13)} and len(questions)==12,'Unexpected CQ assignments')
-    for q in shared:
-        x,y=questions[q]['A'],questions[q]['B']
-        questions[q]['same_answer']=x['answer']==y['answer']
-        questions[q]['same_evidence']=x['evidence']==y['evidence']
-        questions[q]['same_answer_and_evidence']=questions[q]['same_answer'] and questions[q]['same_evidence']
-        questions[q]['review_discrepancy']=not (x['exact'] and y['exact'])
-    for row in activities.values():
-        row['same_judgment']=row['A']==row['B']
-    result=dict(activity_counts=activity_counts,activity_results=activities,protocol='two-session-v7',ratings={},by_history=by_history,matched_routines=comparisons,
-                competency_questions=questions,shared_questions=sorted(shared),pair_counts=msg,decoded_pairs=review)
-    result['cq_summary']=dict(cases=len(shared),responses=2*len(shared),
-        by_researcher={w:{k:sum(c[w][k] for c in questions.values()) for k in ('answer_match','evidence_match','exact')} for w in 'AB'},
-        agreement={k:sum(c[k] for c in questions.values()) for k in ('same_answer','same_evidence','same_answer_and_evidence')},
-        inspect=[f'Q{i}' for i in range(1,13) if questions[f'Q{i}']['review_discrepancy']])
-    for k,j in ratings.items():
-        pairs=list(j.values())
-        result['ratings'][k]=dict(A=Counter(p[0] for p in pairs),B=Counter(p[1] for p in pairs),
-                     joint=sum('NA' not in p for p in pairs),alpha=ordinal(pairs))
-    result['preference_agreement']={f:dict(agree=sum(r['A'][f]==r['B'][f] for r in review.values() if not r['control'] and 'NA' not in (r['A'][f],r['B'][f])),
-                      jointly_assessed=sum(not r['control'] and 'NA' not in (r['A'][f],r['B'][f]) for r in review.values())) for f in ('accurate','useful','error','omit')}
-    return result
-
-
+import csv,sys,json
+from collections import Counter,defaultdict
+HERE=Path(__file__).resolve().parent
+def read(p):return json.loads(Path(p).read_text(encoding="utf-8-sig"))
+K=read(HERE/'key.json')
+def require(test,txt):
+ if not test:raise ValueError(txt)
+tags={'routines':'routine','cq':'question','participants':'comparison'}
+ids={i:kind for kind in tags for i in K[kind]}
+def gather(files):
+ r={}
+ for f in files:
+  x=read(f)
+  require(x.get('id') in K['packages'] and x.get('kind') in ['final','partial'],'Use only v14 FINAL or PARTIAL files.')
+  w=x['id'][0]
+  require(w not in r,'Duplicate review letter.')
+  a=x.get('answers')
+  require(type(a)==dict and a and set(a)<=set(ids),'Unexpected or empty response file.')
+  require((x['kind']=='final')==(len(a)==len(ids)) and x.get('complete') is (x['kind']=='final'),'Wrong completion flag.')
+  r[w]=a
+ require(set(r)==set('AB'),'One A and one B file are required.')
+ return r
+def evaluate(files):
+ answers=gather(files)
+ out={};rows=[];raw=defaultdict(dict);prefs=defaultdict(Counter)
+ paired=defaultdict(dict)
+ for w in 'AB':
+  stats=defaultdict(Counter)
+  for id,kind in ids.items():
+   k=K[kind][id];tag=tags[kind]
+   if kind=='participants':tag='message' if k['category']=='message' else 'activity'
+   if id not in answers[w]:stats['omitted'][tag]+=1;continue
+   a=answers[w][id];require(type(a)==dict,'Malformed item '+id)
+   stats['completed'][tag]+=1
+   model='';data={}
+   if kind=='routines':
+    first=k['first'][w]
+    for f,m in zip(('one','two'),(first,'LLM' if first=='Rule' else 'Rule')):
+     v=a.get(f);require(v in ('1','2','3','4','5','unknown'),'Invalid rating '+id)
+     data[m]=v;stats['plausibility.'+m][v]+=1
+     paired['plausibility',w,k['person']][m]=v
+   if kind=='cq':
+    ans=a.get('answer')
+    require(ans in k['options'],'Invalid answer '+id)
+    ac=ans==k['answer']
+    data={'answer':ans}
+    stats['cq']['answer_correct']+=int(ac);stats['cq']['items']+=1
+    if k['evidence_required']:
+     recs=a.get('proof')
+     require(type(recs)==list and recs and len(recs)==len(set(recs)) and set(recs)<=set(k['sources']),'Invalid supporting records '+id)
+     ec=set(recs)==set(k['evidence'])
+     data['evidence']=' '.join(sorted(recs))
+     stats['cq']['evidence_items']+=1;stats['cq']['evidence_correct']+=int(ec)
+     stats['cq']['both_correct']+=int(ac and ec)
+   if kind=='participants':
+    v=a.get('preference');require(v in ('left','right','equal','unknown'),'Invalid preference '+id)
+    pos=k['A_original_left'] if w=='A' else not k['A_original_left']
+    if v in ('left','right'):v='original' if ((v=='left')==pos) else 'revised'
+    group='message' if k['category']=='message' else 'activity'
+    tag=group;data['preference']=v
+    model={'after':'revised','before':'original','equal':'equal'}.get(k['model'],'unresolved')
+    stats['preference.'+group][v]+=1;stats['category.'+k['category']][v]+=1
+    prefs[w+' '+k['person']+' '+k['method']][v]+=1
+    metric=stats['model_agreement.'+group]
+    if model=='unresolved' or v=='unknown':metric['excluded']+=1
+    else:metric['assessable']+=1;metric['agree']+=int(v==model)
+   for f,v in data.items():
+    expected=(k['answer'] if f=='answer' else ' '.join(sorted(k['evidence'])) if f=='evidence' else '')
+    method=f if kind=='routines' else k.get('method','')
+    measure='plausibility' if kind=='routines' else f
+    raw[tag+'.'+measure,(id,method)][w]=v
+    rows.append(dict(reviewer=w,task=tag,item=id,person=k.get('person',''),method=method,date=k.get('day',''),condition=k.get('condition',k.get('category','')),measure=measure,response=v,cq_key=expected,cq_match=(int(v==expected) if expected else ''),model=model))
+  out[w]=dict(stats)
+ agree=defaultdict(Counter)
+ for (metric,item),ab in raw.items():
+  g=agree[metric]
+  if len(ab)<2:g['one_missing']+=1;continue
+  if 'unknown' in ab.values():g['insufficient']+=1;continue
+  g['assessable']+=1;g['agree']+=int(ab['A']==ab['B'])
+  if metric.endswith('.preference') and ab['A']==ab['B']:g['both_'+ab['A']]+=1
+ for v in agree.values():v['fraction']=round(v['agree']/v['assessable'],4) if v['assessable'] else None
+ out['agreement']=dict(agree);out['preferences_by_history']=dict(prefs)
+ pairedout=defaultdict(Counter)
+ for (f,w,p),m in paired.items():
+  pair=pairedout[w+'.'+f]
+  if len(m)<2 or 'unknown' in m.values():pair['unpaired']+=1;continue
+  pair['Rule_higher' if m['Rule']>m['LLM'] else 'LLM_higher' if m['LLM']>m['Rule'] else 'equal']+=1
+ out['within_person_ratings']=dict(pairedout)
+ return out,rows
+def simple(s):
+ lines=['Independent reviews  /  v14','Counts describe the selected examples only.','']
+ for w in 'AB':
+  z=s[w];cq=z.get('cq',{})
+  lines+=['Reviewer '+w+'   |   '+str(sum(z['completed'].values()))+'/30 complete',
+    'Questions   |   '+str(cq.get('answer_correct',0))+'/'+str(cq.get('items',0))+' correct answers',
+    'Supporting records   |   '+str(cq.get('evidence_correct',0))+'/'+str(cq.get('evidence_items',0))+' exact selections, '+str(cq.get('both_correct',0))+'/'+str(cq.get('evidence_items',0))+' with both answer and selection correct']
+  pair=s['within_person_ratings'].get(w+'.plausibility',{})
+  lines.append('Routine plausibility   |   '+', '.join(str(pair.get(label,0))+' '+label.replace('_',' ') for label in ('Rule_higher','LLM_higher','equal','unpaired')))
+  for g in ('message','activity'):
+   d=z.get('preference.'+g,{})
+   lines.append(g.title()+' comparisons   |   '+', '.join(str(d.get(p,0))+' '+p for p in ('revised','original','equal','unknown')))
+   model=z.get('model_agreement.'+g,{})
+   lines.append('  Agreement with the model   |   '+str(model.get('agree',0))+'/'+str(model.get('assessable',0))+' assessable, '+str(model.get('excluded',0))+' excluded')
+  lines.append('')
+ lines+=['Exact agreement between reviewers on assessable items']
+ for key,g in sorted(s['agreement'].items()):lines.append(key+'   |   '+str(g.get('agree',0))+'/'+str(g.get('assessable',0)))
+ lines+=['','See summary.json for ratings by method, paired results and model agreement.','See responses.csv for individual responses. Unknown means insufficient evidence.']
+ return '\n'.join(lines)+'\n'
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('A',type=Path)
-    parser.add_argument('B',type=Path)
-    parser.add_argument('--output',type=Path)
-    args=parser.parse_args()
-    report=score(read(HOME/'key.json'),{'A':read(args.A),'B':read(args.B)})
-    out=args.output or Path('two-session-assessment.json')
-    with out.open('x',encoding='utf-8') as f:json.dump(report,f,indent=2,ensure_ascii=False)
-    print('Saved',out)
+ if len(sys.argv)!=3:sys.exit('Supply both response files, one from A and one from B.')
+ s,rows=evaluate(sys.argv[1:]);dest=Path.cwd()/'review-results';dest.mkdir(exist_ok=True)
+ (dest/'summary.json').write_text(json.dumps(s,ensure_ascii=False,indent=2),encoding='utf-8')
+ (dest/'overview.txt').write_text(simple(s),encoding='utf-8')
+ with (dest/'responses.csv').open('w',newline='',encoding='utf-8-sig') as file:
+  wr=csv.DictWriter(file,list(rows[0]));wr.writeheader();wr.writerows(rows)
+ print(simple(s));print('Files written to',dest)

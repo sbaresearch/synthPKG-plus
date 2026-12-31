@@ -27,6 +27,7 @@ MODES = ("Rule", "LLM")
 ABOUT = b"<https://schema.org/about>"
 EMAIL = b"<https://w3id.org/synthpkg/emailCategory>"
 VISIT = b"<https://w3id.org/synthpkg/hasLocationVisit>"
+SENDER = b"<https://schema.org/sender>"
 OBSERVED = b"<https://w3id.org/synthpkg/graph/observed_pkg>"
 
 
@@ -55,7 +56,7 @@ def link_counts(folder):
     nodes = {f"<{iri[c['id']]}>".encode() for c in changed}
     side = {}
     for stage in ("before", "after"):
-        email, visit, about = set(), set(), set()
+        email, visit, about, sender = set(), set(), set(), {}
         for line in (folder / f"{stage}.nq").read_bytes().splitlines():
             if OBSERVED not in line:
                 continue
@@ -66,10 +67,14 @@ def link_counts(folder):
                 visit.add(o)
             elif p == ABOUT and o in nodes:
                 about.add((s, o))
-        side[stage] = (email, visit, about)
+            elif p == SENDER:
+                sender[s] = o
+        side[stage] = (email, visit, about, sender)
     kept = side["before"][2] & side["after"][2]
-    email, visit, _ = side["before"]
+    email, visit = side["before"][:2]
+    updated = sum(1 for s in {s for s, _ in kept} if side["before"][3].get(s) != side["after"][3].get(s))
     return dict(changed=len(changed), before=len(side["before"][2]), after=len(side["after"][2]), kept=len(kept),
+                senders=updated,
                 messages=sum(1 for s, _ in kept if s in email), visits=sum(1 for s, _ in kept if s in visit))
 
 
@@ -100,7 +105,6 @@ def collect(replay, assess, coordinated):
     for g in graphs:
         n = sum(1 for _ in (replay / g["person"] / g["mode"] / g["person"] / f"{g['stage']}.nq").open("rb"))
         assert n == int(g["quads"]), f"quad count mismatch {g['person']} {g['mode']} {g['stage']}"
-    out["E3-005"] = f"{quads / 1e6:.6f} million"
     out["E3-006"], out["E3-007"] = quads, observed
     with zipfile.ZipFile(coordinated) as z:
         out["E3-008"] = sum(bool(re.fullmatch(r"long0\d/(Rule|LLM)/(before|after)\.nq", n)) for n in z.namelist())
@@ -122,6 +126,7 @@ def collect(replay, assess, coordinated):
     links = [link_counts(f) for f in folders]
     out["E3-012"] = sum(x["kept"] for x in links)
     out["E3-013"] = sum(x["changed"] for x in links)
+    out["E3-210"] = sum(x["senders"] for x in links)
     out["E3-014"] = sum(x["visits"] for x in links)
     out["E3-015"] = sum(x["messages"] for x in links)
     check = {st: Counter() for st in audits}
@@ -273,7 +278,9 @@ def collect(replay, assess, coordinated):
     rule_meet = len(meet["Rule"])
     out["E3-192"] = f"{out['E3-086']}/{rule_meet}"
     share = lambda m: 100 * sum(x["preferred"] == "after" for x in mrows[m]) / len(mrows[m])
-    out["E3-193"] = f"{share('LLM'):.1f}% vs {share('Rule'):.1f}%"
+    n_after = {m: sum(x["preferred"] == "after" for x in mrows[m]) for m in MODES}
+    out["E3-193"] = (f"{n_after['LLM']}/{len(mrows['LLM'])} > {n_after['Rule']}/{len(mrows['Rule'])}"
+                     if share("LLM") > share("Rule") else "not larger")
     routine = [a for m in MODES for a in applied.get(("routine", m), [])]
     comp_ = [a for m in MODES for a in applied.get(("companion", m), [])]
     out["E3-194"] = f"{sum(a['revised_judgment'] == 'after' for a in routine)}/{len(routine)}"

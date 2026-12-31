@@ -3,6 +3,11 @@ from privpkg.namespaces import PRIVPKG as SP
 from .periods import agent, graphs, period
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('life_plan',)
+
+
 def project(state, kb):
     out = graphs()
     for i, item in enumerate(state.backbone.life_plan.memberships):

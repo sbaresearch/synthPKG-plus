@@ -346,42 +346,59 @@ generation volumes lives in the constants and formulas of
 
 ---
 
-## 5. Adding a domain
+## 5. Adding or removing a domain
 
-The projection contract is deliberately tiny. `projections/work.py` and
-`projections/health.py` are each a few dozen lines. A new domain is:
+An optional domain is added with one command that writes every place a domain
+is registered, then checks the result. Run `synthpkg domains new` without
+arguments to be asked step by step, or prepare the answers on the "Add a domain"
+page (`docs/add-domain/index.html`, a form that writes the answers file) and
+pass them back:
 
-**1. Write the emitter** — `generator/<domain>.py`, plain functions that take
-`(graph, persona, narrative, …)` and add triples.
-
-**2. Write the projection** — `projections/<domain>.py`:
-
-```python
-def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
-    pin_ambient_rng(state.seed)
-    obs, priv, ann = Graph(), Graph(), Graph()
-    add_my_domain(obs, state.persona, state.narrative_for("mydomain"))
-    return ProjectionResult(obs, priv, ann)
+```sh
+synthpkg domains new                                         # asked step by step
+synthpkg domains new --answers gardening.yaml                # the same answers from a file
+synthpkg domains new gardening --label Gardening --dry-run   # show what would change
+synthpkg domains new gardening --label Gardening             # write it, then check it
+synthpkg domains check [NAME ...] [--run]                    # how each domain is registered
+synthpkg domains remove gardening                            # take it out again
+synthpkg generate --without gardening ...                    # generate with a domain left out
 ```
 
-Rules: read only `state` and `kb`, never another projection's graphs; call
-`pin_ambient_rng(state.seed)` first so output stays reproducible.
+`new` registers the domain in `privpkg/domains.py`, adds a projection module with
+its own plan (`timeline.<name>_plans`), the ontology class and its timeline shape,
+the longitudinal group, two domain competency questions (`queries/domains/<name>.yaml`),
+`ontology/DOMAINS.md` and the hard-coded counts, and then runs
+`synthpkg domains check NAME --run`. The scope, the options and the questions it
+writes are placeholders to replace. `remove` takes an optional domain out of the
+same places and lists the files that still mention it. Domains of the everyday-life
+core cannot be removed this way, because other domains depend on them.
 
-**3. Register it** — one entry in the `PROJECTIONS` dict
-(`projections/__init__.py`).
+**Domain groups.** The 17 domains are in three groups (`synthpkg list domains`).
+The life-course domains are contacts, finance, calendar, communication, lifestyle,
+family care, housing and education; the routine domains are health, work, sensors,
+travel and commute; the optional domains are asset ownership, retirement, hobbies
+and clubs. The 13 domains of the first two groups are always generated, because
+they depend on one another's results. The optional ones are generated unless left
+out with `--without`, and switching one off leaves every other domain's output
+unchanged (`tests/test_switch_off.py`). The person core is a layer shared by all
+domains, not a domain.
 
-**4. Update the count test** —
-`tests/test_projection_isolation.py::test_projection_count_covers_the_ten_domains_plus_core`
-asserts the exact projection count.
+**Effects on other domains.** The first questions ask whether the domain affects
+what other domains produce (money, time, places, people, health). Each is answered
+`none`, `inside` or `core`; `core` means the domain would have to change shared
+state, so it cannot be optional and `new` writes nothing and lists what a change of
+the core would involve. See `ontology/DOMAINS.md` for the table and the optional
+hooks (`build_plan`, `contribute_places`).
 
 Then, as needed:
 
-**5. Vocabulary and shape.** If no reused vocabulary covers the domain, declare
+**Vocabulary and shape.** If no reused vocabulary covers the domain, declare
 the new terms in `ontology/synthpkg.ttl` — with `rdfs:label`, an
 `rdfs:comment` that says why the term exists, and `rdfs:domain`/`rdfs:range` —
 and add a SHACL shape in `ontology/shapes.ttl` (the current count is in `scripts/vocab_closure.py --summary`).
 This is not optional politeness: `tests/test_vocabulary_closure.py` fails as
 soon as the generator emits a `synthpkg:` term the ontology does not declare.
+Record which domain creates a class with `synthpkg:lifeDomain`.
 
 The same check runs the other way. A term you declare but do not emit must say
 so in the ontology — either `synthpkg:termStatus "extension-point"` with a
@@ -390,7 +407,7 @@ so in the ontology — either `synthpkg:termStatus "extension-point"` with a
 it. Run `python scripts/vocab_closure.py` to see where you stand, and
 `scripts/sync_w3id.py` afterwards so the file `w3id.org` serves keeps matching.
 
-**5a. Calibration entry.** Any new parameter block in `generation.yaml` needs
+**Calibration entry.** Any new parameter block in `generation.yaml` needs
 an entry in `ontology/calibration.ttl` giving its `pkgc:parameterPath` and one
 of four statuses — `calibrated` (name the source), `derived`, `design-choice`,
 or `unverified`. `tests/test_calibration_register.py` fails on an uncovered
@@ -398,7 +415,7 @@ block or a path that no longer resolves. Choosing a number and recording that
 you chose it is fine; leaving a reader unable to tell which kind of number it
 is, is what the register prevents.
 
-**5b. Background knowledge**, if the domain needs public facts to make an
+**Background knowledge**, if the domain needs public facts to make an
 inference target reachable. These go in `ontology/background_kg.ttl` (or a file
 named by `SYNTHPKG_BACKGROUND_KG`) as Turtle — the background graph is the one
 input that asserts things about the world rather than parameterizing the
@@ -408,19 +425,25 @@ code and its sampling parameters only, and resolves the label, medication and
 specialty through the graph, so config loading fails if a configured condition
 is missing from it. The two cannot drift because there is only one of them.
 
-**6. Backbone extension** — *only* if the domain must react to shared events
+**Backbone extension** — *only* if the domain must react to shared events
 (e.g. a new event type that shifts records). Add the field to `Backbone`
 (`projections/state.py`) and compute it in `build_generator_state`. Domains
 that merely consume existing dates need nothing here.
 
-**7. Optional** — a competency question plus query in `queries/competency/`,
-question templates (benchmark_annotations) in `generator/qa_benchmark.py`, and a cross-domain metric in
-`privpkg/metrics/`.
+**Optional** — question templates (benchmark_annotations) in
+`generator/qa_benchmark.py` and a cross-domain metric in `privpkg/metrics/`.
 
-**Realistic effort:** a domain that consumes the existing backbone is a
-few hours (steps 1–4 are ~100 lines total). A domain that *extends* the
-backbone is a day, because it touches the shared state that every other
-projection sees.
+The projection contract itself is deliberately tiny (`projections/work.py` and
+`projections/health.py` are each a few dozen lines): a projection reads only
+`state` and `kb`, never another projection's graphs, and calls
+`pin_ambient_rng(state.seed)` first so output stays reproducible.
+`tests/test_projection_isolation.py::test_projection_count_covers_seventeen_domains_plus_core`
+asserts the exact projection count.
+
+**Realistic effort:** an optional domain that consumes the existing backbone is
+a few hours, most of it replacing the placeholders `new` writes. A domain that
+*extends* the backbone is a day, because it touches the shared state that every
+other projection sees.
 
 ---
 

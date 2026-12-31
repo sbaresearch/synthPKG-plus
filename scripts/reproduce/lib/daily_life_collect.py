@@ -111,6 +111,11 @@ def collect(replay, config, life):
     # --- E2-072: LLM recurring work meetings are all virtual (long04, after the job starts)
     out["E2-072"] = recurring_virtual_types(replay / "long04/LLM/long04/before.nq", profiles[3]["changes"][0]["date"],
                                             profiles[3]["changes"][1]["date"])
+    # --- E2-106: weekly group/team meetings without either transition (long01 researcher, long06 expatriate)
+    weekly = {m: {p: weekly_modes(replay / p / m / p / "unchanged.nq") for p in ("long01", "long06")} for m in ("Rule", "LLM")}
+    rules_online = all(v == {"virtual"} for v in weekly["Rule"].values())
+    llm_in_person = all(v == {"in_person"} for v in weekly["LLM"].values())
+    out["E2-106"] = "online vs in person" if rules_online and llm_in_person else f"{weekly}"
     first = [p["changes"][0]["date"] for p in profiles]
     second = [p["changes"][1]["date"] for p in profiles]
     for i in range(6):
@@ -187,6 +192,12 @@ def work_events(nq, start, end):
 def standups_in_person(nq, start, end):
     """In-person 'Daily Standup' meetings (exact title) starting in [start, end)."""
     return sum(e["name"] == "Daily Standup" and e["meetingMode"] == "in_person" for e in work_events(nq, start, end))
+
+
+def weekly_modes(nq):
+    """Meeting modes of the recurring work meetings whose title starts with 'Weekly'."""
+    return {e["meetingMode"] for e in work_events(nq, "0000-01-01", "9999-12-31")
+            if e["isRecurring"] == "true" and e["name"].startswith("Weekly")}
 
 
 def recurring_virtual_types(nq, start, end):

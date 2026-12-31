@@ -7,6 +7,7 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix synthpkg: <https://w3id.org/synthpkg/> .
 
 # ── Resource and datatype classes ───────────────────────────────────────────
 
@@ -56,3 +57,10 @@ fhir:text a owl:ObjectProperty ;
 fhir:v a owl:DatatypeProperty ;
     rdfs:isDefinedBy <https://hl7.org/fhir/R5/rdf.html> ;
     rdfs:comment "The value of a FHIR primitive: every primitive element is a node whose fhir:v carries the literal. Minimal declaration for vocabulary closure." .
+
+# ── Life domains (synthpkg:lifeDomain, declared in synthpkg.ttl): the generator module that creates instances ──
+
+fhir:CodeableConcept synthpkg:lifeDomain "health" .
+fhir:Coding synthpkg:lifeDomain "health" .
+fhir:Condition synthpkg:lifeDomain "health" .
+fhir:Medication synthpkg:lifeDomain "health" .

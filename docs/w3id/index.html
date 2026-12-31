@@ -571,7 +571,7 @@
             <dt>
               <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#note" title="A general note, for any purpose. Defined in SKOS Vocabulary">Note</a>
             </dt>
-            <dd><p>SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace (prefix synthpkg:); this document has its own identity https://w3id.org/synthpkg-plus/.</p></dd>
+            <dd><p>SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document.</p></dd>
           </div>
           <div>
             <dt>
@@ -630,6 +630,9 @@
               <a href="#Agent">Agent</a>
             </li>
             <li>
+              <a href="#Birth">Birth</a>
+            </li>
+            <li>
               <a href="#Car">Car</a>
             </li>
             <li>
@@ -680,6 +683,9 @@
             </li>
             <li>
               <a href="#Condition">Condition</a>
+            </li>
+            <li>
+              <a href="#Country">Country</a>
             </li>
             <li>
               <a href="#CreativeWork">Creative Work</a>
@@ -860,6 +866,9 @@
               <a href="#House">House</a>
             </li>
             <li>
+              <a href="#Instant">Instant</a>
+            </li>
+            <li>
               <a href="#Interval">Interval</a>
               <ul class="hierarchy">
                 <li>
@@ -901,6 +910,9 @@
             </li>
             <li>
               <a href="#Observation">Observation</a>
+            </li>
+            <li>
+              <a href="#Occupation">Occupation</a>
             </li>
             <li>
               <a href="#Order">Order</a>
@@ -997,6 +1009,9 @@
               </ul>
             </li>
             <li>
+              <a href="#Position">Position</a>
+            </li>
+            <li>
               <a href="#PreferenceStatement">Preference Statement</a>
               <ul class="hierarchy">
                 <li>
@@ -1023,6 +1038,9 @@
                   <a href="#SickLeave">Sick Leave</a>
                 </li>
               </ul>
+            </li>
+            <li>
+              <a href="#QuantitativeValue">Quantitative Value</a>
             </li>
             <li>
               <a href="#ReservationPackage">Reservation Package</a>
@@ -1227,6 +1245,25 @@
             </tr>
           </table>
         </div>
+        <div class="property entity" id="Birth">
+          <h3>Birth
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://purl.org/vocab/bio/0.1/Birth</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Event">
           <h3>Event
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -1282,6 +1319,25 @@
                   </li>
                 </ul>
               </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="Position">
+          <h3>Position
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://purl.org/vocab/bio/0.1/Position</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -1350,6 +1406,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>communication</p></td>
             </tr>
           </table>
         </div>
@@ -1481,6 +1543,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ConceptScheme">
@@ -1493,6 +1561,31 @@
               <td>
                 <code>http://www.w3.org/2004/02/skos/core#ConceptScheme</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="Instant">
+          <h3>Instant
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://www.w3.org/2006/time#Instant</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>travel</p></td>
             </tr>
           </table>
         </div>
@@ -1517,6 +1610,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>travel</p></td>
             </tr>
           </table>
         </div>
@@ -1920,6 +2019,17 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>health</p></li>
+                  <li><p>sensors</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Platform">
@@ -1955,6 +2065,17 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>health</p></li>
+                  <li><p>sensors</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Sensor">
@@ -1966,6 +2087,17 @@
               <th>IRI</th>
               <td>
                 <code>http://www.w3.org/ns/sosa/Sensor</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>health</p></li>
+                  <li><p>sensors</p></li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -1986,6 +2118,12 @@
                 <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/hasMember" title="None. Defined in None">Has Member</a>
               </th>
               <td>https://www.sba-research.org/</td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -2263,6 +2401,18 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>contacts</p></li>
+                  <li><p>core</p></li>
+                  <li><p>family_care</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Car">
@@ -2276,6 +2426,12 @@
                 <code>https://schema.org/Car</code>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>asset_ownership</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="City">
@@ -2288,6 +2444,25 @@
               <td>
                 <code>https://schema.org/City</code>
               </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="Country">
+          <h3>Country
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://schema.org/Country</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -2351,6 +2526,17 @@
                   <a href="#hasDocument">has document</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>health</p></li>
+                  <li><p>work</p></li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -2420,6 +2606,12 @@
                   </li>
                 </ul>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -2523,6 +2715,22 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>calendar</p></li>
+                  <li><p>commute</p></li>
+                  <li><p>education</p></li>
+                  <li><p>health</p></li>
+                  <li><p>lifestyle</p></li>
+                  <li><p>travel</p></li>
+                  <li><p>work</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="GeoCoordinates">
@@ -2595,6 +2803,17 @@
                 <code>https://schema.org/House</code>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>asset_ownership</p></li>
+                  <li><p>housing</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Invoice">
@@ -2631,6 +2850,12 @@
               <td>
                 <code>https://schema.org/LodgingReservation</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>travel</p></td>
             </tr>
           </table>
         </div>
@@ -2690,6 +2915,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>commute</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="MedicalSpecialty">
@@ -2740,6 +2971,25 @@
             </tr>
           </table>
         </div>
+        <div class="property entity" id="Occupation">
+          <h3>Occupation
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://schema.org/Occupation</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Order">
           <h3>Order
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -2784,6 +3034,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>lifestyle</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Organization1">
@@ -2807,6 +3063,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -2857,6 +3119,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>contacts</p></td>
             </tr>
           </table>
         </div>
@@ -2914,6 +3182,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>commute</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Project">
@@ -2938,6 +3212,31 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>work</p></td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="QuantitativeValue">
+          <h3>Quantitative Value
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://schema.org/QuantitativeValue</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ReservationPackage">
@@ -2961,6 +3260,12 @@
                   <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>travel</p></td>
             </tr>
           </table>
         </div>
@@ -3061,6 +3366,12 @@
               <td>
                 <code>https://w3id.org/llm-persona#Goal</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -3254,6 +3565,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Need">
@@ -3266,6 +3583,12 @@
               <td>
                 <code>https://w3id.org/llm-persona#Need</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -3301,6 +3624,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="TraitAssessment">
@@ -3313,6 +3642,12 @@
               <td>
                 <code>https://w3id.org/llm-persona#TraitAssessment</code>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
             </tr>
           </table>
         </div>
@@ -3544,6 +3879,18 @@
                   <a href="#InternalReview">Internal Review</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>commute</p></li>
+                  <li><p>education</p></li>
+                  <li><p>health</p></li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -4196,6 +4543,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>communication</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="CareArrangement">
@@ -4258,6 +4611,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>family_care</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ClubMembership">
@@ -4287,6 +4646,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>clubs</p></td>
             </tr>
           </table>
         </div>
@@ -4409,6 +4774,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>health</p></td>
             </tr>
           </table>
         </div>
@@ -4546,6 +4917,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>lifestyle</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="EducationPhase">
@@ -4614,6 +4991,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>education</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="EntertainmentPreference">
@@ -4664,6 +5047,12 @@
                   </li>
                 </ul>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>lifestyle</p></td>
             </tr>
           </table>
         </div>
@@ -4888,6 +5277,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>hobbies</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="HousingPhase">
@@ -4939,6 +5334,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>housing</p></td>
             </tr>
           </table>
         </div>
@@ -5208,6 +5609,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>communication</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="LeakageFinding">
@@ -5383,6 +5790,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="LifePhase">
@@ -5451,6 +5864,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="LoanFact">
@@ -5502,6 +5921,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>finance</p></td>
             </tr>
           </table>
         </div>
@@ -5635,6 +6060,17 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>commute</p></li>
+                  <li><p>work</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Mention">
@@ -5723,6 +6159,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>finance</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ObservedGraph">
@@ -5805,6 +6247,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>asset_ownership</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ParentalStatus">
@@ -5857,6 +6305,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>family_care</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Parenting">
@@ -5887,6 +6341,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>family_care</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Payment">
@@ -5916,6 +6376,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>finance</p></td>
             </tr>
           </table>
         </div>
@@ -6035,6 +6501,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="PersonalRelationship">
@@ -6098,6 +6570,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>contacts</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="PoliticalAffiliation">
@@ -6127,6 +6605,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>work</p></td>
             </tr>
           </table>
         </div>
@@ -6503,6 +6987,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="ReligiousAffiliation">
@@ -6532,6 +7022,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>work</p></td>
             </tr>
           </table>
         </div>
@@ -6563,6 +7059,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>education</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="RetirementPeriod">
@@ -6592,6 +7094,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>retirement</p></td>
             </tr>
           </table>
         </div>
@@ -6633,6 +7141,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>finance</p></td>
             </tr>
           </table>
         </div>
@@ -7131,6 +7645,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>health</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Transaction">
@@ -7250,6 +7770,17 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li><p>finance</p></li>
+                  <li><p>work</p></li>
+                </ul>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="Transition">
@@ -7291,6 +7822,12 @@
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>core</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="TreatmentPeriod">
@@ -7320,6 +7857,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>health</p></td>
             </tr>
           </table>
         </div>
@@ -7417,6 +7960,12 @@
                 </ul>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>travel</p></td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="UnionMembership">
@@ -7446,6 +7995,12 @@
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>work</p></td>
             </tr>
           </table>
         </div>
@@ -7498,6 +8053,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>lifestyle</p></td>
             </tr>
           </table>
         </div>
@@ -7732,6 +8293,12 @@
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/synthpkg/lifeDomain" title="The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated. Defined in None">Life Domain</a>
+              </th>
+              <td><p>lifestyle</p></td>
             </tr>
           </table>
         </div>
@@ -18988,6 +19555,33 @@
             </tr>
           </table>
         </div>
+        <div class="property entity" id="lifedomain">
+          <h3>life domain
+            <sup class="sup-ap" title="OWL Annotation Property">ap</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/synthpkg/lifeDomain</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example "finance" or "family_care"); the value "core" marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="reportedunit">
           <h3>reported unit
             <sup class="sup-ap" title="OWL Annotation Property">ap</sup>
@@ -19721,6 +20315,9 @@
               <a href="#BenchmarkQuestion">Benchmark Question</a>
             </li>
             <li style="margin-left:10px;">
+              <a href="#Birth">Birth</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#CallEvent">Call Event</a>
             </li>
             <li style="margin-left:10px;">
@@ -19761,6 +20358,9 @@
             </li>
             <li style="margin-left:10px;">
               <a href="#ContactRelationship">Contact Relationship</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#Country">Country</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#CreativeWork">Creative Work</a>
@@ -19832,6 +20432,9 @@
               <a href="#InferenceTemplate">Inference Template</a>
             </li>
             <li style="margin-left:10px;">
+              <a href="#Instant">Instant</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#InternalReview">Internal Review</a>
             </li>
             <li style="margin-left:10px;">
@@ -19901,6 +20504,9 @@
               <a href="#ObservedGraph">Observed Graph</a>
             </li>
             <li style="margin-left:10px;">
+              <a href="#Occupation">Occupation</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Order">Order</a>
             </li>
             <li style="margin-left:10px;">
@@ -19952,6 +20558,9 @@
               <a href="#PoliticalAffiliation">Political Affiliation</a>
             </li>
             <li style="margin-left:10px;">
+              <a href="#Position">Position</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#PreferenceStatement">Preference Statement</a>
             </li>
             <li style="margin-left:10px;">
@@ -19971,6 +20580,9 @@
             </li>
             <li style="margin-left:10px;">
               <a href="#ProperInterval">Proper Interval</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#QuantitativeValue">Quantitative Value</a>
             </li>
             <li style="margin-left:10px;">
               <a href="#RecipientType">Recipient Type</a>
@@ -20886,6 +21498,9 @@
             </li>
             <li>
               <a href="#license">License</a>
+            </li>
+            <li>
+              <a href="#lifedomain">life domain</a>
             </li>
             <li>
               <a href="#modified">Modified</a>

@@ -11,6 +11,11 @@ from .state import (BackgroundKnowledge, GeneratorState, ProjectionResult,
                     apply_identity_split, pin_ambient_rng)
 
 
+#: Backbone fields this projection reads. tests/test_declared_reads.py hands it only these,
+#: and generator/instantiation.py derives BACKBONE_CONSUMERS from them.
+READS = ('appointment_intervals', 'blocked_ranges', 'holidays', 'life_plan', 'places', 'policy', 'routines')
+
+
 def project(state: GeneratorState, kb: BackgroundKnowledge) -> ProjectionResult:
     pin_ambient_rng(state.seed)
     obs, priv, ann = Graph(), Graph(), Graph()

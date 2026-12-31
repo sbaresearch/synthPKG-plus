@@ -30,6 +30,18 @@ CASES = {
 }
 
 
+def coverage_options(archetype):
+    """Each domain's fixed option for this profile: its module's CONFIG_KEY and COVERAGE."""
+    import importlib
+    out = {}
+    for name in DOMAIN_NAMES:
+        module = importlib.import_module(f"privpkg.projections.{name}")
+        key = getattr(module, "CONFIG_KEY", None)
+        if key and hasattr(module, "COVERAGE"):
+            out[key] = [module.COVERAGE.get(archetype, {})]
+    return out
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -43,8 +55,8 @@ def conforms(graph, filename):
 
 
 def check_profile(archetype, leisure, seed=42):
-    config = replace(DEFAULT_GEN_CONFIG, timeline=dict(DEFAULT_GEN_CONFIG.timeline,
-                                                      leisure_plans=[leisure]))
+    config = replace(DEFAULT_GEN_CONFIG, timeline=dict(
+        DEFAULT_GEN_CONFIG.timeline, leisure_plans=[leisure], **coverage_options(archetype)))
     locale = get_locale("AT")
     # Use the same offline address fallback even when OSM data is locally cached.
     with patch.dict(os.environ, {"SYNTHPKG_ALLOW_NO_OSM": "1"}), patch(

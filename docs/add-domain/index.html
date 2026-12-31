@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a SynthPKG domain</title>
+<meta name="description" content="A guide and form for adding an optional life domain to the SynthPKG synthetic personal knowledge graph generator. Answer the questions, copy the answers file, and run synthpkg domains new.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f0);--mute:light-dark(#5f6470,#a3a8b6);
+--core:light-dark(#1d2bd8,#8190ff);--coretint:light-dark(#eef0ff,#161a3a);--card:light-dark(#ffffff,#141626);
+--rule:light-dark(#e3e5ea,#262a3c);--warn:light-dark(#b42318,#ff8a7a);--warntint:light-dark(#fff1ef,#2a1414);
+--ok:light-dark(#0b6b3a,#6fd49c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.tint{background:var(--coretint)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,50px);max-width:24ch}
+h2{font-size:clamp(26px,3.2vw,36px)}
+h3{font-size:22px;margin-top:1.2em}
+p{max-width:68ch;margin:.4em 0 .9em}
+.lede{font-size:18px}
+.mute{color:var(--mute)}
+.note{border-left:3px solid var(--core);background:var(--coretint);padding:.5em .9em;max-width:75ch}
+.tint .note{background:var(--card)}
+code{font-size:.9em;overflow-wrap:anywhere}
+a{color:var(--core)}
+.scroll,pre{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;white-space:nowrap;padding:10px max(5vw,16px);border-block:1px solid var(--rule);background:var(--bg)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+nav a{color:var(--ink);text-decoration:none;padding:8px 10px;border-radius:6px;font-size:14px;flex:none}
+nav a:hover,nav a:focus-visible{background:var(--coretint);outline:2px solid var(--core)}
+html{scroll-padding-top:72px}
+.links{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;margin-top:10px}
+
+/* the form and its output */
+.tool{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
+@media(max-width:860px){.tool{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:clamp(16px,2.5vw,26px)}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:600;padding:0;margin-bottom:6px}
+legend span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--core);color:var(--bg);font:600 14px system-ui,sans-serif;margin-right:8px;vertical-align:3px}
+.hint{font-size:14px;color:var(--mute);margin:0 0 10px;max-width:60ch}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+label.f{display:grid;gap:4px;font-size:14px;font-weight:600}
+input[type=text],textarea,select{font:16px/1.4 system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:10px 11px;width:100%;min-height:44px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--core);outline-offset:1px}
+input[aria-invalid=true]{border-color:var(--warn)}
+.err{color:var(--warn);font-size:13px;font-weight:400;min-height:1em}
+.eff{display:grid;gap:4px;border-top:1px solid var(--rule);padding:10px 0}
+.eff b{font-size:15px}
+.eff .q{font-size:14px;color:var(--mute)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.seg label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;font-size:14px;cursor:pointer}
+.seg input{accent-color:var(--core);width:18px;height:18px;margin:0}
+.seg label:has(input:checked){border-color:var(--core);background:var(--coretint)}
+.seg label.c:has(input:checked){border-color:var(--warn);background:var(--warntint)}
+.eff .notef{display:none}
+.eff.inside .notef{display:grid}
+label.tog{display:flex;gap:10px;align-items:center;font-size:15px;min-height:44px;cursor:pointer}
+label.tog input{width:20px;height:20px;accent-color:var(--core)}
+.out{position:sticky;top:64px;display:grid;gap:14px}
+@media(max-width:860px){.out{position:static}}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.panel h3{margin:0;font-size:18px;padding:12px 16px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panel pre{margin:0;padding:14px 16px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;max-height:440px}
+button{font:600 14px system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--core);background:var(--core);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--core)}
+.verdict{padding:14px 16px;border-radius:10px;font-size:15px}
+.verdict.go{background:var(--coretint);border-left:4px solid var(--core)}
+.verdict.stop{background:var(--warntint);border-left:4px solid var(--warn)}
+.verdict b{display:block;font-size:16px;margin-bottom:4px}
+.verdict ul{margin:6px 0 0;padding-left:1.1em}
+.status{font-size:13px;color:var(--mute);min-height:1.2em}
+
+/* lower sections */
+ol.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:0;counter-reset:s;max-width:900px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--rule)}
+ol.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--core);color:var(--core);font:600 15px system-ui,sans-serif}
+ol.steps b{display:block;font-size:16px}
+ol.steps p{margin:.2em 0 0;font-size:15px}
+ol.steps pre{margin:8px 0 0;background:var(--coretint);padding:10px 12px;border-radius:6px;font:13.5px/1.5 ui-monospace,Menlo,monospace}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+thead th{font-size:13px;color:var(--mute);font-weight:600}
+td.k{font-weight:600;white-space:nowrap}
+.y{color:var(--ok);font-weight:600}.n{color:var(--warn);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px 48px;margin-top:10px}
+.cols h3{margin-top:.4em}
+ul.tight{padding-left:1.1em;margin:.3em 0}ul.tight li{margin:.25em 0;font-size:15px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px}
+.cases div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px}
+.cases div.hot{border-color:var(--warn)}
+.cases h4{margin:0 0 6px;font-size:16px}
+.cases p{font-size:14.5px;margin:.3em 0}
+.cases .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;background:var(--coretint);color:var(--core);margin-bottom:8px}
+.cases .hot .tag{background:var(--warntint);color:var(--warn)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Add a domain to SynthPKG</h1>
+<p class="lede">Answer the questions, copy the answers file, and run one command. The wizard writes the domain into every place a domain is registered, checks it, and tells you what is still yours to do. If the domain would change what other domains produce, the form says so before anything is written.</p>
+<p class="note">The wizard is the command <code>synthpkg domains new</code>. The generator ships no example domain: <code>tests/toy_domain.py</code>, a domain that exists only in the tests, shows the hooks and questions.</p>
+<div class="links"><a href="../viewer/">The online viewer →</a></div>
+</div></header>
+<nav class="scroll" aria-label="Sections"><a href="#prepare">Prepare</a><a href="#steps">Steps</a><a href="#effects">Effects</a><a href="#writes">What it writes</a><a href="#core">Core changes</a></nav>
+
+<section class="band tint" id="prepare"><div class="wrap">
+<h2>Prepare a domain</h2>
+<p>The form is filled in with pets as a worked example; change it to your domain. Pets is not part of the generator. The form asks the same questions, in the same order, as <code>synthpkg domains new</code> run without a name, and gives the same answers file.</p>
+<div class="tool">
+<form id="f" novalidate>
+<fieldset>
+<legend><span>1</span>Effects on other domains</legend>
+<p class="hint">Does the domain affect what other domains produce? <b>None</b>: no effect. <b>Inside</b>: the domain approximates it in its own records, and the core does not see it; say what is missing. <b>Core</b>: it must be consistent with other domains, so the domain cannot be optional.</p>
+<div id="effects"></div>
+</fieldset>
+<fieldset>
+<legend><span>2</span>The domain</legend>
+<div class="row">
+<label class="f">Module name<input type="text" id="name" value="pets" autocomplete="off" spellcheck="false"><span class="err" id="name-err"></span></label>
+<label class="f">Label<input type="text" id="label" value="Pets" autocomplete="off"><span class="err" id="label-err"></span></label>
+<label class="f">OWL class<input type="text" id="cls" value="" placeholder="PetPeriod" autocomplete="off" spellcheck="false"><span class="err" id="cls-err"></span></label>
+</div>
+</fieldset>
+<fieldset>
+<legend><span>3</span>Questions it must answer</legend>
+<p class="hint">In plain language, one per line. They are kept as planned questions until each has a query; two working questions about the periods are written for you.</p>
+<label class="f">Questions<textarea id="questions" rows="3">Which pets does the person have, and since when?
+Which vet looks after the animals?</textarea></label>
+</fieldset>
+<fieldset>
+<legend><span>4</span>What a person can have</legend>
+<p class="hint">One option per line; the items of an option separated by commas. Each person gets one option, drawn from its own random stream.</p>
+<label class="f">Options<textarea id="options" rows="3">Dog
+Cat
+Dog, Cat</textarea><span class="err" id="options-err"></span></label>
+<label class="tog"><input type="checkbox" id="none" checked>Some people have none of it</label>
+</fieldset>
+<fieldset>
+<legend><span>5</span>Privacy and testing</legend>
+<label class="tog"><input type="checkbox" id="private">Private: written only to the private graph</label>
+<div class="row"><label class="f">Test profile with the first option<select id="profile"><option value="student">Student</option><option value="parent_caregiver">Parent providing care</option><option value="retiree" selected>Retiree</option></select></label></div>
+</fieldset>
+</form>
+<div class="out">
+<div id="verdict" class="verdict go" aria-live="polite"></div>
+<div class="panel"><h3><span id="fname">pets.yaml</span><button type="button" id="copy-yaml">Copy</button></h3><pre id="yaml"></pre></div>
+<div class="panel"><h3>Then run, from the repository root<button type="button" class="ghost" id="copy-cmd">Copy</button></h3><pre id="cmd"></pre></div>
+<p class="status" id="status" aria-live="polite"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="steps"><div class="wrap">
+<h2>Eight steps from idea to committed domain</h2>
+<ol class="steps">
+<li><div><b>Decide what the domain affects</b><p>Go through the five effects below. If any must be consistent with another domain, it is a core change, not a new optional domain.</p></div></li>
+<li><div><b>Write down its questions</b><p>The questions the domain must answer decide what data it needs. Write them before any class.</p></div></li>
+<li><div><b>Prepare the answers</b><p>Use the form above, or answer the same questions in the terminal.</p><pre>synthpkg domains new                         # asked one by one
+synthpkg domains new --save-answers pets.yaml</pre></div></li>
+<li><div><b>Preview, then write</b><p>The wizard lists every file it would create or change. Without <code>--dry-run</code> it writes them, runs <code>domains check --run</code>, and lists what is still yours.</p><pre>synthpkg domains new --answers pets.yaml --dry-run
+synthpkg domains new --answers pets.yaml</pre></div></li>
+<li><div><b>Fill in what makes it yours</b><p>The scope in the module and in <code>ontology/DOMAINS.md</code>; the drawing logic in <code>build_plan</code>, which can use the persona and the core life plan; classes and properties beyond the period, with their shapes; the effects you marked inside, as the domain's own records.</p></div></li>
+<li><div><b>Turn the planned questions into queries</b><p>Each gets a SPARQL query and the expected answer from the backbone, as described at the top of the file the wizard writes, with <code>tests/toy_domain.py</code> as a working example. Until then <code>domains check</code> warns.</p></div></li>
+<li><div><b>Check</b><p>The questions are answered from the graph, the declared reads are enforced, switching the domain off changes no other domain, and the safety net shows nothing else moved.</p><pre>synthpkg domains check pets --run
+pytest tests/test_declared_reads.py tests/test_switch_off.py tests/test_domain_wizard.py
+synthpkg safety-net compare --baseline before.json</pre></div></li>
+<li><div><b>Commit on a branch</b><p>To take it out again, before or after committing:</p><pre>synthpkg domains remove pets</pre></div></li>
+</ol>
+</div></section>
+
+<section class="band tint" id="effects"><div class="wrap">
+<h2>Five effects decide whether a domain can be optional</h2>
+<p>A domain is optional when nothing else depends on it. It may read anything from the backbone; what matters is whether other domains would have to take it into account. Each effect is a part of the backbone that other domains read.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Effect</th><th>Question</th><th>Part of the backbone</th><th>Read by</th><th>Pets, the worked example</th></tr></thead>
+<tbody id="efftable"></tbody>
+</table></div>
+<div class="cols">
+<div><h3>None</h3><p>The domain stays optional and the wizard scaffolds it. <code>synthpkg generate --without NAME</code> leaves every other domain unchanged, and a test checks it.</p></div>
+<div><h3>Inside</h3><p>Still optional. The domain writes the effect into its own records, such as its own purchases or visits, and the wizard records the gap in the module (<code>EFFECTS</code>). The graph is then honest about what the core does not see: pet food that is not in the monthly budget.</p></div>
+<div><h3>Core</h3><p>The domain cannot be optional. The wizard writes nothing and names the part of the backbone and the domains that would change. See <a href="#core">core changes</a>.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="writes"><div class="wrap">
+<h2>The wizard writes the registration; the research is yours</h2>
+<div class="cols">
+<div>
+<h3>Written by <code>domains new</code></h3>
+<ul class="tight">
+<li>the registry entry and <code>OPTIONAL_DOMAINS</code> in <code>privpkg/domains.py</code></li>
+<li>the module <code>privpkg/projections/NAME.py</code>: <code>READS</code>, <code>CONFIG_KEY</code>, <code>COVERAGE</code>, <code>build_plan</code>, <code>project</code>, and <code>EFFECTS</code> for inside answers</li>
+<li>the period class in <code>ontology/synthpkg.ttl</code> and its line in the timeline shape</li>
+<li>the options in <code>generation.yaml</code> under <code>timeline.NAME_plans</code></li>
+<li>the multi-year group (one plan across all years)</li>
+<li>the question file, with two working questions and your planned ones</li>
+<li>the documentation row, the test lists and every hard-coded domain count</li>
+</ul>
+</div>
+<div>
+<h3>Still yours</h3>
+<ul class="tight">
+<li>the scope, and whether the options are realistic: they are fictional, with no prevalence claim</li>
+<li>what the domain really draws, and from which inputs</li>
+<li>classes and properties beyond the period, and links to shared nodes</li>
+<li>the queries and expected answers of your questions</li>
+<li>privacy markings, which archetypes have it, benchmark questions and explanations</li>
+<li>a place it contributes, such as a repair shop (see <code>contribute_places</code> in <code>tests/toy_domain.py</code>)</li>
+<li>a domain that changes year by year: the wizard keeps one plan across all years</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band tint" id="core"><div class="wrap">
+<h2>When the domain needs the core to change</h2>
+<p>Four cases, from cheap to expensive. Only the last two touch what other domains produce.</p>
+<div class="cases">
+<div><span class="tag">still optional</span><h4>It reads more of the core</h4><p>Housing phases, interests, the town. Add the fields to <code>READS</code> and read them. Nothing else changes.</p></div>
+<div><span class="tag">still optional</span><h4>It needs a core fact that does not exist</h4><p>"Does the home have a garden?" A new field in the core life plan, on its own random stream so no draw moves. The safety net shows the backbone changed but no output file did.</p></div>
+<div class="hot"><span class="tag">core change</span><h4>Other domains must take it into account</h4><p>Finance budgets for pet food; calendar avoids vet visits. The shared part becomes a backbone result before its readers, the readers declare it, the domain moves to <code>CORE_DOMAINS</code>, and their output changes: a new release.</p></div>
+<div class="hot"><span class="tag">core change</span><h4>The core itself behaves differently</h4><p>New relationship rules, a new life event. Not a domain: an ordinary refactor, checked with the safety net diff.</p></div>
+</div>
+<p class="mute" style="margin-top:18px">What catches a crossing by mistake: <code>domains check</code> fails a core domain that reads what an optional one contributes; the switch-off test fails if switching the domain off changes another domain; the declared-reads test fails an undeclared read; <code>safety-net compare</code> names every file and backbone field that changed.</p>
+</div></section>
+
+<script>
+{
+const EFFECTS=[
+ {k:"money",q:"Does it cost or earn money regularly (pet food, a plot rent, fees)?",part:"the monthly budget",readers:"finance, lifestyle",ex:"inside: pet food and vet bills stay in its own records, not in the monthly budget"},
+ {k:"time",q:"Does it take dated time other events must avoid (appointments, weekly sessions)?",part:"the blocked date ranges",readers:"calendar, work, commute, communication",ex:"none: vet visits would be dated, but nothing else has to avoid them"},
+ {k:"places",q:"Does the person go somewhere because of it (a garden centre, a dog park)?",part:"the place registry",readers:"health, calendar, finance, commute, communication, education",ex:"inside: a vet practice in the home town, contributed by pets and read by nobody else"},
+ {k:"people",q:"Does it bring new contacts (a vet, a coach, club friends)?",part:"the contacts registry",readers:"core, health, contacts, calendar, communication, lifestyle, family care",ex:"none: the vet is a place, not a contact"},
+ {k:"health",q:"Does it change health or activity (walking a dog, an allergy)?",part:"the health profile and its event dates",readers:"health, sensors, commute",ex:"none; dog walks in the step counts would make it core"}];
+const START={money:["inside","pet food and vet bills are not in the monthly budget"],places:["inside","a vet practice in the home town, read only by pets"]};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const q=s=>JSON.stringify(s);
+
+$("effects").innerHTML=EFFECTS.map(e=>{const [a,n]=START[e.k]||["none",""];return `<div class="eff${a==="inside"?" inside":""}" id="eff-${e.k}">
+<b>${e.k[0].toUpperCase()+e.k.slice(1)}</b><span class="q">${esc(e.q)}</span>
+<div class="seg" role="radiogroup" aria-label="${e.k}">${["none","inside","core"].map(v=>`<label class="${v==="core"?"c":""}"><input type="radio" name="e-${e.k}" id="e-${e.k}-${v}" value="${v}"${v===a?" checked":""}>${v}</label>`).join("")}</div>
+<label class="f notef">What will the core not see?<input type="text" id="note-${e.k}" value="${esc(n)}" placeholder="e.g. costs are not in the monthly budget" autocomplete="off"><span class="err" id="note-${e.k}-err"></span></label></div>`}).join("");
+$("efftable").innerHTML=EFFECTS.map(e=>`<tr><td class="k">${e.k}</td><td>${esc(e.q)}</td><td>${esc(e.part)}</td><td>${esc(e.readers)}</td><td>${esc(e.ex)}</td></tr>`).join("");
+
+function read(){
+ const effects={};for(const e of EFFECTS){const a=document.querySelector(`input[name=e-${e.k}]:checked`)?.value||"none";effects[e.k]={answer:a,note:$("note-"+e.k).value.trim()};$("eff-"+e.k).classList.toggle("inside",a==="inside")}
+ const name=$("name").value.trim(),words=name.split("_");
+ return {name,label:$("label").value.trim(),cls:$("cls").value.trim(),effects,
+  questions:$("questions").value.split("\n").map(s=>s.trim()).filter(Boolean),
+  options:$("options").value.split("\n").map(l=>l.split(",").map(s=>s.trim()).filter(Boolean)).filter(o=>o.length),
+  none:$("none").checked,priv:$("private").checked,profile:$("profile").value,
+  defLabel:words.join(" ").replace(/^./,c=>c.toUpperCase()),defCls:words.map(w=>w.charAt(0).toUpperCase()+w.slice(1)).join("")+"Period"}}
+
+function check(a){
+ const err={};
+ if(!/^[a-z][a-z0-9_]*$/.test(a.name))err.name="Lower case letters, digits and _, starting with a letter.";
+ if(/["\\`]/.test(a.label))err.label="No quotes, backslashes or backticks.";
+ if(a.cls&&!/^[A-Z][A-Za-z0-9]*$/.test(a.cls))err.cls="CamelCase, e.g. PetPeriod.";
+ if(!a.options.length)err.options="At least one option needs an item.";
+ for(const e of EFFECTS)if(a.effects[e.k].answer==="inside"&&!a.effects[e.k].note)err["note-"+e.k]="Say in a few words what the core will not see.";
+ for(const id of ["name","label","cls","options",...EFFECTS.map(e=>"note-"+e.k)]){const m=err[id]||"";$(id+"-err").textContent=m;$(id).setAttribute("aria-invalid",m?"true":"false")}
+ return err}
+
+function yaml(a){
+ const L=[`name: ${a.name}`];
+ if(a.label&&a.label!==a.defLabel)L.push(`label: ${q(a.label)}`);
+ if(a.cls&&a.cls!==a.defCls)L.push(`class: ${a.cls}`);
+ L.push(`profile: ${a.profile}`);
+ const marked=EFFECTS.filter(e=>a.effects[e.k].answer!=="none");
+ if(marked.length){L.push("effects:");for(const e of marked){const x=a.effects[e.k];L.push(x.answer==="inside"?`  ${e.k}: {answer: inside, note: ${q(x.note)}}`:`  ${e.k}: ${x.answer}`)}}
+ if(a.questions.length){L.push("questions:");for(const s of a.questions)L.push(`- ${q(s)}`)}
+ L.push("options:");for(const o of a.options)L.push(`- [${o.map(q).join(", ")}]`);
+ if(!a.none)L.push("none_option: false");
+ if(a.priv)L.push("graph: private");
+ return L.join("\n")+"\n"}
+
+function render(){
+ const a=read(),err=check(a),core=EFFECTS.filter(e=>a.effects[e.k].answer==="core"),inside=EFFECTS.filter(e=>a.effects[e.k].answer==="inside");
+ const file=(a.name||"domain")+".yaml";
+ $("fname").textContent=file;$("yaml").textContent=yaml(a);
+ const v=$("verdict");
+ if(core.length){
+  v.className="verdict stop";
+  v.innerHTML=`<b>This domain cannot be optional</b>Other domains would have to take it into account. The wizard will write nothing and explain what a core change involves:<ul>${core.map(e=>`<li>${e.k}: ${esc(e.part)} would have to include it; its readers would change: ${esc(e.readers)}.</li>`).join("")}</ul>Answer <i>inside</i> instead if the domain can approximate the effect in its own records.`;
+  $("cmd").textContent=`synthpkg domains new --answers ${file}\n# stops with exit code 3 and the explanation above`;
+ }else{
+  const n=Object.keys(err).length;
+  v.className="verdict go";
+  v.innerHTML=n?`<b>${n} answer${n>1?"s":""} to fix</b>The fields marked in red would be refused by the wizard.`:
+   `<b>Optional: the wizard can write it</b>${a.options.length} option${a.options.length>1?"s":""}${a.none?" plus none":""}, ${a.questions.length} planned question${a.questions.length===1?"":"s"}, ${a.priv?"private":"observed"} graph${inside.length?`; ${inside.length} effect${inside.length>1?"s":""} approximated inside (${inside.map(e=>e.k).join(", ")})`:""}. <code>synthpkg domains check</code> will warn until the planned questions have queries.`;
+  $("cmd").textContent=`synthpkg domains new --answers ${file} --dry-run   # show the files\nsynthpkg domains new --answers ${file}             # write and check\nsynthpkg domains remove ${a.name||"NAME"}                 # undo`;
+ }}
+
+async function copy(id){try{await navigator.clipboard.writeText($(id).textContent);$("status").textContent="Copied."}catch{$("status").textContent="Copying was refused; select the text and copy it."}}
+$("copy-yaml").addEventListener("click",()=>copy("yaml"));
+$("copy-cmd").addEventListener("click",()=>copy("cmd"));
+$("f").addEventListener("input",render);$("f").addEventListener("change",render);
+$("f").addEventListener("submit",e=>e.preventDefault());
+render();
+}
+</script>
+</body>
+</html>

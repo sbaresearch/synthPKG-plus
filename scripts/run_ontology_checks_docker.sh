@@ -20,7 +20,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT_DIR="${ONTOLOGY_CHECKS_OUT:-$ROOT_DIR/out/ontology-checks}"
-# Pinned: ROBOT v1.9.8 (tag) by manifest digest, so a later retag cannot change the result.
+# The paper's numbers use ROBOT 1.9.10 through scripts/reproduce/ontology.sh (ROBOT_JAR). Image default pinned: ROBOT v1.9.8 (tag) by manifest digest, so a later retag cannot change the result.
 IMAGE="${ROBOT_DOCKER_IMAGE:-obolibrary/robot:v1.9.8@sha256:4eeca5d62cd80b03ed3b2539f228cbfe05e6a12dfc930903e9af4bf0d147ee2a}"
 MODULES=(synthpkg privpkg-config calibration)
 CATALOG="ontology/catalog-v001.xml"

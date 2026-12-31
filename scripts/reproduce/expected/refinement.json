@@ -19,11 +19,6 @@
   "precision": "integer",
   "text": "Four versions per individual (planning method x before/after refinement)"
  },
- "E3-005": {
-  "value": "3.1 million",
-  "precision": "0.1 million",
-  "text": "24 files contain approx. 3.1 million RDF statements"
- },
  "E3-006": {
   "value": "3,131,708",
   "precision": "integer",
@@ -57,7 +52,7 @@
  "E3-012": {
   "value": "254",
   "precision": "integer",
-  "text": "All 254 links from visits and messages to the 260 affected meetings were preserved: 254 links"
+  "text": "All visit and message links to the changed meetings were preserved (181 + 73 = 254); not printed in the paper"
  },
  "E3-013": {
   "value": "260",
@@ -357,7 +352,7 @@
  "E3-072": {
   "value": "1,411",
   "precision": "integer",
-  "text": "Of 1,411 invitations and follow-up emails"
+  "text": "Of the 1,411 invitations and follow-up messages reviewed"
  },
  "E3-073": {
   "value": "1",
@@ -960,8 +955,8 @@
   "text": "Astra favoured every revised meeting arrangement in rule-based histories (30 of 30)"
  },
  "E3-193": {
-  "value": "17.4% vs 9.8%",
-  "precision": "share",
+  "value": "20/115 > 9/92",
+  "precision": "text",
   "text": "Opus preferred a larger share of message revisions in LLM-assisted (20/115) than rule-based (9/92) histories"
  },
  "E3-194": {
@@ -987,7 +982,7 @@
  "E3-198": {
   "value": "0 failures",
   "precision": "count",
-  "text": "No overlaps among timed calendar activities, visits match time and location, invitations match dates and participants; no violation in any consistency check (before and after)"
+  "text": "No overlaps among timed calendar activities, visits match time and location, each invitation precedes its meeting and lists a participant as sender; no violation in any consistency check (before and after)"
  },
  "E3-199": {
   "value": "0 sender issues",
@@ -1002,7 +997,7 @@
  "E3-201": {
   "value": "3 models",
   "precision": "integer",
-  "text": "Three models with distinct roles: GPT-5.4 mini (planning, message generation/revision, routine review), Claude Opus 5.6 (proposes revisions, judges messages), GPT-6.3 Astra (judges behavioural plausibility)"
+  "text": "Three models with distinct roles: GPT-5.4 mini (assists planning, generates and revises messages, identifies implausible behavioural patterns), Claude Opus 5.6 (proposes behavioural revisions, evaluates message accuracy and usefulness), GPT-6.3 Astra (evaluates revised activities, social interactions and purchases)"
  },
  "E3-202": {
   "value": "disagreement kept separate",
@@ -1038,5 +1033,10 @@
   "value": "6",
   "precision": "integer",
   "text": "Six of these seven comparisons were inconclusive"
+ },
+ "E3-210": {
+  "value": "73",
+  "precision": "integer",
+  "text": "Refinement updated the senders of 73 emails to reflect changes in meeting participants"
  }
 }

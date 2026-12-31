@@ -38,7 +38,7 @@
         <rdfs:seeAlso rdf:resource="https://hl7.org/fhir/R5/rdf.html"/>
         <rdfs:seeAlso rdf:resource="https://sbaresearch.github.io/synthPKG-plus/"/>
         <owl:versionInfo>1.0+make.dev</owl:versionInfo>
-        <skos:note xml:lang="en">SynthPKG+ ontology document. Terms keep the https://w3id.org/synthpkg/ namespace (prefix synthpkg:); this document has its own identity https://w3id.org/synthpkg-plus/.</skos:note>
+        <skos:note xml:lang="en">SynthPKG+ ontology document. In this release, the terms of SynthPKG v1.0 and the 36 terms added in SynthPKG+ are all defined under https://w3id.org/synthpkg/ (the ontology and the generated data). The paper writes the added terms as plus: for the namespace https://w3id.org/synthpkg-plus/, which is also the IRI of this ontology document.</skos:note>
     </owl:Ontology>
     
 
@@ -171,6 +171,17 @@
 
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    
+
+
+    <!-- https://w3id.org/synthpkg/lifeDomain -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/synthpkg/lifeDomain">
+        <rdfs:comment xml:lang="en">The life domain whose generator module creates instances of this class, given as the domain name the generator uses (for example &quot;finance&quot; or &quot;family_care&quot;); the value &quot;core&quot; marks a class of the person core. A class created by several domains carries one value per domain. Only classes that the reference generator instantiates in the observed or private graph carry this annotation; declared classes without it are not instantiated.</rdfs:comment>
+        <rdfs:label xml:lang="en">life domain</rdfs:label>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:AnnotationProperty>
     
 
 
@@ -3542,6 +3553,15 @@
     
 
 
+    <!-- http://purl.org/vocab/bio/0.1/Birth -->
+
+
+    <owl:Class rdf:about="http://purl.org/vocab/bio/0.1/Birth">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
+    
+
+
     <!-- http://purl.org/vocab/bio/0.1/Event -->
 
 
@@ -3549,31 +3569,57 @@
     
 
 
+    <!-- http://purl.org/vocab/bio/0.1/Position -->
+
+
+    <owl:Class rdf:about="http://purl.org/vocab/bio/0.1/Position">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
+    
+
+
     <!-- http://rdfs.org/sioc/ns#Thread -->
 
 
-    <owl:Class rdf:about="http://rdfs.org/sioc/ns#Thread"/>
+    <owl:Class rdf:about="http://rdfs.org/sioc/ns#Thread">
+        <synthpkg:lifeDomain>communication</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://www.w3.org/2004/02/skos/core#Concept -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://www.w3.org/2004/02/skos/core#ConceptScheme -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2006/time#Instant -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2006/time#Instant">
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://www.w3.org/2006/time#Interval -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/2006/time#Interval"/>
+    <owl:Class rdf:about="http://www.w3.org/2006/time#Interval">
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3622,42 +3668,59 @@
     <!-- http://www.w3.org/ns/sosa/Observation -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Observation"/>
+    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Observation">
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>sensors</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://www.w3.org/ns/sosa/Platform -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Platform"/>
+    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Platform">
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>sensors</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://www.w3.org/ns/sosa/Sensor -->
 
 
-    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Sensor"/>
+    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Sensor">
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>sensors</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://xmlns.com/foaf/0.1/Organization -->
 
 
-    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- http://xmlns.com/foaf/0.1/Person -->
 
 
-    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person">
+        <synthpkg:lifeDomain>contacts</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>family_care</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/Car -->
 
 
-    <owl:Class rdf:about="https://schema.org/Car"/>
+    <owl:Class rdf:about="https://schema.org/Car">
+        <synthpkg:lifeDomain>asset_ownership</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3665,6 +3728,15 @@
 
 
     <owl:Class rdf:about="https://schema.org/City"/>
+    
+
+
+    <!-- https://schema.org/Country -->
+
+
+    <owl:Class rdf:about="https://schema.org/Country">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3678,7 +3750,10 @@
     <!-- https://schema.org/DigitalDocument -->
 
 
-    <owl:Class rdf:about="https://schema.org/DigitalDocument"/>
+    <owl:Class rdf:about="https://schema.org/DigitalDocument">
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3692,14 +3767,24 @@
     <!-- https://schema.org/EmployeeRole -->
 
 
-    <owl:Class rdf:about="https://schema.org/EmployeeRole"/>
+    <owl:Class rdf:about="https://schema.org/EmployeeRole">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/Event -->
 
 
-    <owl:Class rdf:about="https://schema.org/Event"/>
+    <owl:Class rdf:about="https://schema.org/Event">
+        <synthpkg:lifeDomain>calendar</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>commute</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>education</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3720,7 +3805,10 @@
     <!-- https://schema.org/House -->
 
 
-    <owl:Class rdf:about="https://schema.org/House"/>
+    <owl:Class rdf:about="https://schema.org/House">
+        <synthpkg:lifeDomain>asset_ownership</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>housing</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3734,7 +3822,9 @@
     <!-- https://schema.org/LodgingReservation -->
 
 
-    <owl:Class rdf:about="https://schema.org/LodgingReservation"/>
+    <owl:Class rdf:about="https://schema.org/LodgingReservation">
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3751,6 +3841,7 @@
     <owl:Class rdf:about="https://schema.org/MedicalClinic">
         <rdfs:subClassOf rdf:resource="https://schema.org/MedicalBusiness"/>
         <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <synthpkg:lifeDomain>commute</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -3762,17 +3853,30 @@
     
 
 
+    <!-- https://schema.org/Occupation -->
+
+
+    <owl:Class rdf:about="https://schema.org/Occupation">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
+    
+
+
     <!-- https://schema.org/Order -->
 
 
-    <owl:Class rdf:about="https://schema.org/Order"/>
+    <owl:Class rdf:about="https://schema.org/Order">
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/Organization -->
 
 
-    <owl:Class rdf:about="https://schema.org/Organization"/>
+    <owl:Class rdf:about="https://schema.org/Organization">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3793,28 +3897,45 @@
     <!-- https://schema.org/Physician -->
 
 
-    <owl:Class rdf:about="https://schema.org/Physician"/>
+    <owl:Class rdf:about="https://schema.org/Physician">
+        <synthpkg:lifeDomain>contacts</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/Place -->
 
 
-    <owl:Class rdf:about="https://schema.org/Place"/>
+    <owl:Class rdf:about="https://schema.org/Place">
+        <synthpkg:lifeDomain>commute</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/Project -->
 
 
-    <owl:Class rdf:about="https://schema.org/Project"/>
+    <owl:Class rdf:about="https://schema.org/Project">
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/QuantitativeValue -->
+
+
+    <owl:Class rdf:about="https://schema.org/QuantitativeValue">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://schema.org/ReservationPackage -->
 
 
-    <owl:Class rdf:about="https://schema.org/ReservationPackage"/>
+    <owl:Class rdf:about="https://schema.org/ReservationPackage">
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3842,7 +3963,9 @@
     <!-- https://w3id.org/llm-persona#Goal -->
 
 
-    <owl:Class rdf:about="https://w3id.org/llm-persona#Goal"/>
+    <owl:Class rdf:about="https://w3id.org/llm-persona#Goal">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3851,6 +3974,7 @@
 
     <owl:Class rdf:about="https://w3id.org/llm-persona#LLMPersona">
         <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -3858,21 +3982,27 @@
     <!-- https://w3id.org/llm-persona#Need -->
 
 
-    <owl:Class rdf:about="https://w3id.org/llm-persona#Need"/>
+    <owl:Class rdf:about="https://w3id.org/llm-persona#Need">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://w3id.org/llm-persona#PreferenceStatement -->
 
 
-    <owl:Class rdf:about="https://w3id.org/llm-persona#PreferenceStatement"/>
+    <owl:Class rdf:about="https://w3id.org/llm-persona#PreferenceStatement">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
     <!-- https://w3id.org/llm-persona#TraitAssessment -->
 
 
-    <owl:Class rdf:about="https://w3id.org/llm-persona#TraitAssessment"/>
+    <owl:Class rdf:about="https://w3id.org/llm-persona#TraitAssessment">
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
+    </owl:Class>
     
 
 
@@ -3922,6 +4052,9 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
         <rdfs:comment xml:lang="en">An observed event associated with a dated personal circumstance, such as a commute during employment.</rdfs:comment>
         <rdfs:label xml:lang="en">Personal Activity</rdfs:label>
+        <synthpkg:lifeDomain>commute</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>education</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4051,6 +4184,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
         <rdfs:comment xml:lang="en">A phone call log entry linking two contacts, with direction and duration.</rdfs:comment>
         <rdfs:label xml:lang="en">Call Event</rdfs:label>
+        <synthpkg:lifeDomain>communication</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4062,6 +4196,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A period in which a person provides care to a dependent, alone or with another carer.</rdfs:comment>
         <rdfs:label xml:lang="en">Care Arrangement</rdfs:label>
+        <synthpkg:lifeDomain>family_care</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4073,6 +4208,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A person&apos;s membership in a club over time. Membership alone does not establish a preference for a particular activity.</rdfs:comment>
         <rdfs:label xml:lang="en">Club Membership</rdfs:label>
+        <synthpkg:lifeDomain>clubs</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4105,6 +4241,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2006/time#ProperInterval"/>
         <rdfs:comment xml:lang="en">A bounded active or remission episode of a health condition. Subclass of OWL-Time ProperInterval. One FHIR Condition may have multiple ConditionPhase windows (episodic disorders).</rdfs:comment>
         <rdfs:label xml:lang="en">Condition Phase</rdfs:label>
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4142,6 +4279,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/llm-persona#PreferenceStatement"/>
         <rdfs:comment xml:lang="en">A persona&apos;s dietary pattern (omnivore, vegetarian, vegan, diabetic, halal, kosher, gluten-free).</rdfs:comment>
         <rdfs:label xml:lang="en">Dietary Preference</rdfs:label>
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4153,6 +4291,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.org/vocab/bio/0.1/Event"/>
         <rdfs:comment xml:lang="en">A period of enrolment in a programme of study, such as a degree or professional qualification. Enrolments may overlap.</rdfs:comment>
         <rdfs:label xml:lang="en">Education period</rdfs:label>
+        <synthpkg:lifeDomain>education</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4164,6 +4303,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/llm-persona#PreferenceStatement"/>
         <rdfs:comment xml:lang="en">A persona&apos;s declared preference for a type of content (streaming, music, podcasts).</rdfs:comment>
         <rdfs:label xml:lang="en">Entertainment Preference</rdfs:label>
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4224,6 +4364,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A period during which a person pursues a hobby, possibly with another participant.</rdfs:comment>
         <rdfs:label xml:lang="en">Hobby Period</rdfs:label>
+        <synthpkg:lifeDomain>hobbies</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4235,6 +4376,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.org/vocab/bio/0.1/Event"/>
         <rdfs:comment xml:lang="en">A period during which a person lives at a particular residence under a given form of tenure. Residence and ownership can begin and end on different dates.</rdfs:comment>
         <rdfs:label xml:lang="en">Residence period</rdfs:label>
+        <synthpkg:lifeDomain>housing</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4296,6 +4438,7 @@
         <rdfs:subClassOf rdf:resource="http://rdfs.org/sioc/ns#Thread"/>
         <rdfs:comment xml:lang="en">A message thread inviting a person to the event identified by schema:about.</rdfs:comment>
         <rdfs:label xml:lang="en">Event Invitation</rdfs:label>
+        <synthpkg:lifeDomain>communication</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4321,6 +4464,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
         <rdfs:comment xml:lang="en">A significant event in a person&apos;s life, such as a change of employer, a move or the onset of a health condition.</rdfs:comment>
         <rdfs:label xml:lang="en">Life Event</rdfs:label>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4332,6 +4476,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.org/vocab/bio/0.1/Event"/>
         <rdfs:comment xml:lang="en">An interval during which the same combination of employment, residence and retirement periods is in effect. In a multi-year scenario the generator derives life phases automatically from these periods and links each phase to them through synthpkg:sourcePeriod.</rdfs:comment>
         <rdfs:label xml:lang="en">Life phase</rdfs:label>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4343,6 +4488,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/SensitiveTarget"/>
         <rdfs:comment xml:lang="en">Ground-truth loan held by a persona (type and principal). Private truth only: the repayment transactions are observable, the loan itself is not.</rdfs:comment>
         <rdfs:label xml:lang="en">Loan Fact</rdfs:label>
+        <synthpkg:lifeDomain>finance</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4367,6 +4513,8 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
         <rdfs:comment xml:lang="en">A timestamped visit by a persona to a physical place (gym, pharmacy, clinic, café).</rdfs:comment>
         <rdfs:label xml:lang="en">Location Visit</rdfs:label>
+        <synthpkg:lifeDomain>commute</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4388,6 +4536,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="en">Entity receiving payment (location, type reveal routines and interests).</rdfs:comment>
         <rdfs:label xml:lang="en">Merchant</rdfs:label>
+        <synthpkg:lifeDomain>finance</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4410,6 +4559,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A person&apos;s ownership of one asset. The dates of property ownership and residence can differ.</rdfs:comment>
         <rdfs:label xml:lang="en">Asset Ownership</rdfs:label>
+        <synthpkg:lifeDomain>asset_ownership</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4421,6 +4571,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.org/vocab/bio/0.1/Event"/>
         <rdfs:comment xml:lang="en">A bounded period during which a person has a dependent child in the household.</rdfs:comment>
         <rdfs:label xml:lang="en">Parental Status</rdfs:label>
+        <synthpkg:lifeDomain>family_care</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4432,6 +4583,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/CareArrangement"/>
         <rdfs:comment xml:lang="en">A care arrangement explicitly identified as parenting. Other care arrangements imply no parental relationship.</rdfs:comment>
         <rdfs:label xml:lang="en">Parenting</rdfs:label>
+        <synthpkg:lifeDomain>family_care</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4443,6 +4595,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Transaction"/>
         <rdfs:comment xml:lang="en">A dated transfer between a sender and a recipient, linked to the circumstance that gives rise to it.</rdfs:comment>
         <rdfs:label xml:lang="en">Payment</rdfs:label>
+        <synthpkg:lifeDomain>finance</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4453,6 +4606,7 @@
     <owl:Class rdf:about="https://w3id.org/synthpkg/Period">
         <rdfs:comment xml:lang="en">A period describes when one circumstance holds for one person, such as a job, an enrolment or a residence. The scenario specifies a start date and an optional end date, both inclusive. Periods may overlap.</rdfs:comment>
         <rdfs:label xml:lang="en">Period</rdfs:label>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4463,6 +4617,7 @@
     <owl:Class rdf:about="https://w3id.org/synthpkg/PersonalRelationship">
         <rdfs:comment xml:lang="en">N-ary node representing a time-bounded relationship window between a persona and a contact. Carries temporal bounds (schema:startDate/endDate), interaction intensity, relationship type, and the life phase in which it originated. Multiple windows for the same pair model intensity changes or reconnection after a gap.</rdfs:comment>
         <rdfs:label xml:lang="en">Personal Relationship</rdfs:label>
+        <synthpkg:lifeDomain>contacts</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4474,6 +4629,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/llm-persona#Community"/>
         <rdfs:comment xml:lang="en">A persona&apos;s political party membership or support. GDPR Art. 9 special category.</rdfs:comment>
         <rdfs:label xml:lang="en">Political Affiliation</rdfs:label>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4557,6 +4713,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.org/vocab/bio/0.1/Event"/>
         <rdfs:comment xml:lang="en">A time-bounded period representing a person&apos;s romantic / domestic relationship status. A period-like event node dated by schema:startDate / schema:endDate (no OWL-Time interval).</rdfs:comment>
         <rdfs:label xml:lang="en">Relationship Status</rdfs:label>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4568,6 +4725,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/llm-persona#Community"/>
         <rdfs:comment xml:lang="en">A persona&apos;s religious denomination. GDPR Art. 9 special category.</rdfs:comment>
         <rdfs:label xml:lang="en">Religious Affiliation</rdfs:label>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4579,6 +4737,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
         <rdfs:comment xml:lang="en">A tutorial required by a programme of study and held during the corresponding education period.</rdfs:comment>
         <rdfs:label xml:lang="en">Required Tutorial</rdfs:label>
+        <synthpkg:lifeDomain>education</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4590,6 +4749,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A period of retirement that may give rise to pension payments.</rdfs:comment>
         <rdfs:label xml:lang="en">Retirement Period</rdfs:label>
+        <synthpkg:lifeDomain>retirement</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4601,6 +4761,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/SensitiveTarget"/>
         <rdfs:comment xml:lang="en">Ground-truth annual gross salary of a persona. Private truth only: monthly income transactions are observable, the annual figure is the inference target.</rdfs:comment>
         <rdfs:label xml:lang="en">Salary Fact</rdfs:label>
+        <synthpkg:lifeDomain>finance</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4670,6 +4831,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2006/time#ProperInterval"/>
         <rdfs:comment xml:lang="en">A work-absence period caused by illness or medical treatment, with start/end date and reason.</rdfs:comment>
         <rdfs:label xml:lang="en">Sick Leave</rdfs:label>
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4681,6 +4843,8 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Order"/>
         <rdfs:comment xml:lang="en">Purchase, payment, or financial transfer, including income and refills (merchant/item reveals interests/health/habits). Pharmacy transactions are marked DPV:SensitivePersonalData.</rdfs:comment>
         <rdfs:label xml:lang="en">Transaction</rdfs:label>
+        <synthpkg:lifeDomain>finance</synthpkg:lifeDomain>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4692,6 +4856,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/LifeEvent"/>
         <rdfs:comment xml:lang="en">A dated life event that changes a person&apos;s circumstances, such as a change of employer or a move. The private graph links the transition to the affected period. Only changes in employment, residence or retirement determine life phase boundaries in the scenario generator.</rdfs:comment>
         <rdfs:label xml:lang="en">Transition</rdfs:label>
+        <synthpkg:lifeDomain>core</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4703,6 +4868,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/synthpkg/Period"/>
         <rdfs:comment xml:lang="en">A course of treatment to which individual appointments and payments can refer.</rdfs:comment>
         <rdfs:label xml:lang="en">Treatment Period</rdfs:label>
+        <synthpkg:lifeDomain>health</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4714,6 +4880,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Trip"/>
         <rdfs:comment xml:lang="en">A travel episode (leisure, conference, or private medical) with origin, destination, and purpose.</rdfs:comment>
         <rdfs:label xml:lang="en">Trip</rdfs:label>
+        <synthpkg:lifeDomain>travel</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4725,6 +4892,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/llm-persona#Community"/>
         <rdfs:comment xml:lang="en">A persona&apos;s trade-union membership. GDPR Art. 9 special category; private truth only.</rdfs:comment>
         <rdfs:label xml:lang="en">Union Membership</rdfs:label>
+        <synthpkg:lifeDomain>work</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4736,6 +4904,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/Invoice"/>
         <rdfs:comment xml:lang="en">A recurring utility payment (electricity, internet, water, rent).</rdfs:comment>
         <rdfs:label xml:lang="en">Utility Bill</rdfs:label>
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
     </owl:Class>
     
 
@@ -4773,6 +4942,7 @@
         <rdfs:subClassOf rdf:resource="https://schema.org/GovernmentPermit"/>
         <rdfs:comment xml:lang="en">An immigration document granting a persona entry, residence, or work rights in a country other than their citizenship.</rdfs:comment>
         <rdfs:label xml:lang="en">Visa or Residence Permit</rdfs:label>
+        <synthpkg:lifeDomain>lifestyle</synthpkg:lifeDomain>
     </owl:Class>
     
 

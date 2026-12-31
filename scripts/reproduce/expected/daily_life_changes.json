@@ -347,7 +347,7 @@
  "E2-070": {
   "value": "3",
   "precision": "integer",
-  "text": "Three histories per person and method from the same initial profile (unchanged, first change only, both)"
+  "text": "Three histories per person and method with the same initial profile and random seed (none; first change only: move for 3, employment change for 3; both)"
  },
  "E2-071": {
   "value": "3",
@@ -499,11 +499,6 @@
   "precision": "count",
   "text": "Moving home preserved income payments (all moves: salary count unchanged)"
  },
- "E2-101": {
-  "value": "all job changes/new jobs",
-  "precision": "count",
-  "text": "Employment transitions preserved housing and utility bills (rent count unchanged)"
- },
  "E2-102": {
   "value": "0",
   "precision": "count",
@@ -523,5 +518,10 @@
   "value": "Dec 2026",
   "precision": "month",
   "text": "Both financial comparisons extend to December 2026 (end_exclusive 2027-01-01 for the last windows)"
+ },
+ "E2-106": {
+  "value": "online vs in person",
+  "precision": "text",
+  "text": "Without either transition (long01, long06), the rules scheduled the weekly group and team meetings online whereas the LLM scheduled them in person"
  }
 }

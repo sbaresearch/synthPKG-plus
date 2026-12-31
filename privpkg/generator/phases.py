@@ -278,8 +278,30 @@ class LeisurePeriod:
 
 
 @dataclass
+class CoreLifePlan:
+    """The life facts the person core and the everyday-life domains read."""
+    relationship_windows: list[RelationshipStatusPeriod] = field(default_factory=list)
+    parental_periods: list[ParentalStatusPeriod] = field(default_factory=list)
+    housing_phases: list[HousingPhaseData] = field(default_factory=list)
+    education_phases: list[EducationPhaseData] = field(default_factory=list)
+    life_stage: str = "mid_career"
+
+
+@dataclass(frozen=True)
+class LeisurePlan:
+    """Hobbies and club memberships: one draw, read only by the hobbies and clubs domains."""
+    hobbies: tuple[LeisurePeriod, ...] = ()
+    memberships: tuple[LeisurePeriod, ...] = ()
+
+
+@dataclass
 class LifePlan:
-    """Container for all multi-track temporal evolution data for one persona."""
+    """Container for all multi-track temporal evolution data for one persona.
+
+    The fields stay flat so existing readers and ``dataclasses.replace`` keep working;
+    ``core`` and ``leisure`` give the parts each domain should read. A domain outside
+    these builds its own plan through a ``build_plan`` hook (privpkg/contributions.py).
+    """
     relationship_windows: list[RelationshipStatusPeriod] = field(default_factory=list)
     parental_periods: list[ParentalStatusPeriod] = field(default_factory=list)
     housing_phases: list[HousingPhaseData] = field(default_factory=list)
@@ -287,6 +309,24 @@ class LifePlan:
     life_stage: str = "mid_career"       # current life stage label
     hobbies: tuple[LeisurePeriod, ...] = ()
     memberships: tuple[LeisurePeriod, ...] = ()
+
+    @classmethod
+    def from_parts(cls, core: CoreLifePlan, leisure: LeisurePlan) -> "LifePlan":
+        return cls(relationship_windows=core.relationship_windows,
+                   parental_periods=core.parental_periods,
+                   housing_phases=core.housing_phases,
+                   education_phases=core.education_phases,
+                   life_stage=core.life_stage,
+                   hobbies=leisure.hobbies, memberships=leisure.memberships)
+
+    @property
+    def core(self) -> CoreLifePlan:
+        return CoreLifePlan(self.relationship_windows, self.parental_periods,
+                            self.housing_phases, self.education_phases, self.life_stage)
+
+    @property
+    def leisure(self) -> LeisurePlan:
+        return LeisurePlan(self.hobbies, self.memberships)
 
 
 # ── Rule-based LifePlan builder ───────────────────────────────────────────────
@@ -369,7 +409,34 @@ def build_life_plan(persona, narrative=None) -> LifePlan:
     """Build a rule-based LifePlan from persona attributes and optional life_plan dict.
 
     If narrative.life_plan contains LLM-generated data (parsed from biography),
-    that data takes precedence over the rule-based defaults.
+    that data takes precedence over the rule-based defaults. Each part has its own
+    builder and random streams, so the order of the parts cannot move a draw.
+    """
+    return LifePlan.from_parts(build_core_life_plan(persona, narrative),
+                               build_leisure_plan(persona))
+
+
+def plan_start(persona) -> datetime.date:
+    anchor = persona.generation_config.timeline_anchor
+    return anchor.date() if hasattr(anchor, "date") else anchor
+
+
+def build_leisure_plan(persona) -> LeisurePlan:
+    """Hobbies and clubs from ``timeline.leisure_plans``; its own stream (seed + 74153)."""
+    start = plan_start(persona)
+    options = persona.generation_config.timeline.get("leisure_plans", ())
+    option = random.Random(persona.seed + 74153).choice(options) if options else {}
+    return LeisurePlan(
+        hobbies=tuple(LeisurePeriod(name, start) for name in option.get("hobbies", ())),
+        memberships=tuple(LeisurePeriod(name, start) for name in option.get("clubs", ())))
+
+
+def build_core_life_plan(persona, narrative=None) -> CoreLifePlan:
+    """Life stage, relationship, children, home and studies; the narrative may override them.
+
+    Relationship status, the rule-based children and the PhD dates share one stream
+    (seed + 999), in that order; extra children (seed + 1999) and the tenure (seed + 2999)
+    have their own.
     """
     rng    = random.Random(persona.seed + 999)
     anchor = persona.generation_config.timeline_anchor
@@ -520,13 +587,7 @@ def build_life_plan(persona, narrative=None) -> LifePlan:
             end_date=phd_end,
         ))
 
-    # Independent stream: adding leisure scenarios leaves all earlier draws intact.
-    options = persona.generation_config.timeline.get("leisure_plans", ())
-    option = random.Random(persona.seed + 74153).choice(options) if options else {}
-    hobbies = tuple(LeisurePeriod(name, start) for name in option.get("hobbies", ()))
-    memberships = tuple(LeisurePeriod(name, start) for name in option.get("clubs", ()))
-    return LifePlan(
-        hobbies=hobbies, memberships=memberships,
+    return CoreLifePlan(
         relationship_windows=relationship_windows,
         parental_periods=parental_periods,
         housing_phases=housing_phases,

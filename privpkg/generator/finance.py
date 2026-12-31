@@ -49,7 +49,7 @@ def _base_amount(category: str, entries: list[dict], gc) -> float:
     return amounts[len(amounts) // 2] if amounts else 30.0
 
 
-def purchase_weights(persona: Persona, entries: list[dict], narrative=None) -> list[float]:
+def purchase_weights(persona: Persona, entries: list[dict], narrative=None, plan=None) -> list[float]:
     """Expected purchases per year at each pool merchant: the category's frequency (scaled by income
     tier) split across the category's merchants, cheaper merchants more often ((base / amount)^1.5)."""
     gc = persona.generation_config
@@ -60,7 +60,7 @@ def purchase_weights(persona: Persona, entries: list[dict], narrative=None) -> l
     for e in entries:
         base = _base_amount(e["category"], entries, gc)
         raw.append((base / max(1.0, float(e["amount_eur"]))) ** 1.5)
-    members, _ = household(persona, narrative)
+    members, _ = household(persona, narrative, plan=plan)
     grocery_freq = 1 + cfg.get("grocery_household_frequency_share", 0.3) * (members - 1)
     out = []
     for e, w in zip(entries, raw):
@@ -76,7 +76,7 @@ def purchase_weights(persona: Persona, entries: list[dict], narrative=None) -> l
     return out
 
 
-def grocery_price_factor(persona: Persona, planned: float, years: float, narrative=None) -> float:
+def grocery_price_factor(persona: Persona, planned: float, years: float, narrative=None, plan=None) -> float:
     """Factor on grocery prices that puts the year's grocery purchases (``planned`` in total) at the
     household's grocery spending (members x ``realism.grocery_per_capita_month`` x income-tier
     factor)."""
@@ -84,18 +84,18 @@ def grocery_price_factor(persona: Persona, planned: float, years: float, narrati
     per_capita = cfg.get("grocery_per_capita_month", {}).get(persona.country_code)
     if not per_capita or planned <= 0:
         return 1.0
-    members, _ = household(persona, narrative)
+    members, _ = household(persona, narrative, plan=plan)
     tier = cfg.get("grocery_income_scale", {}).get(persona.income_tier, 1.0)
     return members * per_capita * tier * 12 * years / planned
 
 
-def household(persona: Persona, narrative=None) -> tuple[float, list[int]]:
+def household(persona: Persona, narrative=None, plan=None) -> tuple[float, list[int]]:
     """(household members, ages of the children in it): the persona, a partner and the children at
     home, children counted with ``realism.household_child_weight``; from the life plan, built with
     the narrative so a plan the narrative overrides is the one every domain sees."""
     from privpkg.generator.phases import build_life_plan
     gc = persona.generation_config
-    plan = build_life_plan(persona, narrative)
+    plan = (plan if plan is not None else build_life_plan(persona, narrative))
     year = (gc.timeline_anchor + datetime.timedelta(days=persona.appt_offset_days)).year
     partner = bool(plan.relationship_windows) and plan.relationship_windows[0].status in (
         "married", "partnered", "civil_partnership")
@@ -104,9 +104,9 @@ def household(persona: Persona, narrative=None) -> tuple[float, list[int]]:
     return 1 + int(partner) + gc.realism.get("household_child_weight", 0.6) * len(ages), ages
 
 
-def household_entries(persona: Persona, narrative=None) -> tuple[list[dict], list[dict]]:
+def household_entries(persona: Persona, narrative=None, plan=None) -> tuple[list[dict], list[dict]]:
     """(purchases, monthly charges) for the children in the household (``realism.child_costs``)."""
-    _, ages = household(persona, narrative)
+    _, ages = household(persona, narrative, plan=plan)
     cfg = persona.generation_config.realism
     variable, monthly = [], []
     for e in cfg.get("child_costs", {}).get(persona.country_code, []):
@@ -125,7 +125,7 @@ def household_entries(persona: Persona, narrative=None) -> tuple[list[dict], lis
     return variable, monthly
 
 
-def split_pool(persona: Persona, narrative: PersonaNarrative) -> tuple[list[dict], list[dict]]:
+def split_pool(persona: Persona, narrative: PersonaNarrative, plan=None) -> tuple[list[dict], list[dict]]:
     """(variable purchases, monthly charges) of the narrative's merchant pool. Utility, rent, hotel and
     travel entries are left out: those costs come from the utility bills and the trip bookings."""
     cfg = persona.generation_config.realism
@@ -145,12 +145,12 @@ def split_pool(persona: Persona, narrative: PersonaNarrative) -> tuple[list[dict
     variable = [t for t in pool if t not in monthly and t["merchant"] not in monthly_names] or [
         {"merchant": "Supermarket", "category": "grocery", "amount_eur": 45.0, "recurring": False}]
     # ... and buys more per trip: grocery spending grows with the household
-    members, _ = household(persona)
+    members, _ = household(persona, plan=plan)
     if members > 1:
         trips = 1 + cfg.get("grocery_household_frequency_share", 0.3) * (members - 1)
         variable = [dict(t, amount_eur=round(t["amount_eur"] * members / trips, 2))
                     if t["category"] == "grocery" else t for t in variable]
-    kid_variable, kid_monthly = household_entries(persona, narrative)
+    kid_variable, kid_monthly = household_entries(persona, narrative, plan=plan)
     return variable + kid_variable, monthly + kid_monthly
 
 
@@ -215,7 +215,7 @@ def _on_open_day(persona: Persona, category: str, d: datetime.date) -> datetime.
 
 def add_transactions(g: Graph, persona: Persona, narrative: PersonaNarrative,
                      places: Sequence[PlaceRef] = (), policy=None, priv=None,
-                     budget: Budget = NEUTRAL_BUDGET) -> None:
+                     budget: Budget = NEUTRAL_BUDGET, plan=None) -> None:
     gc     = persona.generation_config
     person = DATA[persona.id]
     rng    = random.Random(persona.seed + 300)
@@ -226,7 +226,7 @@ def add_transactions(g: Graph, persona: Persona, narrative: PersonaNarrative,
 
     # Purchases per merchant follow the category frequencies (and the budget's frequency factor);
     # every merchant stays under its cap. The order of purchases is shuffled on its own stream.
-    tx_pool, monthly = split_pool(persona, narrative)
+    tx_pool, monthly = split_pool(persona, narrative, plan=plan)
     monthly_names = frozenset(t["merchant"] for t in monthly)
     years = gc.timeline_window / 365.0
     base_amounts = gc.finance.get("merchant_category_amounts", {})
@@ -235,7 +235,7 @@ def add_transactions(g: Graph, persona: Persona, narrative: PersonaNarrative,
     # weekend and payday purchases at the same places use the rest of a merchant's cap
     weekend_cats = {t["category"] for t in gc.finance.get("archetype_weekend_transactions", {}).get(
         persona.archetype, gc.finance.get("archetype_weekend_transactions", {}).get("remote_employee", []))}
-    for k, (e, w) in enumerate(zip(tx_pool, purchase_weights(persona, tx_pool, narrative))):
+    for k, (e, w) in enumerate(zip(tx_pool, purchase_weights(persona, tx_pool, narrative, plan=plan))):
         cap = (0.5 if e["category"] in weekend_cats else 0.65) * merchant_cap(e["merchant"], e["category"], e["amount_eur"] * budget.amount, False, base_amounts,
                                  gc.realism, persona.income_tier) * years
         key = (e["merchant"], e["category"])
@@ -338,7 +338,7 @@ def add_transactions(g: Graph, persona: Persona, narrative: PersonaNarrative,
 
     # Groceries cost what the household eats: the year's grocery purchases are priced to the
     # locale's spending per household member (realism.grocery_per_capita_month).
-    f = grocery_price_factor(persona, sum(float(g.value(n, SCHEMA["price"])) for n in groceries), years, narrative)
+    f = grocery_price_factor(persona, sum(float(g.value(n, SCHEMA["price"])) for n in groceries), years, narrative, plan=plan)
     if active:
         f *= policy.decision.price_factor     # a cost-conscious shopper still pays less
     for n in groceries:
@@ -411,7 +411,7 @@ def _paydays(start: datetime.date, end: datetime.date, day_of_month: int):
         cur = (cur.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
 
 
-def income_schedule(persona: Persona, narrative: PersonaNarrative) -> list[dict]:
+def income_schedule(persona: Persona, narrative: PersonaNarrative, plan=None) -> list[dict]:
     """The persona's income payments: {date, amount, merchant, category, employer (bool), main (bool)}.
 
     Employees receive a monthly net salary, retirees a pension, students a grant plus family support,
@@ -501,30 +501,30 @@ def income_schedule(persona: Persona, narrative: PersonaNarrative) -> list[dict]
             else:
                 pay(d, net, merchant, "salary", employer=bool(persona.employer))
                 pay_extras(d, net, "salary", ratio)
-    _child_benefit(persona, start, end, pay, narrative)
-    _low_income_support(persona, start, end, pay, narrative)
-    _partner_share(persona, narrative, start, end, pay)
+    _child_benefit(persona, start, end, pay, narrative, plan=plan)
+    _low_income_support(persona, start, end, pay, narrative, plan=plan)
+    _partner_share(persona, narrative, start, end, pay, plan=plan)
     return sorted(out, key=lambda x: x["date"])
 
 
 def _partner_share(persona: Persona, narrative: PersonaNarrative, start: datetime.date,
-                   end: datetime.date, pay) -> None:
+                   end: datetime.date, pay, plan=None) -> None:
     """A partner in the household pays a share of the joint costs (housing bills, groceries, child
     costs) into the persona's account each month (``realism.partner_share``)."""
     from privpkg.generator.lifestyle import utility_bill_schedule
     from privpkg.generator.phases import build_life_plan
     cfg = persona.generation_config.realism
     rule = cfg.get("partner_share", {})
-    plan = build_life_plan(persona, narrative)
+    plan = (plan if plan is not None else build_life_plan(persona, narrative))
     rel = plan.relationship_windows[0] if plan.relationship_windows else None
     if not rule or rel is None or rel.status not in ("married", "partnered", "civil_partnership"):
         return
     months = max(1, round((end - start).days / 30.4))
-    bills = sum(b["amount"] for b in utility_bill_schedule(persona, narrative)) / months
-    members, _ = household(persona, narrative)
+    bills = sum(b["amount"] for b in utility_bill_schedule(persona, narrative, plan=plan)) / months
+    members, _ = household(persona, narrative, plan=plan)
     grocery = members * cfg.get("grocery_per_capita_month", {}).get(persona.country_code, 0) \
         * cfg.get("grocery_income_scale", {}).get(persona.income_tier, 1.0)
-    kids = sum(e["amount_eur"] for e in household_entries(persona, narrative)[1])
+    kids = sum(e["amount_eur"] for e in household_entries(persona, narrative, plan=plan)[1])
     amount = round(rule.get("share", 0.5) * (bills + grocery + kids), 2)
     if rel.partner_name:
         label = rule["labels"][persona.country_code].format(name=rel.partner_name.split()[0])
@@ -599,11 +599,11 @@ def _student_fees(g: Graph, persona: Persona, schedule: list[dict], currency: st
 
 
 def _low_income_support(persona: Persona, start: datetime.date, end: datetime.date, pay,
-                        narrative=None) -> None:
+                        narrative=None, plan=None) -> None:
     """Means-tested support of a low-income household with children (``realism.low_income_support``):
     Universal Credit, Kinderzuschlag, APL and the like."""
     rule = persona.generation_config.realism.get("low_income_support", {}).get(persona.country_code)
-    _, ages = household(persona, narrative)
+    _, ages = household(persona, narrative, plan=plan)
     kids = sum(1 for a in ages if a < 18)
     if not rule or not kids or persona.income_tier not in rule.get("tiers", ["low"]):
         return
@@ -617,11 +617,11 @@ def _low_income_support(persona: Persona, start: datetime.date, end: datetime.da
 
 
 def _child_benefit(persona: Persona, start: datetime.date, end: datetime.date, pay,
-                   narrative=None) -> None:
+                   narrative=None, plan=None) -> None:
     """Child benefit for the children in the household (``realism.child_benefit``): monthly, or once a
     year (a tax credit refund)."""
     rule = persona.generation_config.realism.get("child_benefit", {}).get(persona.country_code)
-    _, ages = household(persona, narrative)
+    _, ages = household(persona, narrative, plan=plan)
     kids = sum(1 for a in ages if a < 18)
     if not rule or kids < rule.get("min_children", 1):
         return
@@ -638,7 +638,7 @@ def _child_benefit(persona: Persona, start: datetime.date, end: datetime.date, p
 def add_salary_income(g: Graph, persona: Persona, narrative: PersonaNarrative,
                       private_truth_graph: Optional[Graph] = None,
                       places: Sequence[PlaceRef] = (),
-                      budget: Budget = NEUTRAL_BUDGET) -> None:
+                      budget: Budget = NEUTRAL_BUDGET, plan=None) -> None:
     """
     Income payments (``income_schedule``) plus payday purchases: a few pool purchases in the days
     after each main payment (fewer when the budget's frequency factor is low).
@@ -666,14 +666,14 @@ def add_salary_income(g: Graph, persona: Persona, narrative: PersonaNarrative,
     end_date = (gc.timeline_anchor + datetime.timedelta(days=persona.appt_offset_days)
                 + datetime.timedelta(days=gc.timeline_window))
     payday_extra = round(gc.finance.get("salary", {}).get("payday_extra_tx_count", 4) * min(1.0, budget.count))
-    spike_pool, _monthly = split_pool(persona, narrative)
+    spike_pool, _monthly = split_pool(persona, narrative, plan=plan)
     essential = set(gc.realism.get("essential_categories", []))
 
     monthly_names = frozenset(t["merchant"] for t in _monthly)
-    spike_w = purchase_weights(persona, spike_pool, narrative)
+    spike_w = purchase_weights(persona, spike_pool, narrative, plan=plan)
     _spike_lo, _spike_hi = gc.finance.get("payday_spike_days_range", [1, 3])
 
-    schedule = income_schedule(persona, narrative)
+    schedule = income_schedule(persona, narrative, plan=plan)
     spike_counts: dict[str, int] = {}
     _self_employed_tax(g, persona, schedule, currency)
     _student_fees(g, persona, schedule, currency)
@@ -887,7 +887,7 @@ def _priced_sum(g: Graph, keep=lambda node: True) -> float:
 
 
 def plan_budget(persona: Persona, narrative: PersonaNarrative, *, places: Sequence[PlaceRef] = (),
-                policy=None, trips: Sequence[TripSlot] = (), refill_blocks: list | None = None) -> Budget:
+                policy=None, trips: Sequence[TripSlot] = (), refill_blocks: list | None = None, plan=None) -> Budget:
     """The spending plan that puts the year's tracked spending at a persona-specific share of the
     income inside the archetype's band (``realism.budget_ratio``).
 
@@ -898,7 +898,7 @@ def plan_budget(persona: Persona, narrative: PersonaNarrative, *, places: Sequen
     """
     from privpkg.generator.lifestyle import add_online_orders, utility_bill_schedule
     cfg = persona.generation_config.realism
-    income = sum(x["amount"] for x in income_schedule(persona, narrative))
+    income = sum(x["amount"] for x in income_schedule(persona, narrative, plan=plan))
     if income <= 0:
         return NEUTRAL_BUDGET
     lo, hi = cfg.get("budget_ratio", {}).get(persona.archetype,
@@ -907,10 +907,10 @@ def plan_budget(persona: Persona, narrative: PersonaNarrative, *, places: Sequen
     target = (lo + u * (hi - lo)) * income
 
     g = Graph()
-    add_transactions(g, persona, narrative, places=places, policy=policy)
-    add_weekend_transactions(g, persona, narrative, places=places, policy=policy)
-    add_salary_income(g, persona, narrative, places=places)
-    add_place_purchases(g, persona, narrative, places=places, policy=policy)
+    add_transactions(g, persona, narrative, places=places, policy=policy, plan=plan)
+    add_weekend_transactions(g, persona, narrative, places=places, policy=policy, plan=plan)
+    add_salary_income(g, persona, narrative, places=places, plan=plan)
+    add_place_purchases(g, persona, narrative, places=places, policy=policy, plan=plan)
     add_online_orders(g, persona, narrative, policy=policy)
     essential = set(cfg.get("essential_categories", []))
 
@@ -924,10 +924,10 @@ def plan_budget(persona: Persona, narrative: PersonaNarrative, *, places: Sequen
     variable = _priced_sum(g, lambda n: not is_fixed(n))
     fixed = _priced_sum(g, is_fixed)
     f = Graph()
-    add_financial_liabilities(f, Graph(), persona, narrative, rng=random.Random(persona.seed + 480))
+    add_financial_liabilities(f, Graph(), persona, narrative, rng=random.Random(persona.seed + 480), plan=plan)
     add_medication_refills(f, persona, narrative, blocked_ranges=refill_blocks, places=places)
     fixed += _priced_sum(f)
-    fixed += sum(b["amount"] for b in utility_bill_schedule(persona, narrative))
+    fixed += sum(b["amount"] for b in utility_bill_schedule(persona, narrative, plan=plan))
     fixed += sum(t.transport_cost + t.lodging_cost for t in trips)
     if variable <= 0:
         return NEUTRAL_BUDGET
@@ -1064,7 +1064,7 @@ def add_weekend_transactions(g: Graph, persona: Persona,
                               narrative: PersonaNarrative,
                               places: Sequence[PlaceRef] = (),
                               policy=None, priv=None,
-                              budget: Budget = NEUTRAL_BUDGET) -> None:
+                              budget: Budget = NEUTRAL_BUDGET, plan=None) -> None:
     """
     Add weekend-specific transactions: restaurants, cafés, entertainment, leisure shopping.
 
@@ -1096,7 +1096,7 @@ def add_weekend_transactions(g: Graph, persona: Persona,
     freq = gc.realism.get("category_frequency_per_year", {})
     weights = [freq.get(t["category"], gc.realism.get("default_category_frequency", 8)) for t in pool]
     keep_rng = random.Random(persona.seed + 475)
-    monthly_names = frozenset(t["merchant"] for t in split_pool(persona, narrative)[1])
+    monthly_names = frozenset(t["merchant"] for t in split_pool(persona, narrative, plan=plan)[1])
     keep = min(1.0, budget.count)
 
     active = policy is not None and policy.enabled
@@ -1166,13 +1166,13 @@ def add_weekend_transactions(g: Graph, persona: Persona,
 
 def add_place_purchases(g: Graph, persona: Persona, narrative: PersonaNarrative,
                         places: Sequence[PlaceRef] = (), budget: Budget = NEUTRAL_BUDGET,
-                        policy=None) -> None:
+                        policy=None, plan=None) -> None:
     """Small card payments at the routine café and bakery stops (``realism.payment_visits.routine_purchases``),
     as often as the place is visited (``visits.frequency_90days``; an occasional alternative a third).
     A type the purchase pool already covers (an LLM story with café payments) is left to the pool."""
     gc = persona.generation_config
     rule = gc.realism.get("payment_visits", {}).get("routine_purchases", {})
-    pool_cats = {t.get("category") for t in split_pool(persona, narrative)[0]}
+    pool_cats = {t.get("category") for t in split_pool(persona, narrative, plan=plan)[0]}
     start = gc.timeline_anchor + datetime.timedelta(days=persona.appt_offset_days)
     end = start + datetime.timedelta(days=gc.timeline_window)
     scale = gc.timeline_window / 90.0
@@ -1323,17 +1323,17 @@ def add_payment_visits(g: Graph, persona: Persona, places: Sequence[PlaceRef] = 
             g.add((visit, DPV["hasSensitivityLevel"], DPV["SensitivePersonalData"]))
 
 
-def repays_mortgage(persona: Persona, narrative=None) -> bool:
+def repays_mortgage(persona: Persona, narrative=None, plan=None) -> bool:
     """A home owner below ``realism.mortgage_until_age`` is still paying off the mortgage."""
     from privpkg.generator.phases import build_life_plan
-    housing = build_life_plan(persona, narrative).housing_phases
+    housing = (plan if plan is not None else build_life_plan(persona, narrative)).housing_phases
     return (bool(housing) and housing[0].tenure == "owned"
             and persona.age < persona.generation_config.realism.get("mortgage_until_age", 55))
 
 
 def add_financial_liabilities(g_obs: Graph, g_pt: Graph,
                                persona: Persona, narrative: PersonaNarrative,
-                               rng: random.Random) -> None:
+                               rng: random.Random, plan=None) -> None:
     """
     Add loan / debt data: hidden ground-truth in private_truth, observable
     monthly repayment transactions in observed_pkg.
@@ -1352,8 +1352,8 @@ def add_financial_liabilities(g_obs: Graph, g_pt: Graph,
     forced_type: Optional[str] = spend.get("debt_type")
 
     from privpkg.generator.phases import build_life_plan
-    housing = build_life_plan(persona, narrative).housing_phases
-    paying_off = repays_mortgage(persona, narrative)
+    housing = (plan if plan is not None else build_life_plan(persona, narrative)).housing_phases
+    paying_off = repays_mortgage(persona, narrative, plan=plan)
     if rng.random() >= min(1.0, cfg["prob"] * gf.loan_probability) and not spend.get("has_debt") \
             and not paying_off:
         return

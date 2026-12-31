@@ -48,9 +48,12 @@ def run_projections(state: GeneratorState, kb: BackgroundKnowledge,
     tagged with its name (see privpkg.provenance); the named graphs are not
     affected.
     """
-    names = list(order) if order is not None else list(PROJECTIONS)
-    assert len(names) == len(PROJECTIONS) and set(names) == set(PROJECTIONS), \
-        f"order must cover all projections, missing {set(PROJECTIONS) - set(names)}"
+    from privpkg.domains import active_domains
+    on = set(active_domains(state.persona.generation_config)) | {"core"}
+    active = [n for n in PROJECTIONS if n in on]
+    names = [n for n in order if n in active] if order is not None else active
+    assert len(names) == len(active) and set(names) == set(active), \
+        f"order must cover all projections, missing {set(active) - set(names)}"
     op = cg.get_context(NAMED_GRAPHS["observed_pkg"])
     pt = cg.get_context(NAMED_GRAPHS["private_truth"])
     ba = cg.get_context(NAMED_GRAPHS["benchmark_annotations"])

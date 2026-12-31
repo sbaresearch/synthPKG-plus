@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "SynthPKG+: Ontology-Guided Generation and LLM Refinement of Synthetic Personal Knowledge Graphs"
+title: "SynthPKG+: Generating, Refining and Evaluating Synthetic Personal Knowledge Graphs"
 message: "If you use SynthPKG+ (the generator, the PKG-100 and PKG-6x4 datasets, or the ontology), please cite it as below."
 type: software
 authors:
@@ -16,7 +16,8 @@ authors:
     affiliation: "Vienna University of Economics and Business (WU) and TU Wien"
     orcid: "https://orcid.org/0000-0003-4569-2496"
 repository-code: "https://github.com/sbaresearch/synthPKG-plus"
-url: "https://w3id.org/synthpkg-plus/"
+url: "https://github.com/sbaresearch/synthPKG-plus"
+# Ontology document: https://w3id.org/synthpkg-plus/
 version: "1.0"
 license: MIT
 # Data and ontology: CC-BY-4.0, with the third-party terms in LICENSE-DATA.

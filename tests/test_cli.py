@@ -177,18 +177,12 @@ def test_list_all_json_parses_and_text_runs():
     assert r.returncode == 0 and "Parameters of 'synthpkg generate'" in r.stdout
 
 
-# Emitted projection name -> `synthpkg list domains` entry that documents it.
-_PROJECTION_TO_DOMAIN = {
-    "core": "locations", "health": "health", "contacts": "contacts", "calendar": "calendar",
-    "work": "calendar", "finance": "finance", "sensors": "sensors", "travel": "travel",
-    "commute": "locations", "communication": "communication", "lifestyle": "lifestyle",
-}
-
-
-def test_list_domains_match_emitted_projections():
-    """Every projection tag in a generated persona maps to a listed domain, and every
-    listed domain (except behaviour and background) is the target of an emitted one."""
+def test_list_domains_match_registry_and_emitted_projections():
+    """`list domains` shows the 17 registered domains (the optional ones flagged), and every
+    projection tag in a generated persona is one of them or the person core."""
     import re
+
+    from privpkg.domains import DOMAIN_NAMES, OPTIONAL_DOMAINS
 
     with tempfile.TemporaryDirectory() as tmp:
         result = _run("generate", "--count", "1", "--no-llm", "--output", tmp,
@@ -196,10 +190,10 @@ def test_list_domains_match_emitted_projections():
         assert result.returncode == 0, result.stderr
         text = next(Path(tmp).rglob("source_projection.ttl")).read_text(encoding="utf-8")
     emitted = set(re.findall(r'(?:sourceProjection|emittedBy) "([a-z_]+)"', text))
-    listed = {d["id"] for d in cli.domain_catalog()}
-    assert emitted <= set(_PROJECTION_TO_DOMAIN), emitted - set(_PROJECTION_TO_DOMAIN)
-    assert {_PROJECTION_TO_DOMAIN[p] for p in emitted} <= listed
-    assert listed - {"behaviour", "background"} <= {_PROJECTION_TO_DOMAIN[p] for p in emitted}
+    catalog = {d["id"]: d for d in cli.domain_catalog()}
+    assert set(catalog) - {"behaviour", "background"} == set(DOMAIN_NAMES)
+    assert {d for d, v in catalog.items() if v["optional"]} == set(OPTIONAL_DOMAINS)
+    assert emitted <= set(DOMAIN_NAMES) | {"core"}, emitted
 
 
 def _gen_args(*argv):

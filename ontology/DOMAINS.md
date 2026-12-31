@@ -16,6 +16,38 @@ The ten modules from v1.0 cover contacts, calendar, communication, finance, work
 
 The default leisure plans are illustrative and carry no empirical prevalence claim. The first modelled retirement date is the observation boundary for a retired profile. A separate [scenario generator](../docs/TIMELINE.md) accepts explicit dates and participants. It includes vehicle ownership, education with overlapping enrolments and shared care activities. Its four-person demonstration is distinct from the paper's single-person employment case. Its 18 executable queries form a technical test suite with its own numbering. The paper presents twelve competency questions (CQ1-CQ12).
 
+## Optional domains
+
+Asset ownership, retirement, hobbies and clubs are optional (`OPTIONAL_DOMAINS` in `privpkg/domains.py`): no other domain reads anything they produce. `synthpkg generate --without hobbies` (repeat the flag or separate names by commas) leaves such a domain out. Every other domain's output stays exactly as it is with the domain on; only the configuration hash and the configuration description change. `tests/test_switch_off.py` checks this for every optional domain, and for a test-only domain that uses both hooks.
+
+An optional domain may build its own plan through a `build_plan` hook and add places to the shared state through a `contribute_places` hook in its module (see `privpkg/contributions.py`). No domain of the generator uses the hooks yet; `tests/toy_domain.py`, a domain that exists only in the tests, uses both. Contributed places are kept apart from the place registry, carry the domain's name in their identifiers and draw from their own random stream. A domain of the everyday-life core may not read them, so switching the contributing domain off cannot change it.
+
+## Adding or removing a domain
+
+```sh
+synthpkg domains new                                         # asked step by step
+synthpkg domains new --answers gardening.yaml                # the same answers from a file
+synthpkg domains new gardening --label Gardening --dry-run   # show what would change
+synthpkg domains new gardening --label Gardening             # write it, then check it
+synthpkg domains remove gardening                            # take it out again
+synthpkg domains check [NAME ...] [--run]                    # how each domain is registered
+```
+
+`new` adds an optional period domain in every place a domain is registered: the registry, a projection module with its own plan (`timeline.<name>_plans`), the ontology class and its timeline shape, the longitudinal group, two domain competency questions (`queries/domains/<name>.yaml`), this file and the hard-coded counts. It then runs `synthpkg domains check NAME --run`. The scope, the options and the questions it writes are placeholders to replace. `remove` takes an optional domain out of the same places and lists the files that still mention it, such as its own tests. Removing a domain right after adding it gives back every file unchanged. Domains of the everyday-life core cannot be removed this way: other domains depend on them. `tests/toy_domain.py`, a domain that exists only in the tests, shows the remaining parts a domain can use: a place it contributes, a property of its own and questions about both.
+
+Run without a name, `new` asks its questions one by one; `--save-answers FILE` keeps them, and `--answers FILE` reads them back, so a domain can be prepared on the "Add a domain" page and written later. The first questions ask whether the domain affects what other domains produce:
+
+| Effect | Example | The core would have to change |
+| --- | --- | --- |
+| money | pet food, a plot rent | the monthly budget (finance, lifestyle) |
+| time | vet appointments, a weekly session | the blocked date ranges (calendar, work, commute, communication) |
+| places | a garden centre, a dog park | the place registry (health, calendar, finance, commute, communication, education) |
+| people | a vet, a coach, club friends | the contacts registry (core, health, contacts, calendar, communication, lifestyle, family care) |
+| health | walking a dog, an allergy | the health profile and its event dates (health, sensors, commute) |
+
+Each is answered `none`, `inside` or `core`. `inside` means the domain approximates the effect in its own records, and the core does not see it; the wizard asks for a note, which it writes into the module (`EFFECTS`). `core` means the effect must be consistent with other domains: the domain cannot be optional, and `new` writes nothing and lists what a core change would involve. Plain-language questions are kept under `planned:` in the domain's question file, and `synthpkg domains check` warns until each has a query and an expected answer. A private domain (`graph: private`) writes to the private graph, and its questions run there.
+
+
 ## Reproduce the domain check
 
 From the repository root in an environment with the project dependencies installed, run

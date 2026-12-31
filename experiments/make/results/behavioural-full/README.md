@@ -1,5 +1,7 @@
 # Behavioural refinement on 24 existing personal histories
 
+> Development material, not reported in the paper. Its models and S/P comparison differ from the PKG-6×4 study of the paper.
+
 Both refiners started from the same 24 three-month histories after the structural and message stages. The 12 fictional individuals each have a rule-planned history (S) and an LLM-planned history (P) for January to March 2026. All profiles matched the archived confirmation inputs. The three people from the development pilot are excluded. The 24 histories describe 12 people, so meeting counts and paired versions are not independent samples.
 
 The method was [frozen](freeze.json) after [105 passing tests](regression.log) and before any calls. The refiner may move a meeting within its authorised window, including a different day. It can reschedule a single identifiable occurrence of a recurring meeting when there is a clash, and retain an incidental purchase where it does not depend on the edit. A rejected selection can receive one alternative attempt with feedback. Both models used the same prompts, limits and safeguards. No changes were made to the method during or after the experiment.
