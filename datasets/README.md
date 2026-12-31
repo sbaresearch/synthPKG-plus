@@ -26,7 +26,7 @@ The script copies the archives into `data/`, stops on a checksum mismatch, unpac
 - `PKG-100/evidence/pkg100-release-traces.json`: traces of the initial release, used for the paired CQ check.
 - `PKG-100/SHA256SUMS`: checksums of the three files above (not of the inner files of the reproduction archive).
 
-CQ12 replay: see [README.md](../README.md#reproduce-the-paper).
+CQ12 replay: see [docs/REPRODUCTION.md](../docs/REPRODUCTION.md#replay-cq12-pkg-100).
 
 ## PKG-6x4.zip
 
