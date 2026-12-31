@@ -18,6 +18,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from html import escape as esc
 import os
 import re
 import shutil
@@ -138,6 +139,113 @@ def _stable_anchors(html_path: Path) -> list[str]:
     return [f"{a} -> {b}" for a, b in sorted(remap.items())]
 
 
+#: The FHIR classes are minted in the unversioned namespace http://hl7.org/fhir/, which does not
+#: resolve (404). The IRIs are identifiers and stay; only the documentation hyperlink is redirected.
+FHIR_DOC = {
+    "http://hl7.org/fhir/Condition": "https://hl7.org/fhir/R5/condition.html",
+    "http://hl7.org/fhir/Medication": "https://hl7.org/fhir/R5/medication.html",
+    "http://hl7.org/fhir/MedicationKnowledge": "https://hl7.org/fhir/R5/medicationknowledge.html",
+}
+
+
+def _fix_fhir_links(html: str) -> str:
+    """Point <a href="http://hl7.org/fhir/X"> at the R5 page; the title attribute keeps the IRI."""
+    for iri, page in FHIR_DOC.items():
+        html = html.replace(f'href="{iri}"', f'href="{page}"')
+    return html
+
+
+def _dedupe_ids(html: str) -> str:
+    """Make every id unique: later occurrences become `<id>-<n>`; the first keeps its name.
+
+    pyLODE lists a functional datatype property in both "Datatype Properties" and
+    "Functional Properties"; the live w3id rule targets the first, whose id stays the term name.
+    Links inside the Functional Properties table of contents are repointed to the renamed copy.
+    """
+    seen: dict[str, int] = {}
+    renamed: set[str] = set()
+
+    def rename(m):
+        i = m.group(1)
+        seen[i] = seen.get(i, 0) + 1
+        if seen[i] == 1:
+            return m.group(0)
+        renamed.add(i)
+        return f'id="{i}-{seen[i]}"'
+    html = re.sub(r'(?<![\w-])id="([^"]+)"', rename, html)
+    m = re.search(r'<a href="#functionalproperties">.*?</ul>', html, flags=re.S)
+    if m and renamed:
+        block = re.sub(r'href="#([^"]+)"',
+                       lambda k: f'href="#{k.group(1)}-2"' if k.group(1) in renamed else k.group(0),
+                       m.group(0))
+        html = html[:m.start()] + block + html[m.end():]
+    return html
+
+
+def _individuals_section(html: str, src: Path) -> str:
+    """Document the named individuals that pyLODE only lists (as "Has Member" links).
+
+    pyLODE (ontpub) links every individual from its class but renders no section for it, so the
+    links dangle. Add one section, each entry carrying id = local name, then unwrap any link whose
+    target still does not exist.
+    """
+    from rdflib import Graph, RDF, RDFS, OWL, URIRef
+    from rdflib.namespace import SKOS
+    g = Graph().parse(src)
+    have = set(re.findall(r'\bid="([^"]+)"', html))
+    want = []
+    for a in dict.fromkeys(re.findall(r'href="#([^"]+)"', html)):
+        if a in have:
+            continue
+        subj = [s for s in g.subjects(RDF.type, OWL.NamedIndividual)
+                if isinstance(s, URIRef) and re.split(r"[/#]", str(s))[-1] == a]
+        if subj:
+            want.append((a, subj[0]))
+    if want:
+        def lit(s, p):
+            v = g.value(s, p)
+            return esc(str(v)) if v is not None else ""
+        blocks = []
+        for a, s in sorted(want, key=lambda x: x[0].lower()):
+            types = ", ".join(sorted(esc(g.namespace_manager.normalizeUri(t)) for t in g.objects(s, RDF.type)
+                                     if t != OWL.NamedIndividual))
+            rows = f"<tr><th>IRI</th><td><code>{esc(str(s))}</code></td></tr>"
+            if types:
+                rows += f"<tr><th>Type</th><td>{types}</td></tr>"
+            if lit(s, RDFS.comment):
+                rows += f"<tr><th>Description</th><td><p>{lit(s, RDFS.comment)}</p></td></tr>"
+            if lit(s, SKOS.note):
+                rows += f"<tr><th>Note</th><td><p>{lit(s, SKOS.note)}</p></td></tr>"
+            blocks.append(f'<div class="property entity" id="{esc(a)}"><h3>{lit(s, RDFS.label) or esc(a)}'
+                          f'<sup class="sup-ni" title="OWL Named Individual">ni</sup></h3>'
+                          f'<table>{rows}</table></div>')
+        section = ('<div class="section" id="namedindividuals"><h2>Named Individuals</h2>'
+                   + "".join(blocks) + "</div>\n      ")
+        html = html.replace('<div id="namespaces">', section + '<div id="namespaces">', 1)
+        toc = '<li><h4><a href="#namedindividuals">Named Individuals</a></h4></li>\n        '
+        html = re.sub(r'(<li>\s*<h4>\s*<a href="#namespaces">)', lambda m: toc + m.group(1), html, count=1)
+    have = set(re.findall(r'\bid="([^"]+)"', html))
+    return re.sub(r'<a href="#([^"]+)">([^<]*)</a>',
+                  lambda m: m.group(0) if m.group(1) in have else m.group(2), html)
+
+
+def _postprocess_pylode(html_path: Path, src: Path) -> None:
+    html = html_path.read_text(encoding="utf-8")
+    html = _dedupe_ids(html)
+    html = _individuals_section(html, src)
+    html = _fix_fhir_links(html)
+    html_path.write_text(html, encoding="utf-8")
+
+
+def _fix_widoco_links(html_path: Path) -> None:
+    """Repoint dead links: annotation properties live on the pyLODE page, FHIR classes on hl7.org/R5."""
+    html = html_path.read_text(encoding="utf-8")
+    html = re.sub(r'href="(reportedUnit|termStatus|lifeDomain)"', r'href="../index.html#\1"', html)
+    html = _dedupe_ids(html)
+    html = _fix_fhir_links(html)
+    html_path.write_text(html, encoding="utf-8")
+
+
 def _link_widoco(html_path: Path) -> None:
     """Insert a relative link to the WIDOCO docs right after the pyLODE <h1>."""
     html = html_path.read_text(encoding="utf-8")
@@ -153,8 +261,9 @@ def build_docs() -> list[str]:
     with tempfile.TemporaryDirectory() as tmp:
         for src, dst in GENERATED_DOCS.items():
             target = REPO / "docs" / "w3id" / dst
+            psrc = _pylode_source(REPO / src, Path(tmp))
             r = subprocess.run([sys.executable, "-m", "pylode",
-                                str(_pylode_source(REPO / src, Path(tmp))),
+                                str(psrc),
                                 "-p", "ontpub", "-o", str(target)],
                                capture_output=True, text=True)
             if r.returncode != 0:
@@ -163,6 +272,7 @@ def build_docs() -> list[str]:
             if dst == "index.html":
                 _link_widoco(target)
                 out.append("  anchors: " + "; ".join(_stable_anchors(target)))
+            _postprocess_pylode(target, REPO / src)
             out.append(f"  {src} -> docs/w3id/{dst}")
     return out
 
@@ -186,6 +296,7 @@ def build_widoco(jar: Path) -> list[str]:
     shutil.rmtree(work)
     _add_external_note(outdir / "index-en.html")
     _fix_widoco_header(outdir / "index-en.html")
+    _fix_widoco_links(outdir / "index-en.html")
     return ["  ontology/synthpkg.ttl -> docs/w3id/widoco/index-en.html"]
 
 
