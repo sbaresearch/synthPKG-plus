@@ -8,15 +8,25 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 SKIP_DIRS = {".git", ".venv", ".pytest_cache", "__pycache__", "node_modules"}
+# Generated or bulk data (unpacked datasets, run output, built viewer) is not source or docs;
+# scanning it takes tens of minutes. Top-level dirs only; datasets/*.zip are skipped too.
+SKIP_TOP = {"data", "out", "runs"}
+SKIP_PREFIXES = (("docs", "viewer"),)
 ALLOWED_HOSTS = {b"<your-resource>", b"example", b"your-resource"}
 HOST_RE = re.compile(rb"([A-Za-z0-9<>_.-]+?)\.(?:services\.ai|openai)\.azure\.com")
 FORBIDDEN = (b"literature-review" + b"-helper", b"literature_review" + b"_helper", b"/subscri" + b"ptions/", b"Ocp-" + b"Apim")
 
 
+def _skipped(parts):
+    return (bool(SKIP_DIRS & set(parts)) or parts[0] in SKIP_TOP
+            or parts[0].endswith(".egg-info")
+            or any(parts[:len(x)] == x for x in SKIP_PREFIXES)
+            or (parts[0] == "datasets" and parts[-1].endswith(".zip")))
+
+
 def _files():
     for p in REPO.rglob("*"):
-        if p.is_file() and not (SKIP_DIRS & set(p.relative_to(REPO).parts)) \
-                and not p.relative_to(REPO).parts[0].endswith(".egg-info"):
+        if p.is_file() and not _skipped(p.relative_to(REPO).parts):
             yield p
 
 
