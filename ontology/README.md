@@ -57,7 +57,7 @@ A domain model consists of the classes one life domain creates, the attributes i
 
 Ten domains come from SynthPKG v1.0. Family care, housing, education and the four optional domains are added in SynthPKG+. The thirteen life-course and routine domains depend on one another's results during generation. Leaving out an optional domain does not change the records of the other domains. [`DOMAINS.md`](DOMAINS.md) describes each added domain, the optional domains and how to add or remove a domain.
 
-**Links between domains.** Records also link to records of other domains. In PKG-100, 31 kinds of link connect 27 pairs of domains; three of them are explanation links. Communication, commute and finance are the most connected domains, each linked to seven others:
+**Links between domains.** Records also link to records of other domains. In PKG-100, 31 kinds of link connect 27 pairs of domains; three of them are explanation links. (This count is reported from the generator design; the released data do not record which domain created each record, so it cannot be recomputed from the data alone.) Communication, commute and finance are the most connected domains, each linked to seven others:
 
 - Threads and calls concern calendar events, medical appointments, tutorials, orders, bills and transactions, and involve contacts and projects.
 - Journeys start from the residence in effect (`synthpkg:atHome`), use an owned vehicle (`synthpkg:usesVehicle`) and lead to appointments, study and calendar events. Calendar entries, transactions and medical appointments take place at places that the commute domain records.
@@ -221,7 +221,7 @@ The configuration vocabulary (`privpkg-config.ttl`, namespace `https://w3id.org/
 
 A configuration is described as one `pkgc:Instantiation`: the domains it emits, the disclosure policy it enforces, the archetypes and locales it can generate, and its calibration register. The generation run (`prov:Activity`) refers to it through `pkgc:wasConfiguredBy` and records the configuration hash (`synthpkg:configHash`) that names it. The description is written once per dataset into the annotation graph, so two datasets can be compared by their configurations.
 
-**Where it appears.** A single run of `synthpkg generate` writes the full description. The multi-year histories of PKG-100 and PKG-6×4 combine several yearly runs with different configurations. Their generation activities therefore record the seed, the generator version, their own configuration hash and the operator conditions (see 2.2), but no `pkgc:wasConfiguredBy` link and no instantiation description.
+**Where it appears.** A single run of `synthpkg generate` writes the full description. The multi-year histories of PKG-100 and PKG-6×4 combine several yearly runs with different configurations. Their generation activities therefore record the seed, the generator version, their own configuration hash and the operator conditions (see 2.2), but no `pkgc:wasConfiguredBy` link, no instantiation description and no `synthpkg:BenchmarkInstance`.
 
 ### 2.2 Parts of a configuration
 

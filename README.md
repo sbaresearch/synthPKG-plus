@@ -106,7 +106,7 @@ The form at [`docs/add-domain/`](docs/add-domain/index.html) prepares the answer
 
 ## Ontology
 
-The SynthPKG+ ontology has three layers. The **person core** describes the person. Seventeen **domain models** attach the records of one life domain each to the core, in three groups: life-course, routine and optional. The **additional information** describes the dataset: benchmark questions, provenance and the configuration of the run. SynthPKG+ keeps the SynthPKG v1.0 vocabulary and adds seven domains, plus periods, transitions and life phases for changing circumstances (78 classes, 96 object and 132 datatype properties in all).
+The SynthPKG+ ontology has three layers. The **person core** describes the person. Seventeen **domain models** attach the records of one life domain each to the core, in three groups: life-course, routine and optional. The **additional information** describes the dataset: benchmark questions, provenance and the configuration of the run. SynthPKG+ keeps the SynthPKG v1.0 vocabulary and adds seven domains, plus periods and transitions for changing circumstances, which it combines with the v1.0 life phases (78 classes, 96 object and 132 datatype properties in all).
 
 ![Overview of the SynthPKG+ ontology: the person core, the 17 life domains in three groups, and the additional information](docs/diagrams/ontology-overview.svg)
 
