@@ -38,3 +38,5 @@ sha256 `6cb1efc20c213206bb2bcf0591a8c73c16c64765acb8ad411225e619b5d77b66`).
    term gets `id="<Term>"` and a homonym from another vocabulary becomes `prov_Activity`, `schema.org_Trip`. No further w3id PR is needed for the term anchors.
 
 Regenerate the rule files with `python scripts/gen_w3id_htaccess.py --v1 <SynthPKG v1.0 synthpkg.ttl>`.
+
+**Kept version IRIs:** `owl:versionIRI` in `privpkg-config.ttl` (`.../config/1.0+make.dev`) and `calibration.ttl` (`.../calibration/1.0+make.dev`) are unchanged because the live w3id rules redirect those exact IRIs; renaming them would need another w3id PR. See `datasets/README.md`, "Known frozen leftovers".

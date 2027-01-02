@@ -43,5 +43,7 @@ The archives were rebuilt once to correct documentation and licence metadata. Da
 - `synthpkg/ontology/synthpkg.ttl` carries a Zenodo DOI link and a version IRI from the frozen release.
 - `synthpkg/privpkg/config/generation.yaml` has comments naming old experiment paths.
 - Some frozen Python sources (`privpkg/*.py`) use the identifier `SynthPKG-60`; the package name of the frozen study code is unchanged.
+- `generatorVersion` in the datasets and `experiments/make/results/timeline.json` (`version`) carry the build label `1.0+make.dev` of the frozen generator run; changing it would alter hash-pinned or recorded output.
+- `owl:versionIRI` in `ontology/privpkg-config.ttl` and `ontology/calibration.ttl` ends in `1.0+make.dev`. It is kept because the live w3id redirect rules use these IRIs (see `docs/w3id/README.md`).
 - One historical `/Users/` path string is in `make-study/paired_long/pipeline/package.py`.
 - The frozen ontology snapshot (`synthpkg.ttl` inside the archives) has 78 classes, 96 object properties, 132 datatype properties, 2 annotation properties and 2,321 triples. The current repository ontology adds `synthpkg:lifeDomain` (3 annotation properties, 2,417 triples).

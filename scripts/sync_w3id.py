@@ -201,6 +201,12 @@ def _individuals_section(html: str, src: Path) -> str:
                 if isinstance(s, URIRef) and re.split(r"[/#]", str(s))[-1] == a]
         if subj:
             want.append((a, subj[0]))
+    # individuals that no class links to (skos:ConceptScheme) would have no anchor at all
+    for s in g.subjects(RDF.type, OWL.NamedIndividual):
+        a = str(s)[len(SYNTHPKG_NS):]
+        if (isinstance(s, URIRef) and str(s).startswith(SYNTHPKG_NS) and "/" not in a
+                and a not in have and a not in [w[0] for w in want]):
+            want.append((a, s))
     if want:
         def lit(s, p):
             v = g.value(s, p)
@@ -234,6 +240,7 @@ def _postprocess_pylode(html_path: Path, src: Path) -> None:
     html = _dedupe_ids(html)
     html = _individuals_section(html, src)
     html = _fix_fhir_links(html)
+    html = html.replace("github.com/rdflib/pyLODE/release/3.6.1", "github.com/RDFLib/pyLODE")  # release URL is a 404
     html_path.write_text(html, encoding="utf-8")
 
 
